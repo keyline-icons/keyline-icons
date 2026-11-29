@@ -418,12 +418,18 @@ export default async function Page({
                   key={style}
                   className="flex flex-col items-center gap-3 rounded-lg bg-muted px-2 py-6"
                 >
-                  <Image
+                  {/* A plain `<img>`, not `next/image`: on Vercel that appends
+                      `?dpl=<deployment>` to the address, so the image would
+                      change URL with every deploy and never match the one
+                      the sitemap lists (seen live, 29 Nov 2026). */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
                     src={iconSvgHref(icon.name, style)}
                     alt={`${icon.name} icon, ${style} style`}
                     width={48}
                     height={48}
-                    unoptimized
+                    loading="lazy"
+                    decoding="async"
                     className="size-12 dark:invert"
                   />
                   <span className="text-sm text-muted-foreground">{style}</span>
