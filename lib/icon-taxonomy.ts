@@ -167,7 +167,8 @@ export const CATEGORIES = [
     // `bin` carries a lookahead since 25 Oct 2026 (2.2.0): `binoculars` is optics, filed in Science.
     // 2.9.0 (21 Nov 2026) widened both lookaheads: `binary` is code, filed in Devices, and `pentagon`
     // is a shape, filed in Shapes. Each prefix had taken the new name before its own shelf could.
-    match: /^(file|folder|copy|paperclip|bin(?!oculars|ary$)|archive|book(?!mark)|pen(?!cil|tagon(-|$))|(square|circle)-pen|newspaper$|clipboard|paste$|save(-|$)|library-big$|scroll$)/,
+    // `copy` is anchored since 3.3.0 for the same reason: `copyright` is the legal mark, filed in Law.
+    match: /^(file|folder|copy(-|$)|paperclip|bin(?!oculars|ary$)|archive|book(?!mark)|pen(?!cil|tagon(-|$))|(square|circle)-pen|newspaper$|clipboard|paste$|save(-|$)|library-big$|scroll$)/,
     blurb: "Documents, folders, books, a scroll, a newspaper, copies, clipboards, the floppy disk, the paperclip and the bin.",
   },
   {
@@ -175,7 +176,7 @@ export const CATEGORIES = [
     // `alarm-clock` and the two stopwatches joined on 15 Sep 2026. `history`
     // joined on 28 Sep 2026: a clock face with its hands inside an arrow turning
     // back, so it is a clock first; the bare arrow, `rotate-ccw`, stays in Arrows.
-    match: /^(?:history-check|history-cog|history-x)$|^(calendar|clock|hourglass|alarm-clock|timer|history$)/,
+    match: /^(?:history-check|history-cog|history-pause|history-x)$|^(calendar|clock|hourglass|alarm-clock|timer|history$)/,
     blurb: "Calendars, clocks, the clock turning back, alarm clocks, stopwatches and the hourglass, with the signs that act on them.",
   },
   // `at` is anchored inside the group because the bare symbol is the whole
@@ -209,7 +210,7 @@ export const CATEGORIES = [
     // app's menu. `money-bag` is a prefix so its five signs land with it.
     // `card-chip` joined on 20 Oct 2026 (2.1.0): the payment card's chip, beside the card.
     match:
-      /^(badge-)?(dollar-sign|euro|pound-sterling|japanese-yen|indian-rupee|swiss-franc|bitcoin|credit-card|card-chip$|wallet|coins|piggy-bank|banknote|money-bag|gold-bars|hand-coins$|treasure$|atm$)/,
+      /^(badge-)?(dollar-sign|euro|pound-sterling|japanese-yen|indian-rupee|swiss-franc|bitcoin|credit-card|card-chip$|wallet|coins|coin$|piggy-bank|banknote|money-bag|gold-bars|hand-coins$|treasure$|atm$)/,
     blurb:
       "The currency marks, the banknotes, the payment cards and their chip, the wallets, the money box, the money bag with its signs, the gold bars, coins in hand, a treasure chest and the cash machine.",
   },
@@ -285,7 +286,7 @@ export const CATEGORIES = [
     // wherever the two disagree — the same call the taxonomy makes for `wifi`.
     label: "Media",
     match:
-      /^(?:aperture|capture|clapperboard|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speakers|video-frame)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
+      /^(?:aperture|capture|clapperboard|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
     // `earbuds` and `airpods` beside `headphones`, 13 Sep 2026: what you listen
     // through files where listening does, not with the phone they pair to.
     // `keyframes`, the aspect ratios and `aspect-ratio` joined on 11 Oct 2026
@@ -332,7 +333,7 @@ export const CATEGORIES = [
     label: "Devices",
     // `card-sim` and `unplug` joined on 11 Oct 2026 (1.8.0): the phone's SIM, and
     // `plug` pulled from its socket. `router` joined on 25 Oct 2026 (2.2.0), beside the server.
-    match: /^(?:binary|circuit-board|fax|focus|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad$|tv$|regex$|webcam$|card-sim$|unplug$|router$)/,
+    match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad$|tv$|regex$|webcam$|card-sim$|unplug$|router$)/,
     blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial port, a security key, a gamepad, a television and its remote.",
   },
   {
@@ -363,7 +364,7 @@ export const CATEGORIES = [
     // the stack they redraw.
     label: "Text",
     match:
-      /^(?:baseline|case-lower|replace|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
+      /^(?:baseline|case-lower|replace|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
     blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type and what sets a paragraph.",
   },
   {
@@ -381,7 +382,7 @@ export const CATEGORIES = [
     // `align-*` moves one.
     // `fold-` joined on 11 Oct 2026 (1.8.0): two arrows pressing a rule, what
     // collapses a section, beside the fullscreen corners.
-    match: /^(?:border-bottom|border-inside|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
+    match: /^(?:border-bottom|border-inside|border-inside-horizontal|border-inside-vertical|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
     blurb: "Panels, layers, grids, blocks, columns, tables, their borders and their row, column and cell edits, lists, alignment and the space between, the flips and the symmetry axes, the folds and unfolds, grouping, the layer masks, a separator, a before and after split, the menu marks and the fullscreen corners.",
   },
   {
@@ -486,7 +487,7 @@ export const CATEGORIES = [
     // an achievement and belongs beside a trophy; it is a school, and that is
     // what someone types looking for it.
     label: "Education",
-    match: /^(?:abacus|backpack|teacher)$|^graduation-cap/,
+    match: /^(?:abacus|backpack|student|teacher)$|^graduation-cap/,
     blurb: "The mortarboard, the teacher at the board and an abacus.",
   },
   // Three shelves opened 13 Sep 2026 with the twenty-nine of batch B, whose
@@ -497,7 +498,7 @@ export const CATEGORIES = [
   // joined it the same day.
   {
     label: "Law",
-    match: /^(gavel|scale|scale-unbalanced|scale-unbalanced-flip|signature)$/,
+    match: /^(copyright|gavel|scale|scale-unbalanced|scale-unbalanced-flip|signature)$/,
     blurb: "The gavel, the balance level and tipped, and the line you sign on.",
   },
   {
@@ -515,7 +516,7 @@ export const CATEGORIES = [
     label: "Health",
     // Joined on 25 Oct 2026 (2.2.0): the skull and the bone with its fracture, beside the brain and
     // the lungs, and the first-aid kit.
-    match: /^(?:iv-bag|blood-pressure|brain-side|cross|facemask|hospital|pill-bottle)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
+    match: /^(?:iv-bag|blood-pressure|brain-off|brain-side|cross|facemask|hospital|pill-bottle)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
     blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag and the cigarette, with its off state.",
   },
   {
@@ -557,7 +558,7 @@ export const CATEGORIES = [
     // its magic wand. Anchored, so `frame-*` is filed on purpose.
     label: "Art",
     // `vector-square` and `vector-polygon` joined on 20 Oct 2026 (2.1.0): the vector tool's nodes, beside the frame tool.
-    match: /^(?:blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|spool|curves|lasso|pipette|scribble|spline|square-round-corner)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
+    match: /^(?:blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
     blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool and the vector nodes, blur, curves, the spline, a linear gradient, a dashed line, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
   },
   {

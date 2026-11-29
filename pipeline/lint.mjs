@@ -243,6 +243,17 @@ const SIZE_KNOWN = new Set([
   // 22 x 22 under a tunnel's arch: both reach all four corners and read as squares, at the
   // height of the drawing each one doubles or frames.
   'speakers', 'train-front-tunnel',
+  // 3.3.0: clapperboard is 20 x 20 and its -off paints the slash's 1..23, table-off's reason above.
+  'clapperboard-off',
+  // 3.3.0: the -start and -end pair's 20 x 22 with the bar moved to the middle. Symmetric both ways, its
+  // four empty corners read as a circle's, layer-arrow-up's misreading; the pair is not flagged.
+  'align-horizontal-justify-center',
+  // 3.3.0: circle's 22 with vector-square's node boxes on its four diagonals. The sharp boxes' square
+  // corners put ink in all four box corners, so only the sharp half classifies as a square.
+  'vector-circle',
+  // 3.3.0: one note on music-note's own line, 2 to 22 with the head at the same height. Run to the
+  // vertical band's 22 it would stand a unit past the beamed pair it sits beside, at both ends.
+  'eighth-note',
   'bell', 'paperclip', 'wifi', 'wifi-info', 'wifi-exclamation',
   'repeat', 'repeat-1',
   'arrow-down-left', 'arrow-down-right', 'arrow-up-left', 'arrow-up-right',
@@ -608,7 +619,9 @@ const SHOULDER_RADII = [6, 7];
 const SHOULDER = new Set(['user', 'users', 'user-alert', 'user-arrow-left', 'user-arrow-right', 'user-check',
   'user-cog', 'user-cursor', 'user-heart', 'user-key', 'user-list', 'user-lock', 'user-message', 'user-minus',
   'user-pen', 'user-plus', 'user-search', 'user-shield', 'user-sparkles', 'user-unlock', 'user-voice', 'user-x',
-  'user-zap']);
+  'user-zap',
+  // 3.3.0: user's figure verbatim under a mortarboard, and with a note in the sign box.
+  'student', 'user-music']);
 
 /**
  * Dot sizes, in painted diameter. The radius ladder's counterpart for circles.

@@ -2716,8 +2716,7 @@
     ],
     "clock": [
       "clock-alert",
-      "clock-exclamation-point",
-      "clock-fading"
+      "clock-exclamation-point"
     ],
     "cloud": [
       "cloud-backup"
@@ -2815,9 +2814,6 @@
     "bot-circle": [
       "bot-2"
     ],
-    "list-plus": [
-      "list-filter-plus"
-    ],
     "list-sort": [
       "list-sort-ascending",
       "list-sort-descending"
@@ -2884,8 +2880,7 @@
       "message-circle-x"
     ],
     "monitor": [
-      "monitor-cloud",
-      "monitor-smartphone"
+      "monitor-cloud"
     ],
     "panel-top": [
       "panel-top-bottom-dashed"
@@ -2893,9 +2888,6 @@
     "pen": [
       "pen-tool",
       "pencil"
-    ],
-    "repeat": [
-      "repeat-2"
     ],
     "rotate-ccw": [
       "rotate-ccw-key"
@@ -3162,9 +3154,6 @@
     "case-upper": [
       "a-large-small"
     ],
-    "camera-off": [
-      "video-off"
-    ],
     "log-in": [
       "sign-in",
       "sign in",
@@ -3292,7 +3281,6 @@
       "triangles-centerline-dashed-horizontal"
     ],
     "music-note": [
-      "eighth-note",
       "music-2"
     ],
     "bar-chart-2": [

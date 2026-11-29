@@ -470,7 +470,6 @@ const FIRST = [
   ["audio-waveform", "audio-lines", "the sound's levels, drawn here as bars"],
   ["circle-fading-plus", "circle-progress-plus", "their fading ring is our progress ring, drawn in 1.7.0"],
   ["circle-fading-arrow-up", "circle-progress-arrow-up", "same"],
-  ["video-off", "camera-off", "a slash leaves video's reels as a half and a nicked ring; a call's video off is its camera"],
  ["sign-in", "log-in", "the bracket arrows carried the signing words until 1.7.0 drew log-in and log-out (his ask: log first)"],
  ["sign-out", "log-out", "same, for leaving"],
  ["sign in", "log-in", "the spaced form, through log-in's words"],
