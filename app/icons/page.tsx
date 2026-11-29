@@ -146,9 +146,9 @@ export async function generateMetadata({
     // "three weights" while its own first line said "Stroke, two-tone, duotone and fill,
     // rounded or sharp", which is one page describing itself two ways.
     description:
-      `Search ${total.toLocaleString("en-US")} free ${SET_LICENSE}-licensed icons drawn on one 24×24 ` +
-      `grid, in stroke, two-tone, duotone and fill, rounded or sharp. Set the size and ` +
-      `stroke you actually ship at, and copy any icon as SVG or JSX.`,
+      `Search ${total.toLocaleString("en-US")} free ${SET_LICENSE}-licensed icons in stroke, two-tone, ` +
+      `duotone and fill, rounded or sharp. Set your size and stroke, then copy ` +
+      `any icon as SVG or JSX.`,
     // The card has no keyword job and less room, so it says the thing the
     // page says out loud instead.
     socialDescription: `${SET_TAGLINE}. ${total.toLocaleString("en-US")} free icons in stroke, two-tone, duotone and fill, rounded or sharp.`,

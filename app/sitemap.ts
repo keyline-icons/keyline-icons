@@ -1,7 +1,13 @@
 import type { MetadataRoute } from "next"
 
 import { BLOG_POSTS, blogPageCount, blogPageHref, postHref } from "@/lib/blog"
-import { gridPageCount, gridPageHref, iconHref } from "@/lib/icon-pages"
+import {
+  gridPageCount,
+  gridPageHref,
+  iconHref,
+  iconSvgHref,
+  stylesOf,
+} from "@/lib/icon-pages"
 import { loadIcons, SET_RELEASES } from "@/lib/icons"
 import { absoluteUrl } from "@/lib/seo"
 import { SITE_LINKS } from "@/lib/site-chrome"
@@ -64,6 +70,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     lastModified: icon.history ? new Date(icon.history.updated) : lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.6,
+    // The page's styles row, as files image search can index: the drawings
+    // themselves are inline SVG, which it cannot (`app/svg/[style]/[file]`).
+    images: stylesOf(icon).map((style) =>
+      absoluteUrl(iconSvgHref(icon.name, style))
+    ),
   }))
 
   /*

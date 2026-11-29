@@ -73,8 +73,7 @@ export const metadata = pageMetadata({
   title: "Install the icons in React or shadcn/ui",
   description:
     "How to add Keyline Icons to a shadcn/ui project: copy an SVG, import " +
-    "the React components, size them inside Button and Sidebar, and swap out " +
-    "lucide without touching your markup.",
+    "the React components, size them in Button and Sidebar, and swap out lucide.",
   socialDescription:
     "Add Keyline Icons to a shadcn/ui project: copy an SVG, import the components, and swap out lucide.",
 })

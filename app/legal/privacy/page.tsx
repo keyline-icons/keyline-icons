@@ -5,13 +5,14 @@ import {
 } from "@/lib/browser-settings"
 import { loadIcons } from "@/lib/icons"
 import { STAR_PROMPT_KEY } from "@/lib/star-prompt"
-import { pageMetadata, SITE_URL } from "@/lib/seo"
+import { pageJsonLd, pageMetadata, SITE_URL } from "@/lib/seo"
 import {
   LEGAL,
   SET_ISSUES_URL,
   SET_REPO_URL,
   SET_TITLE,
 } from "@/lib/site-chrome"
+import { JsonLd } from "@/components/json-ld"
 import {
   LegalLink,
   LegalList,
@@ -80,9 +81,9 @@ export const metadata = pageMetadata({
   path: LEGAL.privacy,
   title: "Privacy",
   description:
-    `How ${SET_TITLE} handles your data: no accounts, no ads and no ` +
-    `cross-site tracking. Page views are counted without cookies, and the one ` +
-    `cookie the site sets remembers how you like the icons drawn and sorted.`,
+    `How ${SET_TITLE} handles your data: no accounts, no ads, no cross-site ` +
+    `tracking. Views are counted without cookies, and one cookie keeps your ` +
+    `icon settings.`,
   socialDescription:
     "No accounts, no ads, no cross-site tracking, and nothing here knows who you are.",
 })
@@ -131,6 +132,7 @@ export default async function Page() {
 
   return (
     <LegalPage path={LEGAL.privacy} title="Privacy" updated="2026-11-11">
+      <JsonLd data={pageJsonLd(metadata)} />
       <LegalSection id="scope" title="What this covers">
         <p>
           This site, at {host}, and nothing else. The set is also published on

@@ -33,6 +33,7 @@ import {
   iconFaq,
   iconHref,
   iconKeywords,
+  iconSvgHref,
   iconMetaDescription,
   iconTitle,
   listOf,
@@ -399,6 +400,38 @@ export default async function Page({
         <IconDetail icon={icon} />
 
         <div className="mt-16 flex flex-col gap-14">
+          {/*
+            The drawing in each style, side by side, as image files rather than
+            inline SVG. Inline SVG is invisible to image search, and these four
+            are the only pictures on the page a search engine can index: the
+            set had never earned an image-search click when they were added
+            (29 Nov 2026). Plain files, so their colour is fixed ink, inverted
+            in dark mode; the interactive panel above stays the live drawing.
+          */}
+          <Section
+            title="Styles"
+            description={`${icon.name} in each of the styles it is drawn in, as SVG files.`}
+          >
+            <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {stylesOf(icon).map((style) => (
+                <li
+                  key={style}
+                  className="flex flex-col items-center gap-3 rounded-lg bg-muted px-2 py-6"
+                >
+                  <Image
+                    src={iconSvgHref(icon.name, style)}
+                    alt={`${icon.name} icon, ${style} style`}
+                    width={48}
+                    height={48}
+                    unoptimized
+                    className="size-12 dark:invert"
+                  />
+                  <span className="text-sm text-muted-foreground">{style}</span>
+                </li>
+              ))}
+            </ul>
+          </Section>
+
           {aliases.length > 0 && (
             <Section
               title="Also called"

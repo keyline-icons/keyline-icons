@@ -25,6 +25,14 @@ export const ICONS_SEGMENT = "/icons"
 export const iconHref = (name: string) => `${ICONS_SEGMENT}/${name}`
 
 /**
+ * One drawing as a standalone file, served by `app/svg/[style]/[file]`. What
+ * the icon page's styles row and the sitemap's image entries point at, so that
+ * image search has a file to index where the page itself draws inline SVG.
+ */
+export const iconSvgHref = (name: string, style: string) =>
+  `/svg/${style}/${name}.svg`
+
+/**
  * Tiles per page of the grid at `/icons`. Here rather than in the browser
  * because the server reads `?page=` against it and the sitemap lists the pages
  * it makes, and neither can import a client component.
@@ -401,9 +409,18 @@ export function iconDescription(icon: BrowserIcon): string {
     )
   }
 
-  return icon.container === "regular"
-    ? `${usage} On a 24×24 grid in ${styles}, free under MIT.`
-    : `${usage} Boxed in a ${icon.container}, in ${styles}, free under MIT.`
+  if (icon.container !== "regular") {
+    const boxed = `${usage} Boxed in a ${icon.container}, in ${styles}, free under MIT.`
+    return boxed.length <= SNIPPET_LIMIT
+      ? boxed
+      : `${usage} Boxed in a ${icon.container}, free under MIT.`
+  }
+  // The grid clause goes first when the line is long: on 29 Nov 2026 it took
+  // 160 of the icon pages to 161 to 166 characters, past where a snippet is cut.
+  const full = `${usage} On a 24×24 grid in ${styles}, free under MIT.`
+  return full.length <= SNIPPET_LIMIT
+    ? full
+    : `${usage} In ${styles}, free under MIT.`
 }
 
 /** Where a snippet starts being cut off mid-clause. */

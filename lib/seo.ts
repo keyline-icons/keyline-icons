@@ -591,3 +591,84 @@ export function blogJsonLd({
     ],
   }
 }
+
+/**
+ * Structured data for the pages that had none on 29 Nov 2026 (the grid and its
+ * pages, the changelog and every release, legal, the demos, `/custom`,
+ * `/examples`): what kind of page it is, the site it belongs to, where it
+ * sits, and for a list what it lists.
+ *
+ * Read off the page's own `pageMetadata()` result, so the name, address and
+ * description in it cannot disagree with the tags in the head. `CollectionPage`
+ * only where the page is a list a reader browses; everything else is a plain
+ * `WebPage`, because markup for content a page does not show is the one kind
+ * Google penalises.
+ */
+export function pageJsonLd(
+  metadata: Metadata,
+  {
+    type = "WebPage",
+    trail = [],
+    items,
+    datePublished,
+  }: {
+    type?: "WebPage" | "CollectionPage"
+    /** The breadcrumb above this page, nearest last; this page is appended. */
+    trail?: { name: string; path: string }[]
+    /** What a list page lists, in the order it shows them. */
+    items?: { name: string; path: string }[]
+    datePublished?: string
+  } = {}
+) {
+  const url = String(metadata.alternates?.canonical ?? SITE_URL)
+  const title = metadata.title
+  const name =
+    typeof title === "string"
+      ? `${title} · ${SET_TITLE}`
+      : title && "absolute" in title
+        ? title.absolute
+        : SET_TITLE
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": type,
+        "@id": `${url}#page`,
+        url,
+        name,
+        description: metadata.description ?? undefined,
+        inLanguage: "en",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        ...(datePublished ? { datePublished } : null),
+        ...(items?.length
+          ? {
+              mainEntity: {
+                "@type": "ItemList",
+                numberOfItems: items.length,
+                itemListElement: items.map((item, index) => ({
+                  "@type": "ListItem",
+                  position: index + 1,
+                  name: item.name,
+                  url: absoluteUrl(item.path),
+                })),
+              },
+            }
+          : null),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          ...trail.map((step, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            name: step.name,
+            item: absoluteUrl(step.path),
+          })),
+          { "@type": "ListItem", position: trail.length + 1, name },
+        ],
+      },
+    ],
+  }
+}

@@ -1,5 +1,6 @@
-import { pageMetadata } from "@/lib/seo"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
 import { RAIL_ASIDE, RAIL_COLUMN, RAIL_PAGE } from "@/lib/site-chrome"
+import { JsonLd } from "@/components/json-ld"
 import { ChangelogHash } from "@/components/changelog-hash"
 import {
   release,
@@ -62,6 +63,9 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd
+        data={pageJsonLd(await generateMetadata(), { type: "CollectionPage" })}
+      />
       <SiteNav />
 
       {/*

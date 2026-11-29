@@ -1,6 +1,7 @@
 import { loadIcons } from "@/lib/icons"
 import { pickMobileIcons } from "@/lib/mobile-demo"
-import { pageMetadata } from "@/lib/seo"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
+import { JsonLd } from "@/components/json-ld"
 import { MobileShowcase } from "@/components/mobile-showcase"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
@@ -35,9 +36,8 @@ export const metadata = pageMetadata({
   path: "/demo/mobile",
   title: "Icons on a phone screen",
   description:
-    "A whole phone app drawn end to end with Keyline Icons. Switch it in " +
-    "place between stroke, two-tone, duotone and fill, rounded or sharp, and nothing " +
-    "in the layout moves.",
+    "A whole phone app drawn with Keyline Icons. Switch it between stroke, " +
+    "two-tone, duotone and fill, rounded or sharp, and nothing in the layout moves.",
   socialDescription:
     "A whole phone app drawn end to end with Keyline Icons. Switch stroke, two-tone, duotone and fill, rounded or sharp, in place.",
 })
@@ -47,6 +47,11 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd
+        data={pageJsonLd(metadata, {
+          trail: [{ name: "Demo", path: "/demo" }],
+        })}
+      />
       <SiteNav />
       <MobileShowcase
         icons={pickMobileIcons(icons)}

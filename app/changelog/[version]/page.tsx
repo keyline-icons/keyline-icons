@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
 
+import { JsonLd } from "@/components/json-ld"
 import { ArrowLeft, ArrowRight } from "@/components/icons"
 import {
   counted,
@@ -12,8 +13,8 @@ import {
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { SET_RELEASES } from "@/lib/icons"
-import { pageMetadata } from "@/lib/seo"
-import { RAIL_COLUMN, RAIL_PAGE } from "@/lib/site-chrome"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
+import { RAIL_COLUMN, RAIL_PAGE, SET_TITLE } from "@/lib/site-chrome"
 
 /**
  * One release at its own address, with every drawing it added or changed.
@@ -48,8 +49,32 @@ export async function generateMetadata({ params }: Props) {
     // Absolute, because the heading already leads with the set's name and the
     // layout's template would print it twice. Word for word the `h1`.
     title: { absolute: headline(entry.version, entry.title) },
-    description: counted(entry),
+    description: releaseDescription(entry),
   })
+}
+
+/**
+ * The meta description: the counted line the page opens with, then the
+ * release's own title, then what the set is, as far as 160 characters allow.
+ * The counted line alone was 55 to 69 characters on most releases (29 Nov
+ * 2026), which says how many drawings and nothing about which.
+ */
+function releaseDescription(entry: Parameters<typeof counted>[0]): string {
+  const base = counted(entry)
+  // A title that is itself a count (the 3.x releases) would say the number twice.
+  const titled =
+    entry.title && !/^\d/.test(entry.title)
+      ? `${base} ${entry.title.replace(/[.:]$/, "")}.`
+      : base
+  const tail = " Free SVG icons for React and shadcn/ui, under MIT."
+  const fits = [titled + tail, titled, base + tail, base].find(
+    (candidate) => candidate.length <= 160
+  )
+  if (fits) return fits
+  // Only the first cut's line runs past 160 on its own.
+  return entry.initial
+    ? `The first cut of ${SET_TITLE}: ${entry.count.toLocaleString("en-US")} drawings on one 24×24 grid, built for shadcn/ui, free under MIT as SVG, JSX and React components.`
+    : base
 }
 
 const NEIGHBOUR =
@@ -65,6 +90,12 @@ export default async function Page({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={pageJsonLd(await generateMetadata({ params }), {
+          type: "CollectionPage",
+          trail: [{ name: "Changelog", path: "/changelog" }],
+        })}
+      />
       <SiteNav />
 
       <main className={RAIL_PAGE}>

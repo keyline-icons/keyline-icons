@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises"
 import { join } from "node:path"
 
 import { loadIcons } from "@/lib/icons"
-import { pageMetadata } from "@/lib/seo"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
 import {
   LEGAL,
   SET_FIGMA_URL,
@@ -14,6 +14,7 @@ import {
   SET_REPO_URL,
   SET_TITLE,
 } from "@/lib/site-chrome"
+import { JsonLd } from "@/components/json-ld"
 import {
   LegalLink,
   LegalList,
@@ -54,8 +55,8 @@ export const metadata = pageMetadata({
   title: "License",
   description:
     `${SET_TITLE} is free under the ${SET_LICENSE_NAME}: use the icons in ` +
-    `personal and commercial work, modify them, and ship them in products you ` +
-    `sell, with no attribution required and no limit on projects or seats.`,
+    `personal and commercial work, modify them and ship them in products, ` +
+    `with no attribution required.`,
   socialDescription: `Use the icons anywhere, commercially, with no attribution required. ${SET_LICENSE_NAME}.`,
 })
 
@@ -89,6 +90,7 @@ export default async function Page() {
 
   return (
     <LegalPage path={LEGAL.license} title="License" updated="2026-08-23">
+      <JsonLd data={pageJsonLd(metadata)} />
       <LegalSection id="allowed" title="What you can do">
         <p>
           Everything below is granted by the licence, not offered as a

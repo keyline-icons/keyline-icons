@@ -1,6 +1,7 @@
 import { pickDashboardIcons } from "@/lib/dashboard-demo"
 import { loadIcons } from "@/lib/icons"
-import { pageMetadata } from "@/lib/seo"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
+import { JsonLd } from "@/components/json-ld"
 import { DashboardShowcase } from "@/components/dashboard-showcase"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
@@ -42,6 +43,7 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd data={pageJsonLd(metadata)} />
       <SiteNav />
       <DashboardShowcase
         icons={pickDashboardIcons(icons)}

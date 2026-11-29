@@ -6885,8 +6885,8 @@ const RELEASE_2_6_0: BlogPost = {
   title: "141 free food, clothing and building icons for React, shadcn/ui and Figma",
   description:
     "1,833 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
-    "a croissant, a taco, a dress, a sneaker, a hotel, a mosque, and align " +
-    "and distribute tools.",
+    "a croissant, a taco, a dress, a sneaker, a hotel, a mosque and " +
+    "alignment tools.",
   standfirst:
     "A delivery app, a clothes shop and a travel listing can now draw their " +
     "own menus.",
@@ -8333,8 +8333,8 @@ const RELEASE_3_0_0: BlogPost = {
     "73 free drink, peace sign and hexagon icons for React, shadcn/ui and Figma",
   description:
     "2,013 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
-    "bottles with their glasses, a martini, a cocktail, the peace sign, yin " +
-    "and yang and hexagon shares.",
+    "bottles and glasses, a martini, a cocktail, the peace sign, yin and " +
+    "yang and hexagons.",
   standfirst:
     "Two of the new drawings are cracked on purpose: a wine glass for fragile " +
     "parcels and a house for insurance claims.",
@@ -8629,7 +8629,7 @@ const RELEASE_3_1_0: BlogPost = {
   description:
     "2,169 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
     "flowchart shapes, logic gates, the zodiac, a design app's arrange menu " +
-    "and tabletop dice.",
+    "and dice.",
   standfirst:
     "A milestone is a diamond on every timeline, so the tracker's new " +
     "drawings are diamonds too: done, overdue and in a row.",
@@ -8954,8 +8954,8 @@ const RELEASE_3_2_0: BlogPost = {
   title: "213 free email and calendar icons for React, shadcn/ui and Figma",
   description:
     "2,380 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
-    "mail and calendar states, table borders, locks and security keys, and " +
-    "a taller user family.",
+    "mail and calendar states, table borders, locks, security keys and a " +
+    "taller user family.",
   standfirst:
     "Spreadsheets set a border one edge at a time, so each border " +
     "drawing is a dashed square with one edge drawn whole.",

@@ -1,4 +1,4 @@
-import { pageMetadata, SITE_URL } from "@/lib/seo"
+import { pageJsonLd, pageMetadata, SITE_URL } from "@/lib/seo"
 import {
   LEGAL,
   SET_ISSUES_URL,
@@ -6,6 +6,7 @@ import {
   SET_REPO_URL,
   SET_TITLE,
 } from "@/lib/site-chrome"
+import { JsonLd } from "@/components/json-ld"
 import { LegalLink, LegalPage, LegalSection } from "@/components/legal-page"
 
 /**
@@ -52,8 +53,7 @@ export const metadata = pageMetadata({
   title: "Terms",
   description:
     `The terms for using the ${SET_TITLE} site: what it promises, what it ` +
-    `does not, and how to take the whole set without hammering it. The icons ` +
-    `themselves are covered by the ${SET_LICENSE_NAME}.`,
+    `does not, and how to take the whole set without hammering it.`,
   socialDescription:
     "What you can expect from the site, and what it expects from you.",
 })
@@ -63,6 +63,7 @@ export default function Page() {
 
   return (
     <LegalPage path={LEGAL.terms} title="Terms" updated="2026-08-23">
+      <JsonLd data={pageJsonLd(metadata)} />
       <LegalSection id="scope" title="What these terms cover">
         <p>
           The website at {host}: these pages, the icon browser, the demos and

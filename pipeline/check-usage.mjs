@@ -42,7 +42,10 @@ import { fileURLToPath } from "node:url"
 const ROOT = fileURLToPath(new URL("..", import.meta.url))
 const c = (n, s) => `\x1b[${n}m${s}\x1b[0m`
 
-const STYLES = ["stroke", "duotone", "fill"]
+/* All four, in the order the site lists them. This read three until 29 Nov
+   2026, so "two-tone, " was never counted and 160 icon pages shipped
+   descriptions of 161 to 166 characters while this passed. */
+const STYLES = ["stroke", "two-tone", "duotone", "fill"]
 /* Where a snippet starts being cut off mid-clause. Mirrors SNIPPET_LIMIT in
    lib/icon-pages.ts. */
 const SNIPPET_LIMIT = 160
@@ -60,14 +63,21 @@ if (!USAGE_LIMIT) {
   process.exit(1)
 }
 
-/* The two tails `iconDescription` appends. Asserted against the source below. */
+/* The tails `iconDescription` appends: the grid clause, or the short one when
+   the grid clause would run the sentence past the snippet limit. Asserted
+   against the source below. */
 const tail = (styles) => ` On a 24×24 grid in ${styles}, free under MIT.`
 const boxedTail = (container, styles) =>
   ` Boxed in a ${container}, in ${styles}, free under MIT.`
+const shortTail = (styles) => ` In ${styles}, free under MIT.`
+const shortBoxedTail = (container) =>
+  ` Boxed in a ${container}, free under MIT.`
 
 for (const literal of [
   "` On a 24×24 grid in ${styles}, free under MIT.`",
   "` Boxed in a ${icon.container}, in ${styles}, free under MIT.`",
+  "` In ${styles}, free under MIT.`",
+  "` Boxed in a ${icon.container}, free under MIT.`",
 ]) {
   if (pagesSrc.includes(literal.slice(1, -1))) continue
   console.error(
@@ -155,11 +165,18 @@ for (const icon of icons) {
   const line = USAGE[icon.base]
   if (!line) continue
   const styles = listOf(icon.styles)
-  const description =
+  const full =
     line +
     (icon.container === "regular"
       ? tail(styles)
       : boxedTail(icon.container, styles))
+  const description =
+    full.length <= SNIPPET_LIMIT
+      ? full
+      : line +
+        (icon.container === "regular"
+          ? shortTail(styles)
+          : shortBoxedTail(icon.container))
 
   if (description.length > SNIPPET_LIMIT) {
     failed = true

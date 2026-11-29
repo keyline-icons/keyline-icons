@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises"
 import { join } from "node:path"
 import Image from "next/image"
 
+import { JsonLd } from "@/components/json-ld"
 import { CustomInquiry, CustomView } from "@/components/custom-inquiry"
 import { Faq } from "@/components/faq"
 import { Glyph } from "@/components/glyph"
@@ -27,7 +28,7 @@ import {
   CUSTOM_STEPS,
 } from "@/lib/custom"
 import { loadIcons } from "@/lib/icons"
-import { pageMetadata } from "@/lib/seo"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
 import { MAKER_PROJECTS, SET_X_URL } from "@/lib/site-chrome"
 import makerFace from "@/public/featured/avatars/zafarlab.jpg"
 
@@ -47,9 +48,8 @@ export const metadata = pageMetadata({
   path: "/custom",
   title: "Custom icon sets for product teams",
   description:
-    "Custom icons for software and AI products, drawn on the Keyline Icons grid " +
-    "in every size and state, delivered as SVG, a Figma file and a React " +
-    "package. One icon for $49, credited toward the set, or 30 icons in 2–3 " +
+    "Custom icons for software and AI products on the Keyline Icons grid, " +
+    "delivered as SVG, Figma and React. One icon for $49, or 30 icons in 2–3 " +
     "days for $1,500.",
   socialDescription:
     "Icons drawn for your product on the Keyline grid, delivered as SVG, Figma and React.",
@@ -103,6 +103,7 @@ export default async function Page() {
   return (
     <>
       <CustomView />
+      <JsonLd data={pageJsonLd(metadata)} />
       <SiteNav />
 
       <main>

@@ -1,5 +1,6 @@
 import Link from "next/link"
 
+import { JsonLd } from "@/components/json-ld"
 import {
   FeaturedGallery,
   FeaturedGalleryPlaceholder,
@@ -8,7 +9,7 @@ import { PostOnX } from "@/components/post-on-x"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { allFeatured } from "@/lib/featured"
-import { pageMetadata } from "@/lib/seo"
+import { pageJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_TITLE } from "@/lib/site-chrome"
 
 /**
@@ -52,6 +53,7 @@ export default function Page() {
 
   return (
     <>
+      <JsonLd data={pageJsonLd(metadata)} />
       <SiteNav />
       <main className="mx-auto w-full max-w-360 px-6 pb-16 lg:px-8">
         {/*

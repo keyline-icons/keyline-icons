@@ -112,9 +112,9 @@ export async function generateMetadata(): Promise<Metadata> {
       treatment reads as four of something.
     */
     description:
-      `${total.toLocaleString("en-US")} free ${SET_LICENSE}-licensed icons for shadcn/ui, drawn on ` +
-      `one 24×24 grid in stroke, two-tone, duotone and fill, rounded or sharp. Search ` +
-      `the set, copy any icon as SVG or JSX, or import the React components.`,
+      `${total.toLocaleString("en-US")} free ${SET_LICENSE}-licensed icons for shadcn/ui in stroke, ` +
+      `two-tone, duotone and fill, rounded or sharp. Copy SVG or JSX, or import ` +
+      `the React components.`,
     socialDescription: homeCardDescription(total),
   })
 }

@@ -1,0 +1,31 @@
+# Ping IndexNow after every successful production deploy, so Bing (and Copilot,
+# which reads Bing's index) hears about new and changed pages the day they go
+# live rather than whenever its crawler returns. See pipeline/indexnow.mjs.
+#
+# Vercel reports each deploy to GitHub as a deployment; the production ones are
+# named "Production" (or "Production – <project>"), hence `contains`. Previews
+# are skipped: their URLs are not ours to announce.
+name: indexnow
+
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: >-
+      github.event.deployment_status.state == 'success' &&
+      contains(github.event.deployment.environment, 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: pipeline/indexnow.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node pipeline/indexnow.mjs
