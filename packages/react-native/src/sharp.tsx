@@ -6052,7 +6052,7 @@ export function Copyright(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12C2 6.477 6.477 2 12 2Z" />
-      <Path d="M16 7.5L15.6 7.2C14.5614 6.4211 13.2983 6 12 6C8.6863 6 6 8.6863 6 12C6 15.3137 8.6863 18 12 18C13.2983 18 14.5614 17.5789 15.6 16.8L16 16.5" />
+      <Path d="M14.8 9.1L14.4 8.8C13.7076 8.2807 12.8655 8 12 8C9.7909 8 8 9.7909 8 12C8 14.2091 9.7909 16 12 16C12.8655 16 13.7076 15.7193 14.4 15.2L14.8 14.9" />
     </Icon>
   )
 }
