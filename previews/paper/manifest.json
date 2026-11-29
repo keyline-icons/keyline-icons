@@ -1192,7 +1192,7 @@
       "width": 742,
       "icons": 39,
       "variants": 16,
-      "bytes": 40782
+      "bytes": 40839
     },
     {
       "file": "art-2.html",
@@ -1768,7 +1768,7 @@
       "width": 742,
       "icons": 173,
       "variants": 48,
-      "bytes": 36834
+      "bytes": 36899
     },
     {
       "file": "devices-2.html",
@@ -2224,7 +2224,7 @@
       "width": 742,
       "icons": 5,
       "variants": 40,
-      "bytes": 35823
+      "bytes": 35845
     },
     {
       "file": "emoji-1.html",
@@ -2512,7 +2512,7 @@
       "width": 742,
       "icons": 41,
       "variants": 40,
-      "bytes": 40936
+      "bytes": 40947
     },
     {
       "file": "finance-2.html",
@@ -2884,7 +2884,7 @@
       "width": 742,
       "icons": 25,
       "variants": 24,
-      "bytes": 36336
+      "bytes": 36346
     },
     {
       "file": "health-2.html",
@@ -3136,7 +3136,7 @@
       "width": 742,
       "icons": 6,
       "variants": 24,
-      "bytes": 37062
+      "bytes": 37081
     },
     {
       "file": "law-2.html",
@@ -4576,7 +4576,7 @@
       "width": 742,
       "icons": 114,
       "variants": 48,
-      "bytes": 43224
+      "bytes": 43243
     },
     {
       "file": "shapes-2.html",
@@ -5020,7 +5020,7 @@
       "width": 742,
       "icons": 75,
       "variants": 72,
-      "bytes": 43226
+      "bytes": 43242
     },
     {
       "file": "text-2.html",
@@ -5964,7 +5964,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 79867
+      "bytes": 87572
     },
     {
       "file": "changelog-earlier.html",

@@ -4533,6 +4533,174 @@
      ]
     }
    ]
+  },
+  "3.3.0": {
+   "title": "2,429 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 19,432 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "Actions",
+       "text": "The heart in a square and in a circle.",
+       "names": [
+        "square-heart",
+        "circle-heart"
+       ]
+      },
+      {
+       "title": "Art",
+       "text": "An easel with a chart on its board, the scale tool, a curve with its tangent handles, the vector nodes on a circle, and a line that ends in a dot, a diamond and a triangle.",
+       "names": [
+        "easel-chart",
+        "scaling",
+        "tangent",
+        "vector-circle",
+        "line-dot-left-horizontal",
+        "line-diamond-left-horizontal",
+        "line-triangle-left-horizontal"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "A briefcase crossed out, for time off work.",
+       "names": [
+        "briefcase-off"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "A classic all-in-one computer, a monitor beside a phone, a laptop crossed out, the ethernet port and a gamepad's direction keys.",
+       "names": [
+        "computer-classic",
+        "monitor-smartphone",
+        "laptop-off",
+        "ethernet-port",
+        "gamepad-directional"
+       ]
+      },
+      {
+       "title": "Education",
+       "text": "A student in a mortarboard.",
+       "names": [
+        "student"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "Two pages stacked, for more than one file.",
+       "names": [
+        "files"
+       ]
+      },
+      {
+       "title": "Finance",
+       "text": "A single coin, turned on its edge.",
+       "names": [
+        "coin"
+       ]
+      },
+      {
+       "title": "Git",
+       "text": "The diff mark in a square and in a circle.",
+       "names": [
+        "square-diff",
+        "circle-diff"
+       ]
+      },
+      {
+       "title": "Health",
+       "text": "The brain crossed out.",
+       "names": [
+        "brain-off"
+       ]
+      },
+      {
+       "title": "Law",
+       "text": "The copyright mark.",
+       "names": [
+        "copyright"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "Items justified to the start, the centre and the end, the table's inner borders one way at a time, a filter added to a list, a list being edited and a panel added to a dashboard.",
+       "names": [
+        "align-horizontal-justify-start",
+        "align-horizontal-justify-center",
+        "align-horizontal-justify-end",
+        "border-inside-horizontal",
+        "border-inside-vertical",
+        "list-filter-plus",
+        "list-pen",
+        "layout-dashboard-plus"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "An inbox that is all done, and a message with a cog for its settings.",
+       "names": [
+        "inbox-check",
+        "message-cog"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "A single note, in a square and with a plus for a playlist, the speaker turned low in a circle, video, the clapperboard and the speaker crossed out, a film added and a repost loop.",
+       "names": [
+        "eighth-note",
+        "square-eighth-note",
+        "eighth-note-plus",
+        "circle-volume-low",
+        "video-off",
+        "clapperboard-off",
+        "speaker-off",
+        "film-plus",
+        "repeat-2"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "A diamond with a plus and with a minus, and a square of noise.",
+       "names": [
+        "diamond-plus",
+        "diamond-minus",
+        "square-noise"
+       ]
+      },
+      {
+       "title": "Text",
+       "text": "Type set along a path.",
+       "names": [
+        "type-on-path"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "A clock whose ring fades away, and history paused.",
+       "names": [
+        "clock-fading",
+        "history-pause"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "An artist: the user with a note.",
+       "names": [
+        "user-music"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "The navigation arrow crossed out, for location turned off.",
+       "names": [
+        "navigation-off"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }

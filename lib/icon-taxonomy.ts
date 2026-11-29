@@ -212,7 +212,7 @@ export const CATEGORIES = [
     match:
       /^(badge-)?(dollar-sign|euro|pound-sterling|japanese-yen|indian-rupee|swiss-franc|bitcoin|credit-card|card-chip$|wallet|coins|coin$|piggy-bank|banknote|money-bag|gold-bars|hand-coins$|treasure$|atm$)/,
     blurb:
-      "The currency marks, the banknotes, the payment cards and their chip, the wallets, the money box, the money bag with its signs, the gold bars, coins in hand, a treasure chest and the cash machine.",
+      "The currency marks, the banknotes, the payment cards and their chip, the wallets, the money box, the money bag with its signs, the gold bars, a coin and coins in hand, a treasure chest and the cash machine.",
   },
   {
     // `percent` is here rather than with the marks in Actions: the batch that
@@ -334,7 +334,7 @@ export const CATEGORIES = [
     // `card-sim` and `unplug` joined on 11 Oct 2026 (1.8.0): the phone's SIM, and
     // `plug` pulled from its socket. `router` joined on 25 Oct 2026 (2.2.0), beside the server.
     match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad$|tv$|regex$|webcam$|card-sim$|unplug$|router$)/,
-    blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial port, a security key, a gamepad, a television and its remote.",
+    blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a gamepad and its direction keys, a classic desktop computer, a television and its remote.",
   },
   {
     label: "Pointers",
@@ -365,7 +365,7 @@ export const CATEGORIES = [
     label: "Text",
     match:
       /^(?:baseline|case-lower|replace|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
-    blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type and what sets a paragraph.",
+    blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path and what sets a paragraph.",
   },
   {
     label: "Layout",
@@ -488,7 +488,7 @@ export const CATEGORIES = [
     // what someone types looking for it.
     label: "Education",
     match: /^(?:abacus|backpack|student|teacher)$|^graduation-cap/,
-    blurb: "The mortarboard, the teacher at the board and an abacus.",
+    blurb: "The mortarboard, the teacher at the board, a student in the cap and an abacus.",
   },
   // Three shelves opened 13 Sep 2026 with the twenty-nine of batch B, whose
   // names had been filing under Other. Each files by what the drawing IS.
@@ -499,7 +499,7 @@ export const CATEGORIES = [
   {
     label: "Law",
     match: /^(copyright|gavel|scale|scale-unbalanced|scale-unbalanced-flip|signature)$/,
-    blurb: "The gavel, the balance level and tipped, and the line you sign on.",
+    blurb: "The gavel, the balance level and tipped, the line you sign on and the copyright mark.",
   },
   {
     label: "Science",
@@ -517,7 +517,7 @@ export const CATEGORIES = [
     // Joined on 25 Oct 2026 (2.2.0): the skull and the bone with its fracture, beside the brain and
     // the lungs, and the first-aid kit.
     match: /^(?:iv-bag|blood-pressure|brain-off|brain-side|cross|facemask|hospital|pill-bottle)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
-    blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag and the cigarette, with its off state.",
+    blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag, and off states for the brain and the cigarette.",
   },
   {
     // `crown` is what a winner gets, so it sits with the trophy rather than
@@ -559,7 +559,7 @@ export const CATEGORIES = [
     label: "Art",
     // `vector-square` and `vector-polygon` joined on 20 Oct 2026 (2.1.0): the vector tool's nodes, beside the frame tool.
     match: /^(?:blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
-    blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool and the vector nodes, blur, curves, the spline, a linear gradient, a dashed line, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
+    blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool and the vector nodes with a curve's tangent, blur, curves, the spline, a linear gradient, a dashed line and the line ends, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
   },
   {
     // The shelf follows what the thing is, not what the drawing is made of: a
@@ -595,7 +595,7 @@ export const CATEGORIES = [
     // `cone`, `cuboid`, `cylinder` and `pyramid` joined on 20 Oct 2026 (2.1.0): the solids, beside the flat shapes.
     match:
       /^(circle|square|triangle|shapes|dashed|dice|dot$|full|half|quarter|three-quarter|hexagon|puzzle(?:-check|-crack|-off)?$|spiral$|diamond|octagon(-dot)?$|pentagon(-dashed)?$|shadows$|cone$|cuboid$|cylinder$|pyramid$|parallelogram$)/,
-    blurb: "Squares, circles, triangles, hexagons, a pentagon, an octagon, a parallelogram, a diamond, a spiral, a dot and the shapes that hold one, puzzle pieces, dashes and the progress states drawn from them, and the solids: a cone, a cuboid, a cylinder and a pyramid.",
+    blurb: "Squares, circles, triangles, hexagons, a pentagon, an octagon, a parallelogram, a diamond, a spiral, a square of noise, a dot and the shapes that hold one, puzzle pieces, dashes and the progress states drawn from them, and the solids: a cone, a cuboid, a cylinder and a pyramid.",
   },
   {
     // `wifi` is here rather than in Charts beside `signal`, which is the sibling
