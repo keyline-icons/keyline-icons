@@ -23,8 +23,8 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 
 /**
- * The blog index: a row of the newest updates, the newest guide across the
- * full width, the other guides, then the rest of the updates, newest first.
+ * The blog index: rows of three updates with a guide across the full width
+ * after each row, both newest first, then the rest of the updates.
  *
  * It exists as its own route rather than as a section of `/changelog` because
  * the two answer different questions and a reader arrives wanting one of them.
@@ -37,12 +37,12 @@ import { SiteNav } from "@/components/site-nav"
  * **Laid out as Apple lays out its Newsroom** (his reference, 1 Nov 2026):
  * tiles on the home page's card surface (`rounded-lg bg-muted`), the poster
  * set into it on the page's own white, then a small-capitals label, the
- * title and the date. The newest updates open the page, three to a row; a
- * guide is one tile across the width under them. A guide is written to be
- * found by a search and kept current, so it stands above the rest of the
- * series rather than sinking into it as the series grows, but the newest
- * work comes first (his ask, 29 Nov 2026, the guide having held the top
- * since 16 Nov).
+ * title and the date. The updates run three to a row, and a guide, one tile
+ * across the width, follows each row: three, one, three, one (his ask, 29
+ * Nov 2026; the newest guide had led the page since 16 Nov). A guide is
+ * written to be found by a search and kept current, so it stays near the
+ * top rather than sinking into the series as it grows, but the newest work
+ * comes first.
  *
  * The posters (`components/blog-poster.tsx`) are drawn live from `icons/`,
  * never exported: an update's is the icon wall of the release posters, its
@@ -363,15 +363,20 @@ export default async function Page({
     )),
   ]
   /*
-    One row of the newest updates leads, the newest guide follows, then the
-    other guides and the rest. A row is three, as at `xl`. On 16 Nov 2026 he
-    asked for one row of updates right under the lead guide, a second guide
-    having pushed the newest update two screens down; on 29 Nov 2026 he
-    moved that row above the guide.
+    Three updates, one guide, three updates, the next guide, then the rest
+    (his ask, 29 Nov 2026). A row is three, as at `xl`. On 16 Nov the guides
+    had led together, which pushed the newest update two screens down once
+    there were two of them; one row of updates was put under the first guide,
+    and on 29 Nov each guide took its own place after a row.
   */
-  const [lead, ...otherGuides] = guides
-  const firstRow = lead ? tiles.slice(0, 3) : []
-  const rest = lead ? tiles.slice(3) : tiles
+  const grid: React.ReactNode[] = []
+  let shown = 0
+  for (const { post, icons: field } of guides) {
+    grid.push(...tiles.slice(shown, shown + 3))
+    shown += 3
+    grid.push(<FeatureTile key={post.slug} post={post} icons={field} />)
+  }
+  grid.push(...tiles.slice(shown))
 
   return (
     <>
@@ -424,20 +429,14 @@ export default async function Page({
           </p>
         </header>
 
-        {/* A row of three updates, the coming one first, then the guides
-            across the width, then rows of three. Three only from `xl`: at
-            1024 a third of the column is 240px and the wall's drawings fall
-            under 14px,
+        {/* Rows of three updates, the coming one first, each followed by a
+            guide across the width. Three only from `xl`: at 1024 a third of
+            the column is 240px and the wall's drawings fall under 14px,
             which is why Apple's own page holds two to a row there. One grid,
             so a guide after a row of three leaves no hole at two across:
             dense flow moves the next update up beside the third. */}
         <ul className="grid grid-flow-row-dense gap-8 sm:grid-cols-2 lg:gap-10 xl:grid-cols-3">
-          {firstRow}
-          {lead && <FeatureTile post={lead.post} icons={lead.icons} />}
-          {otherGuides.map(({ post, icons: field }) => (
-            <FeatureTile key={post.slug} post={post} icons={field} />
-          ))}
-          {rest}
+          {grid}
         </ul>
 
         <Pager
