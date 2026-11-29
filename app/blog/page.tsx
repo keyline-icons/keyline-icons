@@ -23,8 +23,8 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 
 /**
- * The blog index: the newest guide across the full width, a row of the newest
- * updates, the other guides, then the rest of the updates, newest first.
+ * The blog index: a row of the newest updates, the newest guide across the
+ * full width, the other guides, then the rest of the updates, newest first.
  *
  * It exists as its own route rather than as a section of `/changelog` because
  * the two answer different questions and a reader arrives wanting one of them.
@@ -37,10 +37,12 @@ import { SiteNav } from "@/components/site-nav"
  * **Laid out as Apple lays out its Newsroom** (his reference, 1 Nov 2026):
  * tiles on the home page's card surface (`rounded-lg bg-muted`), the poster
  * set into it on the page's own white, then a small-capitals label, the
- * title and the date. A guide is the lead story, one tile across
- * the width; the updates follow, two to a row and then three. A guide is
- * written to be found by a search and kept current, so it stands above the
- * series rather than sinking into it as the series grows.
+ * title and the date. The newest updates open the page, three to a row; a
+ * guide is one tile across the width under them. A guide is written to be
+ * found by a search and kept current, so it stands above the rest of the
+ * series rather than sinking into it as the series grows, but the newest
+ * work comes first (his ask, 29 Nov 2026, the guide having held the top
+ * since 16 Nov).
  *
  * The posters (`components/blog-poster.tsx`) are drawn live from `icons/`,
  * never exported: an update's is the icon wall of the release posters, its
@@ -361,9 +363,11 @@ export default async function Page({
     )),
   ]
   /*
-    The newest guide leads, one row of the newest updates follows, then the
-    other guides and the rest (his ask, 16 Nov 2026, a second guide having
-    pushed the newest update two screens down). A row is three, as at `xl`.
+    One row of the newest updates leads, the newest guide follows, then the
+    other guides and the rest. A row is three, as at `xl`. On 16 Nov 2026 he
+    asked for one row of updates right under the lead guide, a second guide
+    having pushed the newest update two screens down; on 29 Nov 2026 he
+    moved that row above the guide.
   */
   const [lead, ...otherGuides] = guides
   const firstRow = lead ? tiles.slice(0, 3) : []
@@ -420,16 +424,16 @@ export default async function Page({
           </p>
         </header>
 
-        {/* Apple's order: the lead story across the width, then rows of
-            three, the coming update first, with the other guides across the
-            width after the first row. Three only from `xl`: at 1024 a third
-            of the column is 240px and the wall's drawings fall under 14px,
+        {/* A row of three updates, the coming one first, then the guides
+            across the width, then rows of three. Three only from `xl`: at
+            1024 a third of the column is 240px and the wall's drawings fall
+            under 14px,
             which is why Apple's own page holds two to a row there. One grid,
             so a guide after a row of three leaves no hole at two across:
             dense flow moves the next update up beside the third. */}
         <ul className="grid grid-flow-row-dense gap-8 sm:grid-cols-2 lg:gap-10 xl:grid-cols-3">
-          {lead && <FeatureTile post={lead.post} icons={lead.icons} />}
           {firstRow}
+          {lead && <FeatureTile post={lead.post} icons={lead.icons} />}
           {otherGuides.map(({ post, icons: field }) => (
             <FeatureTile key={post.slug} post={post} icons={field} />
           ))}
