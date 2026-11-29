@@ -124,6 +124,13 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.3.0
+49 new icons, taking the set to 2,429 names and 19,432 SVGs.
+
+* Music and video: a single note, in a square and with a plus for a playlist, an artist, the speaker turned low in a circle, and video, a speaker and a clapperboard crossed out
+* Design apps: line ends with a dot, a diamond and a triangle, the scale tool, tangent handles, a circle's vector nodes, type on a path, justify start, centre and end, and the table's inner borders one way at a time
+* And more: a coin, a student, the copyright mark, a classic computer, the ethernet port, a d-pad, a stack of files, a clock fading, history paused, an inbox all done, and the heart and the diff mark in a square and a circle
+
 3.2.0
 213 new icons, taking the set to 2,380 names and 19,040 SVGs.
 
@@ -176,15 +183,6 @@ Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres
 
 2.6.1
 The settings gear has the ring at its centre again, in stroke and two-tone, where 2.6.0 left it out.
-
-2.6.0
-141 new drawings, taking the set to 1,833 names and 14,664 SVGs.
-
-* Food and drink: a croissant, a donut, a taco, a salad, popcorn, a burger box, a banana, grapes, beef, a drumstick, a fish, beer, wine and a hot tea
-* Clothes: a dress, trousers, shorts, socks, a sneaker, a hanger, a backpack and a diamond ring
-* Places: a hotel, a guesthouse, a cabin, a shepherd’s hut, a church, a mosque, a temple, a school, a hospital, a bridge, a fountain, a ferris wheel and a windmill
-* Layout and 3D: align and distribute tools for both axes, a crop, guides, mirror lines, and handles for moving, rotating and scaling in 3D
-* Ten drawings redrawn, the settings gear among them. Seven names moved: flower is circles-five, and the six text alignment icons are text-align-*
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -771,6 +769,13 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.3.0
+49 new icons, taking the set to 2,429 names and 19,432 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Music and video: a single note, in a square and with a plus for a playlist, an artist, the speaker turned low in a circle, and video, a speaker and a clapperboard crossed out
+* Design apps: line ends with a dot, a diamond and a triangle, the scale tool, tangent handles, a circle's vector nodes, type on a path, justify start, centre and end, and the table's inner borders one way at a time
+* And more: a coin, a student, the copyright mark, a classic computer, the ethernet port, a d-pad, a stack of files, a clock fading, history paused, an inbox all done, and the heart and the diff mark in a square and a circle
+
 v3.2.0
 213 new icons, taking the set to 2,380 names and 19,040 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link; brush-plus and brush-minus leave the set.
 
@@ -820,15 +825,6 @@ v2.7.0
 
 v2.6.1
 The settings gear has the ring at its centre again, in stroke and two-tone, where 2.6.0 left it out. Its vectors were swapped inside the existing set, so instances already placed pick the fix up.
-
-v2.6.0
-141 new drawings, taking the set to 1,833 names and 14,664 SVGs.
-
-* Food and drink: a croissant, a donut, a taco, a salad, popcorn, a burger box, a banana, grapes, beef, a drumstick, a fish, beer, wine and a hot tea
-* Clothes: a dress, trousers, shorts, socks, a sneaker, a hanger, a backpack and a diamond ring
-* Places: a hotel, a guesthouse, a cabin, a shepherd’s hut, a church, a mosque, a temple, a school, a hospital, a bridge, a fountain, a ferris wheel and a windmill
-* Layout and 3D: align and distribute tools for both axes, a crop, guides, mirror lines, and handles for moving, rotating and scaling in 3D
-* Ten drawings redrawn, the settings gear among them. Seven names moved: flower is circles-five, and the six text alignment icons are text-align-*
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
