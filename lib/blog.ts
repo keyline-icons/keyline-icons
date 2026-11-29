@@ -9129,9 +9129,275 @@ const RELEASE_3_2_0: BlogPost = {
   ],
 }
 
+export const BLOG_V330_THUMBNAIL_ICON_NAMES = [
+  "eighth-note",
+  "video-off",
+  "coin",
+  "computer-classic",
+  "tangent",
+  "copyright",
+  "student",
+  "ethernet-port",
+  "gamepad-directional",
+  "user-music",
+  "line-triangle-left-horizontal",
+  "scaling",
+  "square-eighth-note",
+  "clapperboard-off",
+  "type-on-path",
+  "easel-chart",
+  "eighth-note-plus",
+  "speaker-off",
+  "files",
+  "clock-fading",
+  "history-pause",
+  "inbox-check",
+  "message-cog",
+  "vector-circle",
+  "line-dot-left-horizontal",
+  "line-diamond-left-horizontal",
+  "brain-off",
+  "laptop-off",
+  "briefcase-off",
+  "navigation-off",
+  "film-plus",
+  "repeat-2",
+  "monitor-smartphone",
+  "diamond-plus",
+  "diamond-minus",
+  "square-noise",
+  "border-inside-horizontal",
+  "align-horizontal-justify-center",
+  "list-filter-plus",
+  "layout-dashboard-plus",
+] as const
+
+export const BLOG_V330_SPREAD_ICON_NAMES = [
+  "coin",
+  "student",
+  "copyright",
+  "computer-classic",
+  "ethernet-port",
+  "gamepad-directional",
+  "files",
+  "easel-chart",
+  "clock-fading",
+  "history-pause",
+  "inbox-check",
+  "message-cog",
+] as const
+
+export const BLOG_V330_MUSIC_ICON_NAMES = [
+  "music-note",
+  "eighth-note",
+  "square-eighth-note",
+  "eighth-note-plus",
+  "user-music",
+  "circle-volume-low",
+] as const
+
+export const BLOG_V330_OFF_ICON_NAMES = [
+  "video-2",
+  "video-off",
+  "speaker-off",
+  "clapperboard-off",
+  "laptop-off",
+  "briefcase-off",
+  "brain-off",
+  "navigation-off",
+] as const
+
+export const BLOG_V330_DESIGN_ICON_NAMES = [
+  "line-dot-left-horizontal",
+  "line-diamond-left-horizontal",
+  "line-triangle-left-horizontal",
+  "tangent",
+  "vector-circle",
+  "scaling",
+  "type-on-path",
+  "align-horizontal-justify-center",
+  "border-inside-horizontal",
+  "border-inside-vertical",
+] as const
+
+const RELEASE_3_3_0: BlogPost = {
+  /* Music and video lead the title: no earlier post claims either search,
+     and Media is the shelf this update grew most. The design-app drawings
+     go in the slug and the keywords, since design tools are 2.6.0's
+     subject. */
+  slug: "music-video-and-vector-tool-icons",
+  version: "3.3.0",
+  title: "49 free music and video icons for React, shadcn/ui and Figma",
+  description:
+    "2,429 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
+    "a single note and a playlist add, video and speaker off, line ends, a " +
+    "scale tool and tangent handles.",
+  standfirst:
+    "A beamed pair of notes means music. A player lists tracks, and a " +
+    "track is one note.",
+  date: "2026-11-29",
+  updated: "2026-11-29",
+  readingMinutes: 3,
+  thumbnail: BLOG_V330_THUMBNAIL_ICON_NAMES,
+  keywords: [
+    "music icons",
+    "music note icon",
+    "playlist icon",
+    "video icons",
+    "video off icon",
+    "camera off icon",
+    "mute speaker icon",
+    "copyright icon",
+    "coin icon",
+    "student icon",
+    "ethernet icon",
+    "d-pad icon",
+    "line end icons",
+    "vector icons",
+    "free svg icons",
+    "shadcn/ui icons",
+    "figma icons",
+    "react icons",
+  ],
+  body: [
+    {
+      kind: "p",
+      text:
+        "Music players, video calls and design apps each reach for a " +
+        "handful of icons the set did not draw until now. This update adds " +
+        "49 of them, so the set holds 2,429 names, and every name comes in " +
+        "stroke, two-tone, duotone and fill, rounded or sharp: 19,432 SVGs.",
+    },
+    {
+      kind: "p",
+      text:
+        "Six put a drawing in a box: the heart and the diff mark in a square " +
+        "and in a circle, the speaker turned low in a circle, and the new note " +
+        "in a square. The rest are drawn from scratch, from a coin turned on " +
+        "its edge to a classic all-in-one computer and the copyright mark.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V330_SPREAD_ICON_NAMES,
+        caption:
+          "RJ45 and LAN find the ethernet port; d-pad and arrow keys find " +
+          "the direction keys.",
+      },
+    },
+
+    { kind: "h2", text: "One note is a track, two notes are music", id: "notes" },
+    {
+      kind: "p",
+      text:
+        "The set's `music-note` is two notes joined by a beam, the sign for " +
+        "music in general. The new `eighth-note` is one round head on a " +
+        "stem, and it stands exactly as tall as the pair, head on the same " +
+        "line, so the two can share a menu without one looking bigger. It " +
+        "also comes in a square for a playlist tile, with a plus for adding " +
+        "a song, and beside the person for an artist.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V330_MUSIC_ICON_NAMES,
+        caption:
+          "Quaver and track find the single note; add to playlist finds " +
+          "the plus.",
+      },
+    },
+
+    { kind: "h2", text: "Video off crosses out the camera a call shows", id: "off" },
+    {
+      kind: "p",
+      text:
+        "Two video cameras ship in the set: `video`, with two film reels on " +
+        "top, and `video-2`, a plain body with a lens, the button on every " +
+        "video call. A line through the reels leaves half a reel and a " +
+        "nicked ring that reads as broken, so `video-off` crosses out the " +
+        "plain camera.",
+    },
+    {
+      kind: "p",
+      text:
+        "The speaker, the clapperboard, the laptop, the briefcase, the brain " +
+        "and the navigation arrow are crossed out the same way. Each is the " +
+        "drawing as it already ships, at the same size, with the line laid " +
+        "over it and cut clear of it.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V330_OFF_ICON_NAMES,
+        caption:
+          "Webcam off and stop video find `video-off`; out of office finds " +
+          "the briefcase.",
+      },
+    },
+
+    { kind: "h2", text: "A design app labels its menus with small pictures", id: "design" },
+    {
+      kind: "p",
+      text:
+        "A stroke's end, the scale tool and a curve's handles each sit " +
+        "behind a small picture in a design app. The line ends are a family " +
+        "of three, a dot, a diamond and a triangle, on one line at one size, " +
+        "so a menu of them lines up. The tangent is an anchor point with its " +
+        "two handles, the scale tool a small box growing into a dashed " +
+        "frame, and type on a path a letter standing on a curve.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V330_DESIGN_ICON_NAMES,
+        caption:
+          "Bezier and anchor point find the tangent; the table's inner " +
+          "borders now come one direction at a time.",
+      },
+    },
+
+    { kind: "h2", text: "Sorted by the screen that asks for them", id: "by-use" },
+    {
+      kind: "list",
+      items: [
+        "A music player: `eighth-note`, `square-eighth-note`, `eighth-note-plus` for add to playlist, `user-music` for an artist, `circle-volume-low`, `repeat-2` for a repost",
+        "A video call or editor: `video-off`, `speaker-off`, `clapperboard-off`, `film-plus`, `monitor-smartphone`",
+        "A design app: `scaling`, `tangent`, `vector-circle`, `type-on-path`, `line-dot-left-horizontal`, `line-diamond-left-horizontal`, `line-triangle-left-horizontal`, `square-noise` for a noise effect",
+        "A layout or table editor: `align-horizontal-justify-start`, `align-horizontal-justify-center`, `align-horizontal-justify-end`, `border-inside-horizontal`, `border-inside-vertical`, `layout-dashboard-plus`, `list-filter-plus`, `list-pen`",
+        "Everywhere else: `coin`, `student`, `copyright`, `computer-classic`, `ethernet-port`, `gamepad-directional`, `files`, `clock-fading`, `history-pause`, `inbox-check`, `message-cog`, `diamond-plus`, `diamond-minus`",
+      ],
+    },
+
+    { kind: "h2", text: "Getting it", id: "getting-it" },
+    {
+      kind: "link",
+      href: "/icons",
+      label: "Browse the icons",
+      text: "Every drawing, all four styles, both corner shapes.",
+    },
+    {
+      kind: "link",
+      href: "/install",
+      label: "Install",
+      text: "React, shadcn/ui, the CLI, the MCP server and the Figma plugin.",
+    },
+    {
+      kind: "link",
+      href: "/changelog",
+      label: "Changelog",
+      text: "Every drawing in this update, category by category.",
+    },
+  ],
+}
+
 export const BLOG_POSTS: readonly BlogPost[] = [
   REACT_NATIVE_ICONS,
   LUCIDE_ALTERNATIVES,
+  RELEASE_3_3_0,
   RELEASE_3_2_0,
   RELEASE_3_1_0,
   RELEASE_3_0_0,
