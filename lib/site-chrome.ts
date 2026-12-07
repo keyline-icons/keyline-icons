@@ -198,17 +198,24 @@ export const SET_REQUEST_URL = `${SET_ISSUES_URL}/new`
 */
 
 /**
- * The author's X account, linked from the bar.
+ * The set's own X account: the bar, the footer, the empty search and the
+ * mention in a showcase post.
  *
- * A personal handle, unlike `SET_REPO_URL`, which is deliberately the
- * organisation's. That is a change of policy for one link and not an accident:
- * the set has no account of its own, and an icon library with no way to reach
- * whoever draws it is harder to trust than one that names a person. If the
- * project ever gets its own account, this is the only line that moves.
+ * This was the author's personal handle until December 2026, because the set
+ * had no account. It has one now, so the link matches `SET_REPO_URL`, which is
+ * the organisation's for the same reason.
  */
-export const SET_X_HANDLE = "zafarlab"
+export const SET_X_HANDLE = "keylineicons"
 
 export const SET_X_URL = `https://x.com/${SET_X_HANDLE}`
+
+/**
+ * The author's own X account, for the one place that names the person.
+ *
+ * `/custom` puts a face and a name beside the price, and a name that opened the
+ * set's account would not show a buyer who they are hiring.
+ */
+export const MAKER_X_URL = "https://x.com/zafarlab"
 
 /**
  * What "post a screenshot" prefills, and the composer it opens.

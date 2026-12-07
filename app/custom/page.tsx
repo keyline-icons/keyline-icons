@@ -29,7 +29,7 @@ import {
 } from "@/lib/custom"
 import { loadIcons } from "@/lib/icons"
 import { pageJsonLd, pageMetadata } from "@/lib/seo"
-import { MAKER_PROJECTS, SET_X_URL } from "@/lib/site-chrome"
+import { MAKER_PROJECTS, MAKER_X_URL } from "@/lib/site-chrome"
 import makerFace from "@/public/featured/avatars/zafarlab.jpg"
 
 /**
@@ -284,7 +284,7 @@ export default async function Page() {
             <span>
               Drawn by{" "}
               <a
-                href={SET_X_URL}
+                href={MAKER_X_URL}
                 target="_blank"
                 rel="noopener"
                 className="font-medium text-foreground underline underline-offset-2 hover:no-underline"
