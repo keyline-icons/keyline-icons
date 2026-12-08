@@ -130,6 +130,7 @@ import { answers, answersQuery, gridOrder, terms } from "@/lib/icon-search"
 import {
   NAV_HEIGHT,
   NAV_HEIGHT_NARROW,
+  overflowIsometric,
   SET_REQUEST_URL,
   SET_X_URL,
 } from "@/lib/site-chrome"
@@ -2126,6 +2127,25 @@ export function IconBrowser({
                   >
                     Custom icons
                   </Link>
+                </p>
+
+                {/*
+                Last, because it answers a different question: some searches
+                miss because the reader wants a picture, not a 24px icon, and
+                the maker draws those on Overflow. The query is not passed on.
+                It is the reader's, and Overflow may miss it too.
+              */}
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Need an illustration instead?{" "}
+                  <a
+                    href={overflowIsometric("no-results")}
+                    target="_blank"
+                    rel="noopener"
+                    className="underline underline-offset-2 transition-colors hover:text-foreground"
+                  >
+                    Isometric illustrations on Overflow
+                    <span className="sr-only">{" (opens in a new tab)"}</span>
+                  </a>
                 </p>
               </div>
             ) : (

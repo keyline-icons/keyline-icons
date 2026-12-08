@@ -1108,9 +1108,9 @@ export default async function Page() {
                 <>
                   {/*
                     Cropped to 1200 by 630, the shape `og:image` is drawn to,
-                    so a card whose site publishes another shape (Overflow's is
-                    1500 by 960) loses margin top and bottom rather than
-                    standing taller than its neighbour. Empty `alt`: the link's
+                    so a card whose site publishes another shape loses margin
+                    top and bottom rather than standing taller than its
+                    neighbour. Empty `alt`: the link's
                     name is the text under it, and the picture is the
                     project's advert for itself rather than content of this
                     page.
@@ -1160,7 +1160,7 @@ export default async function Page() {
                     </div>
                   ) : (
                     <a
-                      href={project.href}
+                      href={project.page ?? project.href}
                       target="_blank"
                       rel="noopener"
                       className={`${card} transition-colors hover:bg-muted-hover`}

@@ -431,7 +431,14 @@ export type MakerProject = {
   /** The key its mark is filed under in `MAKER_LOGOS`. */
   id: string
   name: string
+  /** The project's front page, which the footer's row of names links to. */
   href: string
+  /**
+   * The page the landing card and the bar's menus open, when one page suits a
+   * reader who came for icons better than the front page does. Without it they
+   * open `href`.
+   */
+  page?: string
   /** One line on what it is, for the bar's menu and the landing page's cards. */
   description: string
   /**
@@ -442,12 +449,26 @@ export type MakerProject = {
   soon?: boolean
 }
 
+/**
+ * Overflow's isometric page, tagged with the place on this site that linked to
+ * it, so Overflow's own counts can tell the cards and menus from the grid's
+ * empty state. The tag names a place, never the reader or what they searched.
+ *
+ * The isometric page rather than the front page: someone here already has
+ * icons, and illustrations are the thing this set does not draw. `www` and the
+ * trailing slash because that is the form the site serves without a redirect.
+ */
+export const overflowIsometric = (place: "maker" | "no-results") =>
+  `https://www.overflow.design/isometric/?utm_source=keylineicons&utm_medium=site&utm_campaign=${place}`
+
 export const MAKER_PROJECTS: readonly MakerProject[] = [
   {
     id: "overflow",
     name: "Overflow Design",
     href: "https://www.overflow.design",
-    description: "Hand-drawn icons, illustrations and covers for Notion",
+    page: overflowIsometric("maker"),
+    description:
+      "Isometric illustrations, 3D and diagrams for websites and apps",
   },
   {
     id: "preline",

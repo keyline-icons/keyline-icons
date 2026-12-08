@@ -1,7 +1,7 @@
 import type { StaticImageData } from "next/image"
 
 import cilo from "@/public/maker/cilo.png"
-import overflow from "@/public/maker/overflow.jpg"
+import overflow from "@/public/maker/overflow.png"
 import preline from "@/public/maker/preline.png"
 
 /**
@@ -22,6 +22,9 @@ import preline from "@/public/maker/preline.png"
  * Here rather than beside the list in `lib/site-chrome.ts`, which imports
  * nothing so that the client bar can read it, and only the landing page shows
  * pictures. A project with no entry here gets a card without one.
+ *
+ * Overflow's is the card of its isometric page, the page its link opens
+ * (`page` in `MAKER_PROJECTS`), not the front page's.
  *
  * cilo's is the exception: it publishes no `og:image` yet, so its card is its
  * own landing page, the hero and the top of its live cards, captured at

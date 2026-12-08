@@ -349,7 +349,7 @@ export function SiteNavBar({
                         render={
                           project.soon ? undefined : (
                             <a
-                              href={project.href}
+                              href={project.page ?? project.href}
                               target="_blank"
                               rel="noopener"
                             />
@@ -657,7 +657,7 @@ export function SiteNavBar({
                       render={
                         project.soon ? undefined : (
                           <a
-                            href={project.href}
+                            href={project.page ?? project.href}
                             target="_blank"
                             rel="noopener"
                           />
