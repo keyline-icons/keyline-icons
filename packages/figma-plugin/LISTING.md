@@ -124,6 +124,13 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.4.0
+46 new icons, taking the set to 2,475 names and 19,800 SVGs.
+
+* Storage and devices: the hard drive with a plus, a cross, a tick and an alert, a monitor with an alert, a phone with a tick and with a plus, a database joined to a network, a memory card and a classic game pad on its cord
+* The road and the sky: a cable car, a car battery, the hazard switch and a headlight; the moon rising and setting, a windsock and a flag on a hill
+* And more: an alarm clock and a clock with an alert, a stopwatch, a light bulb, a bin and a house crossed out, a house with an alert, a padlock with a cross, a shield with a bolt, a microphone with a plus and with a cross, a film reel, a bot with a plus, a person and a page with a question mark, a folder with an arrow out and a dashed folder, a pull request ticked, a right click menu, a bag and a trolley with a minus, a fast trainer, a ball with speed lines, a volleyball, a smoke alarm, a drill, a fence and a virus
+
 3.3.0
 49 new icons, taking the set to 2,429 names and 19,432 SVGs.
 
@@ -172,17 +179,6 @@ Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres
 * On familiar shapes: a bookmark with a tick, an open box, a calendar with a clock and a bot wired to two agents
 * Search: 101 searches that used to find nothing now find their icon, BookmarkCheck and package open among them
 * flower names a flower again; the five rings stay circles-five
-
-2.7.0
-52 new drawings, taking the set to 1,885 names and 15,080 SVGs.
-
-* Weather: drizzle, heavy rain and rain on the wind, storms with rain by day and by night, sleet, hail, snow and fog, a rainbow on its own and over a cloud, haze under the sun and the moon, and the sun on the horizon and in the rain
-* Home: windows shut and open, top-hung and wide, curtains drawn and tied back, a table lamp, a desk lamp and a floor lamp, a sink, and a garage with its door down and up
-* Layout and Maps: layers in twos and threes, stacked and standing side by side, three stacked slabs, and routes between two stops, through three and out to an arrowhead
-* And more: an arrow pulled up from a branch, two arrows swapping places, two arrows merging and a fork to the corners, the low and middle levels of the audio meter, a circle half striped, a square with its corner panelled off, a right triangle in two, an electric car and a mustache
-
-2.6.1
-The settings gear has the ring at its centre again, in stroke and two-tone, where 2.6.0 left it out.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -769,6 +765,13 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.4.0
+46 new icons, taking the set to 2,475 names and 19,800 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Storage and devices: the hard drive with a plus, a cross, a tick and an alert, a monitor with an alert, a phone with a tick and with a plus, a database joined to a network, a memory card and a classic game pad on its cord
+* The road and the sky: a cable car, a car battery, the hazard switch and a headlight; the moon rising and setting, a windsock and a flag on a hill
+* And more: an alarm clock and a clock with an alert, a stopwatch, a light bulb, a bin and a house crossed out, a house with an alert, a padlock with a cross, a shield with a bolt, a microphone with a plus and with a cross, a film reel, a bot with a plus, a person and a page with a question mark, a folder with an arrow out and a dashed folder, a pull request ticked, a right click menu, a bag and a trolley with a minus, a fast trainer, a ball with speed lines, a volleyball, a smoke alarm, a drill, a fence and a virus
+
 v3.3.0
 49 new icons, taking the set to 2,429 names and 19,432 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -814,17 +817,6 @@ v2.8.0
 
 * Searched for, then drawn: a solar panel and the sun rising over one, a flower and a sprout, a paint bucket, a pipette and a lasso, a hard hat, a party popper, a kitchen knife, a sticker and a teacher at a board
 * On familiar shapes: a bookmark with a tick, an open box, a calendar with a clock and a bot wired to two agents
-
-v2.7.0
-52 new drawings, taking the set to 1,885 names and 15,080 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Weather: drizzle, heavy rain and rain on the wind, storms with rain by day and by night, sleet, hail, snow and fog, a rainbow on its own and over a cloud, haze under the sun and the moon, and the sun on the horizon and in the rain
-* Home: windows shut and open, top-hung and wide, curtains drawn and tied back, a table lamp, a desk lamp and a floor lamp, a sink, and a garage with its door down and up
-* Layout and Maps: layers in twos and threes, stacked and standing side by side, three stacked slabs, and routes between two stops, through three and out to an arrowhead
-* And more: an arrow pulled up from a branch, two arrows swapping places, two arrows merging and a fork to the corners, the low and middle levels of the audio meter, a circle half striped, a square with its corner panelled off, a right triangle in two, an electric car and a mustache
-
-v2.6.1
-The settings gear has the ring at its centre again, in stroke and two-tone, where 2.6.0 left it out. Its vectors were swapped inside the existing set, so instances already placed pick the fix up.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
