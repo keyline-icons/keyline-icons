@@ -14,9 +14,9 @@
     "The drawings to rename are the createdNodes with component === 'SVG'. Do not match on the name or on /svg/i — the nested paths come back as SVGVisualElement and a loose filter catches those too, which is 18 candidates on the catalogue sheet where there are 7 drawings.",
     "rename_nodes takes updates: [{ nodeId, name }] — nodeId singular here, unlike update_styles, which takes nodeIds as an array. The two are inconsistent and each rejects the other's shape."
   ],
-  "icons": 2308,
-  "names": 2470,
-  "variants": 19760,
+  "icons": 2313,
+  "names": 2475,
+  "variants": 19800,
   "sheets": [
     {
       "file": "actions-1.html",
@@ -2930,9 +2930,9 @@
       "parts": 8,
       "into": "artboard",
       "width": 742,
-      "icons": 25,
+      "icons": 26,
       "variants": 24,
-      "bytes": 36346
+      "bytes": 36355
     },
     {
       "file": "health-2.html",
@@ -3015,8 +3015,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 29600
+      "variants": 32,
+      "bytes": 38615
     },
     {
       "file": "home-1.html",
@@ -3026,9 +3026,9 @@
       "parts": 12,
       "into": "artboard",
       "width": 742,
-      "icons": 59,
-      "variants": 56,
-      "bytes": 43267
+      "icons": 61,
+      "variants": 48,
+      "bytes": 40496
     },
     {
       "file": "home-2.html",
@@ -3039,8 +3039,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 26997
+      "variants": 48,
+      "bytes": 37804
     },
     {
       "file": "home-3.html",
@@ -3052,7 +3052,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 36630
+      "bytes": 36649
     },
     {
       "file": "home-4.html",
@@ -3076,7 +3076,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38380
+      "bytes": 38078
     },
     {
       "file": "home-6.html",
@@ -3088,7 +3088,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 34291
+      "bytes": 36110
     },
     {
       "file": "home-7.html",
@@ -3099,8 +3099,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 31751
+      "variants": 40,
+      "bytes": 38462
     },
     {
       "file": "home-8.html",
@@ -4619,10 +4619,10 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 1,
-      "parts": 22,
+      "parts": 23,
       "into": "artboard",
       "width": 742,
-      "icons": 114,
+      "icons": 115,
       "variants": 48,
       "bytes": 43243
     },
@@ -4631,7 +4631,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 2,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4643,7 +4643,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 3,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4655,7 +4655,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 4,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4667,7 +4667,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 5,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4679,204 +4679,216 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 6,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38837
+      "bytes": 38770
     },
     {
       "file": "shapes-7.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 7,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37307
+      "bytes": 35167
     },
     {
       "file": "shapes-8.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 8,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 40364
+      "variants": 24,
+      "bytes": 27351
     },
     {
       "file": "shapes-9.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 9,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 35107
+      "variants": 24,
+      "bytes": 37651
     },
     {
       "file": "shapes-10.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 10,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 39339
+      "variants": 48,
+      "bytes": 40114
     },
     {
       "file": "shapes-11.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 11,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 33961
+      "bytes": 36375
     },
     {
       "file": "shapes-12.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 12,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 31569
+      "variants": 32,
+      "bytes": 34483
     },
     {
       "file": "shapes-13.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 13,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 37036
+      "bytes": 39731
     },
     {
       "file": "shapes-14.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 14,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40450
+      "variants": 48,
+      "bytes": 35402
     },
     {
       "file": "shapes-15.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 15,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38362
+      "bytes": 36924
     },
     {
       "file": "shapes-16.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 16,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 39211
+      "variants": 32,
+      "bytes": 36273
     },
     {
       "file": "shapes-17.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 17,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40163
+      "bytes": 36569
     },
     {
       "file": "shapes-18.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 18,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 39596
+      "variants": 40,
+      "bytes": 36176
     },
     {
       "file": "shapes-19.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 19,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 36745
+      "bytes": 38976
     },
     {
       "file": "shapes-20.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 20,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38882
+      "bytes": 33253
     },
     {
       "file": "shapes-21.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 21,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 36675
+      "bytes": 39304
     },
     {
       "file": "shapes-22.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 22,
-      "parts": 22,
+      "parts": 23,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 30258
+      "variants": 56,
+      "bytes": 39924
+    },
+    {
+      "file": "shapes-23.html",
+      "artboard": "Shapes",
+      "category": "Shapes",
+      "part": 23,
+      "parts": 23,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 24,
+      "bytes": 16633
     },
     {
       "file": "sport-1.html",
@@ -5318,9 +5330,9 @@
       "parts": 5,
       "into": "artboard",
       "width": 742,
-      "icons": 22,
+      "icons": 23,
       "variants": 48,
-      "bytes": 42961
+      "bytes": 41305
     },
     {
       "file": "tools-2.html",
@@ -5332,7 +5344,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 40113
+      "bytes": 35724
     },
     {
       "file": "tools-3.html",
@@ -5343,8 +5355,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 36480
+      "variants": 32,
+      "bytes": 37972
     },
     {
       "file": "tools-4.html",
@@ -5355,8 +5367,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 37654
+      "variants": 40,
+      "bytes": 33283
     },
     {
       "file": "tools-5.html",
@@ -5367,8 +5379,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 16,
-      "bytes": 23985
+      "variants": 24,
+      "bytes": 39496
     },
     {
       "file": "transport-1.html",
@@ -6048,7 +6060,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 77524
+      "bytes": 85401
     },
     {
       "file": "changelog-earlier.html",

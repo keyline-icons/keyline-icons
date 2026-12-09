@@ -270,8 +270,10 @@ export const CATEGORIES = [
     // states. `sun-lounger` must match here before Weather's `sun` prefix takes it.
     // 2.7.0 (16 Nov 2026) drew the windows, the curtains, three lamps, a sink and the garage, open and
     // shut: the fabric and fittings of a room, beside the doors and the blinds.
-    match: /^(?:armchair|bubbles|lamp-ceiling|bubbles-sparkles|electric-kettle|elevator|escalator|hair-dryer|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
-    blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a hair dryer, a heater, an air vent, a safe, the garage, a sun lounger and a table outside.",
+    // 3.4.0 (9 Dec 2026) added the smoke alarm, which a listing names among a stay's safety amenities, and
+    // the fence round the garden, beside the brick wall.
+    match: /^(?:alarm-smoke|armchair|bubbles|lamp-ceiling|bubbles-sparkles|electric-kettle|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
+    blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a hair dryer, a heater, an air vent, a safe, a smoke alarm, the garage, a fence, a sun lounger and a table outside.",
   },
   {
     // Ahead of Layout, whose `list` prefix would otherwise claim `list-music`.
@@ -522,8 +524,8 @@ export const CATEGORIES = [
     label: "Health",
     // Joined on 25 Oct 2026 (2.2.0): the skull and the bone with its fracture, beside the brain and
     // the lungs, and the first-aid kit.
-    match: /^(?:iv-bag|blood-pressure|brain-off|brain-side|cross|facemask|hospital|pill-bottle)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
-    blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag, and off states for the brain and the cigarette.",
+    match: /^(?:iv-bag|blood-pressure|brain-off|brain-side|cross|facemask|hospital|pill-bottle|virus)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
+    blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag, a virus, and off states for the brain and the cigarette.",
   },
   {
     // `crown` is what a winner gets, so it sits with the trophy rather than
@@ -578,8 +580,8 @@ export const CATEGORIES = [
     // `drafting-compass`, `hook` and `gripper` joined on 20 Oct 2026 (2.1.0): the compass beside the
     // pencil and ruler, the crane's hook and the claw.
     // `flashlight` joined on 25 Oct 2026 (2.2.0): the torch from the same drawer.
-    match: /^(toolbox|wrench|hammer|pencil-ruler|screwdriver|pliers|saw|ruler|scissors|broom|drafting-compass$|hook$|gripper$|flashlight(-off)?$|hard-hat$|pipe-section$|crane$|tools$|bolt$)/,
-    blurb: "The toolbox, the broom and what comes out of them, a wrench crossed with a screwdriver, a bolt, a screwdriver, a drafting compass, a hook, a gripper, a flashlight, a hard hat, a crane, a pipe section and the rulers.",
+    match: /^(toolbox|wrench|hammer|pencil-ruler|screwdriver|pliers|saw|ruler|scissors|broom|drill$|drafting-compass$|hook$|gripper$|flashlight(-off)?$|hard-hat$|pipe-section$|crane$|tools$|bolt$)/,
+    blurb: "The toolbox, the broom and what comes out of them, a wrench crossed with a screwdriver, a bolt, a screwdriver, a drill, a drafting compass, a hook, a gripper, a flashlight, a hard hat, a crane, a pipe section and the rulers.",
   },
   {
     // Opened 11 Sep 2026 for the two of batch A that no shelf could take. Tools

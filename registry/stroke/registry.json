@@ -254,6 +254,20 @@
       ]
     },
     {
+      "name": "alarm-smoke",
+      "type": "registry:component",
+      "title": "AlarmSmoke",
+      "description": "AlarmSmoke, the stroke drawing of alarm-smoke on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of alarm-smoke: https://keylineicons.com/icons/alarm-smoke",
+      "files": [
+        {
+          "path": "icons/alarm-smoke.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/alarm-smoke.tsx"
+        }
+      ]
+    },
+    {
       "name": "alert",
       "type": "registry:component",
       "title": "Alert",
@@ -8318,6 +8332,20 @@
       ]
     },
     {
+      "name": "circle-speed-lines",
+      "type": "registry:component",
+      "title": "CircleSpeedLines",
+      "description": "CircleSpeedLines, the stroke drawing of circle-speed-lines on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of circle-speed-lines: https://keylineicons.com/icons/circle-speed-lines",
+      "files": [
+        {
+          "path": "icons/circle-speed-lines.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/circle-speed-lines.tsx"
+        }
+      ]
+    },
+    {
       "name": "circle-square",
       "type": "registry:component",
       "title": "CircleSquare",
@@ -11762,6 +11790,20 @@
       ]
     },
     {
+      "name": "drill",
+      "type": "registry:component",
+      "title": "Drill",
+      "description": "Drill, the stroke drawing of drill on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of drill: https://keylineicons.com/icons/drill",
+      "files": [
+        {
+          "path": "icons/drill.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/drill.tsx"
+        }
+      ]
+    },
+    {
       "name": "droplet",
       "type": "registry:component",
       "title": "Droplet",
@@ -12822,6 +12864,20 @@
           "path": "icons/feather-2.tsx",
           "type": "registry:component",
           "target": "@components/icons/feather-2.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fence",
+      "type": "registry:component",
+      "title": "Fence",
+      "description": "Fence, the stroke drawing of fence on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of fence: https://keylineicons.com/icons/fence",
+      "files": [
+        {
+          "path": "icons/fence.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fence.tsx"
         }
       ]
     },
@@ -33556,6 +33612,20 @@
           "path": "icons/video-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/video-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "virus",
+      "type": "registry:component",
+      "title": "Virus",
+      "description": "Virus, the stroke drawing of virus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of virus: https://keylineicons.com/icons/virus",
+      "files": [
+        {
+          "path": "icons/virus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/virus.tsx"
         }
       ]
     },

@@ -190,6 +190,16 @@ export function AlarmClock(props: IconProps) {
   )
 }
 
+export function AlarmSmoke(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M12 2L21 2C21.5523 2 22 2.4477 22 3L22 4C22 6.3029 20.7973 8.324 18.9779 9.7391C17.1598 11.1532 14.6894 12 12 12C9.3106 12 6.8402 11.1532 5.0221 9.7391C3.2027 8.324 2 6.3029 2 4L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M3 3L21 3L21 4C21 7.866 16.9706 11 12 11C7.0294 11 3 7.866 3 4ZM7.7 22L7.7 21C7.7 19.8 6.3 19.2 6.3 18C6.3 16.8 7.7 16.2 7.7 15L7.7 14M12.7 22L12.7 21C12.7 19.8 11.3 19.2 11.3 18C11.3 16.8 12.7 16.2 12.7 15L12.7 14M17.7 22L17.7 21C17.7 19.8 16.3 19.2 16.3 18C16.3 16.8 17.7 16.2 17.7 15L17.7 14" />
+      <path d="M12 6C12.5523 6 13 6.4477 13 7C13 7.5523 12.5523 8 12 8C11.4477 8 11 7.5523 11 7C11 6.4477 11.4477 6 12 6Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function AlertDouble(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -5481,6 +5491,15 @@ export function CircleSlash(props: IconProps) {
   )
 }
 
+export function CircleSpeedLines(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M23 12C23 15.3137 20.3137 18 17 18C13.6863 18 11 15.3137 11 12C11 8.6863 13.6863 6 17 6C20.3137 6 23 8.6863 23 12Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M17 7C19.7614 7 22 9.2386 22 12C22 14.7614 19.7614 17 17 17C14.2386 17 12 14.7614 12 12C12 9.2386 14.2386 7 17 7ZM1 12L9 12M3.5 7L10.0718 7M3.5 17L10.0718 17" />
+    </Icon>
+  )
+}
+
 export function CircleSquareDashed(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -7734,6 +7753,15 @@ export function Dress(props: IconProps) {
   )
 }
 
+export function Drill(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M5.7547 10.9941C3.1072 10.8662 1 8.6792 1 6C1 3.2386 3.2386 1 6 1L10.5 1L15 1C15.5523 1 16 1.4477 16 2L16 2.5L19 2.5C19.5523 2.5 20 2.9477 20 3.5L20 6L20 8.5C20 9.0523 19.5523 9.5 19 9.5L16 9.5L16 10C16 10.5523 15.5523 11 15 11L11.8951 11L11.5495 14.1104L10.9939 19.1104C10.9376 19.6169 10.5095 20 10 20L7.5 20L5 20C4.4477 20 4 19.5523 4 19C4 18.927 4.008 18.8543 4.0238 18.7831L5.0238 14.2831Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M6 2L15 2L15 10L6 10C3.7909 10 2 8.2091 2 6C2 3.7909 3.7909 2 6 2ZM15 3.5L19 3.5L19 8.5L15 8.5M19 6L23 6M7 10L5 19L10 19L11 10M10.5556 14L14 14M7.5 19C7.5 21 6 22 4 22L1 22" />
+    </Icon>
+  )
+}
+
 export function DropletDegree(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -8417,6 +8445,15 @@ export function Feather(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M4.2495 18.867L3.5017 12.137C3.4976 12.1004 3.4956 12.0635 3.4956 12.0266C3.4956 11.7614 3.601 11.507 3.7885 11.3195L11.2663 3.8416C12.4455 2.6624 14.0448 1.9999 15.7124 1.9999C19.185 1.9999 22.0001 4.815 22.0001 8.2876C22.0001 9.9552 21.3376 11.5545 20.1584 12.7337L12.6805 20.2115C12.493 20.399 12.2386 20.5044 11.9734 20.5044C11.9365 20.5044 11.8996 20.5024 11.863 20.4983L5.133 19.7505C4.6681 19.6988 4.3012 19.3319 4.2495 18.867Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <path d="M5.2434 18.7566L4.4956 12.0266L11.9734 4.54871C12.965 3.5571 14.31 2.9999 15.7124 2.9999C18.6327 2.9999 21.0001 5.3673 21.0001 8.2876C21.0001 9.69 20.443 11.035 19.4513 12.0266L11.9734 19.5044ZM2.7071 21.2929L16.0053 7.9947M9.73007 14.2699L15.694 15.7838M9.73007 14.2699L8.4142 8.10794" fill="none" />
+    </Icon>
+  )
+}
+
+export function Fence(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M4 13.5696L4 7.1392C4 6.9129 4.0768 6.6933 4.2178 6.5162L6.7178 3.377C6.9075 3.1388 7.1954 3 7.5 3C7.8046 3 8.0925 3.1388 8.2822 3.377L10.7822 6.5162C10.9232 6.6933 11 6.9129 11 7.1392L11 20C11 20.5523 10.5523 21 10 21L5 21C4.4477 21 4 20.5523 4 20ZM13 13.5696L13 7.1392C13 6.9129 13.0768 6.6933 13.2178 6.5162L15.7178 3.377C15.9075 3.1388 16.1954 3 16.5 3C16.8046 3 17.0925 3.1388 17.2822 3.377L19.7822 6.5162C19.9232 6.6933 20 6.9129 20 7.1392L20 20C20 20.5523 19.5523 21 19 21L14 21C13.4477 21 13 20.5523 13 20Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M5 20L5 7.1392L7.5 4L10 7.1392L10 20ZM14 20L14 7.1392L16.5 4L19 7.1392L19 20ZM1 9L5 9M10 9L14 9M19 9L23 9M1 15L5 15M10 15L14 15M19 15L23 15" />
     </Icon>
   )
 }
@@ -21988,6 +22025,16 @@ export function Video(props: IconProps) {
   )
 }
 
+export function Virus(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M18.5 12C18.5 15.5899 15.5899 18.5 12 18.5C8.4101 18.5 5.5 15.5899 5.5 12C5.5 8.4101 8.4101 5.5 12 5.5C15.5899 5.5 18.5 8.4101 18.5 12Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M12 6.5C15.0376 6.5 17.5 8.9624 17.5 12C17.5 15.0376 15.0376 17.5 12 17.5C8.9624 17.5 6.5 15.0376 6.5 12C6.5 8.9624 8.9624 6.5 12 6.5ZM17.5 12L22 12M22 10L22 14M15.8891 15.8891L19.0711 19.0711M20.0711 18.0711L18.0711 20.0711M12 17.5L12 22M14 22L10 22M8.1109 15.8891L4.9289 19.0711M5.9289 20.0711L3.9289 18.0711M6.5 12L2 12M2 14L2 10M8.1109 8.1109L4.9289 4.9289M3.9289 5.9289L5.9289 3.9289M12 6.5L12 2M10 2L14 2M15.8891 8.1109L19.0711 4.9289M18.0711 3.9289L20.0711 5.9289" />
+      <path d="M12 10.5C12.8284 10.5 13.5 11.1716 13.5 12C13.5 12.8284 12.8284 13.5 12 13.5C11.1716 13.5 10.5 12.8284 10.5 12C10.5 11.1716 11.1716 10.5 12 10.5Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function VisionPro(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -22777,6 +22824,7 @@ export {
   AlarmClockPlus as AlarmClockPlusIcon,
   AlarmClockX as AlarmClockXIcon,
   AlarmClock as AlarmClockIcon,
+  AlarmSmoke as AlarmSmokeIcon,
   AlertDouble as AlertDoubleIcon,
   Alert as AlertIcon,
   Alien as AlienIcon,
@@ -23352,6 +23400,7 @@ export {
   CircleSigma as CircleSigmaIcon,
   CircleSlash2 as CircleSlash2Icon,
   CircleSlash as CircleSlashIcon,
+  CircleSpeedLines as CircleSpeedLinesIcon,
   CircleSquareDashed as CircleSquareDashedIcon,
   CircleSquare as CircleSquareIcon,
   CircleStar as CircleStarIcon,
@@ -23599,6 +23648,7 @@ export {
   Download as DownloadIcon,
   DraftingCompass as DraftingCompassIcon,
   Dress as DressIcon,
+  Drill as DrillIcon,
   DropletDegree as DropletDegreeIcon,
   DropletHalf as DropletHalfIcon,
   DropletOff as DropletOffIcon,
@@ -23675,6 +23725,7 @@ export {
   Fax as FaxIcon,
   Feather2 as Feather2Icon,
   Feather as FeatherIcon,
+  Fence as FenceIcon,
   FerrisWheel as FerrisWheelIcon,
   FileAlert as FileAlertIcon,
   FileArrowDown as FileArrowDownIcon,
@@ -25156,6 +25207,7 @@ export {
   VideoOff as VideoOffIcon,
   VideoSparkles as VideoSparklesIcon,
   Video as VideoIcon,
+  Virus as VirusIcon,
   VisionPro as VisionProIcon,
   Voicemail as VoicemailIcon,
   Volcano as VolcanoIcon,
