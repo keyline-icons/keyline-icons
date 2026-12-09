@@ -1768,7 +1768,7 @@
       "width": 742,
       "icons": 183,
       "variants": 48,
-      "bytes": 36899
+      "bytes": 36939
     },
     {
       "file": "devices-2.html",
@@ -4048,7 +4048,7 @@
       "width": 742,
       "icons": 133,
       "variants": 48,
-      "bytes": 41582
+      "bytes": 41595
     },
     {
       "file": "media-2.html",
@@ -4888,7 +4888,7 @@
       "width": 742,
       "icons": 36,
       "variants": 32,
-      "bytes": 36792
+      "bytes": 36793
     },
     {
       "file": "sport-2.html",
@@ -5380,7 +5380,7 @@
       "width": 742,
       "icons": 54,
       "variants": 32,
-      "bytes": 38160
+      "bytes": 38220
     },
     {
       "file": "transport-2.html",
@@ -5644,7 +5644,7 @@
       "width": 742,
       "icons": 52,
       "variants": 56,
-      "bytes": 42009
+      "bytes": 42053
     },
     {
       "file": "weather-2.html",
@@ -6048,7 +6048,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 70836
+      "bytes": 77524
     },
     {
       "file": "changelog-earlier.html",

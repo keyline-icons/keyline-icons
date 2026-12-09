@@ -4711,6 +4711,177 @@
      "text": "A new entry point, `@keyline-icons/react/shadcn`, exports every icon name shadcn/ui's components and blocks import, 223 of them, each under the drawing that stands for it here. That includes the names the set spells differently, so `Loader2Icon` is the loader circle and `TrashIcon` the bin, and a project made in shadcn/create now switches to Keyline with one find-and-replace on the import path, with no exceptions left. `/sharp/shadcn` does the same with sharp corners."
     }
    ]
+  },
+  "3.4.0": {
+   "title": "2,475 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 19,800 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "Actions",
+       "text": "A light bulb struck through, a padlock with a cross for a failed unlock, and a shield with a lightning bolt.",
+       "names": [
+        "lightbulb-off",
+        "lock-x",
+        "shield-zap"
+       ]
+      },
+      {
+       "title": "AI",
+       "text": "A robot head with a plus, for adding another bot.",
+       "names": [
+        "bot-plus"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "A shopping bag and a trolley, each with a minus for taking an item out, and a trainer with speed lines.",
+       "names": [
+        "shopping-bag-minus",
+        "shopping-cart-minus",
+        "sneaker-fast"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The hard drive with a plus, a cross, a tick and an alert, a monitor with an alert, a phone with a tick and with a plus, a database joined to a network, a memory card and a classic game pad on its cord.",
+       "names": [
+        "hard-drive-plus",
+        "hard-drive-x",
+        "hard-drive-check",
+        "hard-drive-alert",
+        "monitor-2-alert",
+        "phone-check",
+        "phone-plus",
+        "database-network",
+        "sd-card",
+        "gamepad-retro"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "A bin struck through, a page with a question mark, a folder with an arrow pointing out and a dashed folder for an empty slot.",
+       "names": [
+        "bin-off",
+        "file-question",
+        "folder-arrow-up-right",
+        "folder-dashed"
+       ]
+      },
+      {
+       "title": "Git",
+       "text": "A pull request with a tick, ready to merge.",
+       "names": [
+        "git-pull-request-check"
+       ]
+      },
+      {
+       "title": "Health",
+       "text": "A virus with its spikes, for infection and outbreaks.",
+       "names": [
+        "virus"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "A smoke alarm on the ceiling with smoke rising to it, and a picket fence.",
+       "names": [
+        "alarm-smoke",
+        "fence"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "A pointer beside a menu of rows, the menu a right click opens.",
+       "names": [
+        "context-menu"
+       ]
+      },
+      {
+       "title": "Maps",
+       "text": "A flag planted on a hill, for a summit reached.",
+       "names": [
+        "flag-hill"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "A film reel with its strip running off, and the microphone with a plus and with a cross.",
+       "names": [
+        "film-reel",
+        "mic-plus",
+        "mic-x"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "A ball with speed lines behind it, for anything moving fast.",
+       "names": [
+        "circle-speed-lines"
+       ]
+      },
+      {
+       "title": "Sport",
+       "text": "A volleyball with its curved panels.",
+       "names": [
+        "volleyball"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "The alarm clock and the clock with an alert, for something late, and the stopwatch struck through.",
+       "names": [
+        "alarm-clock-alert",
+        "clock-alert",
+        "timer-off"
+       ]
+      },
+      {
+       "title": "Tools",
+       "text": "A power drill with its bit.",
+       "names": [
+        "drill"
+       ]
+      },
+      {
+       "title": "Transport",
+       "text": "A cable car on its line, a car battery with its two posts, the hazard switch and a headlight with level beams.",
+       "names": [
+        "cable-car",
+        "car-battery",
+        "hazard-light",
+        "headlight"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "A person with a question mark, for a visitor nobody knows yet.",
+       "names": [
+        "user-question"
+       ]
+      },
+      {
+       "title": "Weather",
+       "text": "The moon rising and setting over the horizon, and a striped windsock on its pole.",
+       "names": [
+        "moonrise",
+        "moonset",
+        "windsock"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "A house with an alert, and a house struck through for away mode.",
+       "names": [
+        "house-alert",
+        "house-off"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }

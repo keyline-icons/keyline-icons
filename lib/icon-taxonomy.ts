@@ -298,7 +298,7 @@ export const CATEGORIES = [
     // `speaker`, `boom-box`, `cassette-tape` and `satellite-dish` joined on 25 Oct 2026 (2.2.0): what
     // plays sound and what it plays, beside the radio, and the dish that takes a broadcast in.
     blurb:
-      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, the clapperboard and the theatre mask, the sound and image marks, the aperture and the easing curves, and what you listen through.",
+      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard and the theatre mask, the sound and image marks, the aperture and the easing curves, and what you listen through.",
   },
   // `activity` is a pulse trace, not a transport control — it reads against the
   // bar charts and the signal bars, which is where the design file files it too.
@@ -339,7 +339,7 @@ export const CATEGORIES = [
     // `sd-card`, `gamepad-retro` and four `hard-drive-*` signs joined on 9 Dec 2026 (3.4.0), each
     // anchored beside the card, controller or drive it is drawn on.
     match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
-    blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a gamepad and its direction keys, a classic desktop computer, a television and its remote.",
+    blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
   },
   {
     label: "Pointers",
@@ -538,7 +538,7 @@ export const CATEGORIES = [
     // `chess-rook` and `dumbbell` joined on 25 Oct 2026 (2.2.0): a board game's piece and the gym's weight.
     // `volleyball` joined on 9 Dec 2026 (3.4.0), on the shipped balls' construction.
     match: /^(?:bowling-ball|club|sports-court|gun|ice-skate|ping-pong|snorkel|spade|sprint|sword|swords|volleyball|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
-    blurb: "Trophies, awards, crowns and the places on the podium, the balls of five games, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, the whistle, the pool's ladder and a court.",
+    blurb: "Trophies, awards, crowns and the places on the podium, the balls of seven games, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, the whistle, the pool's ladder and a court.",
   },
   {
     // The four of them are the objects, not the act of eating: a mug, a cake, a
@@ -636,7 +636,7 @@ export const CATEGORIES = [
     // is the weather that turns it.
     // `windsock` joined on 9 Dec 2026 (3.4.0): it reads the wind, beside `wind`.
     match: /^(?:droplet-degree)$|^(sun|moon|cloud|umbrella|parasol|temperature|thermometer-|snowflake$|wind$|windsock$|humidity$|haze$|rainbow$)/,
-    blurb: "Sun, moon, clouds, snow, wind, haze, a rainbow, humidity, the temperatures and the states between them.",
+    blurb: "Sun, moon, the moon rising and setting, clouds, snow, wind and a windsock, haze, a rainbow, humidity, the temperatures and the states between them.",
   },
   // Three shelves opened 12 Sep 2026 with the fifteen of batch D, all of which
   // had been filing under Other. Nothing existing took them: Maps is the pin
@@ -654,7 +654,7 @@ export const CATEGORIES = [
     // `cable-car`, `headlight` and `hazard-light` joined on 9 Dec 2026 (3.4.0): a car on a cable,
     // and the car's own lamp and warning switch, beside `car-battery`.
     match: /^(?:baggage-claim|cable-car|fire-truck|gearbox|fuel|hazard-light|headlight|helicopter|jerry-can|moped|steering-wheel|tractor)$|^(plane|ship|train|tram|bus|bike|rocket|car|caravan|sailboat|stroller|ev-charger)(-|$)/,
-    blurb: "The vehicles: plane and its two states, a helicopter, ship and a sailboat with the ship's wheel, train, tram, bus and the double-decker, bike, car, taxi, a fire truck, a caravan, a stroller and the rocket, with their off states, a train out of a tunnel, a gearbox and the charger an electric car plugs into.",
+    blurb: "The vehicles: plane and its two states, a helicopter, ship and a sailboat with the ship's wheel, train, tram, a cable car, bus and the double-decker, bike, car, taxi, a fire truck, a caravan, a stroller and the rocket, with their off states, a train out of a tunnel, a gearbox, a car battery, the hazard switch, a headlight and the charger an electric car plugs into.",
   },
   {
     // The living and falling half of the outdoors, and `wind-turbine` with it:
