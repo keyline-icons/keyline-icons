@@ -483,7 +483,7 @@ export const MAKER_PROJECTS: readonly MakerProject[] = [
     name: "cilo",
     href: "https://cilo.sh",
     description:
-      "Blocks, templates and themes for products where an agent does part of the work",
+      "Free components for your agent, built on shadcn under the MIT license",
   },
 ]
 

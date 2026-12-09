@@ -27,9 +27,11 @@ import preline from "@/public/maker/preline.png"
  * (`page` in `MAKER_PROJECTS`), not the front page's.
  *
  * cilo's is the exception: it publishes no `og:image` yet, so its card is its
- * own landing page, the hero and the top of its live cards, captured at
- * 1200 by 630 from its dev server on 19 Nov 2026. Replace it with cilo's own
- * card when the site ships one.
+ * own landing page, the hero and the top of its component cards, captured at
+ * 1200 by 630 from the live cilo.sh on 9 Dec 2026, a 960 wide window at 1.25
+ * so the hero reads at card size (the first capture, 19 Nov,
+ * came from its dev server before the site went up and showed a hero it has
+ * since replaced). Replace it with cilo's own card when the site ships one.
  */
 export const MAKER_COVERS: Partial<Record<string, StaticImageData>> = {
   overflow,
