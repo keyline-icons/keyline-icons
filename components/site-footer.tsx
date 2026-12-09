@@ -109,8 +109,13 @@ export function SiteFooter() {
           all. Add a link to `SITE_LINKS` and this threshold moves: `Blog` cost
           the row 53px on its own, which is what took the wrap from ugly to
           obvious.
+
+          It moved to `2xl` on 9 Dec 2026, when `Categories` joined the row: at
+          1280px the links then wrapped onto a second line beside the notice.
+          Between `xl` and `2xl` the pair stacks, and the links, which go side
+          by side at `xl` on their own, keep one line across the full column.
         */}
-        <div className="flex flex-col gap-8 pb-6 xl:flex-row xl:items-center xl:justify-between">
+        <div className="flex flex-col gap-8 pb-6 2xl:flex-row 2xl:items-center 2xl:justify-between">
           {/*
             The mark and the year as one block, so the line reads as the
             wordmark's own small print rather than as a separate band.

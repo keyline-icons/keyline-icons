@@ -629,6 +629,11 @@ export const SITE_LINKS: readonly SiteLink[] = [
   // still 1.0, because the grid is the page most visitors actually want, and
   // the landing page's job is to send them to it.
   { href: "/icons", label: "Icons", priority: 1 },
+  // The shelves as pages (`lib/icon-categories.ts`). The footer only: the bar
+  // already has Icons, and the grid's rail is where a shelf is picked. Each
+  // shelf's own page is in the sitemap from `app/sitemap.ts`, which derives
+  // them as it does the icon pages.
+  { href: "/categories", label: "Categories", priority: 0.7, bar: false },
   // Above the demos at 0.9: the demos show the set working, this one is the
   // page that tells someone how to use it, which is what most visitors arriving
   // from a search for "shadcn icons" actually came for.

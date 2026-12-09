@@ -175,6 +175,10 @@ export default async function Page({
               keywords: iconKeywords(icon),
               faq,
               path: iconHref(icon.name),
+              shelf: shelf && {
+                name: shelf.label,
+                path: categoryHref(shelf),
+              },
             })
           ),
         }}
@@ -205,6 +209,18 @@ export default async function Page({
               </BreadcrumbLink>
             </BreadcrumbItem>
             <BreadcrumbSeparator />
+            {/* The shelf between the grid and the drawing, linked to its own
+                page. Other has none, so the trail skips it there. */}
+            {shelf && (
+              <>
+                <BreadcrumbItem>
+                  <BreadcrumbLink render={<Link href={categoryHref(shelf)} />}>
+                    {shelf.label}
+                  </BreadcrumbLink>
+                </BreadcrumbItem>
+                <BreadcrumbSeparator />
+              </>
+            )}
             <BreadcrumbItem>
               <BreadcrumbPage className="font-mono">{icon.name}</BreadcrumbPage>
             </BreadcrumbItem>

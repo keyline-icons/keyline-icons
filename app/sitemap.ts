@@ -2,7 +2,6 @@ import type { MetadataRoute } from "next"
 
 import { BLOG_POSTS, blogPageCount, blogPageHref, postHref } from "@/lib/blog"
 import {
-  CATEGORIES_PATH,
   CATEGORY_PAGES,
   categoryHref,
   categoryIcons,
@@ -107,12 +106,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }))
 
   /*
-    The shelves, each at its own address, and the hub that lists them. Derived
-    like the icon pages, since a shelf opened in the taxonomy gets a page
-    without a row anywhere else. Each is dated by its newest drawing, which is
-    the only thing that changes what the page lists; the hub by the newest of
-    all. Above the icon pages at 0.7: a shelf answers a broader search than any
-    one drawing does.
+    The shelves, each at its own address. Derived like the icon pages, since a
+    shelf opened in the taxonomy gets a page without a row anywhere else; the
+    hub that lists them, `/categories`, is a `SITE_LINKS` row like any other
+    hand-written page. Each is dated by its newest drawing, which is the only
+    thing that changes what the page lists. Above the icon pages at 0.7: a
+    shelf answers a broader search than any one drawing does.
   */
   const shelves = CATEGORY_PAGES.map((page) => ({
     page,
@@ -122,20 +121,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const updated = categoryUpdated(list)
     return updated ? new Date(updated) : lastModified
   }
-  const categories = [
-    {
-      url: absoluteUrl(CATEGORIES_PATH),
-      lastModified: shelfDate(all),
-      changeFrequency: "weekly" as const,
-      priority: 0.7,
-    },
-    ...shelves.map((shelf) => ({
-      url: absoluteUrl(categoryHref(shelf.page)),
-      lastModified: shelfDate(shelf.icons),
-      changeFrequency: "weekly" as const,
-      priority: 0.7,
-    })),
-  ]
+  const categories = shelves.map((shelf) => ({
+    url: absoluteUrl(categoryHref(shelf.page)),
+    lastModified: shelfDate(shelf.icons),
+    changeFrequency: "weekly" as const,
+    priority: 0.7,
+  }))
 
   /*
     Pages 2 and on of the grid, which canonical to themselves (see

@@ -106,6 +106,7 @@ import {
   OTHER_CATEGORY,
 } from "@/lib/icon-taxonomy"
 import { Segmented, SegmentedItem } from "@/components/segmented"
+import { CATEGORIES_PATH } from "@/lib/icon-categories"
 import {
   Tooltip,
   TooltipContent,
@@ -1136,6 +1137,22 @@ export function IconBrowser({
    * a narrow one. Rows whose count is zero under the current style are dropped
    * rather than shown as dead ends.
    */
+  /*
+    The shelves as pages, beside the heading of the list that filters by them.
+    The rows filter in place and link nowhere, so this is the rail's one way to
+    `/categories`, where each shelf has an address of its own.
+  */
+  const allCategories = (
+    <Link
+      href={CATEGORIES_PATH}
+      prefetch={false}
+      className="inline-flex items-center gap-1 text-xs text-muted-foreground transition-colors hover:text-foreground"
+    >
+      View all
+      <ArrowRight aria-hidden="true" className="size-3" />
+    </Link>
+  )
+
   const categoryList = (
     <ul className="flex flex-col gap-0.5">
       {[
@@ -1874,9 +1891,12 @@ export function IconBrowser({
               ref={railRef}
               className="edge-fade sticky top-19 max-h-[calc(100dvh-5.75rem)] overflow-y-auto py-3"
             >
-              <h2 className="px-2 pb-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
-                Categories
-              </h2>
+              <div className="flex items-baseline justify-between gap-2 px-2 pb-2">
+                <h2 className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
+                  Categories
+                </h2>
+                {allCategories}
+              </div>
               {categoryList}
             </div>
           </aside>
@@ -1989,9 +2009,12 @@ export function IconBrowser({
                   <div className="flex flex-wrap items-center gap-2">
                     {filters(true)}
                   </div>
-                  <h3 className="px-2 pt-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
-                    Categories
-                  </h3>
+                  <div className="flex items-baseline justify-between gap-2 px-2 pt-2">
+                    <h3 className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
+                      Categories
+                    </h3>
+                    {allCategories}
+                  </div>
                   {categoryList}
                 </div>
               </DrawerContent>
