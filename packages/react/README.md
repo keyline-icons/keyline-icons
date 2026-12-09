@@ -67,15 +67,21 @@ the path to `/two-tone`.
 
 **Every icon also answers to its name plus `Icon`.** `CheckIcon` is `Check`, the
 same component rather than a copy, in every entry point. It is the form
-shadcn/ui's own components import, so a project from shadcn/create switches
-with one find-and-replace on the import path:
+shadcn/ui's own components import.
+
+**A shadcn/ui project imports from `/shadcn`.** It carries every icon name
+shadcn/ui's components and blocks import, bare and with `Icon`, each pointing at the drawing that stands for it here, including the ones the
+set spells differently: `Loader2Icon` is `LoaderCircle`, `TrashIcon` is `Bin`.
+So a project from shadcn/create switches with one find-and-replace on the
+import path, and nothing else:
 
 ```tsx
-import { CheckIcon, ChevronDownIcon } from "@keyline-icons/react"
+import { ChevronDownIcon, Loader2Icon } from "@keyline-icons/react/shadcn"
+import { ChevronDownIcon, Loader2Icon } from "@keyline-icons/react/sharp/shadcn"
 ```
 
-The one name those components use that the set spells differently is
-`Loader2Icon`, which is `LoaderCircleIcon` here.
+The names are the same bindings as the drawings, so the entry point adds
+nothing to a bundle.
 
 **Each icon carries its own root attributes** rather than inheriting a shared
 preset. Some drawings are solid by definition, `square-half` and the other

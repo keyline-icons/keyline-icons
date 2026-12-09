@@ -641,12 +641,19 @@ import IconBellSharpFill from "~icons/${ICONIFY_PREFIX}/bell-sharp-fill"
             <p>
               Every icon also answers to its name plus <code>Icon</code>,{" "}
               <code>CheckIcon</code> beside <code>Check</code>, because that is
-              the form shadcn/ui&apos;s own components import. A project from
-              shadcn/create switches with one find-and-replace on the import
-              path. The one name those components use that the set spells
-              differently is <code>Loader2Icon</code>, which is{" "}
-              <code>LoaderCircleIcon</code> here.
+              the form shadcn/ui&apos;s own components import.
             </p>
+            <p>
+              A project from shadcn/create imports from{" "}
+              <code>@keyline-icons/react/shadcn</code>. It carries every icon
+              name shadcn/ui&apos;s components and blocks import, including the
+              ones the set spells differently: <code>Loader2Icon</code> is the
+              loader circle and <code>TrashIcon</code> the bin. So the switch is
+              one find-and-replace on the import path, and{" "}
+              <code>/sharp/shadcn</code> does the same with sharp corners.
+            </p>
+            <Code>{`- import { ChevronDownIcon, Loader2Icon } from "lucide-react"
++ import { ChevronDownIcon, Loader2Icon } from "@keyline-icons/react/shadcn"`}</Code>
             <p>
               Names mostly match, since both follow the same convention. Where
               they differ, the difference is usually a compound reading

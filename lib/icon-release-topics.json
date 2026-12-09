@@ -4701,6 +4701,16 @@
      ]
     }
    ]
+  },
+  "3.3.1": {
+   "title": "One import path for a shadcn/ui project",
+   "sections": [
+    {
+     "title": "React",
+     "logo": "react",
+     "text": "A new entry point, `@keyline-icons/react/shadcn`, exports every icon name shadcn/ui's components and blocks import, 223 of them, each under the drawing that stands for it here. That includes the names the set spells differently, so `Loader2Icon` is the loader circle and `TrashIcon` the bin, and a project made in shadcn/create now switches to Keyline with one find-and-replace on the import path, with no exceptions left. `/sharp/shadcn` does the same with sharp corners."
+    }
+   ]
   }
  }
 }

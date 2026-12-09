@@ -1,6 +1,6 @@
 {
   "name": "@keyline-icons/react",
-  "version": "3.3.0",
+  "version": "3.3.1",
   "description": "Icons on one 24×24 grid, as React components in four styles: stroke, two-tone, duotone and fill, each in rounded or sharp corners. Built for shadcn/ui.",
   "license": "MIT",
   "publishConfig": {
@@ -57,6 +57,14 @@
     "./sharp/fill": {
       "types": "./dist/sharp-fill.d.ts",
       "default": "./dist/sharp-fill.js"
+    },
+    "./shadcn": {
+      "types": "./dist/shadcn.d.ts",
+      "default": "./dist/shadcn.js"
+    },
+    "./sharp/shadcn": {
+      "types": "./dist/sharp-shadcn.d.ts",
+      "default": "./dist/sharp-shadcn.js"
     },
     "./package.json": "./package.json"
   },
