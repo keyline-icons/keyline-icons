@@ -9394,9 +9394,283 @@ const RELEASE_3_3_0: BlogPost = {
   ],
 }
 
+export const BLOG_V340_THUMBNAIL_ICON_NAMES = [
+  "hazard-light",
+  "hard-drive-alert",
+  "moonrise",
+  "cable-car",
+  "alarm-clock-alert",
+  "volleyball",
+  "headlight",
+  "sd-card",
+  "windsock",
+  "car-battery",
+  "context-menu",
+  "film-reel",
+  "gamepad-retro",
+  "flag-hill",
+  "moonset",
+  "house-alert",
+  "phone-check",
+  "mic-plus",
+  "lock-x",
+  "shield-zap",
+  "clock-alert",
+  "timer-off",
+  "database-network",
+  "monitor-2-alert",
+  "hard-drive-plus",
+  "hard-drive-x",
+  "hard-drive-check",
+  "phone-plus",
+  "mic-x",
+  "house-off",
+  "lightbulb-off",
+  "bin-off",
+  "bot-plus",
+  "user-question",
+  "file-question",
+  "folder-arrow-up-right",
+  "folder-dashed",
+  "git-pull-request-check",
+  "shopping-bag-minus",
+  "shopping-cart-minus",
+  "sneaker-fast",
+  "alarm-smoke",
+  "circle-speed-lines",
+  "drill",
+  "fence",
+  "virus",
+] as const
+
+export const BLOG_V340_SPREAD_ICON_NAMES = [
+  "sd-card",
+  "database-network",
+  "context-menu",
+  "gamepad-retro",
+  "flag-hill",
+  "moonrise",
+  "windsock",
+  "volleyball",
+  "alarm-smoke",
+  "drill",
+  "fence",
+  "virus",
+] as const
+
+export const BLOG_V340_SIGN_ICON_NAMES = [
+  "hard-drive",
+  "hard-drive-plus",
+  "hard-drive-x",
+  "hard-drive-check",
+  "hard-drive-alert",
+  "phone-check",
+  "mic-x",
+  "house-off",
+] as const
+
+export const BLOG_V340_ALARM_ICON_NAMES = [
+  "alarm-clock",
+  "alarm-clock-x",
+  "alarm-clock-alert",
+  "clock",
+  "clock-alert",
+  "timer-off",
+] as const
+
+export const BLOG_V340_ROAD_ICON_NAMES = [
+  "hazard-light",
+  "headlight",
+  "car-battery",
+  "car",
+  "steering-wheel",
+  "cable-car",
+] as const
+
+const RELEASE_3_4_0: BlogPost = {
+  /* The hard drive and the car's dashboard lead the title: no earlier post
+     claims either search, and they are the two runs this update is built
+     around. Transport and weather belong to 2.2.0 and 2.7.0, so the cable
+     car, the moon and the windsock go in the slug and the keywords only. */
+  slug: "hard-drive-car-dashboard-and-moonrise-icons",
+  version: "3.4.0",
+  title: "46 free hard drive and car dashboard icons for React, shadcn/ui and Figma",
+  description:
+    "2,475 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
+    "a hard drive with its warnings, a hazard switch, a headlight and " +
+    "moonrise.",
+  standfirst:
+    "Disks fail, alarms go unanswered and cars break down. Each needs a " +
+    "warning on a drawing that already exists.",
+  date: "2026-12-09",
+  updated: "2026-12-09",
+  readingMinutes: 3,
+  thumbnail: BLOG_V340_THUMBNAIL_ICON_NAMES,
+  keywords: [
+    "hard drive icon",
+    "storage icons",
+    "disk error icon",
+    "sd card icon",
+    "hazard light icon",
+    "headlight icon",
+    "car battery icon",
+    "cable car icon",
+    "alarm clock icon",
+    "moonrise icon",
+    "moonset icon",
+    "windsock icon",
+    "volleyball icon",
+    "smoke alarm icon",
+    "drill icon",
+    "virus icon",
+    "context menu icon",
+    "free svg icons",
+    "shadcn/ui icons",
+    "figma icons",
+    "react icons",
+  ],
+  body: [
+    {
+      kind: "p",
+      text:
+        "Twenty-eight of the 46 new icons add a sign or a state to a drawing " +
+        "already in the set: a hard drive that is failing, a phone number " +
+        "that checks out, a house set to away. The other eighteen are new " +
+        "subjects, from a cable car to a smoke alarm. With them the count " +
+        "reaches 2,475 names, each in stroke, two-tone, duotone and fill, " +
+        "rounded or sharp: 19,800 SVGs.",
+    },
+    {
+      kind: "p",
+      text:
+        "Storage settings, a call log, a smart home app and a car's dashboard " +
+        "are the screens this update has in mind. Each already showed the " +
+        "plain drawing and had no way to say what state it was in.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V340_SPREAD_ICON_NAMES,
+        caption:
+          "Memory card and microSD find `sd-card`; right click finds " +
+          "`context-menu`.",
+      },
+    },
+
+    { kind: "h2", text: "A drive gets the same four signs as everything else", id: "signs" },
+    {
+      kind: "p",
+      text:
+        "The hard drive gets the full run of four: a plus to add a disk, a " +
+        "cross for one that is gone, a tick for one that passed its check " +
+        "and an exclamation mark for one that is failing. Each is the sign " +
+        "the rest of the set uses, at the same size, and all four sit in the " +
+        "same corner, so a column of drive states lines up.",
+    },
+    {
+      kind: "p",
+      text:
+        "The phone gets a tick and a plus, the microphone a plus and a " +
+        "cross, the house an exclamation mark and a line through it, the " +
+        "monitor and the user a sign of their own. None of them is redrawn " +
+        "to fit: the base is the drawing that already ships.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V340_SIGN_ICON_NAMES,
+        caption:
+          "Disk error and bad sector find `hard-drive-alert`; vacation mode " +
+          "finds `house-off`.",
+      },
+    },
+
+    { kind: "h2", text: "An alarm clock has no corner to spare", id: "alarm" },
+    {
+      kind: "p",
+      text:
+        "A clock takes its sign in the lower corner, as `clock-alert` does. " +
+        "The alarm clock has a bell on each shoulder and a foot under each " +
+        "side, so `alarm-clock-alert` puts the exclamation mark inside the " +
+        "face, where the hands were, the place `alarm-clock-x` already puts " +
+        "its cross. The face stays the plain alarm clock's size, so the three " +
+        "read as one family in a list of alarms.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V340_ALARM_ICON_NAMES,
+        caption:
+          "Overslept finds `alarm-clock-alert`; past due finds `clock-alert`.",
+      },
+    },
+
+    { kind: "h2", text: "The hazard switch keeps round points in sharp", id: "road" },
+    {
+      kind: "p",
+      text:
+        "The car drawings are the parts a driver knows by shape: the hazard " +
+        "switch, one triangle inside another, a headlight with level beams, " +
+        "and a battery with its two posts. The sharp style squares off " +
+        "corners across the set. On the switch, true points would leave the " +
+        "inner triangle a hole under two pixels across at full size, and it " +
+        "closes up when the icon is drawn smaller. So the sharp switch keeps " +
+        "the rounded points of the rounded one.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V340_ROAD_ICON_NAMES,
+        caption:
+          "Flashers and breakdown find `hazard-light`; jump start finds " +
+          "`car-battery`.",
+      },
+    },
+
+    { kind: "h2", text: "Where each one goes", id: "by-use" },
+    {
+      kind: "list",
+      items: [
+        "Storage and servers: `hard-drive-plus`, `hard-drive-x`, `hard-drive-check`, `hard-drive-alert`, `sd-card`, `database-network`, `monitor-2-alert`",
+        "Calls and recording: `phone-check`, `phone-plus`, `mic-plus`, `mic-x`, `film-reel`",
+        "A car or a trip: `hazard-light`, `headlight`, `car-battery`, `cable-car`, `flag-hill` for a summit reached",
+        "Home and security: `house-alert`, `house-off`, `alarm-smoke`, `fence`, `lock-x` for a wrong password, `shield-zap`, `lightbulb-off`",
+        "Shopping: `shopping-bag-minus`, `shopping-cart-minus`, `sneaker-fast` for quick delivery",
+        "Time and sky: `alarm-clock-alert`, `clock-alert`, `timer-off`, `moonrise`, `moonset`, `windsock`",
+        "Everywhere else: `bot-plus`, `user-question`, `file-question`, `folder-arrow-up-right`, `folder-dashed`, `bin-off`, `git-pull-request-check`, `context-menu`, `gamepad-retro`, `volleyball`, `drill`, `virus`, `circle-speed-lines` for anything moving fast",
+      ],
+    },
+
+    { kind: "h2", text: "Getting it", id: "getting-it" },
+    {
+      kind: "link",
+      href: "/icons",
+      label: "Browse the icons",
+      text: "Every drawing, all four styles, both corner shapes.",
+    },
+    {
+      kind: "link",
+      href: "/install",
+      label: "Install",
+      text: "React, shadcn/ui, the CLI, the MCP server and the Figma plugin.",
+    },
+    {
+      kind: "link",
+      href: "/changelog",
+      label: "Changelog",
+      text: "Every drawing in this update, category by category.",
+    },
+  ],
+}
+
 export const BLOG_POSTS: readonly BlogPost[] = [
   REACT_NATIVE_ICONS,
   LUCIDE_ALTERNATIVES,
+  RELEASE_3_4_0,
   RELEASE_3_3_0,
   RELEASE_3_2_0,
   RELEASE_3_1_0,
