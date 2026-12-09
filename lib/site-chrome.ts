@@ -484,8 +484,6 @@ export const MAKER_PROJECTS: readonly MakerProject[] = [
     href: "https://cilo.sh",
     description:
       "Blocks, templates and themes for products where an agent does part of the work",
-    // cilo.sh answers 503 for now (19 Nov 2026); drop this when it is up.
-    soon: true,
   },
 ]
 
