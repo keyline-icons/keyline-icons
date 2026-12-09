@@ -548,6 +548,15 @@ export const LEGAL = {
  * interchangeable: leaving a page out of the sitemap hides it from a crawler
  * that was told where to look, but says nothing to one that arrives by link.
  */
+/**
+ * The footer's columns of this site's own pages, in the order it prints them.
+ * The two after them, the set's accounts and the maker's projects, come from
+ * their own lists in the footer, because a sitemap may only name this origin.
+ */
+export const FOOTER_COLUMNS = ["Product", "Examples", "Resources"] as const
+
+export type FooterColumn = (typeof FOOTER_COLUMNS)[number]
+
 export type SiteLink = {
   href: string
   label: string
@@ -581,9 +590,8 @@ export type SiteLink = {
    *
    * It stays in `SITE_LINKS` regardless, because this list is also what
    * `app/sitemap.ts` reads, and a homepage missing from the sitemap is the one
-   * omission that would be actively embarrassing. The footer lists it too: a
-   * footer has the room, and it is the bottom of a long page, which is exactly
-   * where a way back to the top of the site belongs.
+   * omission that would be actively embarrassing. The footer leaves it out
+   * of its columns for the bar's reason: its own mark is the way home.
    */
   bar?: false
   /**
@@ -591,12 +599,17 @@ export type SiteLink = {
    * link in the bar; routes sharing one are gathered into a dropdown named by
    * it.
    *
-   * Only the *bar* reads this. The footer still lists every route flat, because
-   * a footer has the room the bar does not and a menu at the bottom of a page
-   * is a click asking to be a link. The sitemap ignores it entirely: how a
-   * route is presented has nothing to do with whether it is indexed.
+   * Only the *bar* reads this. The footer sorts by `column` instead, and the
+   * sitemap ignores both: how a route is presented has nothing to do with
+   * whether it is indexed.
    */
   group?: string
+  /**
+   * The footer column this route is listed under. A route with none is not in
+   * the columns: Home, whose link is the footer's own mark, and the legal
+   * pages, which sit in the small print under them.
+   */
+  column?: FooterColumn
   /**
    * One line on what the page is, for the menu that shows it. Only routes in a
    * `group` need one — a bar link has its label and the page behind it.
@@ -604,8 +617,8 @@ export type SiteLink = {
   description?: string
   /**
    * Set `true` for a legal page. Only the footer reads it, and only to put
-   * these links in their own small row beside the copyright rather than in the
-   * row that lists the site.
+   * these links in the small print beside the copyright rather than in the
+   * columns that list the site.
    *
    * A flag rather than a second array, because the sitemap has to keep reading
    * one list: a legal page is exactly the kind of route that would be added to
@@ -628,12 +641,18 @@ export const SITE_LINKS: readonly SiteLink[] = [
   // was gathered under one folder, and it keeps the weight it earned there:
   // still 1.0, because the grid is the page most visitors actually want, and
   // the landing page's job is to send them to it.
-  { href: "/icons", label: "Icons", priority: 1 },
+  { href: "/icons", label: "Icons", priority: 1, column: "Product" },
   // The shelves as pages (`lib/icon-categories.ts`). The footer only: the bar
   // already has Icons, and the grid's rail is where a shelf is picked. Each
   // shelf's own page is in the sitemap from `app/sitemap.ts`, which derives
   // them as it does the icon pages.
-  { href: "/categories", label: "Categories", priority: 0.7, bar: false },
+  {
+    href: "/categories",
+    label: "Categories",
+    priority: 0.7,
+    bar: false,
+    column: "Product",
+  },
   // Above the demos at 0.9: the demos show the set working, this one is the
   // page that tells someone how to use it, which is what most visitors arriving
   // from a search for "shadcn icons" actually came for.
@@ -645,7 +664,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
   // side of the line the route policy draws: "shadcn icons" belongs to `/`, and
   // a second page carrying the term in its address is how two pages end up
   // competing for one query. `next.config.ts` redirects the old URL.
-  { href: "/install", label: "Install", priority: 0.9 },
+  { href: "/install", label: "Install", priority: 0.9, column: "Resources" },
   // The paid offer, drawn to order on the set's grid, right after the two
   // pages the free set is used through (Zafar, 26 Oct 2026: "right after Icons
   // and Install"). A plain link like its neighbours, never a button: a paid
@@ -659,6 +678,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
     label: "Custom icons",
     barLabel: "Custom",
     priority: 0.5,
+    column: "Product",
   },
   // Both demos moved under one bar menu. Four links across the bar made the two
   // that are the same kind of thing look like two more places to go, and the
@@ -674,6 +694,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
     priority: 0.8,
     group: "Examples",
     description: "Phone screens, at the sizes icons ship in",
+    column: "Examples",
   },
   {
     href: "/demo",
@@ -681,6 +702,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
     priority: 0.8,
     group: "Examples",
     description: "A full shadcn admin drawn with the set",
+    column: "Examples",
   },
   // The community gallery, third in the menu the demos already share: all
   // three answer "what does it look like in use", the demos with pages this
@@ -697,6 +719,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
     priority: 0.7,
     group: "Examples",
     description: "Interfaces built with the set, sent in by their makers",
+    column: "Examples",
   },
   /*
     The writing about the set: one post per update, saying why rather than
@@ -714,7 +737,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
     most likely to be the answer to something typed into a search box that is
     not an icon's name, which is exactly what the icon pages cannot be.
   */
-  { href: "/blog", label: "Blog", priority: 0.7 },
+  { href: "/blog", label: "Blog", priority: 0.7, column: "Resources" },
   // What changed and when, off the same commit dates every icon page prints.
   //
   // Last, and lowest of the hand-written pages. It is worth indexing and worth
@@ -722,7 +745,12 @@ export const SITE_LINKS: readonly SiteLink[] = [
   // the set's own name and an icon's, and both are spoken for. Below the icon
   // pages at 0.6 for the same reason: a drawing is what someone came for, and
   // this is the page you read once you already have the set.
-  { href: "/changelog", label: "Changelog", priority: 0.5 },
+  {
+    href: "/changelog",
+    label: "Changelog",
+    priority: 0.5,
+    column: "Resources",
+  },
   /*
     The legal pages, last and lowest.
 
@@ -756,14 +784,16 @@ export const SITE_LINKS: readonly SiteLink[] = [
 ]
 
 /**
- * What the footer's main row lists: every page except the legal ones, which get
- * their own row under the copyright notice.
+ * The footer's columns, each with its routes in `SITE_LINKS` order.
  *
- * The split is about weight rather than about tidiness. A footer row is read as
- * "here is the site", and Terms sitting between Dashboard and Changelog offers
- * a privacy policy as though it were somewhere to go next.
+ * The legal pages are not in one. Terms under a heading beside Dashboard and
+ * Changelog offers a privacy policy as though it were somewhere to go next;
+ * they sit in the small print under the copyright instead.
  */
-export const SITE_FOOTER_LINKS = SITE_LINKS.filter((link) => !link.legal)
+export const SITE_FOOTER_COLUMNS = FOOTER_COLUMNS.map((title) => ({
+  title,
+  links: SITE_LINKS.filter((link) => link.column === title),
+}))
 
 /** The legal row, in the order `SITE_LINKS` declares them. */
 export const SITE_LEGAL_LINKS = SITE_LINKS.filter((link) => link.legal)
