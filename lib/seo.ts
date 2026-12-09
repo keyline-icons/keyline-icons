@@ -278,9 +278,9 @@ export const faqJsonLd = (args: Parameters<typeof faqNode>[0]) => ({
  *
  * The breadcrumb is the node with a visible payoff: Google renders it in place
  * of the URL in the result, so a result for this page reads
- * `Keyline Icons › Icons › bell-x` rather than a truncated path. It has to
+ * `Keyline Icons › Icons › Actions › bell-x` rather than a truncated path. It has to
  * mirror the breadcrumb the page actually draws, which is why both are built
- * from the same two links.
+ * from the same links.
  *
  * `FAQPage` is the third, and it is the one with *no* payoff in Google: FAQ rich
  * results were cut back to well-known health and government sites in August
@@ -305,6 +305,7 @@ export function iconJsonLd({
   keywords,
   faq,
   path,
+  shelf,
 }: {
   /** The icon's own name, which is the page's heading. */
   name: string
@@ -315,6 +316,8 @@ export function iconJsonLd({
   /** The questions the page renders, verbatim. See the note above. */
   faq: { question: string; answer: string }[]
   path: string
+  /** The shelf's page, the middle crumb, where the icon's shelf has one. */
+  shelf?: { name: string; path: string }
 }) {
   const url = absoluteUrl(path)
 
@@ -347,9 +350,22 @@ export function iconJsonLd({
             // `/` does, is a crumb Google drops.
             item: absoluteUrl("/icons"),
           },
+          // The shelf between them, as the page draws it, so the result reads
+          // `Icons › Weather › cloud-rain` and the crumb is a link Google can
+          // follow to the rest of the shelf.
+          ...(shelf
+            ? [
+                {
+                  "@type": "ListItem",
+                  position: 2,
+                  name: shelf.name,
+                  item: absoluteUrl(shelf.path),
+                },
+              ]
+            : []),
           // The last crumb carries no `item`. It is the page you are on, and a
           // self-link in the trail is what makes Google drop the whole thing.
-          { "@type": "ListItem", position: 2, name },
+          { "@type": "ListItem", position: shelf ? 3 : 2, name },
         ],
       },
       // Plain text, because that is what the page renders. The bare node, not
