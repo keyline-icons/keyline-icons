@@ -109,7 +109,8 @@ export const CATEGORIES = [
   // which is why this is anchored on the two names rather than on `brain`.
   {
     label: "AI",
-    match: /(^|(?<!bubbles)-)sparkles?$|^(bot(-off|-circle|-square|-heart|-droplet|-star|-message|-cloud|-simple|-network|-frown)?$|brain-circuit|brain-cog)/,
+    // `bot-plus` joined on 9 Dec 2026 (3.4.0), anchored beside the other bot signs.
+    match: /(^|(?<!bubbles)-)sparkles?$|^(bot(-off|-plus|-circle|-square|-heart|-droplet|-star|-message|-cloud|-simple|-network|-frown)?$|brain-circuit|brain-cog)/,
     blurb:
       "The bots, the brain wired to a circuit and turning a cog, the sparkles and everything they mark as AI.",
   },
@@ -228,8 +229,9 @@ export const CATEGORIES = [
     // the tilde the estimated quantity on a pack, beside shipping.
     // `briefcase` carries a lookahead since 25 Oct 2026 (2.2.0): `briefcase-medical` is the first-aid
     // kit, filed in Health.
+    // `sneaker-fast` joined on 9 Dec 2026 (3.4.0): the sneaker with the set's speed lines stays with the sneaker.
     match:
-      /^(?:bikini|bow-tie|bra|cap|clothes-button|dress|gem|hanger|hat|jacket|lipstick|necktie|pants|perfume-bottle|ring-diamond|shorts|skirt|sneaker|socks|underwear)$|^(shopping-|handbag|briefcase(?!-medical)|receipt|tag|package|box$|truck|gift|coupon|(badge-)?percent|store|shirt$|paper-bag$|container$|glasses$|sunglasses$|weight(-tilde)?$|luggage$|concierge-bell$)/,
+      /^(?:bikini|bow-tie|bra|cap|clothes-button|dress|gem|hanger|hat|jacket|lipstick|necktie|pants|perfume-bottle|ring-diamond|shorts|skirt|sneaker|sneaker-fast|socks|underwear)$|^(shopping-|handbag|briefcase(?!-medical)|receipt|tag|package|box$|truck|gift|coupon|(badge-)?percent|store|shirt$|paper-bag$|container$|glasses$|sunglasses$|weight(-tilde)?$|luggage$|concierge-bell$)/,
     blurb:
       "Carts, bags and luggage, a paper bag, receipts, shipping and its container, the weights a parcel is sold by, the shopfront and the bell on its counter, a shirt and a jacket, a skirt, a bikini, a bra and underwear, a bow tie and a necktie, a cap and a hat, a clothes button, a lipstick and a perfume bottle, a gem, the tags and the discount marks.",
   },
@@ -250,7 +252,8 @@ export const CATEGORIES = [
     // Joined on 25 Oct 2026 (2.2.0): the cone and the barrier that close a road, beside its lights; the
     // factory beside the buildings; the crosshair beside the locate marks it is drawn like; the footprints,
     // a trail someone walked. `route` carries a lookahead so `router` falls through to Devices.
-    match: /^(?:bridge|cabin|crosshair-x|signpost|church|ferris-wheel|fountain|guesthouse|hotel|mosque|parking|school|shepherds-hut|temple|tower|warehouse|windmill)$|^(map|compass|locate(-fixed|-off)?$|building|landmark$|route(?!r)|radar|flag(-swallowtail|-triangle-right|-off)?$|traffic-light|traffic-cone$|construction$|milestone$|anchor(-|$)|directions$|factory$|crosshair$|footprints$|barn$|castle$|lighthouse$|tent$)/,
+    // `flag-hill` joined on 9 Dec 2026 (3.4.0): a flag planted on a summit, beside the flags.
+    match: /^(?:bridge|cabin|crosshair-x|signpost|church|ferris-wheel|fountain|guesthouse|hotel|mosque|parking|school|shepherds-hut|temple|tower|warehouse|windmill)$|^(map|compass|locate(-fixed|-off)?$|building|landmark$|route(?!r)|radar|flag(-swallowtail|-triangle-right|-off|-hill)?$|traffic-light|traffic-cone$|construction$|milestone$|anchor(-|$)|directions$|factory$|crosshair$|footprints$|barn$|castle$|lighthouse$|tent$)/,
     blurb: "Pins, maps, compasses, the locate marks and the crosshair, routes, a signpost, footprints, the radar, the buildings, a factory, a barn, a castle and a landmark, a lighthouse, a tent, flags, a milestone, the lights at the junction, the cone and the barrier of road works and two anchors.",
   },
   // Opened 11 Sep 2026 with the seven of batch C, the first time the set has
@@ -333,7 +336,9 @@ export const CATEGORIES = [
     label: "Devices",
     // `card-sim` and `unplug` joined on 11 Oct 2026 (1.8.0): the phone's SIM, and
     // `plug` pulled from its socket. `router` joined on 25 Oct 2026 (2.2.0), beside the server.
-    match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad$|tv$|regex$|webcam$|card-sim$|unplug$|router$)/,
+    // `sd-card`, `gamepad-retro` and four `hard-drive-*` signs joined on 9 Dec 2026 (3.4.0), each
+    // anchored beside the card, controller or drive it is drawn on.
+    match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
     blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a gamepad and its direction keys, a classic desktop computer, a television and its remote.",
   },
   {
@@ -382,7 +387,8 @@ export const CATEGORIES = [
     // `align-*` moves one.
     // `fold-` joined on 11 Oct 2026 (1.8.0): two arrows pressing a rule, what
     // collapses a section, beside the fullscreen corners.
-    match: /^(?:border-bottom|border-inside|border-inside-horizontal|border-inside-vertical|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
+    // `context-menu` joined on 9 Dec 2026 (3.4.0): the right-click menu, beside the menus.
+    match: /^(?:border-bottom|border-inside|border-inside-horizontal|border-inside-vertical|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup|context-menu)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
     blurb: "Panels, layers, grids, blocks, columns, tables, their borders and their row, column and cell edits, lists, alignment and the space between, the flips and the symmetry axes, the folds and unfolds, grouping, the layer masks, a separator, a before and after split, the menu marks and the fullscreen corners.",
   },
   {
@@ -530,7 +536,8 @@ export const CATEGORIES = [
     // `target` joined on 1 Oct 2026 (1.5.0): the archer's and the darts player's
     // board, a goal hit, beside the trophies. Anchored, so it takes its own name.
     // `chess-rook` and `dumbbell` joined on 25 Oct 2026 (2.2.0): a board game's piece and the gym's weight.
-    match: /^(?:bowling-ball|club|sports-court|gun|ice-skate|ping-pong|snorkel|spade|sprint|sword|swords|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
+    // `volleyball` joined on 9 Dec 2026 (3.4.0), on the shipped balls' construction.
+    match: /^(?:bowling-ball|club|sports-court|gun|ice-skate|ping-pong|snorkel|spade|sprint|sword|swords|volleyball|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
     blurb: "Trophies, awards, crowns and the places on the podium, the balls of five games, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, the whistle, the pool's ladder and a court.",
   },
   {
@@ -627,7 +634,8 @@ export const CATEGORIES = [
     // `wind$` is anchored because Nature, evaluated after this, owns
     // `wind-turbine`: the turbine is a thing that stands in a field, the gust
     // is the weather that turns it.
-    match: /^(?:droplet-degree)$|^(sun|moon|cloud|umbrella|parasol|temperature|thermometer-|snowflake$|wind$|humidity$|haze$|rainbow$)/,
+    // `windsock` joined on 9 Dec 2026 (3.4.0): it reads the wind, beside `wind`.
+    match: /^(?:droplet-degree)$|^(sun|moon|cloud|umbrella|parasol|temperature|thermometer-|snowflake$|wind$|windsock$|humidity$|haze$|rainbow$)/,
     blurb: "Sun, moon, clouds, snow, wind, haze, a rainbow, humidity, the temperatures and the states between them.",
   },
   // Three shelves opened 12 Sep 2026 with the fifteen of batch D, all of which
@@ -643,7 +651,9 @@ export const CATEGORIES = [
     // that can carry one; `truck-off` stays with `truck` in Commerce.
     // The 2.3.0 stays batch added a caravan, a sailboat and a stroller, each a vehicle, and the charger an
     // electric car plugs into, as the car's own fuel. `car` is anchored on (-|$), so `caravan` needs its own.
-    match: /^(?:baggage-claim|fire-truck|gearbox|fuel|helicopter|jerry-can|moped|steering-wheel|tractor)$|^(plane|ship|train|tram|bus|bike|rocket|car|caravan|sailboat|stroller|ev-charger)(-|$)/,
+    // `cable-car`, `headlight` and `hazard-light` joined on 9 Dec 2026 (3.4.0): a car on a cable,
+    // and the car's own lamp and warning switch, beside `car-battery`.
+    match: /^(?:baggage-claim|cable-car|fire-truck|gearbox|fuel|hazard-light|headlight|helicopter|jerry-can|moped|steering-wheel|tractor)$|^(plane|ship|train|tram|bus|bike|rocket|car|caravan|sailboat|stroller|ev-charger)(-|$)/,
     blurb: "The vehicles: plane and its two states, a helicopter, ship and a sailboat with the ship's wheel, train, tram, bus and the double-decker, bike, car, taxi, a fire truck, a caravan, a stroller and the rocket, with their off states, a train out of a tunnel, a gearbox and the charger an electric car plugs into.",
   },
   {

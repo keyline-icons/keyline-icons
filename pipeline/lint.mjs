@@ -361,6 +361,9 @@ const SIZE_KNOWN = new Set([
   // landscape building, 22 by 20, that the classifier takes for a square. rocket-off is rocket's 22
   // under the slash, and the slash's corners are what make the pair read as a square.
   'alarm-clock-x', 'octagon-minus', 'skull', 'factory', 'rocket-off',
+  // 3.4.0: alarm-clock-alert is alarm-clock's drawing with the alert sign inside the face, so it
+  // keeps the family's 20 for the same reason as alarm-clock-x.
+  'alarm-clock-alert',
   // 2.3.0, his stays drawings, which read as squares only because a thin part reaches a corner. The
   // microwave's body is the house's 22 x 18 rectangle with its feet below, and the sharp half's
   // square corners sit within the classifier's reach of the box corners (the table ops' reason). The
