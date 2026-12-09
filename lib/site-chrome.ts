@@ -665,19 +665,17 @@ export const SITE_LINKS: readonly SiteLink[] = [
   // a second page carrying the term in its address is how two pages end up
   // competing for one query. `next.config.ts` redirects the old URL.
   { href: "/install", label: "Install", priority: 0.9, column: "Resources" },
-  // The paid offer, drawn to order on the set's grid, right after the two
-  // pages the free set is used through (Zafar, 26 Oct 2026: "right after Icons
-  // and Install"). A plain link like its neighbours, never a button: a paid
-  // service shouting over a free library is the wrong way round, and the bar
-  // already says what the site is for. "Custom" in the bar, where every label is
-  // one word; the footer and the phone menu have room for the full name. The
-  // sitemap takes it at 0.5 with the changelog, a page with a query of its own
-  // ("custom icon set") that no other page here answers.
+  // The paid offer, drawn to order on the set's grid. Out of the bar and the
+  // phone menu since 9 Dec 2026, at Zafar's word. The footer still lists it,
+  // and the landing page, `/icons`, `/install` and an empty search link it.
+  // It sat in the bar from 26 Oct as "Custom", right after Icons and Install.
+  // The sitemap takes it at 0.5 with the changelog, a page with a query of its
+  // own ("custom icon set") that no other page here answers.
   {
     href: "/custom",
     label: "Custom icons",
-    barLabel: "Custom",
     priority: 0.5,
+    bar: false,
     column: "Product",
   },
   // Both demos moved under one bar menu. Four links across the bar made the two
