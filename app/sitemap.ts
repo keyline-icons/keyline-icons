@@ -2,6 +2,13 @@ import type { MetadataRoute } from "next"
 
 import { BLOG_POSTS, blogPageCount, blogPageHref, postHref } from "@/lib/blog"
 import {
+  CATEGORIES_PATH,
+  CATEGORY_PAGES,
+  categoryHref,
+  categoryIcons,
+  categoryUpdated,
+} from "@/lib/icon-categories"
+import {
   gridPageCount,
   gridPageHref,
   iconHref,
@@ -65,7 +72,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     Priority sits under every hand-written page. These are leaves: real content,
     worth indexing, and not what anyone should land on first for the set's name.
   */
-  const icons = (await loadIcons()).map((icon) => ({
+  const all = await loadIcons()
+  const icons = all.map((icon) => ({
     url: absoluteUrl(iconHref(icon.name)),
     lastModified: icon.history ? new Date(icon.history.updated) : lastModified,
     changeFrequency: "monthly" as const,
@@ -97,6 +105,37 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }))
+
+  /*
+    The shelves, each at its own address, and the hub that lists them. Derived
+    like the icon pages, since a shelf opened in the taxonomy gets a page
+    without a row anywhere else. Each is dated by its newest drawing, which is
+    the only thing that changes what the page lists; the hub by the newest of
+    all. Above the icon pages at 0.7: a shelf answers a broader search than any
+    one drawing does.
+  */
+  const shelves = CATEGORY_PAGES.map((page) => ({
+    page,
+    icons: categoryIcons(page, all),
+  })).filter((shelf) => shelf.icons.length > 0)
+  const shelfDate = (list: typeof all) => {
+    const updated = categoryUpdated(list)
+    return updated ? new Date(updated) : lastModified
+  }
+  const categories = [
+    {
+      url: absoluteUrl(CATEGORIES_PATH),
+      lastModified: shelfDate(all),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    },
+    ...shelves.map((shelf) => ({
+      url: absoluteUrl(categoryHref(shelf.page)),
+      lastModified: shelfDate(shelf.icons),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    })),
+  ]
 
   /*
     Pages 2 and on of the grid, which canonical to themselves (see
@@ -137,5 +176,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }))
 
-  return [...pages, ...gridPages, ...blogPages, ...releases, ...posts, ...icons]
+  return [
+    ...pages,
+    ...categories,
+    ...gridPages,
+    ...blogPages,
+    ...releases,
+    ...posts,
+    ...icons,
+  ]
 }

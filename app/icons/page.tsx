@@ -11,6 +11,7 @@ import {
 import { CONTAINERS, type BrowserIcon, type GridIcon } from "@/components/glyph"
 import { isNewSince, loadIcons, STYLES } from "@/lib/icons"
 import { CORNERS, type Corners } from "@/components/glyph"
+import { CATEGORIES_PATH } from "@/lib/icon-categories"
 import { DOCK_SAMPLES, gridPageCount } from "@/lib/icon-pages"
 import { iconsOnScreen } from "@/lib/icon-search"
 import { styleHref, treatmentHref } from "@/lib/icon-treatments"
@@ -397,7 +398,21 @@ export default async function Page({
           is the way out for a reader whose product needs drawings the set does
           not have.
         */}
+        {/*
+          The shelves as pages. The rail filters in place and links nowhere, so
+          without this line the grid had no way to the category pages at all.
+        */}
         <p className="mt-10 text-center text-sm text-muted-foreground">
+          Looking for one kind of icon?{" "}
+          <Link
+            href={CATEGORIES_PATH}
+            className="underline underline-offset-2 transition-colors hover:text-foreground"
+          >
+            Browse by category
+          </Link>
+          .
+        </p>
+        <p className="mt-2 text-center text-sm text-muted-foreground">
           Need icons drawn for your own product?{" "}
           <Link
             href="/custom?ref=icons"

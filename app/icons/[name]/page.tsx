@@ -7,9 +7,9 @@ import { ArrowLeft } from "@/components/icons"
 import { BrandMark } from "@/components/brand-mark"
 import { CopyName } from "@/components/copy-name"
 import { DesignFileLinks } from "@/components/design-file-links"
-import { Glyph } from "@/components/glyph"
 import { Faq } from "@/components/faq"
 import { IconDetail } from "@/components/icon-detail"
+import { ICON_LINK_GRID, IconLink } from "@/components/icon-link"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { Toaster } from "@/components/ui/sonner"
@@ -41,12 +41,12 @@ import {
   relatedOrder,
   stylesOf,
 } from "@/lib/icon-pages"
+import { categoryHref, categoryPageOf } from "@/lib/icon-categories"
 import { aliasesFor, categoryOf } from "@/lib/icon-taxonomy"
 import { paperFileForCategory } from "@/lib/paper-files"
 import { isNewSince, loadIcons, type Icon } from "@/lib/icons"
 import { iconJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_LICENSE, SET_TITLE } from "@/lib/site-chrome"
-import { cn } from "@/lib/utils"
 
 /**
  * A page per drawing, which this site deliberately did not have.
@@ -130,38 +130,6 @@ function Section({
   )
 }
 
-/**
- * One icon in a row of links, drawn above its name.
- *
- * A real `<a href>`, not a tile that opens something: these are the route's
- * whole internal link graph. The family and the shelf link out of every page,
- * so a crawler that finds one icon finds the set without the sitemap having to
- * carry it alone.
- */
-function IconLink({ icon, current }: { icon: Icon; current?: boolean }) {
-  const art = icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!
-
-  return (
-    <Link
-      href={iconHref(icon.name)}
-      aria-current={current ? "page" : undefined}
-      className={cn(
-        "group flex flex-col items-center justify-center gap-2 rounded-lg p-2 transition-colors",
-        current
-          ? "bg-background shadow-sm ring-1 ring-border"
-          : "bg-muted hover:bg-muted-hover"
-      )}
-    >
-      <span className="flex h-12 items-center justify-center text-foreground">
-        <Glyph art={art} size={24} stroke={2} />
-      </span>
-      <span className="w-full truncate text-center text-xs leading-tight text-muted-foreground group-hover:text-foreground">
-        {icon.name}
-      </span>
-    </Link>
-  )
-}
-
 export default async function Page({
   params,
 }: {
@@ -174,6 +142,7 @@ export default async function Page({
   if (!icon) notFound()
 
   const category = categoryOf(icon.base)
+  const shelf = categoryPageOf(category)
   const aliases = aliasesFor(icon.base)
   const family = containerFamily(icon, icons)
   const related = relatedIcons(icon, icons)
@@ -268,9 +237,23 @@ export default async function Page({
             </p>
 
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground">
-              <span className="rounded-md bg-muted px-2 py-0.5">
-                {category}
-              </span>
+              {/*
+                The shelf's own page, where it has one: every drawing on the
+                shelf as a link, so the chip is the way from one drawing to the
+                rest of its kind. Other has no page, so it stays a label.
+              */}
+              {shelf ? (
+                <Link
+                  href={categoryHref(shelf)}
+                  className="rounded-md bg-muted px-2 py-0.5 transition-colors hover:bg-muted-hover hover:text-foreground"
+                >
+                  {category}
+                </Link>
+              ) : (
+                <span className="rounded-md bg-muted px-2 py-0.5">
+                  {category}
+                </span>
+              )}
 
               {/*
                 The dock's badge, on the page the dock links out to. The two
@@ -468,7 +451,7 @@ export default async function Page({
               title="Containers"
               description="The same drawing boxed differently. Each is its own icon, with its own name."
             >
-              <div className="grid grid-cols-[repeat(auto-fill,minmax(116px,1fr))] gap-2">
+              <div className={ICON_LINK_GRID}>
                 {family.map((variant) => (
                   <IconLink
                     key={variant.name}
@@ -482,7 +465,7 @@ export default async function Page({
 
           {related.length > 0 && (
             <Section title="Related icons" description={relatedOrder(icon)}>
-              <div className="grid grid-cols-[repeat(auto-fill,minmax(116px,1fr))] gap-2">
+              <div className={ICON_LINK_GRID}>
                 {related.map((other) => (
                   <IconLink key={other.name} icon={other} />
                 ))}
