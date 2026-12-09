@@ -1,5 +1,7 @@
 import type { StaticImageData } from "next/image"
 
+import glassTabBar from "@/public/featured/glass-tab-bar.png"
+
 import leeway from "@/public/featured/leeway.png"
 import zafarlabFace from "@/public/featured/avatars/zafarlab.jpg"
 
@@ -139,6 +141,18 @@ export const FEATURED: FeaturedExample[] = [
     added: "2026-10-11",
     image: leeway,
     video: "/featured/leeway.mp4",
+  },
+  {
+    slug: "glass-tab-bar",
+    title: "Glass tab bar",
+    alt: "A glass tab bar of house, compass, heart, bell and user over a dark wall of icons: a drop of ink jumps from tab to tab, fills the icon it lands in and lights the wall in its colour.",
+    name: "Zafar Ismatullaev",
+    x: "zafarlab",
+    post: "https://x.com/zafarlab/status/2129903189403340857",
+    avatar: zafarlabFace,
+    added: "2026-12-09",
+    image: glassTabBar,
+    video: "/featured/glass-tab-bar.mp4",
   },
 ]
 

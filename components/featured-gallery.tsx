@@ -41,13 +41,21 @@ export function FeaturedGallery({
   columns?: 3 | 4
 }) {
   /*
-    Two entries spread over four columns are two thumbnails and a wall of
-    nothing, which reads as a page that failed to load rather than a gallery
-    that has just begun. Until there are more entries than two columns hold,
-    the cards take half the width each, and the wall drops back to `columns`
-    on its own the day a third lands, with nobody remembering to switch it.
+    A wall wider than its cards is a few thumbnails and a wall of nothing,
+    which reads as a page that failed to load rather than a gallery that has
+    just begun. So it opens a column for about every two cards, two at the
+    least and `columns` at the most, and widens on its own as entries land.
+
+    One column per card was tried first and was worse both ways. Columns
+    balance by height, not by count, so three cards in four columns landed as
+    one column beside a column of two and two blank ones, the Glass tab bar
+    clip on 9 Dec 2026. Forced into a row of three instead, the two landscape
+    shots sat short beside the portrait clip with white under both. Two to a
+    column is what lets the masonry level: the tall clip down one side, the
+    two shots stacked down the other, at full width.
   */
-  const fit = entries.length <= 2 ? 2 : columns
+  const fit = Math.min(Math.max(Math.ceil(entries.length / 2), 2), columns) as
+    2 | 3 | 4
 
   return (
     <ul className={`columns-1 gap-4 sm:columns-2 ${COLUMNS[fit]}`}>
@@ -59,7 +67,7 @@ export function FeaturedGallery({
 }
 
 /*
-  Tailwind only emits classes it can find in the source, so the two widths are
+  Tailwind only emits classes it can find in the source, so the widths are
   written out rather than interpolated from the prop.
 */
 const COLUMNS = {
@@ -75,7 +83,7 @@ const COLUMNS = {
 */
 const SIZES = {
   2: "(min-width: 1440px) 700px, (min-width: 640px) 50vw, 100vw",
-  3: "(min-width: 1280px) 340px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
+  3: "(min-width: 1440px) 448px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
   4: "(min-width: 1280px) 340px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
 } as const
 
