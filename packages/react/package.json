@@ -58,6 +58,14 @@
       "types": "./dist/sharp-fill.d.ts",
       "default": "./dist/sharp-fill.js"
     },
+    "./shadcn": {
+      "types": "./dist/shadcn.d.ts",
+      "default": "./dist/shadcn.js"
+    },
+    "./sharp/shadcn": {
+      "types": "./dist/sharp-shadcn.d.ts",
+      "default": "./dist/sharp-shadcn.js"
+    },
     "./package.json": "./package.json"
   },
   "types": "./dist/index.d.ts",
