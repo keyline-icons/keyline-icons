@@ -2860,7 +2860,8 @@
       "message-circle-warning"
     ],
     "message-check": [
-      "message-circle-check"
+      "message-circle-check",
+      "message-circle-dashed-check"
     ],
     "message-off": [
       "message-circle-off"
@@ -2997,7 +2998,8 @@
       "security-camera"
     ],
     "app-window": [
-      "browser"
+      "browser",
+      "app-window-mac"
     ],
     "pen-sparkles": [
       "pencil-sparkles"
@@ -3013,7 +3015,8 @@
     ],
     "panels-top-left": [
       "layout",
-      "table-layout"
+      "table-layout",
+      "layout-template"
     ],
     "cloud-terminal": [
       "cloud-code",
@@ -3052,7 +3055,9 @@
       "help-circle"
     ],
     "users": [
-      "users-round"
+      "users-round",
+      "user-group",
+      "user-round-group"
     ],
     "circle-arrow-left": [
       "arrow-left-circle"
@@ -3322,7 +3327,8 @@
       "circle-half-striped"
     ],
     "accessibility": [
-      "accessibility-inset"
+      "accessibility-inset",
+      "circle-person-arms-spread"
     ],
     "messages-square": [
       "comment-discussion"
@@ -3337,7 +3343,8 @@
       "device-camera"
     ],
     "video-2": [
-      "device-camera-video"
+      "device-camera-video",
+      "camcorder"
     ],
     "monitor-2": [
       "device-desktop"
@@ -3443,6 +3450,262 @@
     ],
     "code-panel": [
       "code-square"
+    ],
+    "alert": [
+      "exclamation-mark"
+    ],
+    "american-football": [
+      "rugby-ball"
+    ],
+    "app-window-minus": [
+      "app-window-mac-minus"
+    ],
+    "app-window-plus": [
+      "app-window-mac-plus"
+    ],
+    "app-window-x": [
+      "app-window-mac-x"
+    ],
+    "aspect-ratio": [
+      "ratio"
+    ],
+    "baby-boy": [
+      "baby"
+    ],
+    "badge-question": [
+      "badge-question-mark"
+    ],
+    "bar-chart-2-down": [
+      "kanban"
+    ],
+    "bone-fractured": [
+      "bone-fracture"
+    ],
+    "bot-message": [
+      "bot-message-square"
+    ],
+    "bowling-ball": [
+      "bowling"
+    ],
+    "briefcase": [
+      "briefcase-business"
+    ],
+    "can-soda": [
+      "can"
+    ],
+    "chart-gantt": [
+      "chart-no-axes-gantt"
+    ],
+    "circle-half": [
+      "contrast"
+    ],
+    "circle-more-horizontal": [
+      "circle-ellipsis"
+    ],
+    "clouds": [
+      "cloudy"
+    ],
+    "contacts": [
+      "contact",
+      "contact-round"
+    ],
+    "coupon": [
+      "ticket",
+      "ticket-percent"
+    ],
+    "cpu": [
+      "microchip"
+    ],
+    "cursor-click": [
+      "mouse-pointer-click"
+    ],
+    "cursor-off": [
+      "mouse-pointer-2-off"
+    ],
+    "door": [
+      "door-closed"
+    ],
+    "file-arrow-down": [
+      "file-down"
+    ],
+    "file-arrow-up": [
+      "file-up"
+    ],
+    "folder-arrow-down": [
+      "folder-down"
+    ],
+    "folder-arrow-up": [
+      "folder-up"
+    ],
+    "golf-hole": [
+      "hole"
+    ],
+    "grid-circles": [
+      "layout-grid-circles"
+    ],
+    "grid-squares-plus": [
+      "layout-grid-plus"
+    ],
+    "gripper": [
+      "robot-arm"
+    ],
+    "hand-closed": [
+      "hand-grab"
+    ],
+    "hand-open": [
+      "hand"
+    ],
+    "hand-pointer": [
+      "pointer"
+    ],
+    "hockey-sticks": [
+      "hockey-stick"
+    ],
+    "id-badge": [
+      "id-card-lanyard"
+    ],
+    "image-arrow-down": [
+      "image-down"
+    ],
+    "image-arrow-up": [
+      "image-up"
+    ],
+    "lasso": [
+      "lasso-select"
+    ],
+    "layers-arrow-down": [
+      "send-to-back"
+    ],
+    "layers-arrow-up": [
+      "bring-to-front"
+    ],
+    "library-big": [
+      "library"
+    ],
+    "list-nested": [
+      "list-tree"
+    ],
+    "mail-dot": [
+      "mail-badge"
+    ],
+    "mask-theater": [
+      "drama",
+      "theater"
+    ],
+    "maximize-2": [
+      "expand"
+    ],
+    "message-lines": [
+      "message-circle-text"
+    ],
+    "messages": [
+      "messages-circle"
+    ],
+    "minimize-2": [
+      "shrink"
+    ],
+    "monitor-2-activity": [
+      "monitor-activity"
+    ],
+    "monitor-2-stop": [
+      "monitor-stop"
+    ],
+    "mountain-snow": [
+      "mountain"
+    ],
+    "pen-line": [
+      "pencil-line"
+    ],
+    "pen-off": [
+      "pencil-off"
+    ],
+    "person-standing": [
+      "person"
+    ],
+    "piano": [
+      "keyboard-music"
+    ],
+    "ping-pong": [
+      "table-tennis"
+    ],
+    "play-bug": [
+      "bug-play"
+    ],
+    "question": [
+      "question-mark"
+    ],
+    "radio": [
+      "radio-receiver"
+    ],
+    "ratio-3-4": [
+      "rectangle-vertical"
+    ],
+    "ratio-4-3": [
+      "rectangle-horizontal"
+    ],
+    "scan-eye": [
+      "view"
+    ],
+    "shapes-blend": [
+      "blend"
+    ],
+    "sneaker": [
+      "sport-shoe"
+    ],
+    "soccer-ball": [
+      "football"
+    ],
+    "square-alert": [
+      "square-exclamation-point"
+    ],
+    "square-bar-chart-2-down": [
+      "square-kanban"
+    ],
+    "square-cursor": [
+      "square-mouse-pointer"
+    ],
+    "square-type": [
+      "square-text"
+    ],
+    "table": [
+      "sheet"
+    ],
+    "text-line-summary": [
+      "summary"
+    ],
+    "toggle-off": [
+      "toggle-left"
+    ],
+    "toggle-on": [
+      "toggle-right"
+    ],
+    "toolbox": [
+      "tool-case"
+    ],
+    "touchpad-mouse": [
+      "touchpad"
+    ],
+    "touchpad-mouse-off": [
+      "touchpad-off"
+    ],
+    "type-off": [
+      "remove-formatting"
+    ],
+    "user-alert": [
+      "user-exclamation-point",
+      "user-round-exclamation-point"
+    ],
+    "user-shield": [
+      "user-round-shield"
+    ],
+    "user-star": [
+      "user-round-star"
+    ],
+    "wheelchair": [
+      "person-wheelchair"
+    ],
+    "wifi-medium": [
+      "wifi-high"
     ]
   },
   "$names": "Names other sets use for a drawing here, keyed by the drawing. Matched against the whole query, never split into words: these are names, not keywords, and folding `message-square` into a keyword list makes a search for `square` return every message icon. All four searches rank one second only to the exact name, so it leads wherever the set does not draw that name itself; once the set does, the row is stale, and pipeline/check-search.mjs fails until it is deleted."
