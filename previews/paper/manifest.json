@@ -640,7 +640,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 40160
+      "bytes": 40915
     },
     {
       "file": "ai-27.html",
@@ -676,7 +676,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 39590
+      "bytes": 40438
     },
     {
       "file": "ai-30.html",
@@ -724,7 +724,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 38420
+      "bytes": 39504
     },
     {
       "file": "ai-34.html",
@@ -771,8 +771,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 39872
+      "variants": 16,
+      "bytes": 28524
     },
     {
       "file": "ai-38.html",
@@ -784,7 +784,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 29977
+      "bytes": 27940
     },
     {
       "file": "ai-39.html",
@@ -796,7 +796,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 29140
+      "bytes": 30086
     },
     {
       "file": "ai-40.html",
@@ -808,7 +808,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 38386
+      "bytes": 39176
     },
     {
       "file": "ai-41.html",
@@ -820,7 +820,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 32316
+      "bytes": 32925
     },
     {
       "file": "ai-42.html",
@@ -832,7 +832,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 40846
+      "bytes": 38811
     },
     {
       "file": "ai-43.html",
@@ -844,7 +844,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 27173
+      "bytes": 28753
     },
     {
       "file": "ai-44.html",
@@ -856,7 +856,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 28881
+      "bytes": 27655
     },
     {
       "file": "ai-45.html",
@@ -868,7 +868,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 27617
+      "bytes": 29651
     },
     {
       "file": "ai-46.html",
@@ -880,7 +880,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 31614
+      "bytes": 26946
     },
     {
       "file": "ai-47.html",
@@ -891,8 +891,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 13875
+      "variants": 16,
+      "bytes": 32083
     },
     {
       "file": "animals-1.html",
@@ -3652,7 +3652,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 35799
+      "bytes": 36674
     },
     {
       "file": "mail-7.html",
@@ -6060,7 +6060,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 205520
+      "bytes": 240795
     },
     {
       "file": "changelog-earlier.html",
