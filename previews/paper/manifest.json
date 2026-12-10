@@ -1780,7 +1780,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36785
+      "bytes": 34942
     },
     {
       "file": "devices-4.html",
@@ -3040,7 +3040,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40164
+      "bytes": 40003
     },
     {
       "file": "home-4.html",
@@ -6024,7 +6024,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 79859
+      "bytes": 79489
     },
     {
       "file": "changelog-earlier.html",
