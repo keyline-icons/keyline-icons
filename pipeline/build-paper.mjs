@@ -1175,14 +1175,20 @@ function changelogSheet(icons, release) {
         return (
           `<div style="margin:56px 0 0">` +
             `<div style="display:flex;align-items:center;gap:16px">` +
-              `<div style="display:flex;align-items:center;gap:10px;padding:4px 14px 4px 4px;border-radius:999px;background:${FILL};` +
-                `font-size:14px;font-weight:500;color:${INK_};white-space:nowrap">` +
-                `<div style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;background:#ffffff;color:${INK_}">` +
-                  (t.logo ? LOGOS[t.logo](16) : t.icon ? glyph(t.icon, 16) : "") +
-                `</div>` +
-                `<span>${esc(t.title)}</span>` +
-                (count ? `<span style="font-weight:400;color:${MUTED_}">${count.toLocaleString("en-US")}</span>` : "") +
-              `</div>` +
+              /* `topicsFor` appends an untitled section for drawings the
+                 release's topics do not list yet. The site prints it with no
+                 chip, and so does this: the chip names a section, and that one
+                 has no name to give. */
+              (t.title
+                ? `<div style="display:flex;align-items:center;gap:10px;padding:4px 14px 4px 4px;border-radius:999px;background:${FILL};` +
+                    `font-size:14px;font-weight:500;color:${INK_};white-space:nowrap">` +
+                    `<div style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;background:#ffffff;color:${INK_}">` +
+                      (t.logo ? LOGOS[t.logo](16) : t.icon ? glyph(t.icon, 16) : "") +
+                    `</div>` +
+                    `<span>${esc(t.title)}</span>` +
+                    (count ? `<span style="font-weight:400;color:${MUTED_}">${count.toLocaleString("en-US")}</span>` : "") +
+                  `</div>`
+                : "") +
               (redrawsIn(t)
                 ? `<div style="display:flex;align-items:center;gap:6px;${CAPS}">BEFORE${glyph("arrow-right", 12)}AFTER</div>`
                 : "") +
