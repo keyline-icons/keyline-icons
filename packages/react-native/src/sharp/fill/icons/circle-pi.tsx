@@ -8,8 +8,8 @@ export type { IconProps }
 
 export function CirclePi(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2C17.5228 2 22 6.4772 22 12ZM6.5 8.5L17.5 8.5M10 8.5L10 16M14 8.5L14 14C14 14.8285 14.6716 15.5 15.5 15.5L16 15.5" fill="none" />
+    <Icon fill="none" {...props}>
+      <Path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM6.5 7.5L6.5 9.5L9 9.5L9 16L11 16L11 9.5L13 9.5L13 14C13 15.3808 14.1194 16.5 15.5 16.5L16 16.5L16 14.5L15.5 14.5C15.2238 14.5 15 14.2762 15 14L15 9.5L17.5 9.5L17.5 7.5L6.5 7.5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }

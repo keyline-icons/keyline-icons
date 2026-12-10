@@ -4280,9 +4280,8 @@ export function CircleArrowUp(props: IconProps) {
 
 export function CircleAsterisk(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M12 2C17.5228 2 22 6.4772 22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2Z" />
-      <path d="M12 6L12 18M7.6 15.3L16.4 8.7M7.6 8.7L16.4 15.3" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM11 6L11 10L8.19922 7.90039L7 9.5L10.333 12L7 14.5L8.19922 16.0996L11 13.999L11 18L13 18L13 13.999L15.7998 16.0996L17 14.5L13.666 12L17 9.5L15.7998 7.90039L13 10L13 6L11 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -4608,10 +4607,8 @@ export function CircleDiff(props: IconProps) {
 
 export function CircleDivide(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M12 2C17.5228 2 22 6.4772 22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2Z" />
-      <path d="M7 12L17 12" />
-      <path d="M13.5 7.5C13.5 8.3284 12.8284 9 12 9C11.1716 9 10.5 8.3284 10.5 7.5C10.5 6.6716 11.1716 6 12 6C12.8284 6 13.5 6.6716 13.5 7.5ZM13.5 16.5C13.5 17.3284 12.8284 18 12 18C11.1716 18 10.5 17.3284 10.5 16.5C10.5 15.6716 11.1716 15 12 15C12.8284 15 13.5 15.6716 13.5 16.5Z" fill="currentColor" stroke="none" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM12 15C11.1716 15 10.5 15.6716 10.5 16.5C10.5 17.3284 11.1716 18 12 18C12.8284 18 13.5 17.3284 13.5 16.5C13.5 15.6716 12.8284 15 12 15ZM7 11L7 13L17 13L17 11L7 11ZM12 6C11.1716 6 10.5 6.6716 10.5 7.5C10.5 8.3284 11.1716 9 12 9C12.8284 9 13.5 8.3284 13.5 7.5C13.5 6.6716 12.8284 6 12 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -4652,9 +4649,8 @@ export function CircleDot(props: IconProps) {
 
 export function CircleEqual(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M12 2C17.5228 2 22 6.4772 22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2Z" />
-      <path d="M7 9.5L17 9.5M7 14.5L17 14.5" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM7 13.5L7 15.5L17 15.5L17 13.5L7 13.5ZM7 8.5L7 10.5L17 10.5L17 8.5L7 8.5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -4685,8 +4681,8 @@ export function CircleFull(props: IconProps) {
 
 export function CircleFunction(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2C17.5228 2 22 6.4772 22 12ZM7.9542 16.328L8.1088 16.4893C8.4234 16.8174 8.8582 17.0029 9.3127 17.0029C10.0573 17.0029 10.7116 16.5094 10.9161 15.7934L13.0839 8.2066C13.2884 7.4906 13.9427 6.9971 14.6873 6.9971C15.1418 6.9971 15.5766 7.1826 15.8912 7.5107L16.0458 7.672M9.4985 10.8882L15.0573 10.8882" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM14.6895 6C13.4985 6 12.4512 6.78928 12.124 7.93457L11.5654 9.89062L9.5 9.89062L9.5 11.8906L10.9932 11.8906L9.95605 15.5215C9.8742 15.8081 9.61261 16.0059 9.31445 16.0059C9.13255 16.0058 8.95903 15.9312 8.83301 15.7998L8.67773 15.6387L7.23438 17.0225L7.38867 17.1846C7.8918 17.7093 8.58745 18.0058 9.31445 18.0059C10.5054 18.0059 11.5527 17.2166 11.8799 16.0713L13.0742 11.8906L15.0596 11.8906L15.0596 9.89062L13.6455 9.89062L14.0469 8.48438C14.1287 8.19779 14.3913 8 14.6895 8C14.8711 8.00008 15.045 8.07401 15.1709 8.20508L15.3262 8.36719L16.7695 6.9834L16.6152 6.82129L16.417 6.63574C15.937 6.22756 15.3254 6.00007 14.6895 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -4817,8 +4813,8 @@ export function CirclePercent(props: IconProps) {
 
 export function CirclePi(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2C17.5228 2 22 6.4772 22 12ZM6.5 8.5L17.5 8.5M10 8.5L10 16M14 8.5L14 14C14 14.8285 14.6716 15.5 15.5 15.5L16 15.5" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM6.5 7.5L6.5 9.5L9 9.5L9 16L11 16L11 9.5L13 9.5L13 14C13 15.3808 14.1194 16.5 15.5 16.5L16 16.5L16 14.5L15.5 14.5C15.2238 14.5 15 14.2762 15 14L15 9.5L17.5 9.5L17.5 7.5L6.5 7.5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -4964,9 +4960,8 @@ export function CircleQuestion(props: IconProps) {
 
 export function CircleRadical(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M12 2C17.5228 2 22 6.4772 22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2Z" />
-      <path d="M6.8672 13.2344L8.7188 12L10.8281 15.75L12.9375 8.25L17.6875 8.25" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM12.9375 7.25C12.4895 7.25 12.0959 7.54821 11.9746 7.97949L10.5176 13.1582L9.59082 11.5098C9.4544 11.2672 9.22272 11.0923 8.95215 11.0273C8.71514 10.9705 8.46652 11.0028 8.25293 11.1152L8.16406 11.168L6.3125 12.4023L7.42188 14.0664L8.37598 13.4297L9.95605 16.2402C10.1542 16.5926 10.5459 16.7912 10.9473 16.7432C11.3485 16.695 11.6816 16.4096 11.791 16.0205L13.6953 9.25L17.6875 9.25L17.6875 7.25L12.9375 7.25Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -4997,16 +4992,16 @@ export function CircleSevenEighth(props: IconProps) {
 
 export function CircleSigma(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M22 12C22 17.5228 17.5228 22 12 22C6.4772 22 2 17.5228 2 12C2 6.4772 6.4772 2 12 2C17.5228 2 22 6.4772 22 12ZM15.6836 7.2639L8.8426 7.2639L12 12L8.8426 16.7361L15.6836 16.7361" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM8.84375 6.26562C8.47496 6.26563 8.13593 6.46879 7.96191 6.79395C7.78802 7.11906 7.8072 7.51353 8.01172 7.82031L10.7988 12.002L8.01172 16.1836C7.80735 16.4904 7.78796 16.8849 7.96191 17.21C8.13595 17.535 8.47502 17.7383 8.84375 17.7383L15.6846 17.7383L15.6846 15.7383L10.7119 15.7383L12.833 12.5566C13.0569 12.2208 13.0569 11.7832 12.833 11.4473L10.7119 8.26562L15.6846 8.26562L15.6846 6.26562L8.84375 6.26562Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
 
 export function CircleSlash2(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M21 12C21 16.9706 16.9706 21 12 21C7.0294 21 3 16.9706 3 12C3 7.0294 7.0294 3 12 3C16.9706 3 21 7.0294 21 12ZM1.7071 22.2929L22.2929 1.7071" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M23 2.41406L2.41406 23L1 21.5859L21.5859 1L23 2.41406ZM20.8604 7.36523C21.5867 8.75101 22 10.3269 22 12C22 17.5228 17.5228 22 12 22C10.3269 22 8.75101 21.5867 7.36523 20.8604L20.8604 7.36523ZM12 2C13.6644 2 15.2328 2.40861 16.6133 3.12793L3.12793 16.6133C2.40861 15.2328 2 13.6644 2 12C2 6.4772 6.4772 2 12 2Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17313,9 +17308,8 @@ export function SquareArrowUp(props: IconProps) {
 
 export function SquareAsterisk(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3Z" />
-      <path d="M12 6L12 18M7.6 15.3L16.4 8.7M7.6 8.7L16.4 15.3" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM11 6L11 10L8.19922 7.90039L7 9.5L10.333 12L7 14.5L8.19922 16.0996L11 13.999L11 18L13 18L13 13.999L15.7998 16.0996L17 14.5L13.666 12L17 9.5L15.7998 7.90039L13 10L13 6L11 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17591,10 +17585,8 @@ export function SquareDiff(props: IconProps) {
 
 export function SquareDivide(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3Z" />
-      <path d="M7 12L17 12" />
-      <path d="M13.5 7.5C13.5 8.3284 12.8284 9 12 9C11.1716 9 10.5 8.3284 10.5 7.5C10.5 6.6716 11.1716 6 12 6C12.8284 6 13.5 6.6716 13.5 7.5ZM13.5 16.5C13.5 17.3284 12.8284 18 12 18C11.1716 18 10.5 17.3284 10.5 16.5C10.5 15.6716 11.1716 15 12 15C12.8284 15 13.5 15.6716 13.5 16.5Z" fill="currentColor" stroke="none" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM12 15C11.1716 15 10.5 15.6716 10.5 16.5C10.5 17.3284 11.1716 18 12 18C12.8284 18 13.5 17.3284 13.5 16.5C13.5 15.6716 12.8284 15 12 15ZM7 11L7 13L17 13L17 11L7 11ZM12 6C11.1716 6 10.5 6.6716 10.5 7.5C10.5 8.3284 11.1716 9 12 9C12.8284 9 13.5 8.3284 13.5 7.5C13.5 6.6716 12.8284 6 12 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17617,9 +17609,8 @@ export function SquareEighthNote(props: IconProps) {
 
 export function SquareEqual(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3Z" />
-      <path d="M7 9.5L17 9.5M7 14.5L17 14.5" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM7 13.5L7 15.5L17 15.5L17 13.5L7 13.5ZM7 8.5L7 10.5L17 10.5L17 8.5L7 8.5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17634,8 +17625,8 @@ export function SquareFull(props: IconProps) {
 
 export function SquareFunction(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM7.9542 16.328L8.1088 16.4893C8.4234 16.8174 8.8582 17.0029 9.3127 17.0029C10.0573 17.0029 10.7116 16.5094 10.9161 15.7934L13.0839 8.2066C13.2884 7.4906 13.9427 6.9971 14.6873 6.9971C15.1418 6.9971 15.5766 7.1826 15.8912 7.5107L16.0458 7.672M9.4985 10.8882L15.0573 10.8882" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM14.6895 6C13.4985 6 12.4512 6.78928 12.124 7.93457L11.5654 9.89062L9.5 9.89062L9.5 11.8906L10.9932 11.8906L9.95605 15.5215C9.8742 15.8081 9.61261 16.0059 9.31445 16.0059C9.13255 16.0058 8.95903 15.9312 8.83301 15.7998L8.67773 15.6387L7.23438 17.0225L7.38867 17.1846C7.8918 17.7093 8.58745 18.0058 9.31445 18.0059C10.5054 18.0059 11.5527 17.2166 11.8799 16.0713L13.0742 11.8906L15.0596 11.8906L15.0596 9.89062L13.6455 9.89062L14.0469 8.48438C14.1287 8.19779 14.3913 8 14.6895 8C14.8711 8.00008 15.045 8.07401 15.1709 8.20508L15.3262 8.36719L16.7695 6.9834L16.6152 6.82129L16.417 6.63574C15.937 6.22756 15.3254 6.00007 14.6895 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17783,8 +17774,8 @@ export function SquarePercent(props: IconProps) {
 
 export function SquarePi(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM6.5 8.5L17.5 8.5M10 8.5L10 16M14 8.5L14 14C14 14.8285 14.6716 15.5 15.5 15.5L16 15.5" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM6.5 7.5L6.5 9.5L9 9.5L9 16L11 16L11 9.5L13 9.5L13 14C13 15.3808 14.1194 16.5 15.5 16.5L16 16.5L16 14.5L15.5 14.5C15.2238 14.5 15 14.2762 15 14L15 9.5L17.5 9.5L17.5 7.5L6.5 7.5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17832,9 +17823,8 @@ export function SquareQuestion(props: IconProps) {
 
 export function SquareRadical(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3Z" />
-      <path d="M6.8672 13.2344L8.7188 12L10.8281 15.75L12.9375 8.25L17.6875 8.25" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM12.9375 7.25C12.4895 7.25 12.0959 7.54821 11.9746 7.97949L10.5176 13.1582L9.59082 11.5098C9.4544 11.2672 9.22272 11.0923 8.95215 11.0273C8.71514 10.9705 8.46652 11.0028 8.25293 11.1152L8.16406 11.168L6.3125 12.4023L7.42188 14.0664L8.37598 13.4297L9.95605 16.2402C10.1542 16.5926 10.5459 16.7912 10.9473 16.7432C11.3485 16.695 11.6816 16.4096 11.791 16.0205L13.6953 9.25L17.6875 9.25L17.6875 7.25L12.9375 7.25Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
@@ -17866,16 +17856,16 @@ export function SquareSearch(props: IconProps) {
 
 export function SquareSigma(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM15.6836 7.2639L8.8426 7.2639L12 12L8.8426 16.7361L15.6836 16.7361" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM8.84375 6.26562C8.47496 6.26563 8.13593 6.46879 7.96191 6.79395C7.78802 7.11906 7.8072 7.51353 8.01172 7.82031L10.7988 12.002L8.01172 16.1836C7.80735 16.4904 7.78796 16.8849 7.96191 17.21C8.13595 17.535 8.47502 17.7383 8.84375 17.7383L15.6846 17.7383L15.6846 15.7383L10.7119 15.7383L12.833 12.5566C13.0569 12.2208 13.0569 11.7832 12.833 11.4473L10.7119 8.26562L15.6846 8.26562L15.6846 6.26562L8.84375 6.26562Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }
 
 export function SquareSlash2(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M4 4L20 4L20 20L4 20ZM2.7071 21.2929L21.2929 2.7071" fill="none" />
+    <Icon fill="none" {...props}>
+      <path d="M22 3.41406L3.41406 22L2 20.5859L20.5859 2L22 3.41406ZM21 20C21 20.5523 20.5523 21 20 21L7.22656 21L21 7.22656L21 20ZM3 16.7422L3 4C3 3.4477 3.4477 3 4 3L16.7422 3L3 16.7422Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )
 }

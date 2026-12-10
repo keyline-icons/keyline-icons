@@ -9,6 +9,7 @@ export type { IconProps }
 export function SquareSlash2(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <Path d="M21 17C21 19.2091 19.2091 21 17 21L7.23438 21L21 7.23438L21 17ZM3 16.75L3 7C3 4.7909 4.7909 3 7 3L16.75 3L3 16.75Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M7 4L17 4C18.6569 4 20 5.3431 20 7L20 17C20 18.6569 18.6569 20 17 20L7 20C5.3431 20 4 18.6569 4 17L4 7C4 5.3431 5.3431 4 7 4ZM3 21L21 3" fill="none" />
     </Icon>
   )

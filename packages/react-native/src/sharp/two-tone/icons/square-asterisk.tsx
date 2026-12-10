@@ -9,6 +9,7 @@ export type { IconProps }
 export function SquareAsterisk(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M3 3L21 3L21 21L3 21L3 3Z" />
       <Path d="M12 6L12 18M7.6 15.3L16.4 8.7M7.6 8.7L16.4 15.3" />
     </Icon>
