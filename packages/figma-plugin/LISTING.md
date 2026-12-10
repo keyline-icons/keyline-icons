@@ -124,6 +124,14 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.5.0
+50 new icons, taking the set to 2,525 names and 20,200 SVGs.
+
+* File formats: 43 pages with their extension written on, from PDF, DOC, XLS and PPT to JPG, PNG, SVG and HEIC, MP3, WAV, MP4 and MOV, TTF and OTF, and code from JS, TSX and PY to SQL, XML and YML, with braces for JSON and a closing tag for HTML
+* Video: resolution badges for SD, HD, 2K, 4K, 5K and 8K, and a GIF badge
+
+Also redrawn: 83 drawings now fill the face their outline closes, among them the circle and square math marks, the big arrows with a dash, eject, the calendar and cloud signs, sunrise and sunset, and the objects beside the sparkles.
+
 3.4.0
 46 new icons, taking the set to 2,475 names and 19,800 SVGs.
 
@@ -171,14 +179,6 @@ Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres
 * On familiar shapes: speech bubbles with code, dots and a pen, a compass turned off, a banned flask, a route ending in an x, a moon with a Z, a check in two circles, and the type size marks
 * Scans: a picture, a film frame and an envelope beside a scan line
 * circle-half-striped is now shadows; the old name still works
-
-2.8.0
-16 new drawings, taking the set to 1,901 names and 15,208 SVGs.
-
-* Searched for, then drawn: a solar panel and the sun rising over one, a flower and a sprout, a paint bucket, a pipette and a lasso, a hard hat, a party popper, a kitchen knife, a sticker and a teacher at a board
-* On familiar shapes: a bookmark with a tick, an open box, a calendar with a clock and a bot wired to two agents
-* Search: 101 searches that used to find nothing now find their icon, BookmarkCheck and package open among them
-* flower names a flower again; the five rings stay circles-five
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -765,6 +765,14 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.5.0
+50 new icons, taking the set to 2,525 names and 20,200 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* File formats: 43 pages with their extension written on, from PDF, DOC, XLS and PPT to JPG, PNG, SVG and HEIC, MP3, WAV, MP4 and MOV, TTF and OTF, and code from JS, TSX and PY to SQL, XML and YML, with braces for JSON and a closing tag for HTML
+* Video: resolution badges for SD, HD, 2K, 4K, 5K and 8K, and a GIF badge
+
+Also redrawn: 83 drawings now fill the face their outline closes, among them the circle and square math marks, the big arrows with a dash, eject, the calendar and cloud signs, sunrise and sunset, and the objects beside the sparkles. The vectors were swapped inside the existing sets, so their instances update in place.
+
 v3.4.0
 46 new icons, taking the set to 2,475 names and 19,800 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -811,12 +819,6 @@ v2.9.0
 * New: the RSS feed, a bee and a beehouse, a bow tie, a cap and a hat, an apple and a chef's hat, a rocking chair, a remote control, a compact disc, a treasure chest, a postcard, a hand bell, a pentagon and a runner
 * On familiar shapes: speech bubbles with code, dots and a pen, a compass turned off, a banned flask, a route ending in an x, a moon with a Z, a check in two circles, and the type size marks
 * Scans: a picture, a film frame and an envelope beside a scan line
-
-v2.8.0
-16 new drawings, taking the set to 1,901 names and 15,208 SVGs. No component was replaced, so instances already placed in your files keep their link; the name flower now belongs to a new flower, and the five rings stay circles-five.
-
-* Searched for, then drawn: a solar panel and the sun rising over one, a flower and a sprout, a paint bucket, a pipette and a lasso, a hard hat, a party popper, a kitchen knife, a sticker and a teacher at a board
-* On familiar shapes: a bookmark with a tick, an open box, a calendar with a clock and a bot wired to two agents
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
