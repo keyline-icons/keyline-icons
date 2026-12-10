@@ -424,7 +424,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 37991
+      "bytes": 37954
     },
     {
       "file": "ai-9.html",
@@ -5332,7 +5332,7 @@
       "width": 742,
       "icons": 23,
       "variants": 48,
-      "bytes": 41305
+      "bytes": 41268
     },
     {
       "file": "tools-2.html",
@@ -5668,7 +5668,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39317
+      "bytes": 37385
     },
     {
       "file": "weather-3.html",
@@ -5704,7 +5704,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39018
+      "bytes": 38681
     },
     {
       "file": "weather-6.html",
@@ -6060,7 +6060,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 255418
+      "bytes": 256959
     },
     {
       "file": "changelog-earlier.html",
