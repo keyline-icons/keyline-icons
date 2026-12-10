@@ -9667,9 +9667,299 @@ const RELEASE_3_4_0: BlogPost = {
   ],
 }
 
+export const BLOG_V350_THUMBNAIL_ICON_NAMES = [
+  "file-pdf",
+  "file-json",
+  "resolution-4k",
+  "file-html",
+  "gif",
+  "file-mp4",
+  "file-jpg",
+  "file-xls",
+  "file-doc",
+  "file-mp3",
+  "file-svg",
+  "file-csv",
+  "resolution-hd",
+  "file-js",
+  "file-py",
+  "resolution-8k",
+  "file-psd",
+  "file-ppt",
+  "file-png",
+  "file-md",
+  "file-txt",
+  "file-wav",
+  "file-mov",
+  "file-css",
+  "file-tsx",
+  "resolution-sd",
+  "resolution-2k",
+  "resolution-5k",
+  "file-ttf",
+  "file-otf",
+  "file-sql",
+  "file-sh",
+  "file-xml",
+  "file-yml",
+  "file-java",
+  "file-heic",
+  "file-tiff",
+  "file-gif",
+  "file-ai",
+  "file-raw",
+  "file-bmp",
+  "file-key",
+  "file-mdx",
+  "file-jsx",
+  "file-rb",
+  "file-php",
+  "file-cs",
+  "file-exe",
+  "file-aac",
+  "file-m4p",
+] as const
+
+export const BLOG_V350_SPREAD_ICON_NAMES = [
+  "file-pdf",
+  "file-doc",
+  "file-xls",
+  "file-jpg",
+  "file-mp3",
+  "file-mp4",
+  "file-svg",
+  "resolution-hd",
+  "resolution-4k",
+  "gif",
+] as const
+
+export const BLOG_V350_LABEL_ICON_NAMES = [
+  "file-txt",
+  "file-csv",
+  "file-ppt",
+  "file-png",
+  "file-ttf",
+  "file-java",
+  "file-heic",
+  "file-tiff",
+  "file-psd",
+  "file-py",
+] as const
+
+export const BLOG_V350_SIGN_ICON_NAMES = [
+  "file-json",
+  "file-html",
+  "file-js",
+  "file-css",
+  "file-code",
+] as const
+
+export const BLOG_V350_REDRAWN_ICON_NAMES = [
+  "circle-equal",
+  "square-sigma",
+  "arrow-big-up-dash",
+  "eject",
+  "calendar-lock",
+  "cloud-shield",
+  "sunrise",
+  "camera-sparkles",
+  "lock-clock",
+] as const
+
+const RELEASE_3_5_0: BlogPost = {
+  /* File types lead the title: they were the set's most asked-for gap and no
+     earlier post claims the search. Video belongs to 3.3.0, so the badges
+     come in as "4K resolution", the words a quality menu uses. */
+  slug: "file-type-pdf-and-4k-resolution-icons",
+  version: "3.5.0",
+  title: "50 free file type and 4K resolution icons for React, shadcn/ui and Figma",
+  description:
+    "2,525 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
+    "43 file types, PDF, CSV, JSON and MP4 among them, and badges from SD " +
+    "to 8K.",
+  standfirst:
+    "In October, pdf was the most searched word the set had no drawing for.",
+  date: "2026-12-10",
+  updated: "2026-12-10",
+  readingMinutes: 4,
+  thumbnail: BLOG_V350_THUMBNAIL_ICON_NAMES,
+  keywords: [
+    "file type icons",
+    "file extension icons",
+    "pdf icon",
+    "csv icon",
+    "json icon",
+    "html file icon",
+    "jpg icon",
+    "mp4 icon",
+    "mp3 icon",
+    "4k icon",
+    "hd icon",
+    "8k icon",
+    "gif icon",
+    "resolution icon",
+    "free svg icons",
+    "shadcn/ui icons",
+    "figma icons",
+    "react icons",
+  ],
+  body: [
+    {
+      kind: "p",
+      text:
+        "Until this update the set had no file types, because three letters " +
+        "would not fit on a page drawn at the outline's full weight. Now it " +
+        "has 43, from `file-pdf` to `file-yml`, each a page with its " +
+        "extension written across the foot. Beside them are six resolution " +
+        "badges from SD to 8K and a `gif` badge. That makes 50 new names and 2,525 " +
+        "in all, which comes to 20,200 SVGs across the four styles and the " +
+        "two corner shapes.",
+    },
+    {
+      kind: "p",
+      text:
+        "Eighty-three drawings that already shipped changed too. Their fill " +
+        "style had left hollow a face the outline closes, and now it is " +
+        "solid.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V350_SPREAD_ICON_NAMES,
+        caption:
+          "Searching pdf used to find only `file-text`; it finds `file-pdf` " +
+          "now, and `file-text` beside it.",
+      },
+    },
+
+    { kind: "h2", text: "Three letters fit at three quarters of the weight", id: "labels" },
+    {
+      kind: "p",
+      text:
+        "At the outline's full weight, three letters do not fit across the " +
+        "page. The holes in a P or an A close up at 16px, the size most " +
+        "interfaces draw icons at. That is why " +
+        "file types were refused before, and why resolution badges were " +
+        "turned down in November. Drawn at three quarters of the outline's " +
+        "weight, every letter keeps its hole open at 16px.",
+    },
+    {
+      kind: "p",
+      text:
+        "The label keeps that ratio at any weight. `<FilePdf strokeWidth={1} />` " +
+        "draws the page at 1 and the letters at 0.75, and the site's weight " +
+        "control does the same, so a page is never lighter than the writing " +
+        "on it.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V350_LABEL_ICON_NAMES,
+        caption:
+          "Four letters fit when they are narrow: `file-java`, `file-heic` " +
+          "and `file-tiff` spell theirs in full.",
+      },
+    },
+
+    { kind: "h2", text: "JSON and HTML are a sign, not a word", id: "signs" },
+    {
+      kind: "p",
+      text:
+        "JSON and HTML ran too wide to spell, and dropping a letter would not " +
+        "have helped: a page that says JSO reads as a typo. So `file-json` " +
+        "carries braces and `file-html` a closing tag, the two marks a " +
+        "developer reads as those formats before reading any name.",
+    },
+    {
+      kind: "p",
+      text:
+        "Sass, SCSS and WOFF ran too wide as well and were not drawn. " +
+        "Searching sass or scss finds `file-code`, and woff finds " +
+        "`file-type`.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_V350_SIGN_ICON_NAMES,
+        caption: "Config and braces find `file-json` as well as json.",
+      },
+    },
+
+    { kind: "h2", text: "A circle is a face, whatever is drawn in it", id: "fills" },
+    {
+      kind: "p",
+      text:
+        "The circle and square math marks, `circle-equal` and `square-sigma` " +
+        "among them, shipped their outline as their fill. They followed a " +
+        "rule written for a mark on its own, such as `command`, which has " +
+        "nothing to fill. A circle closes a face whatever sits inside it, as " +
+        "`circle-x` always showed. Fill is the style an interface swaps in " +
+        "for a selected tab, and a selected tab with a hollow middle reads " +
+        "as not quite selected.",
+    },
+    {
+      kind: "p",
+      text:
+        "The same fault ran through 83 drawings: the big arrows with a dash, " +
+        "eject, the calendar and cloud signs, the half suns of sunrise and " +
+        "sunset, and the objects beside the sparkles. Each now fills what its " +
+        "outline closes, in fill and in the grey of two-tone and duotone.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "pairs",
+        names: BLOG_V350_REDRAWN_ICON_NAMES,
+        caption:
+          "Shown in two-tone, where the grey now sits behind the closed face. " +
+          "`arrow-big-up` was solid all along; its dashed sibling matches it now.",
+      },
+    },
+
+    { kind: "h2", text: "Where each one goes", id: "by-use" },
+    {
+      kind: "list",
+      items: [
+        "Documents: `file-pdf`, `file-doc`, `file-txt`, `file-md`, `file-mdx`, and `file-text` for any other",
+        "Sheets and slides: `file-xls`, `file-csv`, `file-ppt`, `file-key`, and `file-spreadsheet`",
+        "Pictures: `file-jpg`, `file-png`, `file-gif`, `file-svg`, `file-heic`, `file-tiff`, `file-bmp`, `file-raw`, `file-psd`, `file-ai`, and `file-image`",
+        "Sound and video: `file-mp3`, `file-wav`, `file-aac`, `file-m4p`, `file-mp4`, `file-mov`, and `file-audio` or `file-video` for the rest",
+        "Fonts: `file-ttf`, `file-otf`, and `file-type` for the rest",
+        "Code and config: `file-js`, `file-jsx`, `file-tsx`, `file-py`, `file-rb`, `file-php`, `file-java`, `file-cs`, `file-sh`, `file-sql`, `file-css`, `file-html`, `file-json`, `file-xml`, `file-yml`, and `file-code` for the rest",
+        "Installers: `file-exe`, with `file-zip` for an archive",
+        "A video player's quality menu: `resolution-sd`, `resolution-hd`, `resolution-2k`, `resolution-4k`, `resolution-5k`, `resolution-8k`, and `gif` for a moving picture",
+      ],
+    },
+
+    { kind: "h2", text: "Getting it", id: "getting-it" },
+    {
+      kind: "link",
+      href: "/icons",
+      label: "Browse the icons",
+      text: "Every drawing, all four styles, both corner shapes.",
+    },
+    {
+      kind: "link",
+      href: "/install",
+      label: "Install",
+      text: "React, shadcn/ui, the CLI, the MCP server and the Figma plugin.",
+    },
+    {
+      kind: "link",
+      href: "/changelog",
+      label: "Changelog",
+      text: "Every drawing in this update, and all 83 redraws before and after.",
+    },
+  ],
+}
+
 export const BLOG_POSTS: readonly BlogPost[] = [
   REACT_NATIVE_ICONS,
   LUCIDE_ALTERNATIVES,
+  RELEASE_3_5_0,
   RELEASE_3_4_0,
   RELEASE_3_3_0,
   RELEASE_3_2_0,
