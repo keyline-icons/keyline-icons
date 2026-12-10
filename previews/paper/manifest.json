@@ -352,7 +352,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40272
+      "bytes": 40557
     },
     {
       "file": "ai-4.html",
@@ -412,7 +412,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 35794
+      "bytes": 36195
     },
     {
       "file": "ai-9.html",
@@ -436,7 +436,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 29158
+      "bytes": 29474
     },
     {
       "file": "ai-11.html",
@@ -448,7 +448,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 40188
+      "bytes": 40733
     },
     {
       "file": "ai-12.html",
@@ -5171,7 +5171,7 @@
       "artboard": "Time",
       "category": "Time",
       "part": 1,
-      "parts": 10,
+      "parts": 11,
       "into": "artboard",
       "width": 742,
       "icons": 64,
@@ -5183,7 +5183,7 @@
       "artboard": "Time",
       "category": "Time",
       "part": 2,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5195,19 +5195,19 @@
       "artboard": "Time",
       "category": "Time",
       "part": 3,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35342
+      "bytes": 36372
     },
     {
       "file": "time-4.html",
       "artboard": "Time",
       "category": "Time",
       "part": 4,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5219,72 +5219,84 @@
       "artboard": "Time",
       "category": "Time",
       "part": 5,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40940
+      "variants": 48,
+      "bytes": 38397
     },
     {
       "file": "time-6.html",
       "artboard": "Time",
       "category": "Time",
       "part": 6,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 64,
-      "bytes": 37305
+      "bytes": 37395
     },
     {
       "file": "time-7.html",
       "artboard": "Time",
       "category": "Time",
       "part": 7,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38150
+      "bytes": 37391
     },
     {
       "file": "time-8.html",
       "artboard": "Time",
       "category": "Time",
       "part": 8,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37308
+      "bytes": 37555
     },
     {
       "file": "time-9.html",
       "artboard": "Time",
       "category": "Time",
       "part": 9,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39632
+      "bytes": 37994
     },
     {
       "file": "time-10.html",
       "artboard": "Time",
       "category": "Time",
       "part": 10,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38501
+      "bytes": 39783
+    },
+    {
+      "file": "time-11.html",
+      "artboard": "Time",
+      "category": "Time",
+      "part": 11,
+      "parts": 11,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 8,
+      "bytes": 5577
     },
     {
       "file": "tools-1.html",
@@ -6024,7 +6036,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 76488
+      "bytes": 107833
     },
     {
       "file": "changelog-earlier.html",
