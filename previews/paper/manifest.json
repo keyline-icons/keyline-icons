@@ -23,7 +23,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 1,
-      "parts": 25,
+      "parts": 26,
       "into": "artboard",
       "width": 742,
       "icons": 93,
@@ -35,7 +35,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 2,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -47,7 +47,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 3,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -59,7 +59,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 4,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -71,7 +71,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 5,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -83,7 +83,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 6,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -95,7 +95,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 7,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -107,7 +107,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 8,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -119,7 +119,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 9,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -131,7 +131,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 10,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -143,7 +143,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 11,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -155,7 +155,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 12,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -167,7 +167,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 13,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -179,144 +179,156 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 14,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 40275
+      "variants": 32,
+      "bytes": 33227
     },
     {
       "file": "actions-15.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 15,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36611
+      "bytes": 36810
     },
     {
       "file": "actions-16.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 16,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40777
+      "variants": 40,
+      "bytes": 39803
     },
     {
       "file": "actions-17.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 17,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 37850
+      "variants": 48,
+      "bytes": 40215
     },
     {
       "file": "actions-18.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 18,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40132
+      "bytes": 37163
     },
     {
       "file": "actions-19.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 19,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36400
+      "bytes": 38563
     },
     {
       "file": "actions-20.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 20,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36778
+      "bytes": 35151
     },
     {
       "file": "actions-21.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 21,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36693
+      "bytes": 37310
     },
     {
       "file": "actions-22.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 22,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 37674
+      "bytes": 36023
     },
     {
       "file": "actions-23.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 23,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 34783
+      "bytes": 33496
     },
     {
       "file": "actions-24.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 24,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40621
+      "variants": 32,
+      "bytes": 40465
     },
     {
       "file": "actions-25.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 25,
-      "parts": 25,
+      "parts": 26,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 36594
+      "variants": 56,
+      "bytes": 40627
+    },
+    {
+      "file": "actions-26.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 26,
+      "parts": 26,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 8,
+      "bytes": 8022
     },
     {
       "file": "ai-1.html",
@@ -616,7 +628,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 27872
+      "bytes": 29174
     },
     {
       "file": "ai-26.html",
@@ -724,7 +736,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 28064
+      "bytes": 28552
     },
     {
       "file": "ai-35.html",
@@ -844,7 +856,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 27991
+      "bytes": 28881
     },
     {
       "file": "ai-45.html",
@@ -1936,7 +1948,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 32438
+      "bytes": 33302
     },
     {
       "file": "devices-16.html",
@@ -1996,7 +2008,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37716
+      "bytes": 38620
     },
     {
       "file": "devices-21.html",
@@ -2164,7 +2176,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 33207
+      "bytes": 33984
     },
     {
       "file": "devices-35.html",
@@ -2248,7 +2260,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 33896
+      "bytes": 31112
     },
     {
       "file": "education.html",
@@ -4840,7 +4852,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 36553
+      "bytes": 36955
     },
     {
       "file": "shapes-20.html",
@@ -6048,7 +6060,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 166622
+      "bytes": 205520
     },
     {
       "file": "changelog-earlier.html",

@@ -10,7 +10,7 @@ export function SquareDashedFull(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M3 7L3 3L7 3M9.5 3L14.5 3M17 3L21 3L21 7M21 9.5L21 14.5M21 17L21 21L17 21M14.5 21L9.5 21M7 21L3 21L3 17M3 14.5L3 9.5" />
-      <Path d="M7 7L17 7L17 17L7 17L7 7Z" strokeLinejoin="miter" />
+      <Path d="M6 6L18 6L18 18L6 18L6 6Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }

@@ -9,8 +9,9 @@ export type { IconProps }
 export function TerminalLock(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M1.7191 4.7593L9.0001 11L1.6508 17.2993M15 9L22 9L22 14L15 14ZM16.5 9L16.5 7C16.5 5.8954 17.3954 5 18.5 5C19.6046 5 20.5 5.8954 20.5 7L20.5 9" />
-      <Path d="M19 19L10 19" strokeOpacity={0.4} />
+      <Path d="M1.7191 4.7593L9.0001 11L1.6508 17.2993M19 19L10 19" fill="none" strokeOpacity={0.4} />
+      <Path d="M15 9L22 9L22 14L15 14Z" fill="currentColor" stroke="none" />
+      <Path d="M15 9L22 9L22 14L15 14ZM16.5 9L16.5 7C16.5 5.8954 17.3954 5 18.5 5C19.6046 5 20.5 5.8954 20.5 7L20.5 9" fill="none" />
     </Icon>
   )
 }
