@@ -6145,8 +6145,9 @@ export function CloudLightning(props: IconProps) {
 export function CloudMoonLightning(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <Path d="M8.5 1C8.8843 1 9.2358 1.2201 9.4023 1.5664C9.5689 1.9129 9.5213 2.3248 9.2813 2.625C8.7672 3.2676 8.4864 4.0658 8.4863 4.8887C8.4863 5.5611 8.6741 6.2209 9.0273 6.793C9.2488 7.152 9.22 7.6115 8.957 7.9414L8.8994 8.0127C8.7219 8.2119 8.5561 8.4213 8.4004 8.6387L6.2832 11.291C5.5626 11.8606 4.9753 12.5913 4.5771 13.4297L4.5 13.5273C4.318 13.7554 4.0455 13.8919 3.7539 13.9023C3.4623 13.9127 3.1821 13.7966 2.9844 13.582C1.7087 12.1974 1 10.383 1 8.5C1 4.3577 4.3578 1 8.5 1Z" fill="currentColor" stroke="none" />
       <Path d="M8.5 18.598C7.5718 18.062 7 17.072 7 16C7 14.343 8.3431 13 10 13C10 10.515 12.0147 8.5 14.5 8.5C16.9853 8.5 19 10.515 19 13C20.6569 13 22 14.343 22 16C22 17.072 21.4282 18.062 20.5 18.598" strokeOpacity={0.4} />
-      <Path d="M3.7192 12.904C2.6137 11.704 2 10.132 2 8.5C2 4.91 4.9101 2 8.5 2C7.844 2.82 7.4866 3.839 7.4866 4.889C7.4866 5.747 7.7253 6.588 8.1761 7.318M15.5 16L12.5 19H16.5L13.5 22" />
+      <Path d="M15.5 16L12.5 19H16.5L13.5 22" />
     </Icon>
   )
 }
@@ -6154,8 +6155,9 @@ export function CloudMoonLightning(props: IconProps) {
 export function CloudMoonRain(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <Path d="M8.5 1C8.8843 1 9.2358 1.2201 9.4023 1.5664C9.5689 1.9129 9.5213 2.3248 9.2813 2.625C8.7673 3.2674 8.4884 4.0656 8.4883 4.8887C8.4883 5.5615 8.6744 6.2216 9.0273 6.793C9.2492 7.1521 9.2202 7.6113 8.957 7.9414L8.8994 8.0127C8.7219 8.2119 8.5561 8.4213 8.4004 8.6387L6.2832 11.291C5.5626 11.8606 4.9753 12.5913 4.5771 13.4297L4.5 13.5273C4.318 13.7555 4.0456 13.892 3.7539 13.9023C3.4624 13.9125 3.182 13.7966 2.9844 13.582C1.7096 12.1975 1 10.383 1 8.5C1 4.3577 4.3577 1 8.5 1Z" fill="currentColor" stroke="none" />
       <Path d="M8.5 18.598C7.572 18.062 7 17.072 7 16C7 14.343 8.343 13 10 13C10 10.515 12.015 8.5 14.5 8.5C16.985 8.5 19 10.515 19 13C20.657 13 22 14.343 22 16C22 17.072 21.428 18.062 20.5 18.598" strokeOpacity={0.4} />
-      <Path d="M3.719 12.904C2.614 11.704 2 10.132 2 8.5C2 4.91 4.91 2 8.5 2C7.844 2.82 7.487 3.839 7.487 4.889C7.487 5.747 7.725 6.588 8.176 7.318M12.5 19V22M16.5 19V22" />
+      <Path d="M12.5 19V22M16.5 19V22" />
     </Icon>
   )
 }
@@ -14139,7 +14141,7 @@ export function Monitor(props: IconProps) {
 export function MoonHaze(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M18.3264 13C18.7583 12.091 19 11.074 19 10C17.0185 11.585 14.1618 11.427 12.3673 9.633C10.5729 7.838 10.4147 4.982 12 3C8.134 3 5 6.134 5 10C5 11.074 5.2417 12.091 5.6736 13" strokeOpacity={0.4} />
+      <Path d="M12 2C12.3843 2 12.7358 2.2201 12.9023 2.5664C13.0689 2.9128 13.0213 3.3248 12.7813 3.625C11.5143 5.209 11.6402 7.491 13.0742 8.9258C14.5084 10.3595 16.7913 10.4855 18.375 9.2188C18.6752 8.9786 19.0871 8.9311 19.4336 9.0977C19.7799 9.2642 20 9.6157 20 10C20 11.2254 19.7247 12.3895 19.2305 13.4297C19.0648 13.7784 18.7122 14 18.3262 14L5.6738 14C5.2878 14 4.9352 13.7784 4.7695 13.4297C4.2753 12.3895 4 11.2254 4 10C4 5.5817 7.5817 2 12 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M4 17H20M5 21H10M14 21H19" />
     </Icon>
   )
@@ -19740,7 +19742,8 @@ export function SunMoon(props: IconProps) {
 export function SunRain(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M7.5 12C7.5 9.515 9.5147 7.5 12 7.5C14.4853 7.5 16.5 9.515 16.5 12M2 12H3.5M20.5 12H22M4.9289 4.929L5.9896 5.99M19.0711 4.929L18.0104 5.99M12 3.5V2" strokeOpacity={0.4} />
+      <Path d="M12 6.5C15.0376 6.5 17.5 8.9628 17.5 12C17.5 12.5523 17.0523 13 16.5 13L7.5 13C6.9477 13 6.5 12.5523 6.5 12C6.5 8.9628 8.9624 6.5 12 6.5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 12H3.5M20.5 12H22M4.9289 4.929L5.9896 5.99M19.0711 4.929L18.0104 5.99M12 3.5V2" strokeOpacity={0.4} />
       <Path d="M4 16H20M7 20L6 22M12 20L11 22M17 20L16 22" />
     </Icon>
   )
@@ -19777,7 +19780,8 @@ export function Sunrise2(props: IconProps) {
 export function Sunrise(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M7.5 18C7.5 15.5147 9.5147 13.5 12 13.5C14.4853 13.5 16.5 15.5147 16.5 18M2 18H3.5M20.5 18H22M4.9289 10.9289L5.9896 11.9896M19.0711 10.9289L18.0104 11.9896M2 22H22" strokeOpacity={0.4} />
+      <Path d="M12 12.5C15.0376 12.5 17.5 14.9624 17.5 18C17.5 18.5523 17.0523 19 16.5 19L7.5 19C6.9477 19 6.5 18.5523 6.5 18C6.5 14.9624 8.9624 12.5 12 12.5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 18H3.5M20.5 18H22M4.9289 10.9289L5.9896 11.9896M19.0711 10.9289L18.0104 11.9896M2 22H22" strokeOpacity={0.4} />
       <Path d="M12 9V2M8.5 5.5L12 2L15.5 5.5" />
     </Icon>
   )
@@ -19795,7 +19799,8 @@ export function Sunset2(props: IconProps) {
 export function Sunset(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M7.5 18C7.5 15.5147 9.5147 13.5 12 13.5C14.4853 13.5 16.5 15.5147 16.5 18M2 18H3.5M20.5 18H22M4.9289 10.9289L5.9896 11.9896M19.0711 10.9289L18.0104 11.9896M2 22H22" strokeOpacity={0.4} />
+      <Path d="M12 12.5C15.0376 12.5 17.5 14.9624 17.5 18C17.5 18.5523 17.0523 19 16.5 19L7.5 19C6.9477 19 6.5 18.5523 6.5 18C6.5 14.9624 8.9624 12.5 12 12.5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 18H3.5M20.5 18H22M4.9289 10.9289L5.9896 11.9896M19.0711 10.9289L18.0104 11.9896M2 22H22" strokeOpacity={0.4} />
       <Path d="M12 2V9M8.5 5.5L12 9L15.5 5.5" />
     </Icon>
   )
