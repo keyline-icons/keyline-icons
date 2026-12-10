@@ -4564,7 +4564,7 @@
       "width": 742,
       "icons": 14,
       "variants": 32,
-      "bytes": 35771
+      "bytes": 36471
     },
     {
       "file": "science-2.html",
@@ -4612,7 +4612,7 @@
       "width": 742,
       "icons": 115,
       "variants": 48,
-      "bytes": 42821
+      "bytes": 43131
     },
     {
       "file": "shapes-2.html",
@@ -4624,7 +4624,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 34697
+      "bytes": 35093
     },
     {
       "file": "shapes-3.html",
@@ -4636,7 +4636,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 35581
+      "bytes": 36434
     },
     {
       "file": "shapes-4.html",
@@ -5775,8 +5775,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 39425
+      "variants": 40,
+      "bytes": 33250
     },
     {
       "file": "web-4.html",
@@ -5788,7 +5788,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 35730
+      "bytes": 39618
     },
     {
       "file": "web-5.html",
@@ -5800,7 +5800,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39251
+      "bytes": 38967
     },
     {
       "file": "web-6.html",
@@ -5812,7 +5812,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35611
+      "bytes": 36550
     },
     {
       "file": "web-7.html",
@@ -5824,7 +5824,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36156
+      "bytes": 32711
     },
     {
       "file": "web-8.html",
@@ -5835,8 +5835,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 40349
+      "variants": 32,
+      "bytes": 30384
     },
     {
       "file": "web-9.html",
@@ -5847,8 +5847,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 35750
+      "variants": 40,
+      "bytes": 38081
     },
     {
       "file": "web-10.html",
@@ -5859,8 +5859,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 33254
+      "variants": 48,
+      "bytes": 36728
     },
     {
       "file": "web-11.html",
@@ -5872,7 +5872,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39230
+      "bytes": 34267
     },
     {
       "file": "web-12.html",
@@ -5884,7 +5884,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36870
+      "bytes": 40950
     },
     {
       "file": "web-13.html",
@@ -5896,7 +5896,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40350
+      "bytes": 40746
     },
     {
       "file": "web-14.html",
@@ -5907,8 +5907,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38282
+      "variants": 40,
+      "bytes": 33989
     },
     {
       "file": "web-15.html",
@@ -5920,7 +5920,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38211
+      "bytes": 33535
     },
     {
       "file": "web-16.html",
@@ -5931,8 +5931,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 35420
+      "variants": 40,
+      "bytes": 36558
     },
     {
       "file": "web-17.html",
@@ -5944,7 +5944,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37903
+      "bytes": 38048
     },
     {
       "file": "web-18.html",
@@ -5956,7 +5956,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38551
+      "bytes": 38804
     },
     {
       "file": "web-19.html",
@@ -5967,8 +5967,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 34352
+      "variants": 40,
+      "bytes": 35832
     },
     {
       "file": "web-20.html",
@@ -5980,7 +5980,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 33402
+      "bytes": 39020
     },
     {
       "file": "web-21.html",
@@ -5992,7 +5992,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36229
+      "bytes": 36678
     },
     {
       "file": "web-22.html",
@@ -6003,8 +6003,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 7233
+      "variants": 24,
+      "bytes": 20888
     },
     {
       "file": "catalog.html",
@@ -6036,7 +6036,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 107833
+      "bytes": 142476
     },
     {
       "file": "changelog-earlier.html",
