@@ -21,6 +21,7 @@ export function SquareEqual({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
+      <path d="M2 6C2 3.7909 3.7909 2 6 2L18 2C20.2091 2 22 3.7909 22 6L22 18C22 20.2091 20.2091 22 18 22L6 22C3.7909 22 2 20.2091 2 18L2 6Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
       <path d="M6 3L18 3C19.6569 3 21 4.3431 21 6L21 18C21 19.6569 19.6569 21 18 21L6 21C4.3431 21 3 19.6569 3 18L3 6C3 4.3431 4.3431 3 6 3Z"/>
       <path d="M8 9.5L16 9.5M8 14.5L16 14.5"/>
     </svg>

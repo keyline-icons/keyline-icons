@@ -2706,7 +2706,7 @@
       },
       {
        "title": "Animals",
-       "text": "A whole fish, and a whale’s tail rising from the waves.",
+       "text": "A whole fish, and a whale's tail rising from the waves.",
        "names": [
         "fish",
         "whale-tail"
@@ -4950,6 +4950,198 @@
         "resolution-5k",
         "resolution-8k",
         "gif"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "83 drawings that already shipped were drawn again, nearly all of them in fill, where a face the outline closes had been left hollow. Before and after below.",
+     "sections": [
+      {
+       "title": "AI",
+       "text": "The objects beside the sparkles fill: the book's left page, the broom, the camera's lens, the chart's area, the cursor, the eraser, the eye, the envelope's flap, the panels, the pen, the phone, the send plane and the video camera.",
+       "redraws": [
+        "book-open-sparkles",
+        "broom-sparkles",
+        "camera-sparkles",
+        "car-sparkles",
+        "chart-area-sparkles",
+        "cursor-sparkles",
+        "eraser-sparkles",
+        "eye-sparkles",
+        "id-card-sparkles",
+        "image-sparkles",
+        "inbox-sparkles",
+        "mail-sparkles",
+        "panel-left-sparkles",
+        "panel-right-sparkles",
+        "pen-sparkles",
+        "phone-sparkles",
+        "send-horizontal-sparkles",
+        "send-sparkles",
+        "shapes-sparkles",
+        "user-sparkles",
+        "video-sparkles"
+       ]
+      },
+      {
+       "title": "Actions",
+       "text": "The hand and its heart fill with a gap between them, and the lock's clock fills its face around the hands.",
+       "redraws": [
+        "hand-heart",
+        "lock-clock"
+       ]
+      },
+      {
+       "title": "Arrows",
+       "text": "The four big arrows with a dash fill solid, as the big arrows beside them already did.",
+       "redraws": [
+        "arrow-big-down-dash",
+        "arrow-big-left-dash",
+        "arrow-big-right-dash",
+        "arrow-big-up-dash"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "The two shopping bags fill their tops, and the percent sign fills its two rings.",
+       "redraws": [
+        "percent",
+        "shopping-bag-check",
+        "shopping-bag-minus"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The app window's shield fills solid, and the keyboard, mouse and terminal fill their locks.",
+       "redraws": [
+        "app-window-shield",
+        "keyboard-lock",
+        "mouse-lock",
+        "terminal-lock"
+       ]
+      },
+      {
+       "title": "Diagrams",
+       "text": "The cycle of nodes fills its circles.",
+       "redraws": [
+        "nodes-cycle"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "The bubbles beside the sparkles fill.",
+       "redraws": [
+        "bubbles-sparkles"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "The forwarded envelope fills its flap, and its duotone draws the flap over the envelope.",
+       "redraws": [
+        "mail-forward"
+       ]
+      },
+      {
+       "title": "Math",
+       "text": "The angle fills its inner angle, and the function, pi and sigma marks fill their circle and square.",
+       "redraws": [
+        "angle",
+        "circle-function",
+        "circle-pi",
+        "circle-sigma",
+        "square-function",
+        "square-pi",
+        "square-sigma"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "Eject fills its triangle, as the big arrows do.",
+       "redraws": [
+        "eject"
+       ]
+      },
+      {
+       "title": "Science",
+       "text": "The double helix fills its inner shapes.",
+       "redraws": [
+        "dna"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "The asterisk, divide, equal, radical and slash marks fill their circle and square, as the circle with a cross already did, and the dashed circles and squares fill the shape inside the dashes.",
+       "redraws": [
+        "circle-asterisk",
+        "circle-dashed-full",
+        "circle-dashed-half",
+        "circle-dashed-quarter",
+        "circle-dashed-three-quarter",
+        "circle-dashed-user",
+        "circle-divide",
+        "circle-equal",
+        "circle-radical",
+        "circle-slash-2",
+        "square-asterisk",
+        "square-dashed-full",
+        "square-dashed-half",
+        "square-dashed-quarter",
+        "square-dashed-three-quarter",
+        "square-divide",
+        "square-equal",
+        "square-radical",
+        "square-slash-2"
+       ]
+      },
+      {
+       "title": "Stationery",
+       "text": "The eraser fills its tip as well as its sleeve.",
+       "redraws": [
+        "eraser"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "The four calendar signs fill solid: the cog, the lock, the star and the user.",
+       "redraws": [
+        "calendar-cog",
+        "calendar-lock",
+        "calendar-star",
+        "calendar-user"
+       ]
+      },
+      {
+       "title": "Tools",
+       "text": "The broom with sharp corners sits centred on whole units.",
+       "redraws": [
+        "broom"
+       ]
+      },
+      {
+       "title": "Weather",
+       "text": "The half sun of sunrise, sunset and sun in rain fills solid, and so do the moon in haze and the moons behind the two clouds.",
+       "redraws": [
+        "cloud-moon-lightning",
+        "cloud-moon-rain",
+        "moon-haze",
+        "sun-rain",
+        "sunrise",
+        "sunset"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "The six cloud signs fill: the clock, the cog, the package, the play button, the magnifier and the shield.",
+       "redraws": [
+        "cloud-clock",
+        "cloud-cog",
+        "cloud-package",
+        "cloud-play",
+        "cloud-search",
+        "cloud-shield"
        ]
       }
      ]

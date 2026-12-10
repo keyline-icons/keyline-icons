@@ -9,7 +9,8 @@ export type { IconProps }
 export function Eject(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M4 16L12 4L20 16L4 16ZM3 20L21 20" />
+      <Path d="M3.1679 15.4453L11.1679 3.4453C11.5638 2.8516 12.4362 2.8516 12.8321 3.4453L20.8321 15.4453C21.2751 16.1099 20.7987 17 20 17L4 17C3.2013 17 2.7249 16.1099 3.1679 15.4453Z" fill="currentColor" stroke="none" />
+      <Path d="M3 20L21 20" />
     </Icon>
   )
 }

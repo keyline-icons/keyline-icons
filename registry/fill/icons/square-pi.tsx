@@ -13,15 +13,11 @@ export function SquarePi({ size = 24, ...props }: IconProps) {
       width={size}
       height={size}
       fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
       aria-hidden="true"
       focusable="false"
       {...props}
     >
-      <path d="M3 6C3 4.3431 4.3431 3 6 3L18 3C19.6569 3 21 4.3431 21 6L21 18C21 19.6569 19.6569 21 18 21L6 21C4.3431 21 3 19.6569 3 18ZM7 8.5L17 8.5M10 8.5L10 15.5M14 8.5L14 14C14 14.8285 14.6716 15.5 15.5 15.5" fill="none"/>
+      <path d="M18 2C20.2091 2 22 3.7909 22 6L22 18C22 20.2091 20.2091 22 18 22L6 22C3.7909 22 2 20.2091 2 18L2 6C2 3.7909 3.7909 2 6 2L18 2ZM7 7.5C6.44772 7.5 6 7.94772 6 8.5C6 9.05228 6.44772 9.5 7 9.5L9 9.5L9 15.5C9 16.0523 9.44772 16.5 10 16.5C10.5523 16.5 11 16.0523 11 15.5L11 9.5L13 9.5L13 14C13 15.3808 14.1194 16.5 15.5 16.5C16.0523 16.5 16.5 16.0523 16.5 15.5C16.5 14.9477 16.0523 14.5 15.5 14.5C15.2238 14.5 15 14.2762 15 14L15 9.5L17 9.5C17.5523 9.5 18 9.05228 18 8.5C18 7.94772 17.5523 7.5 17 7.5L7 7.5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd"/>
     </svg>
   )
 }
