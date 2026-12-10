@@ -21,6 +21,7 @@ export function Angle({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
+      <path d="M3 21L6.4082 12.9502C9.4572 14.4747 11.3832 17.5911 11.3832 21Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
       <path d="M22 21L3 21L11.6523 2.4222M6.4082 12.9502C9.4572 14.4747 11.3832 17.5911 11.3832 21" fill="none"/>
     </svg>
   )
