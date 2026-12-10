@@ -736,7 +736,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 28552
+      "bytes": 31268
     },
     {
       "file": "ai-35.html",
@@ -784,7 +784,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 27940
+      "bytes": 29157
     },
     {
       "file": "ai-39.html",
@@ -1624,7 +1624,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34607
+      "bytes": 35425
     },
     {
       "file": "commerce-10.html",
@@ -1647,8 +1647,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38691
+      "variants": 40,
+      "bytes": 33707
     },
     {
       "file": "commerce-12.html",
@@ -1659,8 +1659,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 32863
+      "variants": 40,
+      "bytes": 40797
     },
     {
       "file": "commerce-13.html",
@@ -6060,7 +6060,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 262286
+      "bytes": 279642
     },
     {
       "file": "changelog-earlier.html",
