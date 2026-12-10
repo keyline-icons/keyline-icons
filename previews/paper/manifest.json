@@ -323,7 +323,7 @@
       "artboard": "AI",
       "category": "AI",
       "part": 1,
-      "parts": 46,
+      "parts": 47,
       "into": "artboard",
       "width": 742,
       "icons": 119,
@@ -335,7 +335,7 @@
       "artboard": "AI",
       "category": "AI",
       "part": 2,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -347,55 +347,55 @@
       "artboard": "AI",
       "category": "AI",
       "part": 3,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 40557
+      "variants": 24,
+      "bytes": 35825
     },
     {
       "file": "ai-4.html",
       "artboard": "AI",
       "category": "AI",
       "part": 4,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35674
+      "bytes": 34459
     },
     {
       "file": "ai-5.html",
       "artboard": "AI",
       "category": "AI",
       "part": 5,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38328
+      "bytes": 39625
     },
     {
       "file": "ai-6.html",
       "artboard": "AI",
       "category": "AI",
       "part": 6,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 16,
-      "bytes": 25428
+      "variants": 24,
+      "bytes": 30652
     },
     {
       "file": "ai-7.html",
       "artboard": "AI",
       "category": "AI",
       "part": 7,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -407,19 +407,19 @@
       "artboard": "AI",
       "category": "AI",
       "part": 8,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 36195
+      "bytes": 37991
     },
     {
       "file": "ai-9.html",
       "artboard": "AI",
       "category": "AI",
       "part": 9,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -431,67 +431,79 @@
       "artboard": "AI",
       "category": "AI",
       "part": 10,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 29474
+      "bytes": 30224
     },
     {
       "file": "ai-11.html",
       "artboard": "AI",
       "category": "AI",
       "part": 11,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 40733
+      "variants": 16,
+      "bytes": 29906
     },
     {
       "file": "ai-12.html",
       "artboard": "AI",
       "category": "AI",
       "part": 12,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 38478
+      "bytes": 37861
     },
     {
       "file": "ai-13.html",
       "artboard": "AI",
       "category": "AI",
       "part": 13,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 39845
+      "bytes": 39101
     },
     {
       "file": "ai-14.html",
       "artboard": "AI",
       "category": "AI",
       "part": 14,
-      "parts": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 40869
+      "variants": 16,
+      "bytes": 29103
     },
     {
       "file": "ai-15.html",
       "artboard": "AI",
       "category": "AI",
       "part": 15,
-      "parts": 46,
+      "parts": 47,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 16,
+      "bytes": 25404
+    },
+    {
+      "file": "ai-16.html",
+      "artboard": "AI",
+      "category": "AI",
+      "part": 16,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -499,11 +511,11 @@
       "bytes": 32169
     },
     {
-      "file": "ai-16.html",
+      "file": "ai-17.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 16,
-      "parts": 46,
+      "part": 17,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -511,11 +523,11 @@
       "bytes": 40008
     },
     {
-      "file": "ai-17.html",
+      "file": "ai-18.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 17,
-      "parts": 46,
+      "part": 18,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -523,11 +535,11 @@
       "bytes": 38628
     },
     {
-      "file": "ai-18.html",
+      "file": "ai-19.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 18,
-      "parts": 46,
+      "part": 19,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -535,11 +547,11 @@
       "bytes": 40905
     },
     {
-      "file": "ai-19.html",
+      "file": "ai-20.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 19,
-      "parts": 46,
+      "part": 20,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -547,11 +559,11 @@
       "bytes": 27796
     },
     {
-      "file": "ai-20.html",
+      "file": "ai-21.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 20,
-      "parts": 46,
+      "part": 21,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -559,11 +571,11 @@
       "bytes": 39951
     },
     {
-      "file": "ai-21.html",
+      "file": "ai-22.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 21,
-      "parts": 46,
+      "part": 22,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -571,11 +583,11 @@
       "bytes": 27942
     },
     {
-      "file": "ai-22.html",
+      "file": "ai-23.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 22,
-      "parts": 46,
+      "part": 23,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -583,11 +595,11 @@
       "bytes": 30868
     },
     {
-      "file": "ai-23.html",
+      "file": "ai-24.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 23,
-      "parts": 46,
+      "part": 24,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -595,11 +607,11 @@
       "bytes": 40724
     },
     {
-      "file": "ai-24.html",
+      "file": "ai-25.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 24,
-      "parts": 46,
+      "part": 25,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -607,11 +619,11 @@
       "bytes": 27872
     },
     {
-      "file": "ai-25.html",
+      "file": "ai-26.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 25,
-      "parts": 46,
+      "part": 26,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -619,11 +631,11 @@
       "bytes": 40160
     },
     {
-      "file": "ai-26.html",
+      "file": "ai-27.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 26,
-      "parts": 46,
+      "part": 27,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -631,11 +643,11 @@
       "bytes": 28932
     },
     {
-      "file": "ai-27.html",
+      "file": "ai-28.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 27,
-      "parts": 46,
+      "part": 28,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -643,11 +655,11 @@
       "bytes": 27923
     },
     {
-      "file": "ai-28.html",
+      "file": "ai-29.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 28,
-      "parts": 46,
+      "part": 29,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -655,11 +667,11 @@
       "bytes": 39590
     },
     {
-      "file": "ai-29.html",
+      "file": "ai-30.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 29,
-      "parts": 46,
+      "part": 30,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -667,11 +679,11 @@
       "bytes": 29657
     },
     {
-      "file": "ai-30.html",
+      "file": "ai-31.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 30,
-      "parts": 46,
+      "part": 31,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -679,11 +691,11 @@
       "bytes": 39349
     },
     {
-      "file": "ai-31.html",
+      "file": "ai-32.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 31,
-      "parts": 46,
+      "part": 32,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -691,11 +703,11 @@
       "bytes": 35099
     },
     {
-      "file": "ai-32.html",
+      "file": "ai-33.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 32,
-      "parts": 46,
+      "part": 33,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -703,11 +715,11 @@
       "bytes": 38420
     },
     {
-      "file": "ai-33.html",
+      "file": "ai-34.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 33,
-      "parts": 46,
+      "part": 34,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -715,11 +727,11 @@
       "bytes": 28064
     },
     {
-      "file": "ai-34.html",
+      "file": "ai-35.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 34,
-      "parts": 46,
+      "part": 35,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -727,11 +739,11 @@
       "bytes": 40170
     },
     {
-      "file": "ai-35.html",
+      "file": "ai-36.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 35,
-      "parts": 46,
+      "part": 36,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -739,11 +751,11 @@
       "bytes": 39479
     },
     {
-      "file": "ai-36.html",
+      "file": "ai-37.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 36,
-      "parts": 46,
+      "part": 37,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -751,11 +763,11 @@
       "bytes": 39872
     },
     {
-      "file": "ai-37.html",
+      "file": "ai-38.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 37,
-      "parts": 46,
+      "part": 38,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -763,11 +775,11 @@
       "bytes": 29977
     },
     {
-      "file": "ai-38.html",
+      "file": "ai-39.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 38,
-      "parts": 46,
+      "part": 39,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -775,11 +787,11 @@
       "bytes": 29140
     },
     {
-      "file": "ai-39.html",
+      "file": "ai-40.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 39,
-      "parts": 46,
+      "part": 40,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -787,11 +799,11 @@
       "bytes": 38386
     },
     {
-      "file": "ai-40.html",
+      "file": "ai-41.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 40,
-      "parts": 46,
+      "part": 41,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -799,11 +811,11 @@
       "bytes": 32316
     },
     {
-      "file": "ai-41.html",
+      "file": "ai-42.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 41,
-      "parts": 46,
+      "part": 42,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -811,11 +823,11 @@
       "bytes": 40846
     },
     {
-      "file": "ai-42.html",
+      "file": "ai-43.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 42,
-      "parts": 46,
+      "part": 43,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -823,11 +835,11 @@
       "bytes": 27173
     },
     {
-      "file": "ai-43.html",
+      "file": "ai-44.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 43,
-      "parts": 46,
+      "part": 44,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -835,11 +847,11 @@
       "bytes": 27991
     },
     {
-      "file": "ai-44.html",
+      "file": "ai-45.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 44,
-      "parts": 46,
+      "part": 45,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -847,11 +859,11 @@
       "bytes": 27617
     },
     {
-      "file": "ai-45.html",
+      "file": "ai-46.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 45,
-      "parts": 46,
+      "part": 46,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -859,11 +871,11 @@
       "bytes": 31614
     },
     {
-      "file": "ai-46.html",
+      "file": "ai-47.html",
       "artboard": "AI",
       "category": "AI",
-      "part": 46,
-      "parts": 46,
+      "part": 47,
+      "parts": 47,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4564,7 +4576,7 @@
       "width": 742,
       "icons": 14,
       "variants": 32,
-      "bytes": 36471
+      "bytes": 38219
     },
     {
       "file": "science-2.html",
@@ -4636,7 +4648,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 36434
+      "bytes": 37696
     },
     {
       "file": "shapes-4.html",
@@ -5200,7 +5212,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36372
+      "bytes": 38134
     },
     {
       "file": "time-4.html",
@@ -5223,8 +5235,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38397
+      "variants": 40,
+      "bytes": 38192
     },
     {
       "file": "time-6.html",
@@ -5236,7 +5248,7 @@
       "width": 742,
       "icons": 0,
       "variants": 64,
-      "bytes": 37395
+      "bytes": 37742
     },
     {
       "file": "time-7.html",
@@ -5248,7 +5260,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37391
+      "bytes": 36354
     },
     {
       "file": "time-8.html",
@@ -5260,7 +5272,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37555
+      "bytes": 37727
     },
     {
       "file": "time-9.html",
@@ -5272,7 +5284,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37994
+      "bytes": 37070
     },
     {
       "file": "time-10.html",
@@ -5284,7 +5296,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39783
+      "bytes": 38681
     },
     {
       "file": "time-11.html",
@@ -5295,8 +5307,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 5577
+      "variants": 16,
+      "bytes": 12936
     },
     {
       "file": "tools-1.html",
@@ -5776,7 +5788,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 33250
+      "bytes": 35460
     },
     {
       "file": "web-4.html",
@@ -5787,8 +5799,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 39618
+      "variants": 40,
+      "bytes": 39769
     },
     {
       "file": "web-5.html",
@@ -5800,7 +5812,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38967
+      "bytes": 26635
     },
     {
       "file": "web-6.html",
@@ -5811,8 +5823,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 36550
+      "variants": 32,
+      "bytes": 38498
     },
     {
       "file": "web-7.html",
@@ -5823,8 +5835,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 32711
+      "variants": 40,
+      "bytes": 40848
     },
     {
       "file": "web-8.html",
@@ -5835,8 +5847,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 30384
+      "variants": 40,
+      "bytes": 37314
     },
     {
       "file": "web-9.html",
@@ -6036,7 +6048,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 142476
+      "bytes": 143424
     },
     {
       "file": "changelog-earlier.html",
