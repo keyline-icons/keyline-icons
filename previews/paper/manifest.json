@@ -123,8 +123,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 39659
+      "variants": 16,
+      "bytes": 31365
     },
     {
       "file": "actions-10.html",
@@ -135,8 +135,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 25881
+      "variants": 40,
+      "bytes": 35931
     },
     {
       "file": "actions-11.html",
@@ -556,7 +556,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 27796
+      "bytes": 29294
     },
     {
       "file": "ai-21.html",
@@ -568,7 +568,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 39951
+      "bytes": 40747
     },
     {
       "file": "ai-22.html",
@@ -4119,8 +4119,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40330
+      "variants": 40,
+      "bytes": 31617
     },
     {
       "file": "media-8.html",
@@ -4131,8 +4131,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38387
+      "variants": 48,
+      "bytes": 37622
     },
     {
       "file": "media-9.html",
@@ -4144,7 +4144,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36669
+      "bytes": 25191
     },
     {
       "file": "media-10.html",
@@ -4155,8 +4155,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 38180
+      "variants": 32,
+      "bytes": 37396
     },
     {
       "file": "media-11.html",
@@ -4168,7 +4168,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40738
+      "bytes": 40419
     },
     {
       "file": "media-12.html",
@@ -4180,7 +4180,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36680
+      "bytes": 35830
     },
     {
       "file": "media-13.html",
@@ -4192,7 +4192,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38576
+      "bytes": 40143
     },
     {
       "file": "media-14.html",
@@ -4203,8 +4203,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38290
+      "variants": 40,
+      "bytes": 35253
     },
     {
       "file": "media-15.html",
@@ -4215,8 +4215,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 36361
+      "variants": 40,
+      "bytes": 38731
     },
     {
       "file": "media-16.html",
@@ -4227,8 +4227,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 39954
+      "variants": 48,
+      "bytes": 40633
     },
     {
       "file": "media-17.html",
@@ -4240,7 +4240,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 40870
+      "bytes": 40576
     },
     {
       "file": "media-18.html",
@@ -4252,7 +4252,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37123
+      "bytes": 35607
     },
     {
       "file": "media-19.html",
@@ -4263,8 +4263,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 72,
-      "bytes": 39549
+      "variants": 56,
+      "bytes": 39814
     },
     {
       "file": "media-20.html",
@@ -4275,8 +4275,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 34012
+      "variants": 72,
+      "bytes": 38719
     },
     {
       "file": "media-21.html",
@@ -4288,7 +4288,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 39921
+      "bytes": 40476
     },
     {
       "file": "media-22.html",
@@ -4300,7 +4300,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 36866
+      "bytes": 32910
     },
     {
       "file": "media-23.html",
@@ -4312,7 +4312,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37349
+      "bytes": 33892
     },
     {
       "file": "media-24.html",
@@ -4335,8 +4335,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 5552
+      "variants": 40,
+      "bytes": 31867
     },
     {
       "file": "nature-1.html",
@@ -4996,7 +4996,7 @@
       "width": 742,
       "icons": 16,
       "variants": 32,
-      "bytes": 31377
+      "bytes": 31071
     },
     {
       "file": "stationery-2.html",
@@ -6048,7 +6048,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 148323
+      "bytes": 166622
     },
     {
       "file": "changelog-earlier.html",
