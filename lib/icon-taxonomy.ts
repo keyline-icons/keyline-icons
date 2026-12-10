@@ -170,7 +170,7 @@ export const CATEGORIES = [
     // is a shape, filed in Shapes. Each prefix had taken the new name before its own shelf could.
     // `copy` is anchored since 3.3.0 for the same reason: `copyright` is the legal mark, filed in Law.
     match: /^(file|folder|copy(-|$)|paperclip|bin(?!oculars|ary$)|archive|book(?!mark)|pen(?!cil|tagon(-|$))|(square|circle)-pen|newspaper$|clipboard|paste$|save(-|$)|library-big$|scroll$)/,
-    blurb: "Documents, folders, books, a scroll, a newspaper, copies, clipboards, the floppy disk, the paperclip and the bin.",
+    blurb: "Documents and their formats, folders, books, a scroll, a newspaper, copies, clipboards, the floppy disk, the paperclip and the bin.",
   },
   {
     label: "Time",
@@ -291,7 +291,7 @@ export const CATEGORIES = [
     // wherever the two disagree — the same call the taxonomy makes for `wifi`.
     label: "Media",
     match:
-      /^(?:aperture|capture|clapperboard|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
+      /^(?:aperture|capture|clapperboard|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
     // `earbuds` and `airpods` beside `headphones`, 13 Sep 2026: what you listen
     // through files where listening does, not with the phone they pair to.
     // `keyframes`, the aspect ratios and `aspect-ratio` joined on 11 Oct 2026
@@ -299,8 +299,11 @@ export const CATEGORIES = [
     // and photos are.
     // `speaker`, `boom-box`, `cassette-tape` and `satellite-dish` joined on 25 Oct 2026 (2.2.0): what
     // plays sound and what it plays, beside the radio, and the dish that takes a broadcast in.
+    // The resolution badges and `gif` joined on 10 Dec 2026 (3.5.0): the quality a video plays at
+    // and the looping image, labels in a frame, filed with what they label rather than with the
+    // file formats, which are documents.
     blurb:
-      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard and the theatre mask, the sound and image marks, the aperture and the easing curves, and what you listen through.",
+      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard and the theatre mask, the sound and image marks, the aperture and the easing curves, the resolution badges and the GIF, and what you listen through.",
   },
   // `activity` is a pulse trace, not a transport control — it reads against the
   // bar charts and the signal bars, which is where the design file files it too.

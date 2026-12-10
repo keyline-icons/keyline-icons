@@ -1,0 +1,29 @@
+import type { SVGProps } from "react"
+
+type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string
+}
+
+export function FileBmp({ size = 24, ...props }: IconProps) {
+  const k = (Number(props.strokeWidth ?? 2) || 2) / 2
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="butt"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+      {...props}
+    >
+      <path d="M4 12L4 2L14 2L20 8L20 12M14 2L14 8L20 8"/>
+      <path d="M1.75 22.25L1.75 15.25L3.754 15.25C4.7205 15.25 5.504 16.0335 5.504 17C5.504 17.9665 4.7205 18.75 3.754 18.75L1.75 18.75M3.754 18.75L4.154 18.75C5.1205 18.75 5.904 19.5335 5.904 20.5C5.904 21.4665 5.1205 22.25 4.154 22.25L1.75 22.25M9.404 23L9.404 15.25L12.0002 19.59L14.5963 15.25L14.5963 23M18.096 23L18.096 15.25L20.22 15.25C21.3411 15.25 22.25 16.1589 22.25 17.28C22.25 18.4011 21.3411 19.31 20.22 19.31L18.096 19.31" strokeWidth={1.5 * k}/>
+    </svg>
+  )
+}

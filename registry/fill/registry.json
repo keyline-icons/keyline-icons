@@ -12910,6 +12910,34 @@
       ]
     },
     {
+      "name": "fill/file-aac",
+      "type": "registry:component",
+      "title": "FileAac",
+      "description": "FileAac, the fill drawing of file-aac on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-aac: https://keylineicons.com/icons/file-aac",
+      "files": [
+        {
+          "path": "icons/file-aac.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-aac.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-ai",
+      "type": "registry:component",
+      "title": "FileAi",
+      "description": "FileAi, the fill drawing of file-ai on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-ai: https://keylineicons.com/icons/file-ai",
+      "files": [
+        {
+          "path": "icons/file-ai.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-ai.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-alert",
       "type": "registry:component",
       "title": "FileAlert",
@@ -12994,6 +13022,20 @@
       ]
     },
     {
+      "name": "fill/file-bmp",
+      "type": "registry:component",
+      "title": "FileBmp",
+      "description": "FileBmp, the fill drawing of file-bmp on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-bmp: https://keylineicons.com/icons/file-bmp",
+      "files": [
+        {
+          "path": "icons/file-bmp.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-bmp.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-chart-column",
       "type": "registry:component",
       "title": "FileChartColumn",
@@ -13050,6 +13092,48 @@
       ]
     },
     {
+      "name": "fill/file-cs",
+      "type": "registry:component",
+      "title": "FileCs",
+      "description": "FileCs, the fill drawing of file-cs on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-cs: https://keylineicons.com/icons/file-cs",
+      "files": [
+        {
+          "path": "icons/file-cs.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-cs.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-css",
+      "type": "registry:component",
+      "title": "FileCss",
+      "description": "FileCss, the fill drawing of file-css on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-css: https://keylineicons.com/icons/file-css",
+      "files": [
+        {
+          "path": "icons/file-css.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-css.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-csv",
+      "type": "registry:component",
+      "title": "FileCsv",
+      "description": "FileCsv, the fill drawing of file-csv on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-csv: https://keylineicons.com/icons/file-csv",
+      "files": [
+        {
+          "path": "icons/file-csv.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-csv.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-diff",
       "type": "registry:component",
       "title": "FileDiff",
@@ -13060,6 +13144,76 @@
           "path": "icons/file-diff.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-diff.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-doc",
+      "type": "registry:component",
+      "title": "FileDoc",
+      "description": "FileDoc, the fill drawing of file-doc on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-doc: https://keylineicons.com/icons/file-doc",
+      "files": [
+        {
+          "path": "icons/file-doc.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-doc.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-exe",
+      "type": "registry:component",
+      "title": "FileExe",
+      "description": "FileExe, the fill drawing of file-exe on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-exe: https://keylineicons.com/icons/file-exe",
+      "files": [
+        {
+          "path": "icons/file-exe.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-exe.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-gif",
+      "type": "registry:component",
+      "title": "FileGif",
+      "description": "FileGif, the fill drawing of file-gif on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-gif: https://keylineicons.com/icons/file-gif",
+      "files": [
+        {
+          "path": "icons/file-gif.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-gif.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-heic",
+      "type": "registry:component",
+      "title": "FileHeic",
+      "description": "FileHeic, the fill drawing of file-heic on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-heic: https://keylineicons.com/icons/file-heic",
+      "files": [
+        {
+          "path": "icons/file-heic.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-heic.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-html",
+      "type": "registry:component",
+      "title": "FileHtml",
+      "description": "FileHtml, the fill drawing of file-html on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-html: https://keylineicons.com/icons/file-html",
+      "files": [
+        {
+          "path": "icons/file-html.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-html.tsx"
         }
       ]
     },
@@ -13078,6 +13232,90 @@
       ]
     },
     {
+      "name": "fill/file-java",
+      "type": "registry:component",
+      "title": "FileJava",
+      "description": "FileJava, the fill drawing of file-java on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-java: https://keylineicons.com/icons/file-java",
+      "files": [
+        {
+          "path": "icons/file-java.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-java.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-jpg",
+      "type": "registry:component",
+      "title": "FileJpg",
+      "description": "FileJpg, the fill drawing of file-jpg on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-jpg: https://keylineicons.com/icons/file-jpg",
+      "files": [
+        {
+          "path": "icons/file-jpg.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-jpg.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-js",
+      "type": "registry:component",
+      "title": "FileJs",
+      "description": "FileJs, the fill drawing of file-js on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-js: https://keylineicons.com/icons/file-js",
+      "files": [
+        {
+          "path": "icons/file-js.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-js.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-json",
+      "type": "registry:component",
+      "title": "FileJson",
+      "description": "FileJson, the fill drawing of file-json on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-json: https://keylineicons.com/icons/file-json",
+      "files": [
+        {
+          "path": "icons/file-json.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-json.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-jsx",
+      "type": "registry:component",
+      "title": "FileJsx",
+      "description": "FileJsx, the fill drawing of file-jsx on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-jsx: https://keylineicons.com/icons/file-jsx",
+      "files": [
+        {
+          "path": "icons/file-jsx.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-jsx.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-key",
+      "type": "registry:component",
+      "title": "FileKey",
+      "description": "FileKey, the fill drawing of file-key on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-key: https://keylineicons.com/icons/file-key",
+      "files": [
+        {
+          "path": "icons/file-key.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-key.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-lock",
       "type": "registry:component",
       "title": "FileLock",
@@ -13088,6 +13326,48 @@
           "path": "icons/file-lock.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-lock.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-m4p",
+      "type": "registry:component",
+      "title": "FileM4p",
+      "description": "FileM4p, the fill drawing of file-m4p on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-m4p: https://keylineicons.com/icons/file-m4p",
+      "files": [
+        {
+          "path": "icons/file-m4p.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-m4p.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-md",
+      "type": "registry:component",
+      "title": "FileMd",
+      "description": "FileMd, the fill drawing of file-md on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-md: https://keylineicons.com/icons/file-md",
+      "files": [
+        {
+          "path": "icons/file-md.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-md.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-mdx",
+      "type": "registry:component",
+      "title": "FileMdx",
+      "description": "FileMdx, the fill drawing of file-mdx on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-mdx: https://keylineicons.com/icons/file-mdx",
+      "files": [
+        {
+          "path": "icons/file-mdx.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-mdx.tsx"
         }
       ]
     },
@@ -13106,6 +13386,48 @@
       ]
     },
     {
+      "name": "fill/file-mov",
+      "type": "registry:component",
+      "title": "FileMov",
+      "description": "FileMov, the fill drawing of file-mov on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-mov: https://keylineicons.com/icons/file-mov",
+      "files": [
+        {
+          "path": "icons/file-mov.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-mov.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-mp3",
+      "type": "registry:component",
+      "title": "FileMp3",
+      "description": "FileMp3, the fill drawing of file-mp3 on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-mp3: https://keylineicons.com/icons/file-mp3",
+      "files": [
+        {
+          "path": "icons/file-mp3.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-mp3.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-mp4",
+      "type": "registry:component",
+      "title": "FileMp4",
+      "description": "FileMp4, the fill drawing of file-mp4 on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-mp4: https://keylineicons.com/icons/file-mp4",
+      "files": [
+        {
+          "path": "icons/file-mp4.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-mp4.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-off",
       "type": "registry:component",
       "title": "FileOff",
@@ -13116,6 +13438,48 @@
           "path": "icons/file-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-otf",
+      "type": "registry:component",
+      "title": "FileOtf",
+      "description": "FileOtf, the fill drawing of file-otf on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-otf: https://keylineicons.com/icons/file-otf",
+      "files": [
+        {
+          "path": "icons/file-otf.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-otf.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-pdf",
+      "type": "registry:component",
+      "title": "FilePdf",
+      "description": "FilePdf, the fill drawing of file-pdf on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-pdf: https://keylineicons.com/icons/file-pdf",
+      "files": [
+        {
+          "path": "icons/file-pdf.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-pdf.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-php",
+      "type": "registry:component",
+      "title": "FilePhp",
+      "description": "FilePhp, the fill drawing of file-php on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-php: https://keylineicons.com/icons/file-php",
+      "files": [
+        {
+          "path": "icons/file-php.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-php.tsx"
         }
       ]
     },
@@ -13134,6 +13498,62 @@
       ]
     },
     {
+      "name": "fill/file-png",
+      "type": "registry:component",
+      "title": "FilePng",
+      "description": "FilePng, the fill drawing of file-png on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-png: https://keylineicons.com/icons/file-png",
+      "files": [
+        {
+          "path": "icons/file-png.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-png.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-ppt",
+      "type": "registry:component",
+      "title": "FilePpt",
+      "description": "FilePpt, the fill drawing of file-ppt on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-ppt: https://keylineicons.com/icons/file-ppt",
+      "files": [
+        {
+          "path": "icons/file-ppt.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-ppt.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-psd",
+      "type": "registry:component",
+      "title": "FilePsd",
+      "description": "FilePsd, the fill drawing of file-psd on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-psd: https://keylineicons.com/icons/file-psd",
+      "files": [
+        {
+          "path": "icons/file-psd.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-psd.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-py",
+      "type": "registry:component",
+      "title": "FilePy",
+      "description": "FilePy, the fill drawing of file-py on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-py: https://keylineicons.com/icons/file-py",
+      "files": [
+        {
+          "path": "icons/file-py.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-py.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-question",
       "type": "registry:component",
       "title": "FileQuestion",
@@ -13148,6 +13568,34 @@
       ]
     },
     {
+      "name": "fill/file-raw",
+      "type": "registry:component",
+      "title": "FileRaw",
+      "description": "FileRaw, the fill drawing of file-raw on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-raw: https://keylineicons.com/icons/file-raw",
+      "files": [
+        {
+          "path": "icons/file-raw.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-raw.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-rb",
+      "type": "registry:component",
+      "title": "FileRb",
+      "description": "FileRb, the fill drawing of file-rb on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-rb: https://keylineicons.com/icons/file-rb",
+      "files": [
+        {
+          "path": "icons/file-rb.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-rb.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-search",
       "type": "registry:component",
       "title": "FileSearch",
@@ -13158,6 +13606,20 @@
           "path": "icons/file-search.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-search.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-sh",
+      "type": "registry:component",
+      "title": "FileSh",
+      "description": "FileSh, the fill drawing of file-sh on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-sh: https://keylineicons.com/icons/file-sh",
+      "files": [
+        {
+          "path": "icons/file-sh.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-sh.tsx"
         }
       ]
     },
@@ -13204,6 +13666,34 @@
       ]
     },
     {
+      "name": "fill/file-sql",
+      "type": "registry:component",
+      "title": "FileSql",
+      "description": "FileSql, the fill drawing of file-sql on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-sql: https://keylineicons.com/icons/file-sql",
+      "files": [
+        {
+          "path": "icons/file-sql.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-sql.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-svg",
+      "type": "registry:component",
+      "title": "FileSvg",
+      "description": "FileSvg, the fill drawing of file-svg on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-svg: https://keylineicons.com/icons/file-svg",
+      "files": [
+        {
+          "path": "icons/file-svg.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-svg.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-terminal",
       "type": "registry:component",
       "title": "FileTerminal",
@@ -13228,6 +13718,62 @@
           "path": "icons/file-text.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-text.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-tiff",
+      "type": "registry:component",
+      "title": "FileTiff",
+      "description": "FileTiff, the fill drawing of file-tiff on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-tiff: https://keylineicons.com/icons/file-tiff",
+      "files": [
+        {
+          "path": "icons/file-tiff.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-tiff.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-tsx",
+      "type": "registry:component",
+      "title": "FileTsx",
+      "description": "FileTsx, the fill drawing of file-tsx on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-tsx: https://keylineicons.com/icons/file-tsx",
+      "files": [
+        {
+          "path": "icons/file-tsx.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-tsx.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-ttf",
+      "type": "registry:component",
+      "title": "FileTtf",
+      "description": "FileTtf, the fill drawing of file-ttf on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-ttf: https://keylineicons.com/icons/file-ttf",
+      "files": [
+        {
+          "path": "icons/file-ttf.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-ttf.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-txt",
+      "type": "registry:component",
+      "title": "FileTxt",
+      "description": "FileTxt, the fill drawing of file-txt on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-txt: https://keylineicons.com/icons/file-txt",
+      "files": [
+        {
+          "path": "icons/file-txt.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-txt.tsx"
         }
       ]
     },
@@ -13274,6 +13820,20 @@
       ]
     },
     {
+      "name": "fill/file-wav",
+      "type": "registry:component",
+      "title": "FileWav",
+      "description": "FileWav, the fill drawing of file-wav on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-wav: https://keylineicons.com/icons/file-wav",
+      "files": [
+        {
+          "path": "icons/file-wav.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-wav.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-x",
       "type": "registry:component",
       "title": "FileX",
@@ -13284,6 +13844,48 @@
           "path": "icons/file-x.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-x.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-xls",
+      "type": "registry:component",
+      "title": "FileXls",
+      "description": "FileXls, the fill drawing of file-xls on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-xls: https://keylineicons.com/icons/file-xls",
+      "files": [
+        {
+          "path": "icons/file-xls.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-xls.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-xml",
+      "type": "registry:component",
+      "title": "FileXml",
+      "description": "FileXml, the fill drawing of file-xml on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-xml: https://keylineicons.com/icons/file-xml",
+      "files": [
+        {
+          "path": "icons/file-xml.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-xml.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-yml",
+      "type": "registry:component",
+      "title": "FileYml",
+      "description": "FileYml, the fill drawing of file-yml on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-yml: https://keylineicons.com/icons/file-yml",
+      "files": [
+        {
+          "path": "icons/file-yml.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-yml.tsx"
         }
       ]
     },
@@ -14936,6 +15538,20 @@
           "path": "icons/ghost.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/ghost.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/gif",
+      "type": "registry:component",
+      "title": "Gif",
+      "description": "Gif, the fill drawing of gif on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of gif: https://keylineicons.com/icons/gif",
+      "files": [
+        {
+          "path": "icons/gif.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/gif.tsx"
         }
       ]
     },
@@ -25030,6 +25646,90 @@
           "path": "icons/reply-all.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/reply-all.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/resolution-2k",
+      "type": "registry:component",
+      "title": "Resolution2k",
+      "description": "Resolution2k, the fill drawing of resolution-2k on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of resolution-2k: https://keylineicons.com/icons/resolution-2k",
+      "files": [
+        {
+          "path": "icons/resolution-2k.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/resolution-2k.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/resolution-4k",
+      "type": "registry:component",
+      "title": "Resolution4k",
+      "description": "Resolution4k, the fill drawing of resolution-4k on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of resolution-4k: https://keylineicons.com/icons/resolution-4k",
+      "files": [
+        {
+          "path": "icons/resolution-4k.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/resolution-4k.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/resolution-5k",
+      "type": "registry:component",
+      "title": "Resolution5k",
+      "description": "Resolution5k, the fill drawing of resolution-5k on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of resolution-5k: https://keylineicons.com/icons/resolution-5k",
+      "files": [
+        {
+          "path": "icons/resolution-5k.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/resolution-5k.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/resolution-8k",
+      "type": "registry:component",
+      "title": "Resolution8k",
+      "description": "Resolution8k, the fill drawing of resolution-8k on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of resolution-8k: https://keylineicons.com/icons/resolution-8k",
+      "files": [
+        {
+          "path": "icons/resolution-8k.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/resolution-8k.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/resolution-hd",
+      "type": "registry:component",
+      "title": "ResolutionHd",
+      "description": "ResolutionHd, the fill drawing of resolution-hd on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of resolution-hd: https://keylineicons.com/icons/resolution-hd",
+      "files": [
+        {
+          "path": "icons/resolution-hd.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/resolution-hd.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/resolution-sd",
+      "type": "registry:component",
+      "title": "ResolutionSd",
+      "description": "ResolutionSd, the fill drawing of resolution-sd on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of resolution-sd: https://keylineicons.com/icons/resolution-sd",
+      "files": [
+        {
+          "path": "icons/resolution-sd.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/resolution-sd.tsx"
         }
       ]
     },

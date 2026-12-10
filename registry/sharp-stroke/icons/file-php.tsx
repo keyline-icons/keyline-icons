@@ -1,0 +1,29 @@
+import type { SVGProps } from "react"
+
+type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string
+}
+
+export function FilePhp({ size = 24, ...props }: IconProps) {
+  const k = (Number(props.strokeWidth ?? 2) || 2) / 2
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="butt"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+      {...props}
+    >
+      <path d="M4 12L4 2L14 2L20 8L20 12M14 2L14 8L20 8"/>
+      <path d="M2.75 23L2.75 15.25L4.553 15.25C5.6741 15.25 6.583 16.1589 6.583 17.28C6.583 18.4011 5.6741 19.31 4.553 19.31L2.75 19.31M10.083 14.5L10.083 23M13.9163 14.5L13.9163 23M10.083 18.75L13.9163 18.75M17.417 23L17.417 15.25L19.22 15.25C20.3411 15.25 21.25 16.1589 21.25 17.28C21.25 18.4011 20.3411 19.31 19.22 19.31L17.417 19.31" strokeWidth={1.5 * k}/>
+    </svg>
+  )
+}

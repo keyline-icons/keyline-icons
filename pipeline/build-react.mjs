@@ -402,16 +402,31 @@ async function build(style, corners, target = "web") {
     const root = attrs(open).filter(([k]) => !ROOT_DROP.has(k))
 
     const own = new Set()
+    // A path that names its own width keeps it in proportion to the root's,
+    // so `strokeWidth` moves it too: the file-format labels are 1.5 under a 2
+    // outline (3.5.0), and written as a constant they stayed 1.5 at every
+    // weight, heavier than the outline at 1. The site's renderer and copy
+    // panel scale the same way (`scaleStrokes` in components/glyph.tsx).
+    const rootWidth = parseFloat(root.find(([k]) => k === "stroke-width")?.[1] ?? "")
+    let scaled = false
     const body = [...src.matchAll(TAG)]
       .map(([, el, chunk]) => {
         used.add(tag(el))
         own.add(tag(el))
-        return `      <${tag(el)}${jsxAttrs(attrs(chunk))} />`
+        const pairs = attrs(chunk)
+        const width = rootWidth ? pairs.find(([k]) => k === "stroke-width") : undefined
+        if (!width) return `      <${tag(el)}${jsxAttrs(pairs)} />`
+        scaled = true
+        const rest = jsxAttrs(pairs.filter(([k]) => k !== "stroke-width"))
+        return `      <${tag(el)}${rest} strokeWidth={${width[1]} * k} />`
       })
       .join("\n")
 
     const component =
       `export function ${pascal(name)}(props: IconProps) {\n` +
+      (scaled
+        ? `  const k = (Number(props.strokeWidth ?? ${rootWidth}) || ${rootWidth}) / ${rootWidth}\n`
+        : "") +
       `  return (\n` +
       `    <Icon${jsxAttrs(root)} {...props}>\n` +
       `${body}\n` +

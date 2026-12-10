@@ -6,7 +6,7 @@
  * snippet that drifts from the package it tells you to install is worse than no
  * snippet at all. One file, so a rename of the scope reaches all of them.
  */
-import type { Corners, Style, StyleArt } from "@/components/glyph"
+import { scaleStrokes, type Corners, type Style, type StyleArt } from "@/components/glyph"
 
 export const FORMATS = [
   { value: "svg", label: "SVG", lang: "html" },
@@ -160,7 +160,7 @@ function svgSnippet(art: StyleArt, { size, stroke }: Options) {
 
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"` +
-    ` viewBox="0 0 24 24"${attrs}>\n  ${art.body}\n</svg>`
+    ` viewBox="0 0 24 24"${attrs}>\n  ${scaleStrokes(art, stroke)}\n</svg>`
   )
 }
 
@@ -171,7 +171,7 @@ function jsxSnippet(art: StyleArt, { size, stroke }: Options) {
 
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"` +
-    ` viewBox="0 0 24 24"${attrs}>\n  ${camelizeAttrs(art.body)}\n</svg>`
+    ` viewBox="0 0 24 24"${attrs}>\n  ${camelizeAttrs(scaleStrokes(art, stroke))}\n</svg>`
   )
 }
 

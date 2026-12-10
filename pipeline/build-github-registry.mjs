@@ -85,7 +85,13 @@ function emitComponent(name, { root, body }) {
         : `      ${jsx}="${value}"`
     })
     .join("\n")
+  // A path that names its own width keeps it in proportion to the root's, as
+  // in `build-react.mjs`: the file-format labels are 1.5 under a 2 outline
+  // (3.5.0), and a constant left them at 1.5 whatever `strokeWidth` asked.
+  const rootWidth = parseFloat(root["stroke-width"] ?? "")
+  const scaled = rootWidth > 0 && /\sstroke-width="/.test(body)
   const jsxBody = camelizeAttrs(body)
+    .replace(/strokeWidth="([\d.]+)"/g, (whole, w) => (scaled ? `strokeWidth={${w} * k}` : whole))
     .replace(/>\s*</g, ">\n<")
     .split("\n")
     .map((line) => `      ${line.trim()}`)
@@ -99,7 +105,7 @@ type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
 }
 
 export function ${Name}({ size = 24, ...props }: IconProps) {
-  return (
+${scaled ? `  const k = (Number(props.strokeWidth ?? ${rootWidth}) || ${rootWidth}) / ${rootWidth}\n` : ""}  return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"

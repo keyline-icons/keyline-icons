@@ -865,9 +865,13 @@ function elements(src) {
     // Trimming the free ends back by the half-width and keeping the reach puts
     // the paint where it actually is, exact except at the cap's two corners.
     const subs = subpaths(m[1], 48).subs;
+    // A path that names its own width paints that, not the root's: the
+    // file-format labels are 1.5 under a 2 outline (3.5.0), and reading them
+    // at 2 took half a unit off every gap between their letters.
+    const w = parseFloat(m[2].match(/stroke-width="([\d.]+)"/)?.[1] ?? sw);
     out.push({
-      polys: stroked && cap === 'butt' ? trimFreeEnds(subs, sw / 2) : subs.map((x) => x.pts),
-      reach: stroked ? sw / 2 : 0,
+      polys: stroked && cap === 'butt' ? trimFreeEnds(subs, w / 2) : subs.map((x) => x.pts),
+      reach: stroked ? w / 2 : 0,
       filled: /fill="currentColor"/.test(m[2]),
     });
   }

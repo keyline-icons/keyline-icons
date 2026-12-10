@@ -1,0 +1,29 @@
+import type { SVGProps } from "react"
+
+type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string
+}
+
+export function FileRaw({ size = 24, ...props }: IconProps) {
+  const k = (Number(props.strokeWidth ?? 2) || 2) / 2
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="butt"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+      {...props}
+    >
+      <path d="M4 12L4 2L14 2L20 8L20 12M14 2L14 8L20 8"/>
+      <path d="M1.75 23L1.75 15.25L3.8735 15.25C4.9943 15.25 5.9029 16.1589 5.9029 17.28C5.9029 18.4011 4.9943 19.31 3.8735 19.31L1.75 19.31M4.0344 19.31L6.0248 22.442M9.3787 22.3536L10.9786 15.25L11.9784 15.25L13.5781 22.3536M9.8039 20.466L13.153 20.466M17.0393 15.1594L18.1957 22.25L19.6495 17.7L21.103 22.25L22.2598 15.1594" strokeWidth={1.5 * k}/>
+    </svg>
+  )
+}

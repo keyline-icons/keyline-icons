@@ -155,6 +155,26 @@ export const toReactProps = (a: Record<string, string>) =>
   Object.fromEntries(Object.entries(a).map(([k, v]) => [REACT_ATTR[k] ?? k, v]))
 
 /**
+ * The body with every width of its own held in proportion to the root's.
+ *
+ * The weight control rewrites the root `stroke-width` only, and a path that
+ * names its own width does not inherit it. The file-format labels are the
+ * first drawings to name one: their letters are 1.5 under a 2 outline, so
+ * left alone they sat at 1.5 whatever the weight, heavier than the outline at
+ * weight 1 (his screenshot, 10 Dec 2026). Scaling by the ratio keeps the
+ * letters at three quarters of the outline at every weight, the proportion
+ * they were drawn at.
+ */
+export function scaleStrokes(art: StyleArt, stroke: number): string {
+  const root = parseFloat(art.root["stroke-width"] ?? "")
+  if (!root || stroke === root || !art.body.includes("stroke-width=")) return art.body
+  return art.body.replace(
+    /stroke-width="([\d.]+)"/g,
+    (_, w: string) => `stroke-width="${+((parseFloat(w) * stroke) / root).toFixed(3)}"`
+  )
+}
+
+/**
  * Render an icon using the root attributes from its own file.
  *
  * Hardcoding stroke here breaks pure-fill icons: their paths carry no stroke of
@@ -217,7 +237,7 @@ export function Glyph({
       // at all, and handing it a width would be the first step toward painting
       // an outline over its knockouts.
       {...(art.root["stroke-width"] ? { strokeWidth: stroke } : null)}
-      dangerouslySetInnerHTML={{ __html: art.body }}
+      dangerouslySetInnerHTML={{ __html: scaleStrokes(art, stroke) }}
     />
   )
 }
