@@ -1751,7 +1751,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 1,
-      "parts": 35,
+      "parts": 36,
       "into": "artboard",
       "width": 742,
       "icons": 183,
@@ -1763,403 +1763,415 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 2,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 35977
+      "bytes": 37596
     },
     {
       "file": "devices-3.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 3,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 40682
+      "variants": 32,
+      "bytes": 36927
     },
     {
       "file": "devices-4.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 4,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 64,
-      "bytes": 37709
+      "variants": 56,
+      "bytes": 36975
     },
     {
       "file": "devices-5.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 5,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 40932
+      "variants": 48,
+      "bytes": 38404
     },
     {
       "file": "devices-6.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 6,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40628
+      "variants": 32,
+      "bytes": 35449
     },
     {
       "file": "devices-7.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 7,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 31070
+      "variants": 56,
+      "bytes": 36764
     },
     {
       "file": "devices-8.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 8,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40328
+      "bytes": 40877
     },
     {
       "file": "devices-9.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 9,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 33314
+      "bytes": 33614
     },
     {
       "file": "devices-10.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 10,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 40890
+      "bytes": 40806
     },
     {
       "file": "devices-11.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 11,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 35891
+      "bytes": 36410
     },
     {
       "file": "devices-12.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 12,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 33468
+      "bytes": 31855
     },
     {
       "file": "devices-13.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 13,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 40143
+      "variants": 24,
+      "bytes": 34689
     },
     {
       "file": "devices-14.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 14,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 40562
+      "variants": 32,
+      "bytes": 32757
     },
     {
       "file": "devices-15.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 15,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40896
+      "variants": 32,
+      "bytes": 32438
     },
     {
       "file": "devices-16.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 16,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 39612
+      "variants": 48,
+      "bytes": 37170
     },
     {
       "file": "devices-17.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 17,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 37565
+      "variants": 56,
+      "bytes": 40592
     },
     {
       "file": "devices-18.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 18,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 39836
+      "variants": 48,
+      "bytes": 37510
     },
     {
       "file": "devices-19.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 19,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 35771
+      "variants": 56,
+      "bytes": 39955
     },
     {
       "file": "devices-20.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 20,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 34442
+      "variants": 48,
+      "bytes": 37716
     },
     {
       "file": "devices-21.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 21,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38698
+      "bytes": 34250
     },
     {
       "file": "devices-22.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 22,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34052
+      "bytes": 35978
     },
     {
       "file": "devices-23.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 23,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36922
+      "bytes": 38630
     },
     {
       "file": "devices-24.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 24,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38090
+      "variants": 40,
+      "bytes": 35846
     },
     {
       "file": "devices-25.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 25,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 37003
+      "variants": 48,
+      "bytes": 34416
     },
     {
       "file": "devices-26.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 26,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 33872
+      "variants": 56,
+      "bytes": 37032
     },
     {
       "file": "devices-27.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 27,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 36277
+      "variants": 40,
+      "bytes": 38128
     },
     {
       "file": "devices-28.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 28,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 36080
+      "variants": 32,
+      "bytes": 36734
     },
     {
       "file": "devices-29.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 29,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38659
+      "bytes": 37855
     },
     {
       "file": "devices-30.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 30,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38192
+      "bytes": 37527
     },
     {
       "file": "devices-31.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 31,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 37178
+      "variants": 56,
+      "bytes": 40040
     },
     {
       "file": "devices-32.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 32,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38979
+      "variants": 48,
+      "bytes": 37739
     },
     {
       "file": "devices-33.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 33,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38311
+      "bytes": 36436
     },
     {
       "file": "devices-34.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 34,
-      "parts": 35,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40363
+      "bytes": 33207
     },
     {
       "file": "devices-35.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 35,
-      "parts": 35,
+      "parts": 36,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 35795
+    },
+    {
+      "file": "devices-36.html",
+      "artboard": "Devices",
+      "category": "Devices",
+      "part": 36,
+      "parts": 36,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6012,7 +6024,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 58826
+      "bytes": 67758
     },
     {
       "file": "changelog-earlier.html",
