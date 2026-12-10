@@ -4882,6 +4882,79 @@
      ]
     }
    ]
+  },
+  "3.5.0": {
+   "title": "2,525 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 20,200 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "Files",
+       "text": "Forty-three file formats, each the file outline with its extension on it: documents, sheets and slides, pictures, sound and video, fonts, code and config, with braces for JSON and a closing tag for HTML.",
+       "names": [
+        "file-aac",
+        "file-ai",
+        "file-bmp",
+        "file-cs",
+        "file-css",
+        "file-csv",
+        "file-doc",
+        "file-exe",
+        "file-gif",
+        "file-heic",
+        "file-html",
+        "file-java",
+        "file-jpg",
+        "file-js",
+        "file-json",
+        "file-jsx",
+        "file-key",
+        "file-m4p",
+        "file-md",
+        "file-mdx",
+        "file-mov",
+        "file-mp3",
+        "file-mp4",
+        "file-otf",
+        "file-pdf",
+        "file-php",
+        "file-png",
+        "file-ppt",
+        "file-psd",
+        "file-py",
+        "file-raw",
+        "file-rb",
+        "file-sh",
+        "file-sql",
+        "file-svg",
+        "file-tiff",
+        "file-tsx",
+        "file-ttf",
+        "file-txt",
+        "file-wav",
+        "file-xls",
+        "file-xml",
+        "file-yml"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "Resolution badges from SD and HD up to 2K, 4K, 5K and 8K, and a GIF badge for animated images.",
+       "names": [
+        "resolution-sd",
+        "resolution-hd",
+        "resolution-2k",
+        "resolution-4k",
+        "resolution-5k",
+        "resolution-8k",
+        "gif"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }
