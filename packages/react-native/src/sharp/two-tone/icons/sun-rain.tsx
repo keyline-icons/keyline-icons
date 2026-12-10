@@ -9,7 +9,7 @@ export type { IconProps }
 export function SunRain(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M7.5 12C7.5 9.515 9.515 7.5 12 7.5C14.485 7.5 16.5 9.515 16.5 12Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M6.5 13V12C6.5 8.9627 8.9627 6.5 12 6.5C15.0373 6.5 17.5 8.9627 17.5 12V13Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M3 16H21M7.276 19.447L5.724 22.553M12.276 19.447L10.724 22.553M17.276 19.447L15.724 22.553" strokeOpacity={0.4} />
       <Path d="M7.5 13V12C7.5 9.515 9.515 7.5 12 7.5C14.485 7.5 16.5 9.515 16.5 12V13M1 12H4.5M19.5 12H23M4.636 4.636L6.282 6.282M19.364 4.636L17.718 6.282M12 4.5V1" />
     </Icon>

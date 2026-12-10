@@ -3652,7 +3652,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 36618
+      "bytes": 36844
     },
     {
       "file": "mail-7.html",
@@ -5248,7 +5248,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38192
+      "bytes": 38369
     },
     {
       "file": "time-6.html",
@@ -5668,7 +5668,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37955
+      "bytes": 39317
     },
     {
       "file": "weather-3.html",
@@ -5704,7 +5704,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38454
+      "bytes": 39018
     },
     {
       "file": "weather-6.html",
@@ -5728,7 +5728,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38154
+      "bytes": 38309
     },
     {
       "file": "weather-8.html",
@@ -5740,7 +5740,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35332
+      "bytes": 35407
     },
     {
       "file": "weather-9.html",
@@ -6060,7 +6060,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 254210
+      "bytes": 255418
     },
     {
       "file": "changelog-earlier.html",
