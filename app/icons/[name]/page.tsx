@@ -44,7 +44,7 @@ import {
 import { categoryHref, categoryPageOf } from "@/lib/icon-categories"
 import { aliasesFor, categoryOf } from "@/lib/icon-taxonomy"
 import { paperFileForCategory } from "@/lib/paper-files"
-import { isNewSince, loadIcons, type Icon } from "@/lib/icons"
+import { authorsOf, isNewSince, loadIcons, type Icon } from "@/lib/icons"
 import { iconJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_LICENSE, SET_TITLE } from "@/lib/site-chrome"
 
@@ -146,7 +146,7 @@ export default async function Page({
   const aliases = aliasesFor(icon.base)
   const family = containerFamily(icon, icons)
   const related = relatedIcons(icon, icons)
-  const credits = contributorsFor(icon.name, icon.history)
+  const credits = contributorsFor(icon.name, authorsOf(icon.name))
   const description = iconDescription(icon)
   // Built once and used twice: the section renders it, the `FAQPage` node
   // quotes it. Two calls would be two chances for them to say different things.

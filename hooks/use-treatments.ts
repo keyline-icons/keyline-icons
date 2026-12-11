@@ -51,13 +51,14 @@ function arrive(icon: GridIcon, carried: readonly Corners[]): BrowserIcon {
     art: has(art) ? art! : blanks("regular"),
     sharp: has(sharp) ? sharp : blanks("sharp"),
     history:
-      history && !("by" in history)
+      // `version` is the tell: a full record always carries it, null before a
+      // tag, and the grid's short form never does.
+      history && !("version" in history)
         ? {
             ...history,
             updated: history.added,
             updatedLabel: history.addedLabel,
             version: null,
-            by: [],
             pending: true,
           }
         : history,

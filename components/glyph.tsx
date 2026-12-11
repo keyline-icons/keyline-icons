@@ -80,8 +80,6 @@ export type IconHistory = {
   updatedLabel: string
   /** The release it shipped in, or null while no tag covers it yet. */
   version: string | null
-  /** Everyone whose commits touched it, newest first. */
-  by: { name: string; email: string }[]
   /**
    * Only the two dates the grid sorts and labels by have arrived; the rest
    * comes with the drawings file. See `GridIcon`. Nothing printing a version
