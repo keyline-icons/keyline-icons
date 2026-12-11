@@ -7304,6 +7304,305 @@ const RELEASE_2_5_0: BlogPost = {
   ],
 }
 
+/* The icons a shadcn/ui component swaps through its placeholder first, then
+   the everyday ones `migrate icons` has no name for. */
+export const BLOG_SHADCN_LIBRARY_THUMBNAIL_ICON_NAMES = [
+  "x",
+  "check",
+  "chevron-down",
+  "search",
+  "map-pin",
+  "house",
+  "chevron-right",
+  "loader-circle",
+  "circle",
+  "more-horizontal",
+  "panel-left",
+  "minus",
+  "grip-vertical",
+  "upload",
+  "play",
+  "filter",
+  "phone",
+  "bell",
+  "calendar",
+  "settings",
+] as const
+
+/* Everyday icons `shadcn migrate icons` has no entry for in its map
+   (r/icons/index.json, 11 Dec 2026), each in this set under Lucide's name. */
+export const BLOG_SHADCN_LIBRARY_SKIPPED_ICON_NAMES = [
+  "house",
+  "map-pin",
+  "upload",
+  "play",
+  "tag",
+  "phone",
+  "rocket",
+  "gift",
+  "truck",
+  "headphones",
+] as const
+
+const SHADCN_ICON_LIBRARY: BlogPost = {
+  /* A guide, so no `version`. Every claim about shadcn comes off the CLI's
+     published code (shadcn 4.24.1, @shadcn/registry 0.3.1) and the JSON its
+     registry serves, read on the day in the standfirst. Not aimed at "shadcn
+     icons": the route policy gives that search to `/`, and this post links
+     there rather than competing with it. Its search is the how-to one, a
+     project that has icons and wants different ones. */
+  slug: "shadcn-ui-icon-library",
+  title: "shadcn/ui icon library: how to change it (2026 guide)",
+  description:
+    "The five icon libraries shadcn/ui's CLI supports, the iconLibrary field " +
+    "behind them, what migrate icons rewrites and the icons it skips.",
+  standfirst:
+    "The field that picks the library, iconLibrary, is in the components.json schema but " +
+    "not on shadcn's own documentation page.",
+  kind: "guide",
+  date: "2026-12-11",
+  updated: "2026-12-11",
+  readingMinutes: 3,
+  thumbnail: BLOG_SHADCN_LIBRARY_THUMBNAIL_ICON_NAMES,
+  cover: {
+    logos: [
+      { name: "Lucide", src: "/blog/shadcn-ui-icon-library/logos/lucide.svg" },
+      { name: "Tabler Icons", src: "/blog/shadcn-ui-icon-library/logos/tabler.svg" },
+      { name: "HugeIcons", src: "/blog/shadcn-ui-icon-library/logos/hugeicons.svg" },
+      { name: "Phosphor", src: "/blog/shadcn-ui-icon-library/logos/phosphor.svg" },
+      { name: "Remix Icon", src: "/blog/shadcn-ui-icon-library/logos/remixicon.svg" },
+      { name: "Keyline Icons", src: "/logo/logo.svg" },
+    ],
+    image: { src: "/blog/shadcn-ui-icon-library/cover.png", width: 1200, height: 670 },
+    bare: true,
+  },
+  keywords: [
+    "shadcn icon library",
+    "shadcn/ui icon library",
+    "change icons in shadcn/ui",
+    "shadcn iconLibrary",
+    "components.json iconLibrary",
+    "shadcn migrate icons",
+    "shadcn/create icons",
+    "IconPlaceholder",
+    "tabler icons shadcn/ui",
+    "hugeicons shadcn/ui",
+    "phosphor icons shadcn/ui",
+    "remix icon shadcn/ui",
+  ],
+  body: [
+    {
+      kind: "p",
+      text:
+        "One command does it for the components you already have: " +
+        "`npx shadcn migrate icons`. It rewrites the icons in `components/ui` " +
+        "to the library you choose and sets `iconLibrary` in " +
+        "`components.json`, which every later `shadcn add` follows in any of " +
+        "shadcn/create's styles. The CLI " +
+        "knows five libraries, Lucide, Tabler Icons, HugeIcons, Phosphor and " +
+        "Remix Icon. A set outside them, such as Keyline, is one find-and-replace " +
+        "on the import path.",
+    },
+
+    { kind: "h2", text: "Five libraries, one field", id: "libraries" },
+    {
+      kind: "table",
+      head: ["Library", "iconLibrary", "Package", "shadcn/create styles that start on it"],
+      rows: [
+        [
+          {
+            text: "Lucide",
+            href: "https://lucide.dev",
+            logo: "/blog/shadcn-ui-icon-library/logos/lucide.svg",
+          },
+          "`lucide`",
+          "`lucide-react`",
+          "Vega, Nova, Luma, Rhea, Sera",
+        ],
+        [
+          {
+            text: "Tabler Icons",
+            href: "https://tabler.io/icons",
+            logo: "/blog/shadcn-ui-icon-library/logos/tabler.svg",
+          },
+          "`tabler`",
+          "`@tabler/icons-react`",
+          "None",
+        ],
+        [
+          {
+            text: "HugeIcons",
+            href: "https://hugeicons.com",
+            logo: "/blog/shadcn-ui-icon-library/logos/hugeicons.svg",
+          },
+          "`hugeicons`",
+          "`@hugeicons/react`, `@hugeicons/core-free-icons`",
+          "Maia, Mira",
+        ],
+        [
+          {
+            text: "Phosphor",
+            href: "https://phosphoricons.com",
+            logo: "/blog/shadcn-ui-icon-library/logos/phosphor.svg",
+          },
+          "`phosphor`",
+          "`@phosphor-icons/react`",
+          "Lyra",
+        ],
+        [
+          {
+            text: "Remix Icon",
+            href: "https://remixicon.com",
+            logo: "/blog/shadcn-ui-icon-library/logos/remixicon.svg",
+          },
+          "`remixicon`",
+          "`@remixicon/react`",
+          "None",
+        ],
+      ],
+    },
+    {
+      kind: "p",
+      text:
+        "Most projects get the field from shadcn/create, which sets it from the " +
+        "style you start with. `migrate icons` also accepts `radix`, for older " +
+        "projects on Radix Icons. The table is shadcn 4.24.1's, December 2026.",
+    },
+
+    { kind: "h2", text: "Components hold a name for every library", id: "placeholder" },
+    {
+      kind: "p",
+      text:
+        "A component in one of shadcn/create's styles doesn't import an icon " +
+        "until you add it. It holds a placeholder with a name for each library, " +
+        "and `shadcn add` swaps in the one `iconLibrary` asks for. Dialog's " +
+        "close button, as shadcn's registry serves it:",
+    },
+    {
+      kind: "code",
+      code:
+        `<IconPlaceholder\n` +
+        `  lucide="XIcon"\n` +
+        `  tabler="IconX"\n` +
+        `  hugeicons="Cancel01Icon"\n` +
+        `  phosphor="XIcon"\n` +
+        `  remixicon="RiCloseLine"\n` +
+        `/>`,
+    },
+    {
+      kind: "p",
+      text:
+        "The swap happens once, when the file is written. Change `iconLibrary` " +
+        "by hand later and only the components you add after that follow it. " +
+        "The ones already in your repo keep the imports they were written " +
+        "with. The older `new-york-v4` style has no placeholder at all and " +
+        "imports `lucide-react` whatever the field says.",
+    },
+
+    { kind: "h2", text: "migrate icons knows 188 names", id: "migrate" },
+    {
+      kind: "p",
+      text:
+        "`migrate icons` asks which library you're leaving and which you're " +
+        "moving to, installs the new package and rewrites every file in " +
+        "`components/ui`. Your own pages are out of its reach unless you pass " +
+        "a path, and the old package stays installed either way.",
+    },
+    {
+      kind: "code",
+      code:
+        `npx shadcn migrate icons                                # components/ui, and iconLibrary\n` +
+        `npx shadcn migrate icons app --from lucide --to tabler  # a folder of your own`,
+    },
+    {
+      kind: "p",
+      text:
+        "It renames from a map on shadcn's registry: 192 entries for 188 names, " +
+        "the ones shadcn's own components and blocks use. An icon that isn't in " +
+        "the map stays as it was and goes on a skipped list. Plenty of what an " +
+        "app draws for itself is missing: `MapPin`, `Upload`, `Play`, `Tag` " +
+        "and `Phone`. So is `House`, Lucide's current name for the home icon, " +
+        "because the map still has the old `Home`.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "grid",
+        names: BLOG_SHADCN_LIBRARY_SKIPPED_ICON_NAMES,
+        caption:
+          "Ten everyday icons with no line in shadcn's map. All ten are in " +
+          "`@keyline-icons/react` under Lucide's names, in the bare form: " +
+          "`MapPin`, not `MapPinIcon`.",
+      },
+    },
+    {
+      kind: "p",
+      text:
+        "Pointed at your pages, the command leaves those icons on the old " +
+        "library. The page still builds, since the old package is still there, " +
+        "and draws two sets side by side.",
+    },
+    {
+      kind: "note",
+      text: "Read the skipped list before you commit: each line is an icon still on the old set.",
+    },
+
+    { kind: "h2", text: "Any other set has to answer to Lucide's names", id: "other-sets" },
+    {
+      kind: "p",
+      text:
+        "`iconLibrary` takes only the five values. Give it any other name and " +
+        "`shadcn add` skips the swap, so a new component keeps its placeholder " +
+        "instead of an icon. Leave it on `lucide` and change where the imports " +
+        "point.",
+    },
+    {
+      kind: "p",
+      text:
+        "That is one replace when the other set uses Lucide's names. Keyline " +
+        "does: `@keyline-icons/react/shadcn` carries every icon name shadcn/ui's " +
+        "components and blocks import, including the ones Keyline spells " +
+        "differently, such as `Loader2Icon` and `TrashIcon`.",
+    },
+    {
+      kind: "code",
+      code:
+        `- import { ChevronDownIcon, Loader2Icon } from "lucide-react"\n` +
+        `+ import { ChevronDownIcon, Loader2Icon } from "@keyline-icons/react/shadcn"`,
+    },
+    {
+      kind: "p",
+      text:
+        "Run the replace again after each `shadcn add`, which writes " +
+        "`lucide-react` into every new file. `@keyline-icons/react/shadcn` covers " +
+        "shadcn's own icons in stroke, and `/sharp/shadcn` the same names with " +
+        "sharp corners. " +
+        "The rest of the set, and the two-tone, duotone and fill styles, come " +
+        "from `@keyline-icons/react` under Keyline's own names.",
+    },
+
+    { kind: "h2", text: "Getting it", id: "getting-it" },
+    {
+      kind: "link",
+      href: "/blog/lucide-alternatives-shadcn-ui",
+      label: "Pick a set for shadcn/ui",
+      text: "Four sets compared at shadcn's 16px, and the sizing rules a swap runs into.",
+    },
+    {
+      kind: "link",
+      href: "/install#lucide",
+      label: "Switch from Lucide",
+      text: "Every name and prop that differs, and the shadcn registry setup.",
+    },
+    {
+      kind: "link",
+      href: "/",
+      label: "Free icons for shadcn/ui",
+      text: "Every drawing in stroke, two-tone, duotone and fill, rounded or sharp.",
+    },
+  ],
+}
+
 /* The card's six first, then the icons shadcn/ui's own components import,
    which is the set a swap has to cover before anything else. */
 export const BLOG_SWAP_THUMBNAIL_ICON_NAMES = [
@@ -9957,6 +10256,7 @@ const RELEASE_3_5_0: BlogPost = {
 }
 
 export const BLOG_POSTS: readonly BlogPost[] = [
+  SHADCN_ICON_LIBRARY,
   REACT_NATIVE_ICONS,
   LUCIDE_ALTERNATIVES,
   RELEASE_3_5_0,
