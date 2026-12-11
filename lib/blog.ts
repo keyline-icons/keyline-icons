@@ -10295,17 +10295,19 @@ export const findPost = (slug: string) =>
   BLOG_POSTS.find((post) => post.slug === slug)
 
 /**
- * Updates per page of `/blog`: the two-across row and three rows of three, so
- * a full page ends on a full row at three columns. It was fourteen, four rows
- * of three, and he moved the last row (1.1.0, 1.0.0, 0.9.0) to page 2: "move
- * these 3 to the next page", 1 Nov 2026. Guides sit above the updates on page
- * 1 only and do not count against it: they are few, kept current, and the
- * reason the page is visited from a search.
+ * Updates per page of `/blog`: three rows of three, so a full page ends on a
+ * full row at three columns. It was fourteen, four rows of three, and he
+ * moved the last row (1.1.0, 1.0.0, 0.9.0) to page 2: "move these 3 to the
+ * next page", 1 Nov 2026. It was then eleven, a two-across row and three of
+ * three, until every row became three and eleven left two alone at the foot
+ * of each page; he moved those two on as well, 11 Dec 2026. Guides sit
+ * between the rows on page 1 only and do not count against it: they are few,
+ * kept current, and the reason the page is visited from a search.
  *
  * Pages past the first are addressed and indexed the way `/icons?page=N` is:
  * see `app/blog/page.tsx`.
  */
-export const BLOG_PAGE_SIZE = 11
+export const BLOG_PAGE_SIZE = 9
 
 /**
  * The update being drawn now, shown first on page 1 as a placeholder until

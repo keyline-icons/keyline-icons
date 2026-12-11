@@ -22,8 +22,9 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 
 /**
- * The blog index: rows of three updates with a guide across the full width
- * after each row, both newest first, then the rest of the updates.
+ * The blog index: the newest guide across the full width, then rows of three
+ * updates with the next guide after each row, both newest first, then the
+ * rest of the updates.
  *
  * It exists as its own route rather than as a section of `/changelog` because
  * the two answer different questions and a reader arrives wanting one of them.
@@ -36,9 +37,10 @@ import { SiteNav } from "@/components/site-nav"
  * **Laid out as Apple lays out its Newsroom** (his reference, 1 Nov 2026):
  * tiles on the home page's card surface (`rounded-lg bg-muted`), the poster
  * set into it on the page's own white, then a small-capitals label, the
- * title and the date. The updates run three to a row, and a guide, one tile
- * across the width, follows each row: three, one, three, one (his ask, 29
- * Nov 2026; the newest guide had led the page since 16 Nov). A guide is
+ * title and the date. The newest guide, one tile across the width, leads;
+ * then the updates run three to a row with the next guide after each: one,
+ * three, one, three (his ask, 11 Dec 2026; three, one, three, one since 29
+ * Nov, and all the guides leading together from 16 Nov before that). A guide is
  * written to be found by a search and kept current, so it stays near the
  * top rather than sinking into the series as it grows, but the newest work
  * comes first.
@@ -136,7 +138,16 @@ function Eyebrow({ post }: { post: BlogPost }) {
  * search and kept current, so it stands above the series rather than sinking
  * into it as the series grows.
  */
-function FeatureTile({ post, icons }: { post: BlogPost; icons: Icon[] }) {
+function FeatureTile({
+  post,
+  icons,
+  eager,
+}: {
+  post: BlogPost
+  icons: Icon[]
+  /** The leading guide's cover is the largest picture above the fold. */
+  eager?: boolean
+}) {
   return (
     <li className="col-span-full">
       <Link
@@ -149,6 +160,7 @@ function FeatureTile({ post, icons }: { post: BlogPost; icons: Icon[] }) {
           post={post}
           icons={icons}
           className="md:aspect-auto md:min-h-80"
+          eager={eager}
         />
         <div className="flex flex-col gap-3 p-4 md:p-6">
           <Eyebrow post={post} />
@@ -281,19 +293,25 @@ export default async function Page({
     )),
   ]
   /*
-    Three updates, one guide, three updates, the next guide, then the rest
-    (his ask, 29 Nov 2026). A row is three, as at `xl`. On 16 Nov the guides
-    had led together, which pushed the newest update two screens down once
-    there were two of them; one row of updates was put under the first guide,
-    and on 29 Nov each guide took its own place after a row.
+    The newest guide, three updates, the next guide, three updates, then the
+    rest (his ask, 11 Dec 2026). A row is three, as at `xl`. On 16 Nov the
+    guides had led together, which pushed the newest update two screens down
+    once there were two of them; on 29 Nov each guide took its own place
+    after a row, which on 11 Dec left a guide published that day under three
+    older updates. Only the newest leads now, so the first row of updates
+    still sits one tile down.
   */
   const grid: React.ReactNode[] = []
   let shown = 0
-  for (const { post, icons: field } of guides) {
-    grid.push(...tiles.slice(shown, shown + 3))
-    shown += 3
-    grid.push(<FeatureTile key={post.slug} post={post} icons={field} />)
-  }
+  guides.forEach(({ post, icons: field }, i) => {
+    if (i > 0) {
+      grid.push(...tiles.slice(shown, shown + 3))
+      shown += 3
+    }
+    grid.push(
+      <FeatureTile key={post.slug} post={post} icons={field} eager={i === 0} />
+    )
+  })
   grid.push(...tiles.slice(shown))
 
   return (
