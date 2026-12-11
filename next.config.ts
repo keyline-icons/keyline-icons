@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
   devIndicators: false,
   images: {
+    // 90 is for guide covers, which are pictures of small type: at the default
+    // 75 their text blurs. Everything else keeps 75.
+    qualities: [75, 90],
     /*
       Contributor avatars, which are `github.com/<handle>.png`. One host, and
       only the avatar path on it: `remotePatterns` is an allow-list, and the

@@ -12,11 +12,10 @@ import {
   postHref,
   type BlogPost,
 } from "@/lib/blog"
-import history from "@/lib/icon-history.json"
 import { loadIcons, type Icon } from "@/lib/icons"
 import { blogJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_TITLE } from "@/lib/site-chrome"
-import { GuidePoster, UpdatePoster } from "@/components/blog-poster"
+import { PostPoster, RELEASES, UpdatePoster } from "@/components/blog-poster"
 import { BookOpen } from "@/components/icons"
 import { Pager } from "@/components/pager"
 import { SiteFooter } from "@/components/site-footer"
@@ -110,14 +109,6 @@ export async function generateMetadata({
   })
 }
 
-/** A release's new names and the set's total after it, off the git-built history. */
-const HISTORY = history as {
-  version: string
-  releases: { version: string; names: string[]; count: number }[]
-  unreleased: { names: string[]; count: number } | null
-}
-const RELEASES = new Map(HISTORY.releases.map((r) => [r.version, r]))
-
 /**
  * The line above a tile's title, in Apple's small capitals: what the post is,
  * before what it says. A guide carries the set's open book, the way Apple
@@ -140,70 +131,6 @@ function Eyebrow({ post }: { post: BlogPost }) {
 }
 
 /**
- * The release a poster counts. A post is written ahead of its tag, and read
- * against tags alone its poster said "New free icons" with no version or total
- * until the day it was cut. The work since the last tag is what that tag will
- * hold, so a post for the version in progress counts that.
- */
-const releaseOf = (post: BlogPost) => {
-  if (!post.version) return undefined
-  const tagged = RELEASES.get(post.version)
-  if (tagged || post.version !== HISTORY.version || !HISTORY.unreleased)
-    return tagged
-  return { version: post.version, ...HISTORY.unreleased }
-}
-
-/**
- * The drawings the release added, in the order the post's own list puts them,
- * which leads with the strong ones; anything the list leaves out follows. A
- * post without a tagged release shows its list as it is.
- */
-function drawingsOf(post: BlogPost, icons: Icon[]) {
-  const release = releaseOf(post)
-  if (!release) return icons
-  const added = new Set(release.names)
-  return [
-    ...icons.filter((icon) => added.has(icon.name)),
-    ...icons.filter((icon) => !added.has(icon.name)),
-  ]
-}
-
-function Poster({
-  post,
-  icons,
-  tone = 0,
-  className,
-}: {
-  post: BlogPost
-  icons: Icon[]
-  /** The update's place counted from the oldest, which picks its colour. */
-  tone?: number
-  className?: string
-}) {
-  if (post.cover)
-    return <GuidePoster cover={post.cover} className={className} />
-
-  const release = releaseOf(post)
-  const ordered = drawingsOf(post, icons)
-
-  return (
-    <UpdatePoster
-      icons={ordered}
-      tone={tone}
-      eyebrow={release ? `Keyline Icons v${release.version}` : "Keyline Icons"}
-      headline={
-        release ? `${release.names.length} new free icons` : "New free icons"
-      }
-      footnote={
-        release
-          ? `${release.count.toLocaleString("en")} in all, MIT licensed`
-          : undefined
-      }
-    />
-  )
-}
-
-/**
  * A guide: one tile across the width, the poster taking most of it and the
  * text beside it, Apple's lead story. A guide is written to be found by a
  * search and kept current, so it stands above the series rather than sinking
@@ -218,7 +145,7 @@ function FeatureTile({ post, icons }: { post: BlogPost; icons: Icon[] }) {
       >
         {/* `md:aspect-auto` so the poster stretches to the text's height: a
             grid item with an aspect ratio keeps it and leaves a gap below. */}
-        <Poster
+        <PostPoster
           post={post}
           icons={icons}
           className="md:aspect-auto md:min-h-80"
@@ -248,15 +175,7 @@ function FeatureTile({ post, icons }: { post: BlogPost; icons: Icon[] }) {
  * else, which is all Apple's tiles carry. The date sits on the tile's floor,
  * so dates line up along a row whatever the titles' lengths.
  */
-function Tile({
-  post,
-  icons,
-  tone,
-}: {
-  post: BlogPost
-  icons: Icon[]
-  tone: number
-}) {
+function Tile({ post, icons }: { post: BlogPost; icons: Icon[] }) {
   const link =
     "group flex w-full flex-col overflow-hidden rounded-lg bg-muted p-2 transition-colors hover:bg-muted-hover"
 
@@ -268,7 +187,7 @@ function Tile({
         most of the target.
       */}
       <Link href={postHref(post.slug)} className={link}>
-        <Poster post={post} icons={icons} tone={tone} />
+        <PostPoster post={post} icons={icons} />
         <div className="flex flex-1 flex-col gap-2 px-4 pt-4 pb-4">
           <Eyebrow post={post} />
           <h2 className="text-xl leading-snug font-semibold tracking-tight text-balance text-foreground">
@@ -345,7 +264,6 @@ export default async function Page({
   const all = entries.filter(({ post }) => post.kind !== "guide")
   const first = (page - 1) * BLOG_PAGE_SIZE
   const updates = all.slice(first, first + BLOG_PAGE_SIZE)
-  const toneOf = (i: number) => all.length - 1 - (first + i)
   /* The coming update leads page 1. */
   const upcoming = page === 1 ? BLOG_UPCOMING : null
   const tiles = [
@@ -358,8 +276,8 @@ export default async function Page({
           />,
         ]
       : []),
-    ...updates.map(({ post, icons: field }, i) => (
-      <Tile key={post.slug} post={post} icons={field} tone={toneOf(i)} />
+    ...updates.map(({ post, icons: field }) => (
+      <Tile key={post.slug} post={post} icons={field} />
     )),
   ]
   /*

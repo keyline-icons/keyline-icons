@@ -1,6 +1,7 @@
 import Image from "next/image"
 
-import type { BlogCover } from "@/lib/blog"
+import { BLOG_POSTS, type BlogCover, type BlogPost } from "@/lib/blog"
+import history from "@/lib/icon-history.json"
 import { STYLES, type Icon } from "@/lib/icons"
 import { cn } from "@/lib/utils"
 import { Glyph } from "@/components/glyph"
@@ -219,9 +220,15 @@ export function UpdatePoster({
 export function GuidePoster({
   cover,
   className,
+  sizes = "(min-width: 1024px) 640px, 100vw",
+  eager = false,
 }: {
   cover: BlogCover
   className?: string
+  /** The width the sheet is drawn at, for the image optimiser to pick a file. */
+  sizes?: string
+  /** Above the fold, as at the top of a post: fetched first, not lazily. */
+  eager?: boolean
 }) {
   const bare = cover.bare === true
   return (
@@ -255,7 +262,10 @@ export function GuidePoster({
         alt=""
         width={cover.image.width}
         height={cover.image.height}
-        sizes="(min-width: 1024px) 640px, 100vw"
+        sizes={sizes}
+        quality={90}
+        loading={eager ? "eager" : undefined}
+        fetchPriority={eager ? "high" : undefined}
         className={cn(
           "absolute max-w-none",
           bare
@@ -264,5 +274,101 @@ export function GuidePoster({
         )}
       />
     </div>
+  )
+}
+
+/** A release's new names and the set's total after it, off the git-built history. */
+const HISTORY = history as {
+  version: string
+  releases: { version: string; names: string[]; count: number }[]
+  unreleased: { names: string[]; count: number } | null
+}
+export const RELEASES = new Map(HISTORY.releases.map((r) => [r.version, r]))
+
+/**
+ * The release a poster counts. A post is written ahead of its tag, and read
+ * against tags alone its poster said "New free icons" with no version or total
+ * until the day it was cut. The work since the last tag is what that tag will
+ * hold, so a post for the version in progress counts that.
+ */
+const releaseOf = (post: BlogPost) => {
+  if (!post.version) return undefined
+  const tagged = RELEASES.get(post.version)
+  if (tagged || post.version !== HISTORY.version || !HISTORY.unreleased)
+    return tagged
+  return { version: post.version, ...HISTORY.unreleased }
+}
+
+/**
+ * The drawings the release added, in the order the post's own list puts them,
+ * which leads with the strong ones; anything the list leaves out follows. A
+ * post without a tagged release shows its list as it is.
+ */
+function drawingsOf(post: BlogPost, icons: Icon[]) {
+  const release = releaseOf(post)
+  if (!release) return icons
+  const added = new Set(release.names)
+  return [
+    ...icons.filter((icon) => added.has(icon.name)),
+    ...icons.filter((icon) => !added.has(icon.name)),
+  ]
+}
+
+const UPDATES = BLOG_POSTS.filter((post) => post.kind !== "guide")
+
+/**
+ * An update's colour: its place among the updates counted from the oldest, so
+ * a post keeps its colour as new ones arrive and neighbours never match. One
+ * count for the index and the post, so the tile and the page agree.
+ */
+export const posterTone = (post: BlogPost) =>
+  Math.max(0, UPDATES.length - 1 - UPDATES.indexOf(post))
+
+/**
+ * A post's picture: the guide's cover, or the update's wall. The same one on
+ * its index tile and at the top of the post (his ask, 11 Dec 2026: "start off
+ * with the thumbnail after the title"), so the page a reader lands on opens on
+ * the picture they clicked.
+ */
+export function PostPoster({
+  post,
+  icons,
+  className,
+  sizes,
+  eager,
+}: {
+  post: BlogPost
+  /** The post's `thumbnail` names, loaded. */
+  icons: Icon[]
+  className?: string
+  sizes?: string
+  eager?: boolean
+}) {
+  if (post.cover)
+    return (
+      <GuidePoster
+        cover={post.cover}
+        className={className}
+        sizes={sizes}
+        eager={eager}
+      />
+    )
+
+  const release = releaseOf(post)
+
+  return (
+    <UpdatePoster
+      icons={drawingsOf(post, icons)}
+      tone={posterTone(post)}
+      eyebrow={release ? `Keyline Icons v${release.version}` : "Keyline Icons"}
+      headline={
+        release ? `${release.names.length} new free icons` : "New free icons"
+      }
+      footnote={
+        release
+          ? `${release.count.toLocaleString("en")} in all, MIT licensed`
+          : undefined
+      }
+    />
   )
 }

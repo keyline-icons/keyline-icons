@@ -9,9 +9,11 @@ import {
   postHref,
   postSection,
 } from "@/lib/blog"
+import { loadIcons, type Icon } from "@/lib/icons"
 import { blogPostJsonLd, pageMetadata } from "@/lib/seo"
 import { RAIL_ASIDE, RAIL_COLUMN, RAIL_PAGE } from "@/lib/site-chrome"
 import { BlogBody } from "@/components/blog-body"
+import { PostPoster } from "@/components/blog-poster"
 import { PageContents } from "@/components/page-contents"
 import { PostLabel } from "@/components/post-label"
 import { SiteFooter } from "@/components/site-footer"
@@ -89,6 +91,11 @@ export default async function Page({
   const post = findPost(slug)
 
   if (!post) notFound()
+
+  const byName = new Map((await loadIcons()).map((icon) => [icon.name, icon]))
+  const thumbnail = post.thumbnail
+    .map((name) => byName.get(name))
+    .filter(Boolean) as Icon[]
 
   /*
     The post's headings, for the rail. Read off the body the headings render
@@ -178,6 +185,24 @@ export default async function Page({
               {post.readingMinutes} min read
             </p>
           </header>
+
+          {/*
+            The post opens on its picture, the one its tile on the index
+            shows, set in the same grey frame (his ask, 11 Dec 2026, from an
+            Untitled UI post that runs its picture under the title: "start
+            off with the thumbnail after the title"). A reader who clicked a
+            tile lands on the picture they clicked; one from a search gets
+            what the post is about before its first sentence. The column is
+            44rem, less the frame's padding.
+          */}
+          <div className="mb-10 rounded-lg bg-muted p-2">
+            <PostPoster
+              post={post}
+              icons={thumbnail}
+              sizes="(min-width: 768px) 688px, 100vw"
+              eager
+            />
+          </div>
         </div>
 
         {/*
