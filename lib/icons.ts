@@ -45,14 +45,6 @@ export type IconHistory = {
   updatedLabel: string
   /** The release it shipped in, or null while no tag covers it yet. */
   version: string | null
-  /**
-   * Everyone whose commits touched the drawing, newest first.
-   *
-   * Stored in the JSON as indices into one shared list — the same author on 414
-   * icons should be written down once — and resolved here, so nothing
-   * downstream has to carry the list around to read a name off it.
-   */
-  by: GitAuthor[]
 }
 
 export type Icon = {
@@ -267,18 +259,36 @@ const HISTORY = history as {
   unreleased?: Unreleased | null
   releasedLabel?: string
   people: GitAuthor[]
-  icons: Record<string, Omit<IconHistory, "by"> & { by: number[] }>
+  /**
+   * `by` lists everyone whose commits touched the drawing, newest first, as
+   * indices into `people`: the same author on 414 icons is written down once.
+   */
+  icons: Record<string, IconHistory & { by: number[] }>
 }
 
-/** The generated entry, with its author indices swapped for the authors. */
+/**
+ * The generated entry, without its authors.
+ *
+ * Picked field by field rather than spread, so nothing added to the JSON later
+ * rides along unread. This record is handed to client components whole, and
+ * whatever reaches one is serialised into the page source.
+ */
 const historyFor = (name: string): IconHistory | undefined => {
   const entry = HISTORY.icons[name]
   if (!entry) return undefined
-  return {
-    ...entry,
-    by: entry.by.map((i) => HISTORY.people[i]).filter(Boolean),
-  }
+  const { added, addedLabel, updated, updatedLabel, version } = entry
+  return { added, addedLabel, updated, updatedLabel, version }
 }
+
+/**
+ * Who committed to a drawing, for the credit line. Server only.
+ *
+ * Kept off `IconHistory` because the authors carry git addresses. While they
+ * rode along on it, the maintainer's personal address sat in the source of
+ * every icon page, one crawl away from every address harvester.
+ */
+export const authorsOf = (name: string): GitAuthor[] =>
+  (HISTORY.icons[name]?.by ?? []).map((i) => HISTORY.people[i]).filter(Boolean)
 
 /** The version the set currently ships at, and whether anything is out yet. */
 export const SET_VERSION = HISTORY.version

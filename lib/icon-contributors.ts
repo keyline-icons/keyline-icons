@@ -2,7 +2,8 @@
  * Who drew what.
  *
  * The source is `git log`, collected per icon by `pipeline/build-history.mjs`
- * and arriving as `icon.history.by`. That is the right default: an outside
+ * and read through `authorsOf()` in `lib/icons.ts`, on the server only, since
+ * each author carries a git address. That is the right default: an outside
  * drawing arrives as a pull request, and a merge keeps the contributor as the
  * commit's author, so the credit lands on the right person without anyone
  * maintaining a list.
@@ -18,7 +19,7 @@
  *   someone else's in fact. `CREDITS` overrides the log for exactly that case,
  *   and is empty until it happens.
  */
-import type { IconHistory } from "@/components/glyph"
+import type { GitAuthor } from "@/lib/icons"
 import { SET_TITLE } from "@/lib/site-chrome"
 
 export type Contributor = {
@@ -86,12 +87,11 @@ const fromGit = (author: { name: string; email: string }): Contributor => ({
 
 export function contributorsFor(
   name: string,
-  history?: Pick<IconHistory, "by">
+  authors: GitAuthor[] = []
 ): Contributor[] {
   const override = CREDITS[name]
   if (override) return override.map((id) => PEOPLE[id]).filter(Boolean)
 
-  const authors = history?.by ?? []
   if (authors.length === 0) return [PEOPLE[HOUSE]]
 
   // Deduplicated, because two git identities can map to the same credit.
