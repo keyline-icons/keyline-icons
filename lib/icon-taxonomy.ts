@@ -190,7 +190,7 @@ export const CATEGORIES = [
     // paper plane is the verb a message takes, and the family it reads against
     // is the one it is sent from.
     match: /^(message-square|messages-square|mail|message|bell|inbox|reply|forward|send|at$|voicemail$|postcard$|hand-bell$|stamp-postage$|thought-bubble$)/,
-    blurb: "Envelopes and inboxes, a postcard and a postage stamp, messages, voicemail, bells and a hand bell, the paper plane and the marks that badge them.",
+    blurb: "Envelopes and inboxes, a postcard and a postage stamp, messages, a thought bubble, voicemail, bells and a hand bell, the paper plane and the marks that badge them.",
   },
   {
     // Money, and what carries it. Split out of Commerce on 9 Sep 2026, when
@@ -273,7 +273,7 @@ export const CATEGORIES = [
     // 3.4.0 (9 Dec 2026) added the smoke alarm, which a listing names among a stay's safety amenities, and
     // the fence round the garden, beside the brick wall.
     match: /^(?:alarm-smoke|armchair|wardrobe|bubbles|lamp-ceiling|bubbles-sparkles|electric-kettle|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
-    blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a hair dryer, a heater, an air vent, a safe, a smoke alarm, the garage, a fence, a sun lounger and a table outside.",
+    blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a wardrobe, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a hair dryer, a heater, an air vent, a safe, a smoke alarm, the garage, a fence, a sun lounger and a table outside.",
   },
   {
     // Ahead of Layout, whose `list` prefix would otherwise claim `list-music`.
@@ -305,7 +305,7 @@ export const CATEGORIES = [
     // `director-chair` and `motion-path` joined on 12 Dec 2026 (3.6.0): the chair belongs to the film set,
     // beside the clapperboard, not to the living room, and the path sits with the easing curves and keyframes.
     blurb:
-      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard and the theatre mask, the sound and image marks, the aperture and the easing curves, the resolution badges and the GIF, and what you listen through.",
+      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
   },
   // `activity` is a pulse trace, not a transport control — it reads against the
   // bar charts and the signal bars, which is where the design file files it too.
@@ -501,7 +501,7 @@ export const CATEGORIES = [
     // what someone types looking for it.
     label: "Education",
     match: /^(?:abacus|backpack|flashcards|student|teacher)$|^graduation-cap/,
-    blurb: "The mortarboard, the teacher at the board, a student in the cap and an abacus.",
+    blurb: "The mortarboard, the teacher at the board, a student in the cap, study cards and an abacus.",
   },
   // Three shelves opened 13 Sep 2026 with the twenty-nine of batch B, whose
   // names had been filing under Other. Each files by what the drawing IS.
@@ -574,7 +574,7 @@ export const CATEGORIES = [
     // `vector-square` and `vector-polygon` joined on 20 Oct 2026 (2.1.0): the vector tool's nodes, beside the frame tool.
     // `bezier-curve` beside the spline and `shader` beside the gradient, 12 Dec 2026 (3.6.0).
     match: /^(?:bezier-curve|shader|blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
-    blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool and the vector nodes with a curve's tangent, blur, curves, the spline, a linear gradient, a dashed line and the line ends, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
+    blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool and the vector nodes with a curve's tangent, blur, curves, the spline, a bezier curve, a linear gradient, a shader, a dashed line and the line ends, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
   },
   {
     // The shelf follows what the thing is, not what the drawing is made of: a

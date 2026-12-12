@@ -1216,7 +1216,7 @@
       "width": 742,
       "icons": 41,
       "variants": 16,
-      "bytes": 32350
+      "bytes": 32376
     },
     {
       "file": "art-2.html",
@@ -2296,7 +2296,7 @@
       "width": 742,
       "icons": 6,
       "variants": 48,
-      "bytes": 41023
+      "bytes": 41036
     },
     {
       "file": "emoji-1.html",
@@ -3172,7 +3172,7 @@
       "width": 742,
       "icons": 62,
       "variants": 48,
-      "bytes": 40496
+      "bytes": 40508
     },
     {
       "file": "home-2.html",
@@ -3748,7 +3748,7 @@
       "width": 742,
       "icons": 87,
       "variants": 40,
-      "bytes": 37092
+      "bytes": 37110
     },
     {
       "file": "mail-2.html",
@@ -4216,7 +4216,7 @@
       "width": 742,
       "icons": 145,
       "variants": 48,
-      "bytes": 41630
+      "bytes": 41667
     },
     {
       "file": "media-2.html",
