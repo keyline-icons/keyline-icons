@@ -124,6 +124,13 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.6.0
+26 new icons, taking the set to 2,551 names and 20,408 SVGs.
+
+* Image and motion: extending a picture's canvas, replacing its background, a picture in a circle, a ball on its path, a bezier curve, a shader, a warped grid, a brush that turns back the look, and a letter with speed lines
+* Film and sound: a director's chair, focus locked, a record button on the sound bars and on a selected area, the translate mark with a voice, and a person half turned into scan lines
+* And more: study cards, a thought bubble, a wardrobe, a person at a laptop, a clock with a Z, a file with a pen, a folder off limits, a plant scanner, a search over tiles, coins with a plus and a heart with a dollar sign
+
 3.5.0
 50 new icons, taking the set to 2,525 names and 20,200 SVGs.
 
@@ -171,14 +178,6 @@ Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres
 * Home and clothes: a bunk bed, an armchair, stairs, an elevator and an escalator, a toaster, a hair dryer and a laundry basket; a jacket, a necktie, a coat button, a skirt, a bikini, a bra and briefs, a lipstick and a perfume bottle
 * Shapes: the hexagon in shares from a quarter to full, the circle in three, five and seven eighths, and a dashed pentagon and triangle
 * And more: a clapperboard, the theatre mask, a clarinet and a drum; a volcano, a pine on fire, a mushroom, a tulip, a potted plant, a clover and a shamrock; a double-decker bus, a fire engine, a helicopter and a ship's wheel; an ice skate, a snorkel, a whistle, the club and spade suits, a frying pan, a cupcake, an avocado, a pear, a cash machine, a postage stamp, a bomb, a tower crane, a screwdriver and a cracked house
-
-2.9.0
-39 new drawings, taking the set to 1,940 names and 15,520 SVGs.
-
-* New: the RSS feed, a bee and a beehouse, a bow tie, a cap and a hat, an apple and a chef's hat, a rocking chair, a remote control, a compact disc, a treasure chest, a postcard, a hand bell, a pentagon and a runner
-* On familiar shapes: speech bubbles with code, dots and a pen, a compass turned off, a banned flask, a route ending in an x, a moon with a Z, a check in two circles, and the type size marks
-* Scans: a picture, a film frame and an envelope beside a scan line
-* circle-half-striped is now shadows; the old name still works
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -765,6 +764,13 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.6.0
+26 new icons, taking the set to 2,551 names and 20,408 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Image and motion: extending a picture's canvas, replacing its background, a picture in a circle, a ball on its path, a bezier curve, a shader, a warped grid, a brush that turns back the look, and a letter with speed lines
+* Film and sound: a director's chair, focus locked, a record button on the sound bars and on a selected area, the translate mark with a voice, and a person half turned into scan lines
+* And more: study cards, a thought bubble, a wardrobe, a person at a laptop, a clock with a Z, a file with a pen, a folder off limits, a plant scanner, a search over tiles, coins with a plus and a heart with a dollar sign
+
 v3.5.0
 50 new icons, taking the set to 2,525 names and 20,200 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -812,13 +818,6 @@ v3.0.0
 * Home and clothes: a bunk bed, an armchair, stairs, an elevator and an escalator, a toaster, a hair dryer and a laundry basket; a jacket, a necktie, a coat button, a skirt, a bikini, a bra and briefs, a lipstick and a perfume bottle
 * Shapes: the hexagon in shares from a quarter to full, the circle in three, five and seven eighths, and a dashed pentagon and triangle
 * And more: a clapperboard, the theatre mask, a clarinet and a drum; a volcano, a pine on fire, a mushroom, a tulip, a potted plant, a clover and a shamrock; a double-decker bus, a fire engine, a helicopter and a ship's wheel; an ice skate, a snorkel, a whistle, the club and spade suits, a frying pan, a cupcake, an avocado, a pear, a cash machine, a postage stamp, a bomb, a tower crane, a screwdriver and a cracked house
-
-v2.9.0
-39 new drawings, taking the set to 1,940 names and 15,520 SVGs. No component was replaced, so instances already placed in your files keep their link; the set circle-half-striped is renamed shadows in place.
-
-* New: the RSS feed, a bee and a beehouse, a bow tie, a cap and a hat, an apple and a chef's hat, a rocking chair, a remote control, a compact disc, a treasure chest, a postcard, a hand bell, a pentagon and a runner
-* On familiar shapes: speech bubbles with code, dots and a pen, a compass turned off, a banned flask, a route ending in an x, a moon with a Z, a check in two circles, and the type size marks
-* Scans: a picture, a film frame and an envelope beside a scan line
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
