@@ -5147,6 +5147,133 @@
      ]
     }
    ]
+  },
+  "3.6.0": {
+   "title": "2,551 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 20,408 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "Actions",
+       "text": "A heart with a dollar sign, for donations and tips.",
+       "names": [
+        "heart-dollar-sign"
+       ]
+      },
+      {
+       "title": "Arrows",
+       "text": "A brush inside a turning arrow, for restyling something or resetting its look.",
+       "names": [
+        "rotate-ccw-brush"
+       ]
+      },
+      {
+       "title": "Art",
+       "text": "A curve through an anchor point, and waves across a square for a shader.",
+       "names": [
+        "bezier-curve",
+        "shader"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The focus frame with a padlock, for holding focus on a subject, and the scan frame around a flower, for naming a plant.",
+       "names": [
+        "focus-lock",
+        "scan-flower"
+       ]
+      },
+      {
+       "title": "Education",
+       "text": "Two study cards, one behind the other.",
+       "names": [
+        "flashcards"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "A file with a pen, for editing it, and a folder that is off limits.",
+       "names": [
+        "file-pen",
+        "folder-ban"
+       ]
+      },
+      {
+       "title": "Finance",
+       "text": "A stack of coins with a plus, for topping up.",
+       "names": [
+        "coins-plus"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "A two-door wardrobe on short legs.",
+       "names": [
+        "wardrobe"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "A grid of tiles with a magnifier, and a grid pulled out of shape.",
+       "names": [
+        "grid-squares-search",
+        "grid-warp"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "A thought bubble with its trail of dots.",
+       "names": [
+        "thought-bubble"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "Sound bars with a record button, a film director's chair, a ball on its bouncing path, and the picture three ways: in a circle, inside a larger dashed canvas, and a person in front of a backdrop to swap.",
+       "names": [
+        "audio-lines-record",
+        "director-chair",
+        "motion-path",
+        "circle-image",
+        "image-extend",
+        "image-background"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "The dashed square with a record button, for recording part of a screen.",
+       "names": [
+        "square-dashed-record"
+       ]
+      },
+      {
+       "title": "Text",
+       "text": "A letter T with speed lines, for moving captions, and the translate mark with sound waves, for dubbing.",
+       "names": [
+        "type-fast",
+        "language-voice"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "A clock with a Z, for snoozing.",
+       "names": [
+        "clock-z"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "A person at a laptop, and a person half turned into scan lines.",
+       "names": [
+        "user-laptop",
+        "user-scan"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }

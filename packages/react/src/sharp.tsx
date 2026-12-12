@@ -1266,6 +1266,15 @@ export function AudioLinesMid(props: IconProps) {
   )
 }
 
+export function AudioLinesRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 9L3 15M7 5L7 19M11 2L11 10.5M15 5L15 9M19 6L19 9M16.5 12C18.9853 12 21 14.0147 21 16.5C21 18.9853 18.9853 21 16.5 21C14.0147 21 12 18.9853 12 16.5C12 14.0147 14.0147 12 16.5 12Z" />
+      <path d="M16.5 15C17.3284 15 18 15.6716 18 16.5C18 17.3284 17.3284 18 16.5 18C15.6716 18 15 17.3284 15 16.5C15 15.6716 15.6716 15 16.5 15Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function AudioLinesSearch(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -1928,6 +1937,14 @@ export function Bell(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M19 16L5 16L5 15C5 14 7 13 7 8C7 5.2386 9.2386 3 12 3C14.7614 3 17 5.2386 17 8C17 13 19 14 19 15L19 16ZM9.7679 19.134C10.6252 20.6188 11.2855 21 12 21C12.7145 21 13.3748 20.6188 14.2321 19.134" />
+    </Icon>
+  )
+}
+
+export function BezierCurve(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 22L3 17C3 14.2386 5.2386 12 8 12M16 12C18.7614 12 21 9.7614 21 7L21 2M12 8L16 12L12 16L8 12L12 8Z" />
     </Icon>
   )
 }
@@ -4631,6 +4648,15 @@ export function CircleHeart(props: IconProps) {
   )
 }
 
+export function CircleImage(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M12 2C17.5228 2 22 6.4771 22 12C22 17.5228 17.5228 22 12 22C6.4771 22 2 17.5228 2 12C2 6.4771 6.4771 2 12 2ZM3.5894 17.4106L9 12L13 16L17 13L20.7851 16.7851" />
+      <path d="M9 6C9.8284 6 10.5 6.6716 10.5 7.5C10.5 8.3284 9.8284 9 9 9C8.1716 9 7.5 8.3284 7.5 7.5C7.5 6.6716 8.1716 6 9 6Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function CircleIndianRupee(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -5462,6 +5488,14 @@ export function ClockX(props: IconProps) {
   )
 }
 
+export function ClockZ(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M13 2L12 2C6.4771 2 2 6.4772 2 12C2 17.5229 6.4771 22 12 22C17.5228 22 22 17.5229 22 12L22 11M12 18.5L12 12L8.4855 6.1425M15 2L22 2L16 8L23 8" />
+    </Icon>
+  )
+}
+
 export function ClockZap(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -5881,6 +5915,14 @@ export function Coin(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M9.5 2C12.5376 2 15 6.4772 15 12C15 17.5228 12.5376 22 9.5 22C6.4624 22 4 17.5228 4 12C4 6.4772 6.4624 2 9.5 2ZM9.5 2L14.5 2C17.5376 2 20 6.4772 20 12C20 17.5228 17.5376 22 14.5 22L9.5 22" />
+    </Icon>
+  )
+}
+
+export function CoinsPlus(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M22 15.5C22 16.8807 19.7614 18 17 18C14.2386 18 12 16.8807 12 15.5C12 14.1193 14.2386 13 17 13C19.7614 13 22 14.1193 22 15.5ZM12 15.5L12 19.5C12 20.8807 14.2386 22 17 22C19.7614 22 22 20.8807 22 19.5L22 15.5M12 4.5C12 5.8807 9.7614 7 7 7C4.2386 7 2 5.8807 2 4.5C2 3.1193 4.2386 2 7 2C9.7614 2 12 3.1193 12 4.5ZM2 4.5L2 12.5C2 13.2504 2.6742 13.9612 3.8365 14.436C4.9987 14.9108 6.5261 15.0994 7.9968 14.9498L8.8956 14.8584M2 8.5C2 9.2523 2.6776 9.9647 3.8449 10.4394C5.0122 10.9142 6.545 11.1008 8.0182 10.9476L8.9148 10.8544M19 1L19 9M15 5L23 5" />
     </Icon>
   )
 }
@@ -6870,6 +6912,14 @@ export function Directions(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M15 19C15 20.6569 13.6569 22 12 22C10.3431 22 9 20.6569 9 19C9 17.3431 10.3431 16 12 16C13.6569 16 15 17.3431 15 19ZM12 16C12 13.7909 13.7909 12 16 12L22 12M18.7071 8.7071L22 12L18.7071 15.2929M12 10L12 2M8.7071 5.2929L12 2L15.2929 5.2929M10 12L2 12M5.2929 15.2929L2 12L5.2929 8.7071" fill="none" />
+    </Icon>
+  )
+}
+
+export function DirectorChair(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M5 14L5 3L19 3L19 14M5 7L19 7M2 13L22 13M6 13L18.252 21.168M18 13L5.748 21.168" />
     </Icon>
   )
 }
@@ -7999,6 +8049,14 @@ export function FilePdf(props: IconProps) {
   )
 }
 
+export function FilePen(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M20 8L14 2L4 2L4 22L8.2 22M14 2L14 8L20 8M19.4142 16.6329L15.1715 20.8755L11.2189 21.9998L12.3431 18.0471L16.5858 13.8044C16.9609 13.4294 17.4696 13.2186 18 13.2186C19.1046 13.2186 20 14.1141 20 15.2186C20 15.7491 19.7893 16.2578 19.4142 16.6329Z" />
+    </Icon>
+  )
+}
+
 export function FilePhp(props: IconProps) {
   const k = (Number(props.strokeWidth ?? 2) || 2) / 2
   return (
@@ -8496,6 +8554,14 @@ export function Flame(props: IconProps) {
   )
 }
 
+export function Flashcards(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M2 7L14 7L14 22L2 22L2 7ZM10.3038 2.9897L10.5505 2L22 4.8547L18.3712 19.4091" />
+    </Icon>
+  )
+}
+
 export function FlashlightOff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -8688,6 +8754,14 @@ export function Flower(props: IconProps) {
   )
 }
 
+export function FocusLock(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15M8 11L16 11L16 17L8 17L8 11ZM9.5 11L9.5 9.5C9.5 8.1193 10.6193 7 12 7C13.3807 7 14.5 8.1193 14.5 9.5L14.5 11" />
+    </Icon>
+  )
+}
+
 export function Focus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -8749,6 +8823,14 @@ export function FolderArrowUp(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M11 20L3 20L3 4L9.5 4L12 6.5L21 6.5L21 11M18 21L18 14M14.7071 17.2929L18 14L21.2929 17.2929" />
+    </Icon>
+  )
+}
+
+export function FolderBan(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M10 20L3 20L3 4L9.5 4L12 6.5L21 6.5L21 9M17 12C19.2091 12 21 13.7909 21 16C21 18.2091 19.2091 20 17 20C14.7909 20 13 18.2091 13 16C13 13.7909 14.7909 12 17 12ZM14.1716 13.1716L19.8284 18.8284" />
     </Icon>
   )
 }
@@ -9789,6 +9871,14 @@ export function GridSquaresPlus(props: IconProps) {
   )
 }
 
+export function GridSquaresSearch(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 14L10 14L10 21L3 21L3 14ZM3 3L10 3L10 10L3 10L3 3ZM14 3L21 3L21 10L14 10L14 3ZM17 14C18.6569 14 20 15.3431 20 17C20 18.6569 18.6569 20 17 20C15.3431 20 14 18.6569 14 17C14 15.3431 15.3431 14 17 14ZM19.1213 19.1213L21.2929 21.2929" />
+    </Icon>
+  )
+}
+
 export function GridSquaresX(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -9801,6 +9891,14 @@ export function GridSquares(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M3 14L10 14L10 21L3 21L3 14ZM3 3L10 3L10 10L3 10L3 3ZM14 14L21 14L21 21L14 21L14 14ZM14 3L21 3L21 10L14 10L14 3Z" />
+    </Icon>
+  )
+}
+
+export function GridWarp(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM9 3C6.6667 8.5 6.6667 15.5 9 21M15 3C17.3333 8.5 17.3333 15.5 15 21M3 9C8.5 6.6667 15.5 6.6667 21 9M3 15C8.5 17.3333 15.5 17.3333 21 15" />
     </Icon>
   )
 }
@@ -10275,6 +10373,14 @@ export function HeartCrack(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M12 21C7.4376 17.1033 2 13.75 2 8.75C2 5.5743 4.6862 3 8 3C9.5 3 10.8426 3.5459 12 4.5C13.1574 3.5459 14.5 3 16 3C19.3138 3 22 5.5743 22 8.75C22 13.75 16.5624 17.1033 12 21ZM12 4.5L10.5 8.75L13 9.5L11 13L13 15L13.2929 15.2929" />
+    </Icon>
+  )
+}
+
+export function HeartDollarSign(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M12.2805 21.2396L12 21C7.4376 17.1033 2 13.75 2 8.75C2 5.5743 4.6862 3 8 3C9.5 3 10.8426 3.5459 12 4.5C13.1574 3.5459 14.5 3 16 3C18.6771 3 20.9445 4.6801 21.7171 7L21.9449 7.6841M22.5 12L18 12C16.8954 12 16 12.8954 16 14C16 15.1046 16.8954 16 18 16L20 16C21.1046 16 22 16.8954 22 18C22 19.1046 21.1046 20 20 20L15.5 20M19 10L19 12M19 20L19 22" />
     </Icon>
   )
 }
@@ -10916,11 +11022,27 @@ export function ImageArrowUp(props: IconProps) {
   )
 }
 
+export function ImageBackground(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM12 7C13.3807 7 14.5 8.1193 14.5 9.5C14.5 10.8807 13.3807 12 12 12C10.6193 12 9.5 10.8807 9.5 9.5C9.5 8.1193 10.6193 7 12 7ZM7 21L7 16L17 16L17 21M3 8.7L8.7 3M3 14.35L5.7 11.65M17.85 12.15L21 9M17.5 6.5L21 3" />
+    </Icon>
+  )
+}
+
 export function ImageCheck(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M12 3L3 3L3 21L21 21L21 12M3 18L9 12L13 16L17 13L21 17M14.7071 5.7071L17 8L21.2929 3.7071" />
       <path d="M9.5 7.5C9.5 8.3284 8.8284 9 8 9C7.1716 9 6.5 8.3284 6.5 7.5C6.5 6.6716 7.1716 6 8 6C8.8284 6 9.5 6.6716 9.5 7.5Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function ImageExtend(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 7L3 3L7 3M9.5 3L14.5 3M17 3L21 3L21 7M21 9.5L21 14.5M21 17L21 21L17 21M14.5 21L9.5 21M7 21L3 21L3 17M3 14.5L3 9.5M7 7L17 7L17 17L7 17L7 7ZM7 15L11 11.5L17 16" />
     </Icon>
   )
 }
@@ -11340,6 +11462,14 @@ export function LanguageSparkles(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M1.9138 11.1939L6 2L10.0862 11.1939M3.3333 8L8.6667 8M15 11L19 11M11 15L23 15M14 15C14.4767 16.1439 15.5203 18.0076 17 19.543C18.1074 20.6922 19.459 21.6576 21 22L21.1071 22.0238M20 15C19.5234 16.1439 18.4797 18.0076 17 19.543C15.8926 20.6922 14.541 21.6576 13 22L12.8929 22.0238" />
       <path d="M5.5492 15.3739L6.4196 17.5804L8.6261 18.4508C8.8518 18.5397 9 18.7576 9 19C9 19.2424 8.8518 19.4603 8.6261 19.5492L6.4196 20.4196L5.5492 22.6261C5.4603 22.8518 5.2424 23 5 23C4.7576 23 4.5397 22.8518 4.4508 22.6261L3.5804 20.4196L1.3739 19.5492C1.1482 19.4603 1 19.2424 1 19C1 18.7576 1.1482 18.5397 1.3739 18.4508L3.5804 17.5804L4.4508 15.3739C4.5397 15.1482 4.7576 15 5 15C5.2424 15 5.4603 15.1482 5.5492 15.3739ZM19.8433 2.2337L20.3873 3.6127L21.7663 4.1567C21.9074 4.2123 22 4.3485 22 4.5C22 4.6515 21.9074 4.7877 21.7663 4.8433L20.3873 5.3873L19.8433 6.7663C19.7877 6.9074 19.6515 7 19.5 7C19.3485 7 19.2123 6.9074 19.1567 6.7663L18.6127 5.3873L17.2337 4.8433C17.0926 4.7877 17 4.6515 17 4.5C17 4.3485 17.0926 4.2123 17.2337 4.1567L18.6127 3.6127L19.1567 2.2337C19.2123 2.0926 19.3485 2 19.5 2C19.6515 2 19.7877 2.0926 19.8433 2.2337Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function LanguageVoice(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M2 4L2 9M6 1L6 12M10 4L10 9M15 11L19 11M11 15L23 15M14 15C14.4767 16.1439 15.5203 18.0076 17 19.543C18.1074 20.6922 19.459 21.6576 21 22L21.1071 22.0238M20 15C19.5234 16.1439 18.4797 18.0076 17 19.543C15.8926 20.6922 14.541 21.6576 13 22L12.8929 22.0238" />
     </Icon>
   )
 }
@@ -13233,6 +13363,15 @@ export function Mosque(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M17 22V7L18.559 2.66C18.702 2.26 19.078 2 19.5 2C19.922 2 20.298 2.26 20.441 2.66L22 7V22H17ZM17 22H2V14H17M5 14C3.741 13.06 3 11.57 3 10C3 8.43 3.741 6.94 5 6L7.4 4.2C7.573 4.07 7.784 4 8 4C8.216 4 8.427 4.07 8.6 4.2L11 6C12.259 6.94 13 8.43 13 10C13 11.57 12.259 13.06 11 14M6 22V19C6 17.9 6.895 17 8 17C9.105 17 10 17.9 10 19V22" />
+    </Icon>
+  )
+}
+
+export function MotionPath(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M19.5 3C20.8807 3 22 4.1193 22 5.5C22 6.8807 20.8807 8 19.5 8C18.1193 8 17 6.8807 17 5.5C17 4.1193 18.1193 3 19.5 3ZM18 7.5C16.3333 9.3333 12.4 14.2 12 21C11.8333 19 11.5 14.5 8 11L7.7071 10.7071" />
+      <path d="M5 7C5.5523 7 6 7.4477 6 8C6 8.5523 5.5523 9 5 9C4.4477 9 4 8.5523 4 8C4 7.4477 4.4477 7 5 7ZM2 4C2.5523 4 3 4.4477 3 5C3 5.5523 2.5523 6 2 6C1.4477 6 1 5.5523 1 5C1 4.4477 1.4477 4 2 4Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -15288,6 +15427,14 @@ export function Rotate3d(props: IconProps) {
   )
 }
 
+export function RotateCcwBrush(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M11.0107 16.5C12.2707 17.04 12.6307 18.48 11.8207 19.56C10.8307 20.82 8.6707 21 6.8707 21C7.9507 20.19 7.6807 19.02 8.2207 17.85C8.7607 16.59 10.0207 16.05 11.0107 16.5ZM3.1937 9.1454L3.0978 9.753C2.8716 11.1869 3.036 12.6781 3.609 14.0615C3.8903 14.7406 4.2596 15.3685 4.7016 15.9328L5.0019 16.3162M4.7443 5.9703L5.197 5.4932C6.9344 3.6624 9.4338 2.7588 11.9403 3.0555C13.459 3.2352 14.8723 3.8428 16.0311 4.78L16.4023 5.0802M4.0344 2.1414L4.62 6.24L8.7186 5.6544M10.9744 16.2181L11.1 15.3635C11.2897 14.0725 11.9844 12.9027 13.0393 12.0969L18.6675 7.7995C19.2414 7.361 20.0616 7.4091 20.5777 7.9101C21.0786 8.3972 21.1414 9.1654 20.7259 9.7231L16.4649 15.4418C15.6813 16.4938 14.492 17.1909 13.1695 17.3746C12.9027 17.4207 12.5586 17.3937 12.42 17.3746L12.0564 17.3245" />
+    </Icon>
+  )
+}
+
 export function RotateCcwSquare(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -15584,6 +15731,14 @@ export function ScanFace(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15M9 9L9 12M15 9L15 12M8.2929 14.2929L9 15C10 16 11 16.5 12 16.5C13 16.5 14 16 15 15L15.7071 14.2929" />
+    </Icon>
+  )
+}
+
+export function ScanFlower(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15M8 7L8 10C8 12.2091 9.7909 14 12 14C14.2091 14 16 12.2091 16 10L16 7L14 9.2L12 7L10 9.2L8 7ZM12 14L12 18" />
     </Icon>
   )
 }
@@ -16006,6 +16161,14 @@ export function Settings(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M10.042 2L9.553 6L8.138 6.83L5.698 5.78C5.016 5.49 4.227 5.76 3.857 6.41L3 8.64L5.693 11.16V12.71L3 15.36L4.505 18.73L8.138 17.17L9.553 18L10.042 22H13.955L14.445 18L15.859 17.16L18.3 18.22C18.982 18.51 19.771 18.24 20.141 17.59L20.998 15.36L18.306 12.84V11.29L20.998 8.64L19.493 5.27L15.859 6.84L14.445 6L13.955 2H10.042ZM12 9.5C13.381 9.5 14.5 10.619 14.5 12C14.5 13.381 13.381 14.5 12 14.5C10.619 14.5 9.5 13.381 9.5 12C9.5 10.619 10.619 9.5 12 9.5Z" />
+    </Icon>
+  )
+}
+
+export function Shader(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 9C6 6.4 9 6.4 12 9C15 11.6 18 11.6 21 9M3 15C6 12.4 9 12.4 12 15C15 17.6 18 17.6 21 15" />
     </Icon>
   )
 }
@@ -17486,6 +17649,15 @@ export function SquareDashedQuarter(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M3 7L3 3L7 3M9.5 3L14.5 3M17 3L21 3L21 7M21 9.5L21 14.5M21 17L21 21L17 21M14.5 21L9.5 21M7 21L3 21L3 17M3 14.5L3 9.5" />
       <path d="M12 7L17 7L17 12L12 12L12 7Z" strokeLinejoin="miter" />
+    </Icon>
+  )
+}
+
+export function SquareDashedRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M3 7L3 3L7 3M9.5 3L14.5 3M17 3L21 3L21 7M7 21L3 21L3 17M3 14.5L3 9.5M16.5 12C18.9853 12 21 14.0147 21 16.5C21 18.9853 18.9853 21 16.5 21C14.0147 21 12 18.9853 12 16.5C12 14.0147 14.0147 12 16.5 12Z" />
+      <path d="M16.5 15C17.3284 15 18 15.6716 18 16.5C18 17.3284 17.3284 18 16.5 18C15.6716 18 15 17.3284 15 16.5C15 15.6716 15.6716 15 16.5 15Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -19223,6 +19395,15 @@ export function Thermometer(props: IconProps) {
   )
 }
 
+export function ThoughtBubble(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M8.5577 14.0754C7.3935 15.0436 5.7824 15.2715 4.3954 14.664C3.0084 14.0566 2.0833 12.7181 2.0053 11.2059C1.9274 9.6937 2.7099 8.2672 4.0272 7.5204C3.797 5.3208 5.0392 3.2312 7.0816 2.3827C9.1239 1.5341 11.4811 2.1281 12.8774 3.8432C14.2537 2.8562 16.0676 2.7255 17.5712 3.505C19.0748 4.2845 20.0133 5.8422 19.9999 7.5358C21.8999 8.6327 22.5618 11.0553 21.4835 12.9659C20.4053 14.8766 17.9893 15.5621 16.0682 14.5026C15.0588 15.5309 13.6547 16.0738 12.2161 15.9919C10.7774 15.9101 9.444 15.2116 8.5577 14.0754Z" />
+      <path d="M7.5 19C8.3284 19 9 19.6716 9 20.5C9 21.3284 8.3284 22 7.5 22C6.6716 22 6 21.3284 6 20.5C6 19.6716 6.6716 19 7.5 19ZM3 21C3.5523 21 4 21.4477 4 22C4 22.5523 3.5523 23 3 23C2.4477 23 2 22.5523 2 22C2 21.4477 2.4477 21 3 21Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function ThumbsDown(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -19725,6 +19906,14 @@ export function Tv(props: IconProps) {
   )
 }
 
+export function TypeFast(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M9 7L9 3L21 3L21 7M15 3L15 21M11 21L19 21M2 11L12 11M5 16L12 16" />
+    </Icon>
+  )
+}
+
 export function TypeHeight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -20001,6 +20190,14 @@ export function UserKey(props: IconProps) {
   )
 }
 
+export function UserLaptop(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M9 3C10.6569 3 12 4.3431 12 6C12 7.6569 10.6569 9 9 9C7.3431 9 6 7.6569 6 6C6 4.3431 7.3431 3 9 3ZM5 21L2 21L2 19C2 15.6863 4.6863 13 8 13L10 13M7 21L11 21M11 21L14 13L22 13L19 21L11 21Z" />
+    </Icon>
+  )
+}
+
 export function UserList(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -20062,6 +20259,14 @@ export function UserQuestion(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M8 13L10 13C13.3137 13 16 15.6863 16 19L16 21L2 21L2 19C2 15.6863 4.6863 13 8 13ZM9 3C10.6569 3 12 4.3431 12 6C12 7.6569 10.6569 9 9 9C7.3431 9 6 7.6569 6 6C6 4.3431 7.3431 3 9 3ZM18.8 5.6L18.8 4.6C18.8 3.7164 19.5164 3 20.4 3C21.2836 3 22 3.7164 22 4.6C22 5.2459 21.6116 5.8285 21.0154 6.0769C20.6427 6.2322 20.4 6.5963 20.4 7L20.4 8" />
       <path d="M21.4 11C21.4 11.5523 20.9523 12 20.4 12C19.8477 12 19.4 11.5523 19.4 11C19.4 10.4477 19.8477 10 20.4 10C20.9523 10 21.4 10.4477 21.4 11Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function UserScan(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M12 1L12 23M16 2L16 11M16 13L16 22M20 3L20 7M20 9L20 15M20 17L20 21M12 13L10 13C6.6863 13 4 15.6863 4 19L4 21L12 21M12 3L11 3C9.3431 3 8 4.3431 8 6C8 7.6569 9.3431 9 11 9L12 9" />
     </Icon>
   )
 }
@@ -20427,6 +20632,14 @@ export function Wand(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M17.4645 3L21 6.5355L6.5355 21L3 17.4645L17.4645 3ZM13.1251 7.3393L16.6607 10.8749" />
+    </Icon>
+  )
+}
+
+export function Wardrobe(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <path d="M1 2L23 2M4 2L4 20L20 20L20 2M12 2L12 15M4 15L20 15M8 7L8 11M16 7L16 11M7 20L7 23M17 20L17 23" />
     </Icon>
   )
 }
@@ -21174,6 +21387,7 @@ export {
   Atom as AtomIcon,
   AudioLinesLow as AudioLinesLowIcon,
   AudioLinesMid as AudioLinesMidIcon,
+  AudioLinesRecord as AudioLinesRecordIcon,
   AudioLinesSearch as AudioLinesSearchIcon,
   AudioLinesSparkles as AudioLinesSparklesIcon,
   AudioLines as AudioLinesIcon,
@@ -21255,6 +21469,7 @@ export {
   BellZ as BellZIcon,
   BellZap as BellZapIcon,
   Bell as BellIcon,
+  BezierCurve as BezierCurveIcon,
   Bike2Off as Bike2OffIcon,
   Bike2 as Bike2Icon,
   BikeFast as BikeFastIcon,
@@ -21578,6 +21793,7 @@ export {
   CircleFunction as CircleFunctionIcon,
   CircleHalf as CircleHalfIcon,
   CircleHeart as CircleHeartIcon,
+  CircleImage as CircleImageIcon,
   CircleIndianRupee as CircleIndianRupeeIcon,
   CircleJapaneseYen as CircleJapaneseYenIcon,
   CircleListFilter as CircleListFilterIcon,
@@ -21678,6 +21894,7 @@ export {
   ClockPlus as ClockPlusIcon,
   ClockSparkles as ClockSparklesIcon,
   ClockX as ClockXIcon,
+  ClockZ as ClockZIcon,
   ClockZap as ClockZapIcon,
   Clock as ClockIcon,
   ClothesButton as ClothesButtonIcon,
@@ -21730,6 +21947,7 @@ export {
   CogDot as CogDotIcon,
   Cog as CogIcon,
   Coin as CoinIcon,
+  CoinsPlus as CoinsPlusIcon,
   Coins as CoinsIcon,
   Colon as ColonIcon,
   Columns2 as Columns2Icon,
@@ -21851,6 +22069,7 @@ export {
   DiceD8 as DiceD8Icon,
   Diff as DiffIcon,
   Directions as DirectionsIcon,
+  DirectorChair as DirectorChairIcon,
   Disc as DiscIcon,
   Divide as DivideIcon,
   Dna as DnaIcon,
@@ -21983,6 +22202,7 @@ export {
   FileOff as FileOffIcon,
   FileOtf as FileOtfIcon,
   FilePdf as FilePdfIcon,
+  FilePen as FilePenIcon,
   FilePhp as FilePhpIcon,
   FilePlus as FilePlusIcon,
   FilePng as FilePngIcon,
@@ -22040,6 +22260,7 @@ export {
   Flame2 as Flame2Icon,
   FlameOff as FlameOffIcon,
   Flame as FlameIcon,
+  Flashcards as FlashcardsIcon,
   FlashlightOff as FlashlightOffIcon,
   Flashlight as FlashlightIcon,
   FlaskConicalBan as FlaskConicalBanIcon,
@@ -22064,6 +22285,7 @@ export {
   FlowStoredData as FlowStoredDataIcon,
   FlowTerminator as FlowTerminatorIcon,
   Flower as FlowerIcon,
+  FocusLock as FocusLockIcon,
   Focus as FocusIcon,
   FoldHorizontal as FoldHorizontalIcon,
   FoldVertical as FoldVerticalIcon,
@@ -22072,6 +22294,7 @@ export {
   FolderArrowRight as FolderArrowRightIcon,
   FolderArrowUpRight as FolderArrowUpRightIcon,
   FolderArrowUp as FolderArrowUpIcon,
+  FolderBan as FolderBanIcon,
   FolderCheck as FolderCheckIcon,
   FolderCog as FolderCogIcon,
   FolderDashed as FolderDashedIcon,
@@ -22199,8 +22422,10 @@ export {
   GridMasonry as GridMasonryIcon,
   GridSquaresCheck as GridSquaresCheckIcon,
   GridSquaresPlus as GridSquaresPlusIcon,
+  GridSquaresSearch as GridSquaresSearchIcon,
   GridSquaresX as GridSquaresXIcon,
   GridSquares as GridSquaresIcon,
+  GridWarp as GridWarpIcon,
   Grill as GrillIcon,
   GripHorizontal as GripHorizontalIcon,
   GripVertical as GripVerticalIcon,
@@ -22259,6 +22484,7 @@ export {
   HeadsetOff as HeadsetOffIcon,
   Headset as HeadsetIcon,
   HeartCrack as HeartCrackIcon,
+  HeartDollarSign as HeartDollarSignIcon,
   HeartHandshake as HeartHandshakeIcon,
   HeartOff as HeartOffIcon,
   HeartPlus as HeartPlusIcon,
@@ -22336,7 +22562,9 @@ export {
   ImageArrowLeft as ImageArrowLeftIcon,
   ImageArrowRight as ImageArrowRightIcon,
   ImageArrowUp as ImageArrowUpIcon,
+  ImageBackground as ImageBackgroundIcon,
   ImageCheck as ImageCheckIcon,
+  ImageExtend as ImageExtendIcon,
   ImageInline as ImageInlineIcon,
   ImageMinus as ImageMinusIcon,
   ImageOff as ImageOffIcon,
@@ -22387,6 +22615,7 @@ export {
   Lamp as LampIcon,
   Landmark as LandmarkIcon,
   LanguageSparkles as LanguageSparklesIcon,
+  LanguageVoice as LanguageVoiceIcon,
   Language as LanguageIcon,
   LaptopOff as LaptopOffIcon,
   LaptopSmartphoneOff as LaptopSmartphoneOffIcon,
@@ -22620,6 +22849,7 @@ export {
   MoreHorizontal as MoreHorizontalIcon,
   MoreVertical as MoreVerticalIcon,
   Mosque as MosqueIcon,
+  MotionPath as MotionPathIcon,
   Mount as MountIcon,
   MountainSnow as MountainSnowIcon,
   MouseLock as MouseLockIcon,
@@ -22869,6 +23099,7 @@ export {
   Rocket as RocketIcon,
   RockingChair as RockingChairIcon,
   Rotate3d as Rotate3dIcon,
+  RotateCcwBrush as RotateCcwBrushIcon,
   RotateCcwSquare as RotateCcwSquareIcon,
   RotateCcw as RotateCcwIcon,
   RotateCwPlus as RotateCwPlusIcon,
@@ -22906,6 +23137,7 @@ export {
   ScanCheck as ScanCheckIcon,
   ScanEye as ScanEyeIcon,
   ScanFace as ScanFaceIcon,
+  ScanFlower as ScanFlowerIcon,
   ScanLine as ScanLineIcon,
   ScanPlus as ScanPlusIcon,
   ScanQrCode as ScanQrCodeIcon,
@@ -22957,6 +23189,7 @@ export {
   Server as ServerIcon,
   SettingsDot as SettingsDotIcon,
   Settings as SettingsIcon,
+  Shader as ShaderIcon,
   Shadows as ShadowsIcon,
   Shamrock as ShamrockIcon,
   Shapes2 as Shapes2Icon,
@@ -23133,6 +23366,7 @@ export {
   SquareDashedHalf as SquareDashedHalfIcon,
   SquareDashedPen as SquareDashedPenIcon,
   SquareDashedQuarter as SquareDashedQuarterIcon,
+  SquareDashedRecord as SquareDashedRecordIcon,
   SquareDashedThreeQuarter as SquareDashedThreeQuarterIcon,
   SquareDashed as SquareDashedIcon,
   SquareDiamond as SquareDiamondIcon,
@@ -23341,6 +23575,7 @@ export {
   ThermometerSnowflake as ThermometerSnowflakeIcon,
   ThermometerSun as ThermometerSunIcon,
   Thermometer as ThermometerIcon,
+  ThoughtBubble as ThoughtBubbleIcon,
   ThumbsDown as ThumbsDownIcon,
   ThumbsUp as ThumbsUpIcon,
   Tilde as TildeIcon,
@@ -23402,6 +23637,7 @@ export {
   Tulip as TulipIcon,
   Tumbler as TumblerIcon,
   Tv as TvIcon,
+  TypeFast as TypeFastIcon,
   TypeHeight as TypeHeightIcon,
   TypeOff as TypeOffIcon,
   TypeOnPath as TypeOnPathIcon,
@@ -23436,6 +23672,7 @@ export {
   UserCursor as UserCursorIcon,
   UserHeart as UserHeartIcon,
   UserKey as UserKeyIcon,
+  UserLaptop as UserLaptopIcon,
   UserList as UserListIcon,
   UserLock as UserLockIcon,
   UserMessage as UserMessageIcon,
@@ -23444,6 +23681,7 @@ export {
   UserPen as UserPenIcon,
   UserPlus as UserPlusIcon,
   UserQuestion as UserQuestionIcon,
+  UserScan as UserScanIcon,
   UserSearch as UserSearchIcon,
   UserShield as UserShieldIcon,
   UserSparkles as UserSparklesIcon,
@@ -23489,6 +23727,7 @@ export {
   Wallet as WalletIcon,
   WandSparkles as WandSparklesIcon,
   Wand as WandIcon,
+  Wardrobe as WardrobeIcon,
   Warehouse as WarehouseIcon,
   WashingMachineOff as WashingMachineOffIcon,
   WashingMachine as WashingMachineIcon,

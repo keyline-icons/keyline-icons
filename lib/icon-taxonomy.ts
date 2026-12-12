@@ -189,7 +189,7 @@ export const CATEGORIES = [
     // `send` is here with `forward` and `reply` rather than in Actions: a
     // paper plane is the verb a message takes, and the family it reads against
     // is the one it is sent from.
-    match: /^(message-square|messages-square|mail|message|bell|inbox|reply|forward|send|at$|voicemail$|postcard$|hand-bell$|stamp-postage$)/,
+    match: /^(message-square|messages-square|mail|message|bell|inbox|reply|forward|send|at$|voicemail$|postcard$|hand-bell$|stamp-postage$|thought-bubble$)/,
     blurb: "Envelopes and inboxes, a postcard and a postage stamp, messages, voicemail, bells and a hand bell, the paper plane and the marks that badge them.",
   },
   {
@@ -272,7 +272,7 @@ export const CATEGORIES = [
     // shut: the fabric and fittings of a room, beside the doors and the blinds.
     // 3.4.0 (9 Dec 2026) added the smoke alarm, which a listing names among a stay's safety amenities, and
     // the fence round the garden, beside the brick wall.
-    match: /^(?:alarm-smoke|armchair|bubbles|lamp-ceiling|bubbles-sparkles|electric-kettle|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
+    match: /^(?:alarm-smoke|armchair|wardrobe|bubbles|lamp-ceiling|bubbles-sparkles|electric-kettle|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
     blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a hair dryer, a heater, an air vent, a safe, a smoke alarm, the garage, a fence, a sun lounger and a table outside.",
   },
   {
@@ -291,7 +291,7 @@ export const CATEGORIES = [
     // wherever the two disagree — the same call the taxonomy makes for `wifi`.
     label: "Media",
     match:
-      /^(?:aperture|capture|clapperboard|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
+      /^(?:aperture|capture|clapperboard|director-chair|motion-path|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
     // `earbuds` and `airpods` beside `headphones`, 13 Sep 2026: what you listen
     // through files where listening does, not with the phone they pair to.
     // `keyframes`, the aspect ratios and `aspect-ratio` joined on 11 Oct 2026
@@ -302,6 +302,8 @@ export const CATEGORIES = [
     // The resolution badges and `gif` joined on 10 Dec 2026 (3.5.0): the quality a video plays at
     // and the looping image, labels in a frame, filed with what they label rather than with the
     // file formats, which are documents.
+    // `director-chair` and `motion-path` joined on 12 Dec 2026 (3.6.0): the chair belongs to the film set,
+    // beside the clapperboard, not to the living room, and the path sits with the easing curves and keyframes.
     blurb:
       "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard and the theatre mask, the sound and image marks, the aperture and the easing curves, the resolution badges and the GIF, and what you listen through.",
   },
@@ -343,7 +345,7 @@ export const CATEGORIES = [
     // `plug` pulled from its socket. `router` joined on 25 Oct 2026 (2.2.0), beside the server.
     // `sd-card`, `gamepad-retro` and four `hard-drive-*` signs joined on 9 Dec 2026 (3.4.0), each
     // anchored beside the card, controller or drive it is drawn on.
-    match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
+    match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
     blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
   },
   {
@@ -374,7 +376,7 @@ export const CATEGORIES = [
     // the stack they redraw.
     label: "Text",
     match:
-      /^(?:baseline|case-lower|replace|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
+      /^(?:baseline|case-lower|replace|type-fast|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
     blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path and what sets a paragraph.",
   },
   {
@@ -498,7 +500,7 @@ export const CATEGORIES = [
     // an achievement and belongs beside a trophy; it is a school, and that is
     // what someone types looking for it.
     label: "Education",
-    match: /^(?:abacus|backpack|student|teacher)$|^graduation-cap/,
+    match: /^(?:abacus|backpack|flashcards|student|teacher)$|^graduation-cap/,
     blurb: "The mortarboard, the teacher at the board, a student in the cap and an abacus.",
   },
   // Three shelves opened 13 Sep 2026 with the twenty-nine of batch B, whose
@@ -570,7 +572,8 @@ export const CATEGORIES = [
     // its magic wand. Anchored, so `frame-*` is filed on purpose.
     label: "Art",
     // `vector-square` and `vector-polygon` joined on 20 Oct 2026 (2.1.0): the vector tool's nodes, beside the frame tool.
-    match: /^(?:blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
+    // `bezier-curve` beside the spline and `shader` beside the gradient, 12 Dec 2026 (3.6.0).
+    match: /^(?:bezier-curve|shader|blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
     blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool and the vector nodes with a curve's tangent, blur, curves, the spline, a linear gradient, a dashed line and the line ends, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
   },
   {
