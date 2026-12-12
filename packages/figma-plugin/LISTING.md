@@ -631,9 +631,23 @@ list by name is on `/changelog` and on the Changelog page of the Figma file.
 
 ## Support contact
 
+The plugin's:
+
+```
+hello@keylineicons.com
+```
+
+The file's:
+
 ```
 https://github.com/keyline-icons/keyline-icons/issues
 ```
+
+They differ because Figma does. Since 12 December 2026 the plugin's modal
+refuses a URL here, "Support contact must be a valid email address", on the web
+and in the desktop app alike, where two days earlier it had taken the issues
+link. The file's modal still takes it. The address is the one `lib/custom.ts`
+documents, and the listing shows it publicly.
 
 ---
 
