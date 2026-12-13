@@ -291,7 +291,7 @@ export const CATEGORIES = [
     // wherever the two disagree — the same call the taxonomy makes for `wifi`.
     label: "Media",
     match:
-      /^(?:aperture|capture|clapperboard|director-chair|motion-path|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
+      /^(?:aperture|capture|clapperboard|director-chair|motion-path|landscape|portrait|reframe|reframe-vertical|spotlight|video-user|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|mask-theater|piano|piano-off|speaker-off|speakers|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|audio-to-|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
     // `earbuds` and `airpods` beside `headphones`, 13 Sep 2026: what you listen
     // through files where listening does, not with the phone they pair to.
     // `keyframes`, the aspect ratios and `aspect-ratio` joined on 11 Oct 2026
@@ -304,6 +304,8 @@ export const CATEGORIES = [
     // file formats, which are documents.
     // `director-chair` and `motion-path` joined on 12 Dec 2026 (3.6.0): the chair belongs to the film set,
     // beside the clapperboard, not to the living room, and the path sits with the easing curves and keyframes.
+    // 13 Dec 2026 (3.7.0): `audio-to-*` by the sound it starts from, where `text-to-*` is Text by its T; the
+    // person in a tall and a wide frame as the two ways a picture is held; `reframe` beside the ratios.
     blurb:
       "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
   },
@@ -395,7 +397,8 @@ export const CATEGORIES = [
     // `fold-` joined on 11 Oct 2026 (1.8.0): two arrows pressing a rule, what
     // collapses a section, beside the fullscreen corners.
     // `context-menu` joined on 9 Dec 2026 (3.4.0): the right-click menu, beside the menus.
-    match: /^(?:border-bottom|border-inside|border-inside-horizontal|border-inside-vertical|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup|context-menu)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
+    // `crop-marks`, `crop-outside` and `canvas-size` joined `crop`, and `compress` the minimize corners, on 13 Dec 2026 (3.7.0).
+    match: /^(?:border-bottom|border-inside|border-inside-horizontal|border-inside-vertical|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|crop-marks|crop-outside|canvas-size|compress|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup|context-menu)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
     blurb: "Panels, layers, grids, blocks, columns, tables, their borders and their row, column and cell edits, lists, alignment and the space between, the flips and the symmetry axes, the folds and unfolds, grouping, the layer masks, a separator, a before and after split, the menu marks and the fullscreen corners.",
   },
   {
@@ -489,7 +492,8 @@ export const CATEGORIES = [
     // towards lands here too: a bare `slider`, a `toggle-left`.
     label: "Controls",
     // `grip` anchored on 20 Oct 2026 (2.1.0), so `gripper`, the claw, falls through to Tools.
-    match: /^(?:light-max|light-min)$|^(toggle|slider|grip(?=-|$)|power)/,
+    // `knob` and `reduce-motion` joined on 13 Dec 2026 (3.7.0): a dial is turned, and the ball runs over a slider.
+    match: /^(?:light-max|light-min|knob|reduce-motion)$|^(toggle|slider|grip(?=-|$)|power)/,
     blurb: "Toggles, sliders and the drag handle.",
   },
   {
@@ -573,7 +577,8 @@ export const CATEGORIES = [
     label: "Art",
     // `vector-square` and `vector-polygon` joined on 20 Oct 2026 (2.1.0): the vector tool's nodes, beside the frame tool.
     // `bezier-curve` beside the spline and `shader` beside the gradient, 12 Dec 2026 (3.6.0).
-    match: /^(?:bezier-curve|shader|blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
+    // `scale-down` and `scale-up` beside the scale tool and the two stroke settings beside the dashed line, 13 Dec 2026 (3.7.0).
+    match: /^(?:bezier-curve|shader|blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|scale-down|scale-up|line-style|line-weight|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
     blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool and the vector nodes with a curve's tangent, blur, curves, the spline, a bezier curve, a linear gradient, a shader, a dashed line and the line ends, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
   },
   {

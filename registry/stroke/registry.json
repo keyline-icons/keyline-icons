@@ -884,6 +884,20 @@
       ]
     },
     {
+      "name": "app-window-record",
+      "type": "registry:component",
+      "title": "AppWindowRecord",
+      "description": "AppWindowRecord, the stroke drawing of app-window-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of app-window-record: https://keylineicons.com/icons/app-window-record",
+      "files": [
+        {
+          "path": "icons/app-window-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/app-window-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "app-window-shield",
       "type": "registry:component",
       "title": "AppWindowShield",
@@ -2182,6 +2196,76 @@
           "path": "icons/audio-lines-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/audio-lines-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "audio-to-3d",
+      "type": "registry:component",
+      "title": "AudioTo3d",
+      "description": "AudioTo3d, the stroke drawing of audio-to-3d on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of audio-to-3d: https://keylineicons.com/icons/audio-to-3d",
+      "files": [
+        {
+          "path": "icons/audio-to-3d.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/audio-to-3d.tsx"
+        }
+      ]
+    },
+    {
+      "name": "audio-to-3d-2",
+      "type": "registry:component",
+      "title": "AudioTo3d2",
+      "description": "AudioTo3d2, the stroke drawing of audio-to-3d-2 on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of audio-to-3d-2: https://keylineicons.com/icons/audio-to-3d-2",
+      "files": [
+        {
+          "path": "icons/audio-to-3d-2.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/audio-to-3d-2.tsx"
+        }
+      ]
+    },
+    {
+      "name": "audio-to-image",
+      "type": "registry:component",
+      "title": "AudioToImage",
+      "description": "AudioToImage, the stroke drawing of audio-to-image on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of audio-to-image: https://keylineicons.com/icons/audio-to-image",
+      "files": [
+        {
+          "path": "icons/audio-to-image.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/audio-to-image.tsx"
+        }
+      ]
+    },
+    {
+      "name": "audio-to-music",
+      "type": "registry:component",
+      "title": "AudioToMusic",
+      "description": "AudioToMusic, the stroke drawing of audio-to-music on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of audio-to-music: https://keylineicons.com/icons/audio-to-music",
+      "files": [
+        {
+          "path": "icons/audio-to-music.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/audio-to-music.tsx"
+        }
+      ]
+    },
+    {
+      "name": "audio-to-video",
+      "type": "registry:component",
+      "title": "AudioToVideo",
+      "description": "AudioToVideo, the stroke drawing of audio-to-video on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of audio-to-video: https://keylineicons.com/icons/audio-to-video",
+      "files": [
+        {
+          "path": "icons/audio-to-video.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/audio-to-video.tsx"
         }
       ]
     },
@@ -5238,6 +5322,20 @@
       ]
     },
     {
+      "name": "calendar-record",
+      "type": "registry:component",
+      "title": "CalendarRecord",
+      "description": "CalendarRecord, the stroke drawing of calendar-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of calendar-record: https://keylineicons.com/icons/calendar-record",
+      "files": [
+        {
+          "path": "icons/calendar-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/calendar-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "calendar-search",
       "type": "registry:component",
       "title": "CalendarSearch",
@@ -5336,6 +5434,20 @@
       ]
     },
     {
+      "name": "camera-check",
+      "type": "registry:component",
+      "title": "CameraCheck",
+      "description": "CameraCheck, the stroke drawing of camera-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-check: https://keylineicons.com/icons/camera-check",
+      "files": [
+        {
+          "path": "icons/camera-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/camera-check.tsx"
+        }
+      ]
+    },
+    {
       "name": "camera-off",
       "type": "registry:component",
       "title": "CameraOff",
@@ -5346,6 +5458,20 @@
           "path": "icons/camera-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/camera-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "camera-plus",
+      "type": "registry:component",
+      "title": "CameraPlus",
+      "description": "CameraPlus, the stroke drawing of camera-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-plus: https://keylineicons.com/icons/camera-plus",
+      "files": [
+        {
+          "path": "icons/camera-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/camera-plus.tsx"
         }
       ]
     },
@@ -5364,6 +5490,20 @@
       ]
     },
     {
+      "name": "camera-x",
+      "type": "registry:component",
+      "title": "CameraX",
+      "description": "CameraX, the stroke drawing of camera-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-x: https://keylineicons.com/icons/camera-x",
+      "files": [
+        {
+          "path": "icons/camera-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/camera-x.tsx"
+        }
+      ]
+    },
+    {
       "name": "can-soda",
       "type": "registry:component",
       "title": "CanSoda",
@@ -5374,6 +5514,20 @@
           "path": "icons/can-soda.tsx",
           "type": "registry:component",
           "target": "@components/icons/can-soda.tsx"
+        }
+      ]
+    },
+    {
+      "name": "canvas-size",
+      "type": "registry:component",
+      "title": "CanvasSize",
+      "description": "CanvasSize, the stroke drawing of canvas-size on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of canvas-size: https://keylineicons.com/icons/canvas-size",
+      "files": [
+        {
+          "path": "icons/canvas-size.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/canvas-size.tsx"
         }
       ]
     },
@@ -9186,6 +9340,20 @@
       ]
     },
     {
+      "name": "clock-fast",
+      "type": "registry:component",
+      "title": "ClockFast",
+      "description": "ClockFast, the stroke drawing of clock-fast on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of clock-fast: https://keylineicons.com/icons/clock-fast",
+      "files": [
+        {
+          "path": "icons/clock-fast.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/clock-fast.tsx"
+        }
+      ]
+    },
+    {
       "name": "clock-minus",
       "type": "registry:component",
       "title": "ClockMinus",
@@ -9872,6 +10040,20 @@
       ]
     },
     {
+      "name": "code-playhead",
+      "type": "registry:component",
+      "title": "CodePlayhead",
+      "description": "CodePlayhead, the stroke drawing of code-playhead on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of code-playhead: https://keylineicons.com/icons/code-playhead",
+      "files": [
+        {
+          "path": "icons/code-playhead.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/code-playhead.tsx"
+        }
+      ]
+    },
+    {
       "name": "code-xml",
       "type": "registry:component",
       "title": "CodeXml",
@@ -10120,6 +10302,20 @@
           "path": "icons/compass-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/compass-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "compress",
+      "type": "registry:component",
+      "title": "Compress",
+      "description": "Compress, the stroke drawing of compress on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of compress: https://keylineicons.com/icons/compress",
+      "files": [
+        {
+          "path": "icons/compress.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/compress.tsx"
         }
       ]
     },
@@ -10782,6 +10978,34 @@
       ]
     },
     {
+      "name": "crop-marks",
+      "type": "registry:component",
+      "title": "CropMarks",
+      "description": "CropMarks, the stroke drawing of crop-marks on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of crop-marks: https://keylineicons.com/icons/crop-marks",
+      "files": [
+        {
+          "path": "icons/crop-marks.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/crop-marks.tsx"
+        }
+      ]
+    },
+    {
+      "name": "crop-outside",
+      "type": "registry:component",
+      "title": "CropOutside",
+      "description": "CropOutside, the stroke drawing of crop-outside on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of crop-outside: https://keylineicons.com/icons/crop-outside",
+      "files": [
+        {
+          "path": "icons/crop-outside.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/crop-outside.tsx"
+        }
+      ]
+    },
+    {
       "name": "cross",
       "type": "registry:component",
       "title": "Cross",
@@ -10946,6 +11170,20 @@
           "path": "icons/cursor-panel.tsx",
           "type": "registry:component",
           "target": "@components/icons/cursor-panel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cursor-record",
+      "type": "registry:component",
+      "title": "CursorRecord",
+      "description": "CursorRecord, the stroke drawing of cursor-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cursor-record: https://keylineicons.com/icons/cursor-record",
+      "files": [
+        {
+          "path": "icons/cursor-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/cursor-record.tsx"
         }
       ]
     },
@@ -14912,6 +15150,20 @@
       ]
     },
     {
+      "name": "folder-lock",
+      "type": "registry:component",
+      "title": "FolderLock",
+      "description": "FolderLock, the stroke drawing of folder-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of folder-lock: https://keylineicons.com/icons/folder-lock",
+      "files": [
+        {
+          "path": "icons/folder-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/folder-lock.tsx"
+        }
+      ]
+    },
+    {
       "name": "folder-minus",
       "type": "registry:component",
       "title": "FolderMinus",
@@ -14964,6 +15216,20 @@
           "path": "icons/folder-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/folder-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "folder-record",
+      "type": "registry:component",
+      "title": "FolderRecord",
+      "description": "FolderRecord, the stroke drawing of folder-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of folder-record: https://keylineicons.com/icons/folder-record",
+      "files": [
+        {
+          "path": "icons/folder-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/folder-record.tsx"
         }
       ]
     },
@@ -15664,6 +15930,20 @@
           "path": "icons/gem.tsx",
           "type": "registry:component",
           "target": "@components/icons/gem.tsx"
+        }
+      ]
+    },
+    {
+      "name": "gem-sparkle",
+      "type": "registry:component",
+      "title": "GemSparkle",
+      "description": "GemSparkle, the stroke drawing of gem-sparkle on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of gem-sparkle: https://keylineicons.com/icons/gem-sparkle",
+      "files": [
+        {
+          "path": "icons/gem-sparkle.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/gem-sparkle.tsx"
         }
       ]
     },
@@ -18510,6 +18790,20 @@
       ]
     },
     {
+      "name": "image-alert",
+      "type": "registry:component",
+      "title": "ImageAlert",
+      "description": "ImageAlert, the stroke drawing of image-alert on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of image-alert: https://keylineicons.com/icons/image-alert",
+      "files": [
+        {
+          "path": "icons/image-alert.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/image-alert.tsx"
+        }
+      ]
+    },
+    {
       "name": "image-align-left",
       "type": "registry:component",
       "title": "ImageAlignLeft",
@@ -18534,6 +18828,20 @@
           "path": "icons/image-align-right.tsx",
           "type": "registry:component",
           "target": "@components/icons/image-align-right.tsx"
+        }
+      ]
+    },
+    {
+      "name": "image-alt-text",
+      "type": "registry:component",
+      "title": "ImageAltText",
+      "description": "ImageAltText, the stroke drawing of image-alt-text on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of image-alt-text: https://keylineicons.com/icons/image-alt-text",
+      "files": [
+        {
+          "path": "icons/image-alt-text.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/image-alt-text.tsx"
         }
       ]
     },
@@ -18646,6 +18954,20 @@
           "path": "icons/image-inline.tsx",
           "type": "registry:component",
           "target": "@components/icons/image-inline.tsx"
+        }
+      ]
+    },
+    {
+      "name": "image-lock",
+      "type": "registry:component",
+      "title": "ImageLock",
+      "description": "ImageLock, the stroke drawing of image-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of image-lock: https://keylineicons.com/icons/image-lock",
+      "files": [
+        {
+          "path": "icons/image-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/image-lock.tsx"
         }
       ]
     },
@@ -19224,6 +19546,20 @@
       ]
     },
     {
+      "name": "knob",
+      "type": "registry:component",
+      "title": "Knob",
+      "description": "Knob, the stroke drawing of knob on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of knob: https://keylineicons.com/icons/knob",
+      "files": [
+        {
+          "path": "icons/knob.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/knob.tsx"
+        }
+      ]
+    },
+    {
       "name": "lambda",
       "type": "registry:component",
       "title": "Lambda",
@@ -19308,6 +19644,20 @@
       ]
     },
     {
+      "name": "landscape",
+      "type": "registry:component",
+      "title": "Landscape",
+      "description": "Landscape, the stroke drawing of landscape on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of landscape: https://keylineicons.com/icons/landscape",
+      "files": [
+        {
+          "path": "icons/landscape.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/landscape.tsx"
+        }
+      ]
+    },
+    {
       "name": "language",
       "type": "registry:component",
       "title": "Language",
@@ -19374,6 +19724,20 @@
           "path": "icons/laptop-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/laptop-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "laptop-record",
+      "type": "registry:component",
+      "title": "LaptopRecord",
+      "description": "LaptopRecord, the stroke drawing of laptop-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of laptop-record: https://keylineicons.com/icons/laptop-record",
+      "files": [
+        {
+          "path": "icons/laptop-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/laptop-record.tsx"
         }
       ]
     },
@@ -20008,6 +20372,20 @@
       ]
     },
     {
+      "name": "line-style",
+      "type": "registry:component",
+      "title": "LineStyle",
+      "description": "LineStyle, the stroke drawing of line-style on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of line-style: https://keylineicons.com/icons/line-style",
+      "files": [
+        {
+          "path": "icons/line-style.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/line-style.tsx"
+        }
+      ]
+    },
+    {
       "name": "line-triangle-left-horizontal",
       "type": "registry:component",
       "title": "LineTriangleLeftHorizontal",
@@ -20018,6 +20396,20 @@
           "path": "icons/line-triangle-left-horizontal.tsx",
           "type": "registry:component",
           "target": "@components/icons/line-triangle-left-horizontal.tsx"
+        }
+      ]
+    },
+    {
+      "name": "line-weight",
+      "type": "registry:component",
+      "title": "LineWeight",
+      "description": "LineWeight, the stroke drawing of line-weight on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of line-weight: https://keylineicons.com/icons/line-weight",
+      "files": [
+        {
+          "path": "icons/line-weight.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/line-weight.tsx"
         }
       ]
     },
@@ -22318,6 +22710,20 @@
       ]
     },
     {
+      "name": "monitor-2-record",
+      "type": "registry:component",
+      "title": "Monitor2Record",
+      "description": "Monitor2Record, the stroke drawing of monitor-2-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of monitor-2-record: https://keylineicons.com/icons/monitor-2-record",
+      "files": [
+        {
+          "path": "icons/monitor-2-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/monitor-2-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "monitor-2-return",
       "type": "registry:component",
       "title": "Monitor2Return",
@@ -24474,6 +24880,20 @@
       ]
     },
     {
+      "name": "phone-record",
+      "type": "registry:component",
+      "title": "PhoneRecord",
+      "description": "PhoneRecord, the stroke drawing of phone-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of phone-record: https://keylineicons.com/icons/phone-record",
+      "files": [
+        {
+          "path": "icons/phone-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/phone-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "phone-sparkles",
       "type": "registry:component",
       "title": "PhoneSparkles",
@@ -25062,6 +25482,20 @@
       ]
     },
     {
+      "name": "portrait",
+      "type": "registry:component",
+      "title": "Portrait",
+      "description": "Portrait, the stroke drawing of portrait on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of portrait: https://keylineicons.com/icons/portrait",
+      "files": [
+        {
+          "path": "icons/portrait.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/portrait.tsx"
+        }
+      ]
+    },
+    {
       "name": "postcard",
       "type": "registry:component",
       "title": "Postcard",
@@ -25618,6 +26052,48 @@
           "path": "icons/redo-dot.tsx",
           "type": "registry:component",
           "target": "@components/icons/redo-dot.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reduce-motion",
+      "type": "registry:component",
+      "title": "ReduceMotion",
+      "description": "ReduceMotion, the stroke drawing of reduce-motion on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of reduce-motion: https://keylineicons.com/icons/reduce-motion",
+      "files": [
+        {
+          "path": "icons/reduce-motion.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/reduce-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reframe",
+      "type": "registry:component",
+      "title": "Reframe",
+      "description": "Reframe, the stroke drawing of reframe on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of reframe: https://keylineicons.com/icons/reframe",
+      "files": [
+        {
+          "path": "icons/reframe.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/reframe.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reframe-vertical",
+      "type": "registry:component",
+      "title": "ReframeVertical",
+      "description": "ReframeVertical, the stroke drawing of reframe-vertical on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of reframe-vertical: https://keylineicons.com/icons/reframe-vertical",
+      "files": [
+        {
+          "path": "icons/reframe-vertical.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/reframe-vertical.tsx"
         }
       ]
     },
@@ -26504,6 +26980,20 @@
       ]
     },
     {
+      "name": "scale-down",
+      "type": "registry:component",
+      "title": "ScaleDown",
+      "description": "ScaleDown, the stroke drawing of scale-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of scale-down: https://keylineicons.com/icons/scale-down",
+      "files": [
+        {
+          "path": "icons/scale-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/scale-down.tsx"
+        }
+      ]
+    },
+    {
       "name": "scale-unbalanced",
       "type": "registry:component",
       "title": "ScaleUnbalanced",
@@ -26528,6 +27018,20 @@
           "path": "icons/scale-unbalanced-flip.tsx",
           "type": "registry:component",
           "target": "@components/icons/scale-unbalanced-flip.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scale-up",
+      "type": "registry:component",
+      "title": "ScaleUp",
+      "description": "ScaleUp, the stroke drawing of scale-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of scale-up: https://keylineicons.com/icons/scale-up",
+      "files": [
+        {
+          "path": "icons/scale-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/scale-up.tsx"
         }
       ]
     },
@@ -28576,6 +29080,20 @@
       ]
     },
     {
+      "name": "smartphone-lock",
+      "type": "registry:component",
+      "title": "SmartphoneLock",
+      "description": "SmartphoneLock, the stroke drawing of smartphone-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of smartphone-lock: https://keylineicons.com/icons/smartphone-lock",
+      "files": [
+        {
+          "path": "icons/smartphone-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/smartphone-lock.tsx"
+        }
+      ]
+    },
+    {
       "name": "smartphone-minus",
       "type": "registry:component",
       "title": "SmartphoneMinus",
@@ -28614,6 +29132,20 @@
           "path": "icons/smartphone-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/smartphone-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "smartphone-record",
+      "type": "registry:component",
+      "title": "SmartphoneRecord",
+      "description": "SmartphoneRecord, the stroke drawing of smartphone-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of smartphone-record: https://keylineicons.com/icons/smartphone-record",
+      "files": [
+        {
+          "path": "icons/smartphone-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/smartphone-record.tsx"
         }
       ]
     },
@@ -29020,6 +29552,20 @@
           "path": "icons/sports-court.tsx",
           "type": "registry:component",
           "target": "@components/icons/sports-court.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spotlight",
+      "type": "registry:component",
+      "title": "Spotlight",
+      "description": "Spotlight, the stroke drawing of spotlight on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of spotlight: https://keylineicons.com/icons/spotlight",
+      "files": [
+        {
+          "path": "icons/spotlight.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/spotlight.tsx"
         }
       ]
     },
@@ -30196,6 +30742,20 @@
           "path": "icons/square-padding.tsx",
           "type": "registry:component",
           "target": "@components/icons/square-padding.tsx"
+        }
+      ]
+    },
+    {
+      "name": "square-password",
+      "type": "registry:component",
+      "title": "SquarePassword",
+      "description": "SquarePassword, the stroke drawing of square-password on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-password: https://keylineicons.com/icons/square-password",
+      "files": [
+        {
+          "path": "icons/square-password.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/square-password.tsx"
         }
       ]
     },
@@ -31852,6 +32412,20 @@
       ]
     },
     {
+      "name": "tablet-record",
+      "type": "registry:component",
+      "title": "TabletRecord",
+      "description": "TabletRecord, the stroke drawing of tablet-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of tablet-record: https://keylineicons.com/icons/tablet-record",
+      "files": [
+        {
+          "path": "icons/tablet-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/tablet-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "tablet-vertical",
       "type": "registry:component",
       "title": "TabletVertical",
@@ -32384,6 +32958,20 @@
       ]
     },
     {
+      "name": "terminal-record",
+      "type": "registry:component",
+      "title": "TerminalRecord",
+      "description": "TerminalRecord, the stroke drawing of terminal-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of terminal-record: https://keylineicons.com/icons/terminal-record",
+      "files": [
+        {
+          "path": "icons/terminal-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/terminal-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "terminal-sparkles",
       "type": "registry:component",
       "title": "TerminalSparkles",
@@ -32688,6 +33276,104 @@
           "path": "icons/text-split.tsx",
           "type": "registry:component",
           "target": "@components/icons/text-split.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-3d",
+      "type": "registry:component",
+      "title": "TextTo3d",
+      "description": "TextTo3d, the stroke drawing of text-to-3d on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-3d: https://keylineicons.com/icons/text-to-3d",
+      "files": [
+        {
+          "path": "icons/text-to-3d.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-3d.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-3d-2",
+      "type": "registry:component",
+      "title": "TextTo3d2",
+      "description": "TextTo3d2, the stroke drawing of text-to-3d-2 on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-3d-2: https://keylineicons.com/icons/text-to-3d-2",
+      "files": [
+        {
+          "path": "icons/text-to-3d-2.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-3d-2.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-code",
+      "type": "registry:component",
+      "title": "TextToCode",
+      "description": "TextToCode, the stroke drawing of text-to-code on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-code: https://keylineicons.com/icons/text-to-code",
+      "files": [
+        {
+          "path": "icons/text-to-code.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-code.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-image",
+      "type": "registry:component",
+      "title": "TextToImage",
+      "description": "TextToImage, the stroke drawing of text-to-image on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-image: https://keylineicons.com/icons/text-to-image",
+      "files": [
+        {
+          "path": "icons/text-to-image.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-image.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-music",
+      "type": "registry:component",
+      "title": "TextToMusic",
+      "description": "TextToMusic, the stroke drawing of text-to-music on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-music: https://keylineicons.com/icons/text-to-music",
+      "files": [
+        {
+          "path": "icons/text-to-music.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-music.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-speech",
+      "type": "registry:component",
+      "title": "TextToSpeech",
+      "description": "TextToSpeech, the stroke drawing of text-to-speech on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-speech: https://keylineicons.com/icons/text-to-speech",
+      "files": [
+        {
+          "path": "icons/text-to-speech.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-speech.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-to-video",
+      "type": "registry:component",
+      "title": "TextToVideo",
+      "description": "TextToVideo, the stroke drawing of text-to-video on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of text-to-video: https://keylineicons.com/icons/text-to-video",
+      "files": [
+        {
+          "path": "icons/text-to-video.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/text-to-video.tsx"
         }
       ]
     },
@@ -34260,6 +34946,20 @@
       ]
     },
     {
+      "name": "user-record",
+      "type": "registry:component",
+      "title": "UserRecord",
+      "description": "UserRecord, the stroke drawing of user-record on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of user-record: https://keylineicons.com/icons/user-record",
+      "files": [
+        {
+          "path": "icons/user-record.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/user-record.tsx"
+        }
+      ]
+    },
+    {
       "name": "user-scan",
       "type": "registry:component",
       "title": "UserScan",
@@ -34526,6 +35226,48 @@
       ]
     },
     {
+      "name": "vector-line",
+      "type": "registry:component",
+      "title": "VectorLine",
+      "description": "VectorLine, the stroke drawing of vector-line on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-line: https://keylineicons.com/icons/vector-line",
+      "files": [
+        {
+          "path": "icons/vector-line.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-line.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-path",
+      "type": "registry:component",
+      "title": "VectorPath",
+      "description": "VectorPath, the stroke drawing of vector-path on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-path: https://keylineicons.com/icons/vector-path",
+      "files": [
+        {
+          "path": "icons/vector-path.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-path.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-point-cursor",
+      "type": "registry:component",
+      "title": "VectorPointCursor",
+      "description": "VectorPointCursor, the stroke drawing of vector-point-cursor on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-point-cursor: https://keylineicons.com/icons/vector-point-cursor",
+      "files": [
+        {
+          "path": "icons/vector-point-cursor.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-point-cursor.tsx"
+        }
+      ]
+    },
+    {
       "name": "vector-point-minus",
       "type": "registry:component",
       "title": "VectorPointMinus",
@@ -34536,6 +35278,48 @@
           "path": "icons/vector-point-minus.tsx",
           "type": "registry:component",
           "target": "@components/icons/vector-point-minus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-point-pen",
+      "type": "registry:component",
+      "title": "VectorPointPen",
+      "description": "VectorPointPen, the stroke drawing of vector-point-pen on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-point-pen: https://keylineicons.com/icons/vector-point-pen",
+      "files": [
+        {
+          "path": "icons/vector-point-pen.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-point-pen.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-point-plus",
+      "type": "registry:component",
+      "title": "VectorPointPlus",
+      "description": "VectorPointPlus, the stroke drawing of vector-point-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-point-plus: https://keylineicons.com/icons/vector-point-plus",
+      "files": [
+        {
+          "path": "icons/vector-point-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-point-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-point-x",
+      "type": "registry:component",
+      "title": "VectorPointX",
+      "description": "VectorPointX, the stroke drawing of vector-point-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-point-x: https://keylineicons.com/icons/vector-point-x",
+      "files": [
+        {
+          "path": "icons/vector-point-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-point-x.tsx"
         }
       ]
     },
@@ -34578,6 +35362,90 @@
           "path": "icons/vector-square.tsx",
           "type": "registry:component",
           "target": "@components/icons/vector-square.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-triangle",
+      "type": "registry:component",
+      "title": "VectorTriangle",
+      "description": "VectorTriangle, the stroke drawing of vector-triangle on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-triangle: https://keylineicons.com/icons/vector-triangle",
+      "files": [
+        {
+          "path": "icons/vector-triangle.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-triangle.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-triangle-cursor",
+      "type": "registry:component",
+      "title": "VectorTriangleCursor",
+      "description": "VectorTriangleCursor, the stroke drawing of vector-triangle-cursor on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-triangle-cursor: https://keylineicons.com/icons/vector-triangle-cursor",
+      "files": [
+        {
+          "path": "icons/vector-triangle-cursor.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-triangle-cursor.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-triangle-minus",
+      "type": "registry:component",
+      "title": "VectorTriangleMinus",
+      "description": "VectorTriangleMinus, the stroke drawing of vector-triangle-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-triangle-minus: https://keylineicons.com/icons/vector-triangle-minus",
+      "files": [
+        {
+          "path": "icons/vector-triangle-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-triangle-minus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-triangle-pen",
+      "type": "registry:component",
+      "title": "VectorTrianglePen",
+      "description": "VectorTrianglePen, the stroke drawing of vector-triangle-pen on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-triangle-pen: https://keylineicons.com/icons/vector-triangle-pen",
+      "files": [
+        {
+          "path": "icons/vector-triangle-pen.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-triangle-pen.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-triangle-plus",
+      "type": "registry:component",
+      "title": "VectorTrianglePlus",
+      "description": "VectorTrianglePlus, the stroke drawing of vector-triangle-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-triangle-plus: https://keylineicons.com/icons/vector-triangle-plus",
+      "files": [
+        {
+          "path": "icons/vector-triangle-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-triangle-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vector-triangle-x",
+      "type": "registry:component",
+      "title": "VectorTriangleX",
+      "description": "VectorTriangleX, the stroke drawing of vector-triangle-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vector-triangle-x: https://keylineicons.com/icons/vector-triangle-x",
+      "files": [
+        {
+          "path": "icons/vector-triangle-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/vector-triangle-x.tsx"
         }
       ]
     },
@@ -34662,6 +35530,20 @@
           "path": "icons/video-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/video-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "video-user",
+      "type": "registry:component",
+      "title": "VideoUser",
+      "description": "VideoUser, the stroke drawing of video-user on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of video-user: https://keylineicons.com/icons/video-user",
+      "files": [
+        {
+          "path": "icons/video-user.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/video-user.tsx"
         }
       ]
     },

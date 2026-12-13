@@ -5274,6 +5274,181 @@
      ]
     }
    ]
+  },
+  "3.7.0": {
+   "title": "2,614 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 20,912 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "AI",
+       "text": "A jewel with a sparkle inside it, for premium features and pro plans.",
+       "names": [
+        "gem-sparkle"
+       ]
+      },
+      {
+       "title": "Art",
+       "text": "The pen tool in pieces: a line, a bent path and a triangle, each with a box on every point, and the plus, minus, cross, pen and cursor for changing a point or the whole triangle. Beside them, an arrow that scales a box down or up, and three lines for picking a stroke's style or its weight.",
+       "names": [
+        "vector-line",
+        "vector-path",
+        "vector-point-plus",
+        "vector-point-x",
+        "vector-point-pen",
+        "vector-point-cursor",
+        "vector-triangle",
+        "vector-triangle-plus",
+        "vector-triangle-minus",
+        "vector-triangle-x",
+        "vector-triangle-pen",
+        "vector-triangle-cursor",
+        "scale-down",
+        "scale-up",
+        "line-style",
+        "line-weight"
+       ]
+      },
+      {
+       "title": "Controls",
+       "text": "A dial to turn, and a moving ball over a slider, for the setting that calms animation down.",
+       "names": [
+        "knob",
+        "reduce-motion"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "A record button on the app window, the laptop, the monitor, the phone, the tablet, the handset and the prompt, a padlock on the phone, and code over a timeline marker, for animation written in code.",
+       "names": [
+        "app-window-record",
+        "laptop-record",
+        "monitor-2-record",
+        "smartphone-record",
+        "tablet-record",
+        "phone-record",
+        "terminal-record",
+        "smartphone-lock",
+        "code-playhead"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "A folder with a padlock, and a folder where recordings go.",
+       "names": [
+        "folder-lock",
+        "folder-record"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "Trim marks around a sheet, the room outside a crop, a canvas being resized, and four arrows pressing a box smaller.",
+       "names": [
+        "crop-marks",
+        "crop-outside",
+        "canvas-size",
+        "compress"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "Sound turned into a picture, a song, a video or a 3D object. The camera with a check, a plus and a cross, the picture with a warning, a padlock and a line of alt text, a person held upright and wide, a frame cut tall from wide and wide from tall, a presenter in the corner of a video, and a stage light.",
+       "names": [
+        "audio-to-image",
+        "audio-to-music",
+        "audio-to-video",
+        "audio-to-3d",
+        "audio-to-3d-2",
+        "camera-check",
+        "camera-plus",
+        "camera-x",
+        "image-alert",
+        "image-alt-text",
+        "image-lock",
+        "portrait",
+        "landscape",
+        "reframe",
+        "reframe-vertical",
+        "video-user",
+        "spotlight"
+       ]
+      },
+      {
+       "title": "Pointers",
+       "text": "A cursor with a record button, for recording clicks.",
+       "names": [
+        "cursor-record"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "One asterisk over a line in a square, for a passcode field.",
+       "names": [
+        "square-password"
+       ]
+      },
+      {
+       "title": "Text",
+       "text": "A letter T beside what the words become: a picture, a video, a song, a voice, code or a 3D object.",
+       "names": [
+        "text-to-image",
+        "text-to-video",
+        "text-to-music",
+        "text-to-speech",
+        "text-to-code",
+        "text-to-3d",
+        "text-to-3d-2"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "A calendar that records, and a clock in a hurry.",
+       "names": [
+        "calendar-record",
+        "clock-fast"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "A person with a record button, for a guest or an interview.",
+       "names": [
+        "user-record"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "Ten drawings that already shipped were drawn again. Before and after below.",
+     "sections": [
+      {
+       "title": "Art",
+       "text": "The boxes on the points closed up at small sizes. They are larger now, so each one keeps its open centre, and every shape keeps the points it had.",
+       "redraws": [
+        "vector-square",
+        "vector-circle",
+        "vector-polygon",
+        "vector-corner",
+        "vector-point-minus",
+        "vector-skew",
+        "vector-distort",
+        "spline"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "The play button moves to the middle of its square, and the crossed-out one moves with it.",
+       "redraws": [
+        "square-play",
+        "square-play-off"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }

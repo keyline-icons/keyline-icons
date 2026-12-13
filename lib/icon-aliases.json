@@ -2434,6 +2434,14 @@
       "note": "Empty searches, 16 Aug to 16 Nov 2026: coordinate once."
     },
     {
+      "match": "^image-play$",
+      "note": "What the new `text-to-*` and `audio-to-*` names call this one, 13 Dec 2026 (3.7.0).",
+      "terms": [
+        "image to video",
+        "animate photo"
+      ]
+    },
+    {
       "match": "^image$",
       "terms": [
         "img"
@@ -2781,7 +2789,6 @@
       "folder-input",
       "folder-kanban",
       "folder-key",
-      "folder-lock",
       "folder-output",
       "folder-root",
       "folder-search-2",

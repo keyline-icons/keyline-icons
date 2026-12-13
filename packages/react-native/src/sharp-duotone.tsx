@@ -604,6 +604,16 @@ export function AppWindowPlus(props: IconProps) {
   )
 }
 
+export function AppWindowRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 10L10 10L10 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M17 13C19.2091 13 21 14.7909 21 17C21 19.2091 19.2091 21 17 21C14.7909 21 13 19.2091 13 17C13 14.7909 14.7909 13 17 13Z" />
+      <Path d="M17 16C17.5523 16 18 16.4477 18 17C18 17.5523 17.5523 18 17 18C16.4477 18 16 17.5523 16 17C16 16.4477 16.4477 16 17 16ZM7 6C7.5523 6 8 6.4477 8 7C8 7.5523 7.5523 8 7 8C6.4477 8 6 7.5523 6 7C6 6.4477 6.4477 6 7 6ZM11 6C11.5523 6 12 6.4477 12 7C12 7.5523 11.5523 8 11 8C10.4477 8 10 7.5523 10 7C10 6.4477 10.4477 6 11 6ZM15 6C15.5523 6 16 6.4477 16 7C16 7.5523 15.5523 8 15 8C14.4477 8 14 7.5523 14 7C14 6.4477 14.4477 6 15 6Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function AppWindowShield(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -1423,6 +1433,56 @@ export function AudioLines(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M8 5L8 19M16 6L16 18" strokeOpacity={0.4} />
       <Path d="M4 9L4 15M12 2L12 22M20 9L20 15" />
+    </Icon>
+  )
+}
+
+export function AudioTo3d2(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M14.1702 7.4419C14.5665 6.8527 15.4335 6.8527 15.8298 7.4419L22.8298 17.8502C23.164 18.3472 22.9894 19.0246 22.4565 19.298L15.4565 22.8897C15.1699 23.0368 14.8301 23.0368 14.5435 22.8897L7.5435 19.298C7.0106 19.0246 6.836 18.3472 7.1702 17.8502L14.1702 7.4419Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M14 7.695L14.1702 7.4419C14.5665 6.8527 15.4335 6.8527 15.8298 7.4419L22.8298 17.8502C23.164 18.3472 22.9894 19.0246 22.4565 19.298L15.4565 22.8897C15.1699 23.0368 14.8301 23.0368 14.5435 22.8897L14 22.6108L14 7.695Z" fill="currentColor" stroke="none" />
+      <Path d="M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
+    </Icon>
+  )
+}
+
+export function AudioTo3d(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M15.5528 9.1056C15.8343 8.9648 16.1657 8.9648 16.4472 9.1056L22.4472 12.1056C22.786 12.275 23 12.6212 23 13L23 19C23 19.3788 22.786 19.725 22.4472 19.8944L16.4472 22.8944C16.1657 23.0352 15.8343 23.0352 15.5528 22.8944L9.5528 19.8944C9.214 19.725 9 19.3788 9 19L9 13C9 12.6212 9.214 12.275 9.5528 12.1056L15.5528 9.1056Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M9 13.618L9 13C9 12.6212 9.214 12.275 9.5528 12.1056L15.5528 9.1056C15.8343 8.9648 16.1657 8.9648 16.4472 9.1056L22.4472 12.1056C22.786 12.275 23 12.6212 23 13L23 13.618L16.4472 16.8944C16.1657 17.0352 15.8343 17.0352 15.5528 16.8944L9 13.618Z" fill="currentColor" stroke="none" />
+      <Path d="M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
+    </Icon>
+  )
+}
+
+export function AudioToImage(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M13 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 10L13 10L13 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M17 8.5C17.8284 8.5 18.5 9.1716 18.5 10C18.5 10.8284 17.8284 11.5 17 11.5C16.1716 11.5 15.5 10.8284 15.5 10C15.5 9.1716 16.1716 8.5 17 8.5ZM6 21L13 14L20 21L6 21Z" fill="currentColor" stroke="none" />
+      <Path d="M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
+    </Icon>
+  )
+}
+
+export function AudioToMusic(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M13 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 10L10.33 10L13 7.33L13 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M14.9914 16.2C14.8885 17.7636 13.5877 19 11.998 19C10.3411 19 8.998 17.6569 8.998 16C8.998 14.3431 10.3411 13 11.998 13C12.3494 13 12.6867 13.0604 13 13.1714L13 9C13 8.4477 13.4477 8 14 8C14.2164 8 14.4269 8.0702 14.6 8.2L18 10.75L16.8 12.35L15 11L15 16.2L14.9914 16.2Z" fill="currentColor" stroke="none" />
+      <Path d="M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
+    </Icon>
+  )
+}
+
+export function AudioToVideo(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M13 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 10L10.33 10L13 7.33L13 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M11 10.9L16 13.5L11 16.1L11 10.9Z" fill="currentColor" stroke="none" />
+      <Path d="M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
     </Icon>
   )
 }
@@ -3419,6 +3479,16 @@ export function CalendarQuestion(props: IconProps) {
   )
 }
 
+export function CalendarRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M3 4L21 4C21.5523 4 22 4.4477 22 5L22 10L10 10L10 22L3 22C2.4477 22 2 21.5523 2 21L2 5C2 4.4477 2.4477 4 3 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M8 2L8 8M16 2L16 8M17 13C19.2091 13 21 14.7909 21 17C21 19.2091 19.2091 21 17 21C14.7909 21 13 19.2091 13 17C13 14.7909 14.7909 13 17 13Z" />
+      <Path d="M17 16C17.5523 16 18 16.4477 18 17C18 17.5523 17.5523 18 17 18C16.4477 18 16 17.5523 16 17C16 16.4477 16.4477 16 17 16Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function CalendarSearch(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -3485,6 +3555,15 @@ export function Calendar(props: IconProps) {
   )
 }
 
+export function CameraCheck(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 5L7 5L8.2001 3.4C8.389 3.1482 8.6854 3 9.0001 3L14.9999 3C15.3146 3 15.611 3.1482 15.7999 3.4L17 5L22 5C22.5523 5 23 5.4477 23 6L23 20C23 20.5523 22.5523 21 22 21L2 21C1.4477 21 1 20.5523 1 20L1 6C1 5.4477 1.4477 5 2 5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M8.7071 12.7071L11 15L15.2929 10.7071" />
+    </Icon>
+  )
+}
+
 export function CameraOff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -3496,6 +3575,15 @@ export function CameraOff(props: IconProps) {
   )
 }
 
+export function CameraPlus(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 5L7 5L8.2001 3.4C8.389 3.1482 8.6854 3 9.0001 3L14.9999 3C15.3146 3 15.611 3.1482 15.7999 3.4L17 5L22 5C22.5523 5 23 5.4477 23 6L23 20C23 20.5523 22.5523 21 22 21L2 21C1.4477 21 1 20.5523 1 20L1 6C1 5.4477 1.4477 5 2 5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M12 9L12 17M8 13L16 13" />
+    </Icon>
+  )
+}
+
 export function CameraSparkles(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -3503,6 +3591,15 @@ export function CameraSparkles(props: IconProps) {
       <Path d="M2 19L2 4L7.5 4L9.0001 2L14.9999 2L16.5 4L22 4L22 13M15 11C15 12.6569 13.6569 14 12 14C10.3431 14 9 12.6569 9 11C9 9.3431 10.3431 8 12 8C13.6569 8 15 9.3431 15 11Z" />
       <Path d="M19.5492 15.3739L20.4196 17.5804L22.6261 18.4508C22.8518 18.5397 23 18.7576 23 19C23 19.2424 22.8518 19.4603 22.6261 19.5492L20.4196 20.4196L19.5492 22.6261C19.4603 22.8518 19.2424 23 19 23C18.7576 23 18.5397 22.8518 18.4508 22.6261L17.5804 20.4196L15.3739 19.5492C15.1482 19.4603 15 19.2424 15 19C15 18.7576 15.1482 18.5397 15.3739 18.4508L17.5804 17.5804L18.4508 15.3739C18.5397 15.1482 18.7576 15 19 15C19.2424 15 19.4603 15.1482 19.5492 15.3739Z" fill="currentColor" stroke="none" />
       <Path d="M7.8433 16.2337L8.3873 17.6127L9.7663 18.1567C9.9074 18.2123 10 18.3485 10 18.5C10 18.6515 9.9074 18.7877 9.7663 18.8433L8.3873 19.3873L7.8433 20.7663C7.7877 20.9074 7.6515 21 7.5 21C7.3485 21 7.2123 20.9074 7.1567 20.7663L6.6127 19.3873L5.2337 18.8433C5.0926 18.7877 5 18.6515 5 18.5C5 18.3485 5.0926 18.2123 5.2337 18.1567L6.6127 17.6127L7.1567 16.2337C7.2123 16.0926 7.3485 16 7.5 16C7.6515 16 7.7877 16.0926 7.8433 16.2337Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+    </Icon>
+  )
+}
+
+export function CameraX(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 5L7 5L8.2001 3.4C8.389 3.1482 8.6854 3 9.0001 3L14.9999 3C15.3146 3 15.611 3.1482 15.7999 3.4L17 5L22 5C22.5523 5 23 5.4477 23 6L23 20C23 20.5523 22.5523 21 22 21L2 21C1.4477 21 1 20.5523 1 20L1 6C1 5.4477 1.4477 5 2 5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M8.7071 9.7071L15.2929 16.2929M15.2929 9.7071L8.7071 16.2929" />
     </Icon>
   )
 }
@@ -3521,6 +3618,15 @@ export function CanSoda(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M14.8 6.4L17.4 9.8667L17.8 10.4001C17.9298 10.5732 18 10.7838 18 11.0001L18 20C18 20.2652 17.8946 20.5196 17.7071 20.7071L15.7071 22.7071C15.5196 22.8946 15.2652 23 15 23L9 23C8.7348 23 8.4804 22.8946 8.2929 22.7071L6.2929 20.7071C6.1054 20.5196 6 20.2652 6 20L6 11.0001C6 10.7838 6.0702 10.5732 6.2 10.4001L6.6 9.8667L9.2 6.4C9.3889 6.1482 9.6852 6 10 6L14 6C14.3148 6 14.6111 6.1482 14.8 6.4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M18 7L6 7M16.2913 1.5145L13 7" fill="none" />
+    </Icon>
+  )
+}
+
+export function CanvasSize(props: IconProps) {
+  return (
+    <Icon fill="none" {...props}>
+      <Path d="M3 2C3.5523 2 4 2.4477 4 3C4 3.5523 3.5523 4 3 4C2.4477 4 2 3.5523 2 3C2 2.4477 2.4477 2 3 2ZM7.5 2C8.0523 2 8.5 2.4477 8.5 3C8.5 3.5523 8.0523 4 7.5 4C6.9477 4 6.5 3.5523 6.5 3C6.5 2.4477 6.9477 2 7.5 2ZM12 2C12.5523 2 13 2.4477 13 3C13 3.5523 12.5523 4 12 4C11.4477 4 11 3.5523 11 3C11 2.4477 11.4477 2 12 2ZM16.5 2C17.0523 2 17.5 2.4477 17.5 3C17.5 3.5523 17.0523 4 16.5 4C15.9477 4 15.5 3.5523 15.5 3C15.5 2.4477 15.9477 2 16.5 2ZM21 2C21.5523 2 22 2.4477 22 3C22 3.5523 21.5523 4 21 4C20.4477 4 20 3.5523 20 3C20 2.4477 20.4477 2 21 2ZM21 6.5C21.5523 6.5 22 6.9477 22 7.5C22 8.0523 21.5523 8.5 21 8.5C20.4477 8.5 20 8.0523 20 7.5C20 6.9477 20.4477 6.5 21 6.5ZM21 11C21.5523 11 22 11.4477 22 12C22 12.5523 21.5523 13 21 13C20.4477 13 20 12.5523 20 12C20 11.4477 20.4477 11 21 11ZM21 15.5C21.5523 15.5 22 15.9477 22 16.5C22 17.0523 21.5523 17.5 21 17.5C20.4477 17.5 20 17.0523 20 16.5C20 15.9477 20.4477 15.5 21 15.5ZM21 20C21.5523 20 22 20.4477 22 21C22 21.5523 21.5523 22 21 22C20.4477 22 20 21.5523 20 21C20 20.4477 20.4477 20 21 20Z" fill="currentColor" fillOpacity={0.4} />
+      <Path d="M2 7C2 6.4477 2.4477 6 3 6L17 6C17.5523 6 18 6.4477 18 7L18 21C18 21.5523 17.5523 22 17 22L3 22C2.4477 22 2 21.5523 2 21L2 7Z" fill="currentColor" />
     </Icon>
   )
 }
@@ -6015,6 +6121,15 @@ export function ClockFading(props: IconProps) {
   )
 }
 
+export function ClockFast(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M12 1C18.0751 1 23 5.9249 23 12C23 18.0751 18.0751 23 12 23C5.9249 23 1 18.0751 1 12C1 5.9249 5.9249 1 12 1Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2.2 8L7 8M1 12L8 12M2.2 16L7 16M12 5L12 12L18 12" />
+    </Icon>
+  )
+}
+
 export function ClockMinus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -6467,6 +6582,15 @@ export function CodePanel(props: IconProps) {
   )
 }
 
+export function CodePlayhead(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M6.2929 2.7071L2 7L6.2929 11.2929M17.7071 2.7071L22 7L17.7071 11.2929M1 18L6 18M12 18L23 18" strokeOpacity={0.4} />
+      <Path d="M9 14C11.2091 14 13 15.7909 13 18C13 20.2091 11.2091 22 9 22C6.7909 22 5 20.2091 5 18C5 15.7909 6.7909 14 9 14Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function CodeXml(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -6635,6 +6759,15 @@ export function Compass(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M23 12C23 17.937 17.937 23 12 23C6.063 23 1 17.937 1 12C1 6.063 6.063 1 12 1C17.937 1 23 6.063 23 12Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M17 7L14.5 14.5L7 17L9.5 9.5L17 7Z" />
+    </Icon>
+  )
+}
+
+export function Compress(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M8 9C8 8.4477 8.4477 8 9 8L15 8C15.5523 8 16 8.4477 16 9L16 15C16 15.5523 15.5523 16 15 16L9 16C8.4477 16 8 15.5523 8 15L8 9Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M8.7071 1.7071L12 5L15.2929 1.7071M8.7071 22.2929L12 19L15.2929 22.2929M1.7071 8.7071L5 12L1.7071 15.2929M22.2929 8.7071L19 12L22.2929 15.2929" />
     </Icon>
   )
 }
@@ -7053,6 +7186,24 @@ export function Croissant(props: IconProps) {
   )
 }
 
+export function CropMarks(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M6 7C6 6.4477 6.4477 6 7 6L17 6C17.5523 6 18 6.4477 18 7L18 17C18 17.5523 17.5523 18 17 18L7 18C6.4477 18 6 17.5523 6 17L6 7Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M7 1L7 4M7 20L7 23M1 7L4 7M20 7L23 7M17 1L17 4M17 20L17 23M1 17L4 17M20 17L23 17" />
+    </Icon>
+  )
+}
+
+export function CropOutside(props: IconProps) {
+  return (
+    <Icon fill="none" {...props}>
+      <Path d="M3 2C3.5523 2 4 2.4477 4 3C4 3.5523 3.5523 4 3 4C2.4477 4 2 3.5523 2 3C2 2.4477 2.4477 2 3 2ZM3 6.5C3.5523 6.5 4 6.9477 4 7.5C4 8.0523 3.5523 8.5 3 8.5C2.4477 8.5 2 8.0523 2 7.5C2 6.9477 2.4477 6.5 3 6.5ZM3 11C3.5523 11 4 11.4477 4 12C4 12.5523 3.5523 13 3 13C2.4477 13 2 12.5523 2 12C2 11.4477 2.4477 11 3 11ZM3 15.5C3.5523 15.5 4 15.9477 4 16.5C4 17.0523 3.5523 17.5 3 17.5C2.4477 17.5 2 17.0523 2 16.5C2 15.9477 2.4477 15.5 3 15.5ZM3 20C3.5523 20 4 20.4477 4 21C4 21.5523 3.5523 22 3 22C2.4477 22 2 21.5523 2 21C2 20.4477 2.4477 20 3 20ZM7.5 2C8.0523 2 8.5 2.4477 8.5 3C8.5 3.5523 8.0523 4 7.5 4C6.9477 4 6.5 3.5523 6.5 3C6.5 2.4477 6.9477 2 7.5 2ZM7.5 20C8.0523 20 8.5 20.4477 8.5 21C8.5 21.5523 8.0523 22 7.5 22C6.9477 22 6.5 21.5523 6.5 21C6.5 20.4477 6.9477 20 7.5 20ZM12 2C12.5523 2 13 2.4477 13 3C13 3.5523 12.5523 4 12 4C11.4477 4 11 3.5523 11 3C11 2.4477 11.4477 2 12 2ZM12 20C12.5523 20 13 20.4477 13 21C13 21.5523 12.5523 22 12 22C11.4477 22 11 21.5523 11 21C11 20.4477 11.4477 20 12 20ZM16.5 2C17.0523 2 17.5 2.4477 17.5 3C17.5 3.5523 17.0523 4 16.5 4C15.9477 4 15.5 3.5523 15.5 3C15.5 2.4477 15.9477 2 16.5 2ZM16.5 20C17.0523 20 17.5 20.4477 17.5 21C17.5 21.5523 17.0523 22 16.5 22C15.9477 22 15.5 21.5523 15.5 21C15.5 20.4477 15.9477 20 16.5 20ZM21 2C21.5523 2 22 2.4477 22 3C22 3.5523 21.5523 4 21 4C20.4477 4 20 3.5523 20 3C20 2.4477 20.4477 2 21 2ZM21 6.5C21.5523 6.5 22 6.9477 22 7.5C22 8.0523 21.5523 8.5 21 8.5C20.4477 8.5 20 8.0523 20 7.5C20 6.9477 20.4477 6.5 21 6.5ZM21 11C21.5523 11 22 11.4477 22 12C22 12.5523 21.5523 13 21 13C20.4477 13 20 12.5523 20 12C20 11.4477 20.4477 11 21 11ZM21 15.5C21.5523 15.5 22 15.9477 22 16.5C22 17.0523 21.5523 17.5 21 17.5C20.4477 17.5 20 17.0523 20 16.5C20 15.9477 20.4477 15.5 21 15.5ZM21 20C21.5523 20 22 20.4477 22 21C22 21.5523 21.5523 22 21 22C20.4477 22 20 21.5523 20 21C20 20.4477 20.4477 20 21 20Z" fill="currentColor" fillOpacity={0.4} />
+      <Path d="M6 7C6 6.4477 6.4477 6 7 6L17 6C17.5523 6 18 6.4477 18 7L18 17C18 17.5523 17.5523 18 17 18L7 18C6.4477 18 6 17.5523 6 17L6 7Z" fill="currentColor" />
+    </Icon>
+  )
+}
+
 export function Crop(props: IconProps) {
   return (
     <Icon fill="none" {...props}>
@@ -7159,6 +7310,16 @@ export function CursorPanel(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M10 20H3V3H20V10" strokeOpacity={0.4} />
       <Path d="M9.84768 9.81429C10.1219 9.5446 10.5269 9.45623 10.8887 9.58675L21.3399 13.3582C21.7161 13.4942 21.9748 13.8417 21.9981 14.2411C22.0212 14.6405 21.8043 15.0156 21.4463 15.1942L17.377 17.2205L15.0176 21.4832C14.8261 21.8289 14.4484 22.0295 14.0547 21.995C13.6613 21.9602 13.3246 21.6976 13.1963 21.3241L9.60257 10.8514C9.47793 10.4876 9.57368 10.0841 9.84768 9.81429Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function CursorRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M1.2989 1.2867C1.5721 1.018 1.9749 0.9294 2.336 1.0582L15.3623 5.7037C15.7418 5.8391 16.0025 6.1892 16.0245 6.5914C16.0462 6.9936 15.8245 7.3699 15.462 7.5455L10.2452 10.0729L7.3067 15.5192C7.1177 15.869 6.7391 16.0739 6.3428 16.0406C5.9466 16.0073 5.6075 15.7423 5.4795 15.3658L1.0528 2.3209C0.9297 1.9579 1.0258 1.5558 1.2989 1.2867Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M18 14C20.2091 14 22 15.7909 22 18C22 20.2091 20.2091 22 18 22C15.7909 22 14 20.2091 14 18C14 15.7909 15.7909 14 18 14Z" />
+      <Path d="M18 17C18.5523 17 19 17.4477 19 18C19 18.5523 18.5523 19 18 19C17.4477 19 17 18.5523 17 18C17 17.4477 17.4477 17 18 17Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -9855,6 +10016,16 @@ export function FolderLines(props: IconProps) {
   )
 }
 
+export function FolderLock(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 20L3 20L3 4L9.5 4L12 6.5L21 6.5L21 8.5" strokeOpacity={0.4} />
+      <Path d="M13 15C13 14.4477 13.4477 14 14 14L21 14C21.5523 14 22 14.4477 22 15L22 20C22 20.5523 21.5523 21 21 21L14 21C13.4477 21 13 20.5523 13 20L13 15Z" fill="currentColor" stroke="none" />
+      <Path d="M15.5 15L15.5 13C15.5 11.8954 16.3954 11 17.5 11C18.6046 11 19.5 11.8954 19.5 13L19.5 15" />
+    </Icon>
+  )
+}
+
 export function FolderMinus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -9886,6 +10057,16 @@ export function FolderPlus(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M3 3L9.5 3C9.7652 3 10.0196 3.1054 10.2071 3.2929L12.4144 5.5L21 5.5C21.5523 5.5 22 5.9477 22 6.5L22 10C22 10.5523 21.5523 11 21 11L11 11L11 20C11 20.5523 10.5523 21 10 21L3 21C2.4477 21 2 20.5523 2 20L2 4C2 3.4477 2.4477 3 3 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M18 13L18 21M14 17L22 17" />
+    </Icon>
+  )
+}
+
+export function FolderRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M3 3L9.5 3C9.7652 3 10.0196 3.1054 10.2071 3.2929L12.4142 5.5L21 5.5C21.5523 5.5 22 5.9477 22 6.5L22 9L10 9L10 21L3 21C2.4477 21 2 20.5523 2 20L2 4C2 3.4477 2.4477 3 3 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M17 12C19.2091 12 21 13.7909 21 16C21 18.2091 19.2091 20 17 20C14.7909 20 13 18.2091 13 16C13 13.7909 14.7909 12 17 12Z" />
+      <Path d="M17 15C17.5523 15 18 15.4477 18 16C18 16.5523 17.5523 17 17 17C16.4477 17 16 16.5523 16 16C16 15.4477 16.4477 15 17 15Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -10343,6 +10524,15 @@ export function Gearbox(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M4 1V23M20 1V23M12 8V23M4 12H20" strokeOpacity={0.4} />
       <Path d="M14.828 7.828C14.106 8.551 13.104 9 12 9C9.791 9 8 7.209 8 5C8 2.791 9.791 1 12 1C14.209 1 16 2.791 16 5C16 6.104 15.551 7.106 14.828 7.828Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
+    </Icon>
+  )
+}
+
+export function GemSparkle(props: IconProps) {
+  return (
+    <Icon fill="none" {...props}>
+      <Path d="M17.7243 16.4278L12.7248 21.6874C12.536 21.886 12.274 21.9984 12 21.9984C11.726 21.9984 11.464 21.886 11.2752 21.6874L1.2763 11.1683C1.0996 10.9824 1.0011 10.7357 1.0011 10.4793C1.0011 10.2662 1.0692 10.0587 1.1954 9.887L6.6943 2.4077C6.8828 2.1514 7.1819 2 7.5 2L16.5 2C16.8181 2 17.1172 2.1514 17.3057 2.4077L22.8046 9.887C22.9308 10.0587 22.9989 10.2662 22.9989 10.4793C22.9989 10.7357 22.9004 10.9824 22.7237 11.1683L17.7243 16.4278Z" fill="currentColor" fillOpacity={0.4} />
+      <Path d="M12.6865 6.4674L13.7745 9.2255L16.5326 10.3135C16.8148 10.4246 17 10.697 17 11C17 11.303 16.8148 11.5754 16.5326 11.6865L13.7745 12.7745L12.6865 15.5326C12.5754 15.8148 12.303 16 12 16C11.697 16 11.4246 15.8148 11.3135 15.5326L10.2255 12.7745L7.4674 11.6865C7.1852 11.5754 7 11.303 7 11C7 10.697 7.1852 10.4246 7.4674 10.3135L10.2255 9.2255L11.3135 6.4674C11.4246 6.1852 11.697 6 12 6C12.303 6 12.5754 6.1852 12.6865 6.4674Z" fill="currentColor" />
     </Icon>
   )
 }
@@ -12205,6 +12395,16 @@ export function Iframe(props: IconProps) {
   )
 }
 
+export function ImageAlert(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 2L3 2C2.4477 2 2 2.4477 2 3L2 21C2 21.5523 2.4477 22 3 22L21 22C21.5523 22 22 21.5523 22 21L22 13C22 12.4477 21.5523 12 21 12L12 12L12 3C12 2.4477 11.5523 2 11 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M18 2L18 6" />
+      <Path d="M4 17L8.2929 12.7071C8.6834 12.3166 9.3166 12.3166 9.7071 12.7071L13 16L16.3062 13.5204C16.7043 13.2218 17.2614 13.2614 17.6133 13.6133L20 16L20 19C20 19.5523 19.5523 20 19 20L5 20C4.4477 20 4 19.5523 4 19L4 17ZM9.5 7.5C9.5 8.3284 8.8284 9 8 9C7.1716 9 6.5 8.3284 6.5 7.5C6.5 6.6716 7.1716 6 8 6C8.8284 6 9.5 6.6716 9.5 7.5ZM18 8C18.5523 8 19 8.4477 19 9C19 9.5523 18.5523 10 18 10C17.4477 10 17 9.5523 17 9C17 8.4477 17.4477 8 18 8Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
+    </Icon>
+  )
+}
+
 export function ImageAlignLeft(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -12219,6 +12419,16 @@ export function ImageAlignRight(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M16 6L21 6C21.5523 6 22 6.4477 22 7L22 17C22 17.5523 21.5523 18 21 18L11 18C10.4477 18 10 17.5523 10 17L10 7C10 6.4477 10.4477 6 11 6Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M2 3L22 3M2 21L22 21" />
+    </Icon>
+  )
+}
+
+export function ImageAltText(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 3C2 2.4477 2.4477 2 3 2L21 2C21.5523 2 22 2.4477 22 3L22 17C22 17.5523 21.5523 18 21 18L3 18C2.4477 18 2 17.5523 2 17L2 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M16 6.5C16.8284 6.5 17.5 7.1716 17.5 8C17.5 8.8284 16.8284 9.5 16 9.5C15.1716 9.5 14.5 8.8284 14.5 8C14.5 7.1716 15.1716 6.5 16 6.5ZM4 14L9 9L16 16L4 16L4 14Z" fill="currentColor" stroke="none" />
+      <Path d="M2 21L14 21M16 21L22 21" />
     </Icon>
   )
 }
@@ -12297,6 +12507,17 @@ export function ImageInline(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M12 8L15 8C15.5523 8 16 8.4477 16 9L16 15C16 15.5523 15.5523 16 15 16L9 16C8.4477 16 8 15.5523 8 15L8 9C8 8.4477 8.4477 8 9 8Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M2 3L22 3M2 21L22 21M2 12L6 12M18 12L22 12" />
+    </Icon>
+  )
+}
+
+export function ImageLock(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 21L3 21L3 3L21 3L21 9.5M3 18L9 12L11.2 14.2" strokeOpacity={0.4} />
+      <Path d="M8 6C8.8284 6 9.5 6.6716 9.5 7.5C9.5 8.3284 8.8284 9 8 9C7.1716 9 6.5 8.3284 6.5 7.5C6.5 6.6716 7.1716 6 8 6Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M13 16C13 15.4477 13.4477 15 14 15L21 15C21.5523 15 22 15.4477 22 16L22 21C22 21.5523 21.5523 22 21 22L14 22C13.4477 22 13 21.5523 13 21L13 16Z" fill="currentColor" stroke="none" />
+      <Path d="M15.5 16L15.5 14C15.5 12.8954 16.3954 12 17.5 12C18.6046 12 19.5 12.8954 19.5 14L19.5 16" />
     </Icon>
   )
 }
@@ -12698,6 +12919,16 @@ export function Keyframes(props: IconProps) {
   )
 }
 
+export function Knob(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M12 6C15.866 6 19 9.134 19 13C19 16.866 15.866 20 12 20C8.134 20 5 16.866 5 13C5 9.134 8.134 6 12 6Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M11.2929 13.7071L15.5355 9.4645" />
+      <Path d="M5.9731 20C6.5253 20 6.9731 20.4477 6.9731 21C6.9731 21.5523 6.5253 22 5.9731 22C5.4208 22 4.9731 21.5523 4.9731 21C4.9731 20.4477 5.4208 20 5.9731 20ZM2 12.9446C2.5523 12.9446 3 13.3923 3 13.9446C3 14.4969 2.5523 14.9446 2 14.9446C1.4477 14.9446 1 14.4969 1 13.9446C1 13.3923 1.4477 12.9446 2 12.9446ZM4.5693 5.2712C5.1216 5.2712 5.5693 5.7189 5.5693 6.2712C5.5693 6.8235 5.1216 7.2712 4.5693 7.2712C4.017 7.2712 3.5693 6.8235 3.5693 6.2712C3.5693 5.7189 4.017 5.2712 4.5693 5.2712ZM12 2C12.5523 2 13 2.4477 13 3C13 3.5523 12.5523 4 12 4C11.4477 4 11 3.5523 11 3C11 2.4477 11.4477 2 12 2ZM19.4307 5.2712C19.983 5.2712 20.4307 5.7189 20.4307 6.2712C20.4307 6.8235 19.983 7.2712 19.4307 7.2712C18.8784 7.2712 18.4307 6.8235 18.4307 6.2712C18.4307 5.7189 18.8784 5.2712 19.4307 5.2712ZM22 12.9446C22.5523 12.9446 23 13.3923 23 13.9446C23 14.4969 22.5523 14.9446 22 14.9446C21.4477 14.9446 21 14.4969 21 13.9446C21 13.3923 21.4477 12.9446 22 12.9446ZM18.0269 20C18.5792 20 19.0269 20.4477 19.0269 21C19.0269 21.5523 18.5792 22 18.0269 22C17.4747 22 17.0269 21.5523 17.0269 21C17.0269 20.4477 17.4747 20 18.0269 20Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function Lambda(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -12751,6 +12982,15 @@ export function Landmark(props: IconProps) {
   )
 }
 
+export function Landscape(props: IconProps) {
+  return (
+    <Icon fill="none" {...props}>
+      <Path d="M1 4C1 3.4477 1.4477 3 2 3L22 3C22.5523 3 23 3.4477 23 4L23 20C23 20.5523 22.5523 21 22 21L2 21C1.4477 21 1 20.5523 1 20L1 4Z" fill="currentColor" fillOpacity={0.4} />
+      <Path d="M12 7C13.6569 7 15 8.3431 15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.3431 10.3431 7 12 7ZM7.101 19C7.5762 16.672 9.624 15 12 15C14.376 15 16.4238 16.672 16.899 19L7.101 19Z" fill="currentColor" />
+    </Icon>
+  )
+}
+
 export function LanguageSparkles(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -12785,6 +13025,16 @@ export function LaptopOff(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M21 21L2 21C1.4477 21 1 20.5523 1 20L1 16C1 15.4477 1.4477 15 2 15L3 15L3 4C3 3.7239 3.1119 3.4739 3.2929 3.2929L17 17L3 17L3 19L19 19ZM6.6569 3L20 3C20.5523 3 21 3.4477 21 4L21 15L21 17.3431Z" fill="currentColor" fillOpacity={0.4} fillRule="evenodd" clipRule="evenodd" stroke="none" />
       <Path d="M1.7071 1.7071L22.2929 22.2929" />
+    </Icon>
+  )
+}
+
+export function LaptopRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M4 16L4 4L11 4M2 16L22 16L22 20L2 20L2 16Z" strokeOpacity={0.4} />
+      <Path d="M18 4C20.2091 4 22 5.7909 22 8C22 10.2091 20.2091 12 18 12C15.7909 12 14 10.2091 14 8C14 5.7909 15.7909 4 18 4Z" />
+      <Path d="M18 7C18.5523 7 19 7.4477 19 8C19 8.5523 18.5523 9 18 9C17.4477 9 17 8.5523 17 8C17 7.4477 17.4477 7 18 7Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -13207,11 +13457,31 @@ export function LineDotLeftHorizontal(props: IconProps) {
   )
 }
 
+export function LineStyle(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 12L7 12M9.5 12L14.5 12M17 12L22 12" strokeOpacity={0.4} />
+      <Path d="M3 18C3.5523 18 4 18.4477 4 19C4 19.5523 3.5523 20 3 20C2.4477 20 2 19.5523 2 19C2 18.4477 2.4477 18 3 18ZM7.5 18C8.0523 18 8.5 18.4477 8.5 19C8.5 19.5523 8.0523 20 7.5 20C6.9477 20 6.5 19.5523 6.5 19C6.5 18.4477 6.9477 18 7.5 18ZM12 18C12.5523 18 13 18.4477 13 19C13 19.5523 12.5523 20 12 20C11.4477 20 11 19.5523 11 19C11 18.4477 11.4477 18 12 18ZM16.5 18C17.0523 18 17.5 18.4477 17.5 19C17.5 19.5523 17.0523 20 16.5 20C15.9477 20 15.5 19.5523 15.5 19C15.5 18.4477 15.9477 18 16.5 18ZM21 18C21.5523 18 22 18.4477 22 19C22 19.5523 21.5523 20 21 20C20.4477 20 20 19.5523 20 19C20 18.4477 20.4477 18 21 18Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 5L22 5" />
+    </Icon>
+  )
+}
+
 export function LineTriangleLeftHorizontal(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M7.4472 8.6056L12.4472 11.1056C12.786 11.275 13 11.6212 13 12C13 12.3788 12.786 12.725 12.4472 12.8944L2.4472 17.8944C2.3084 17.9639 2.1552 18 2 18C1.4477 18 1 17.5523 1 17L1 7C1 6.4477 1.4477 6 2 6C2.1552 6 2.3084 6.0361 2.4472 6.1056Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M12 12L23 12" />
+    </Icon>
+  )
+}
+
+export function LineWeight(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 4L22 4" strokeOpacity={0.4} />
+      <Path d="M2 8L22 8L22 12L2 12L2 8Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 15L22 15L22 21L2 21L2 15Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -14696,6 +14966,16 @@ export function Monitor2Plus(props: IconProps) {
   )
 }
 
+export function Monitor2Record(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 2L11 2L11 14L23 14L23 17C23 17.5523 22.5523 18 22 18L13 18L13 20L17 20L17 22L7 22L7 20L11 20L11 18L2 18C1.4477 18 1 17.5523 1 17L1 3C1 2.4477 1.4477 2 2 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M18 3C20.2091 3 22 4.7909 22 7C22 9.2091 20.2091 11 18 11C15.7909 11 14 9.2091 14 7C14 4.7909 15.7909 3 18 3Z" />
+      <Path d="M18 6C18.5523 6 19 6.4477 19 7C19 7.5523 18.5523 8 18 8C17.4477 8 17 7.5523 17 7C17 6.4477 17.4477 6 18 6Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function Monitor2Return(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -16111,6 +16391,16 @@ export function PhonePlus(props: IconProps) {
   )
 }
 
+export function PhoneRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M1 4L1 2C1 1.4477 1.4477 1 2 1L9 1C9.5523 1 10 1.4477 10 2L10 8C10 8.3148 9.8518 8.6111 9.6 8.8L8.3388 9.7459C9.6049 12.3156 11.6844 14.3951 14.2541 15.6612L15.2 14.4C15.3889 14.1482 15.6852 14 16 14L22 14C22.5523 14 23 14.4477 23 15L23 22C23 22.5523 22.5523 23 22 23L20 23C9.5066 23 1 14.4934 1 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M18 2C20.2091 2 22 3.7909 22 6C22 8.2091 20.2091 10 18 10C15.7909 10 14 8.2091 14 6C14 3.7909 15.7909 2 18 2Z" />
+      <Path d="M18 5C18.5523 5 19 5.4477 19 6C19 6.5523 18.5523 7 18 7C17.4477 7 17 6.5523 17 6C17 5.4477 17.4477 5 18 5Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function PhoneSparkles(props: IconProps) {
   return (
     <Icon fill="none" {...props}>
@@ -16500,6 +16790,15 @@ export function Popcorn(props: IconProps) {
   )
 }
 
+export function Portrait(props: IconProps) {
+  return (
+    <Icon fill="none" {...props}>
+      <Path d="M4 2C4 1.4477 4.4477 1 5 1L19 1C19.5523 1 20 1.4477 20 2L20 22C20 22.5523 19.5523 23 19 23L5 23C4.4477 23 4 22.5523 4 22L4 2Z" fill="currentColor" fillOpacity={0.4} />
+      <Path d="M12 7C13.6569 7 15 8.3431 15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.3431 10.3431 7 12 7ZM7 21L7 20C7 17.2386 9.2386 15 12 15C14.7614 15 17 17.2386 17 20L17 21L7 21Z" fill="currentColor" />
+    </Icon>
+  )
+}
+
 export function Postcard(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -16844,6 +17143,35 @@ export function Redo(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M3 18.9998L3 17.9998C3 13.9534 5.3726 10.283 9.0622 8.6216C12.7518 6.9602 17.0727 7.6166 20.1025 10.2987L20.6054 10.7439M21 5.0002L21 11L15 11" fill="none" />
+    </Icon>
+  )
+}
+
+export function ReduceMotion(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M18 2C20.7614 2 23 4.2386 23 7C23 9.7614 20.7614 12 18 12C15.2386 12 13 9.7614 13 7C13 4.2386 15.2386 2 18 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M1 19L23 19" strokeOpacity={0.4} />
+      <Path d="M1 7L11 7M5 3L11.6754 3M5 11L11.6754 11" />
+      <Path d="M7 16C8.6569 16 10 17.3431 10 19C10 20.6569 8.6569 22 7 22C5.3431 22 4 20.6569 4 19C4 17.3431 5.3431 16 7 16Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function ReframeVertical(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M6 5L6 2L8.5 2M10.5 2L13.5 2M15.5 2L18 2L18 5M6 19L6 22L8.5 22M10.5 22L13.5 22M15.5 22L18 22L18 19" strokeOpacity={0.4} />
+      <Path d="M3 7C2.4477 7 2 7.4477 2 8L2 16C2 16.5523 2.4477 17 3 17L21 17C21.5523 17 22 16.5523 22 16L22 8C22 7.4477 21.5523 7 21 7L3 7Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function Reframe(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M5 6L2 6L2 8.5M2 10.5L2 13.5M2 15.5L2 18L5 18M19 6L22 6L22 8.5M22 10.5L22 13.5M22 15.5L22 18L19 18" strokeOpacity={0.4} />
+      <Path d="M7 3C7 2.4477 7.4477 2 8 2L16 2C16.5523 2 17 2.4477 17 3L17 21C17 21.5523 16.5523 22 16 22L8 22C7.4477 22 7 21.5523 7 21L7 3Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -17430,6 +17758,16 @@ export function Scale3d(props: IconProps) {
   )
 }
 
+export function ScaleDown(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 11C2 10.4477 2.4477 10 3 10L13 10C13.5523 10 14 10.4477 14 11L14 21C14 21.5523 13.5523 22 13 22L3 22C2.4477 22 2 21.5523 2 21L2 11Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M3 7L3 3L7 3M9 3L13 3M21 11L21 15M21 17L21 21L17 21" strokeOpacity={0.4} />
+      <Path d="M21.2929 2.7071L16.1464 7.8536M16 3L16 8L21 8" />
+    </Icon>
+  )
+}
+
 export function ScaleUnbalancedFlip(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -17446,6 +17784,16 @@ export function ScaleUnbalanced(props: IconProps) {
       <Path d="M1.1158 12.3902L4.1158 6.7109C4.2889 6.3831 4.6293 6.178 5 6.178C5.3707 6.178 5.7111 6.3831 5.8842 6.7109L8.8842 12.3902C8.9603 12.5342 9 12.6945 9 12.8573C9 13.2186 8.8051 13.5518 8.4902 13.7289C8.1695 13.9105 7.8385 14.0733 7.4989 14.2164C7.1764 14.3524 6.8444 14.4649 6.5057 14.5532C6.0143 14.6829 5.5082 14.7486 5 14.7486C4.4918 14.7486 3.9857 14.6829 3.4943 14.5532C3.1556 14.4649 2.8236 14.3524 2.5011 14.2164C2.1615 14.0733 1.8305 13.9105 1.5098 13.7289C1.1949 13.5518 1 13.2186 1 12.8573C1 12.6945 1.0397 12.5342 1.1158 12.3902ZM15.1158 15.8902L18.1158 10.2109C18.2889 9.8831 18.6293 9.678 19 9.678C19.3707 9.678 19.7111 9.8831 19.8842 10.2109L22.8842 15.8902C22.9603 16.0342 23 16.1945 23 16.3573C23 16.7186 22.8051 17.0518 22.4902 17.2289C22.1695 17.4105 21.8385 17.5733 21.4989 17.7164C21.1764 17.8524 20.8444 17.9649 20.5057 18.0532C20.0143 18.1829 19.5082 18.2486 19 18.2486C18.4918 18.2486 17.9857 18.1829 17.4943 18.0532C17.1556 17.9649 16.8236 17.8524 16.5011 17.7164C16.1615 17.5733 15.8305 17.4105 15.5098 17.2289C15.1949 17.0518 15 16.7186 15 16.3573C15 16.1945 15.0397 16.0342 15.1158 15.8902Z" fill="currentColor" fillOpacity={0.4} fillRule="evenodd" clipRule="evenodd" stroke="none" />
       <Path d="M15 4C15 5.6569 13.6569 7 12 7C10.3431 7 9 5.6569 9 4C9 2.3431 10.3431 1 12 1C13.6569 1 15 2.3431 15 4Z" fill="currentColor" stroke="none" />
       <Path d="M14.0615 4.5202C14.6777 5.4604 17.4759 7.2809 19.8678 6.0323L20.405 5.7518M10.1906 3.5121C9.194 4.0324 5.8632 4.2567 4.3842 2L4.0881 1.5482M12 6L12 22M6 22L18 22" fill="none" />
+    </Icon>
+  )
+}
+
+export function ScaleUp(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 11C2 10.4477 2.4477 10 3 10L13 10C13.5523 10 14 10.4477 14 11L14 21C14 21.5523 13.5523 22 13 22L3 22C2.4477 22 2 21.5523 2 21L2 11Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M3 7L3 3L7 3M9 3L14 3M21 10L21 15M21 17L21 21L17 21" strokeOpacity={0.4} />
+      <Path d="M15.7071 8.2929L20.8243 3.1757M16 3L21 3L21 8" />
     </Icon>
   )
 }
@@ -18811,6 +19159,16 @@ export function SmartphoneHorizontal(props: IconProps) {
   )
 }
 
+export function SmartphoneLock(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M19 10.5L19 2L5 2L5 22L9 22M9.5 6L14.5 6" strokeOpacity={0.4} />
+      <Path d="M11 17C11 16.4477 11.4477 16 12 16L19 16C19.5523 16 20 16.4477 20 17L20 22C20 22.5523 19.5523 23 19 23L12 23C11.4477 23 11 22.5523 11 22L11 17Z" fill="currentColor" stroke="none" />
+      <Path d="M13.5 17L13.5 15C13.5 13.8954 14.3954 13 15.5 13C16.6046 13 17.5 13.8954 17.5 15L17.5 17" />
+    </Icon>
+  )
+}
+
 export function SmartphoneMinus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -18834,6 +19192,16 @@ export function SmartphonePlus(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M5 1L19 1C19.5523 1 20 1.4477 20 2L20 13L10 13L10 23L5 23C4.4477 23 4 22.5523 4 22L4 2C4 1.4477 4.4477 1 5 1Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M14.5 6L9.5 6M16 15L16 23M20 19L12 19" />
+    </Icon>
+  )
+}
+
+export function SmartphoneRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M5 1L19 1C19.5523 1 20 1.4477 20 2L20 11L8 11L8 23L5 23C4.4477 23 4 22.5523 4 22L4 2C4 1.4477 4.4477 1 5 1Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M9.5 6L14.5 6M15 14C17.2091 14 19 15.7909 19 18C19 20.2091 17.2091 22 15 22C12.7909 22 11 20.2091 11 18C11 15.7909 12.7909 14 15 14Z" />
+      <Path d="M15 17C15.5523 17 16 17.4477 16 18C16 18.5523 15.5523 19 15 19C14.4477 19 14 18.5523 14 18C14 17.4477 14.4477 17 15 17Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -19110,6 +19478,16 @@ export function SportsCourt(props: IconProps) {
     <Icon fill="none" {...props}>
       <Path d="M12 3H22C22.552 3 23 3.448 23 4V20C23 20.552 22.552 21 22 21H2C1.448 21 1 20.552 1 20V4C1 3.448 1.448 3 2 3H12Z" fill="currentColor" fillOpacity={0.4} />
       <Path d="M13 3V4V9.171C14.165 9.582 15 10.694 15 12C15 12.828 14.663 13.58 14.121 14.121C13.809 14.434 13.427 14.678 13 14.829V20V21H11V20V14.829C9.835 14.417 9 13.306 9 12C9 10.694 9.835 9.582 11 9.171V4V3H12H13ZM1 7H2H6C6.552 7 7 7.448 7 8V16C7 16.552 6.552 17 6 17H2H1V15H2H5V9H2H1V7ZM23 9H22H19V15H22H23V17H22H18C17.448 17 17 16.552 17 16V8C17 7.448 17.448 7 18 7H22H23V9ZM12.707 12.707C12.889 12.525 13 12.276 13 12C13 11.448 12.552 11 12 11C11.448 11 11 11.448 11 12C11 12.552 11.448 13 12 13C12.276 13 12.525 12.889 12.707 12.707Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
+    </Icon>
+  )
+}
+
+export function Spotlight(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M18.6802 15.93C19.5528 16.2208 20.3311 16.5892 20.9117 17.0468C21.205 17.278 21.4721 17.5508 21.6694 17.8722C21.8705 18.1999 22 18.5809 22 19C22 19.4191 21.8705 19.8001 21.6694 20.1278C21.4721 20.4492 21.205 20.722 20.9117 20.9532C20.3311 21.4108 19.5528 21.7792 18.6802 22.07C16.9247 22.6552 14.5629 23 12 23C9.4371 23 7.0753 22.6552 5.3198 22.07C4.4472 21.7792 3.6689 21.4108 3.0883 20.9532C2.795 20.722 2.5279 20.4492 2.3306 20.1278C2.1295 19.8001 2 19.4191 2 19C2 18.5809 2.1295 18.1999 2.3306 17.8722C2.5279 17.5508 2.795 17.278 3.0883 17.0468C3.6689 16.5892 4.4472 16.2208 5.3198 15.93C7.0753 15.3448 9.4371 15 12 15C14.5629 15 16.9247 15.3448 18.6802 15.93Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M12 8L8 8C7.4477 8 7 7.5523 7 7C7 6.8845 7.02 6.7699 7.0591 6.6613L8.8591 1.6613C9.0019 1.2645 9.3783 1 9.8 1L14.2 1C14.6217 1 14.9981 1.2645 15.1409 1.6613L16.9409 6.6613C16.98 6.7699 17 6.8845 17 7C17 7.5523 16.5523 8 16 8L12 8Z" fill="currentColor" stroke="none" />
+      <Path d="M7.75 10.35L3.8432 17.7321M16.25 10.35L20.1568 17.7321" />
     </Icon>
   )
 }
@@ -19865,6 +20243,15 @@ export function SquarePadding(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M12 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M9.5 7L14.5 7M17 9.5L17 14.5M9.5 17L14.5 17M7 9.5L7 14.5" />
+    </Icon>
+  )
+}
+
+export function SquarePassword(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 3C2 2.4477 2.4477 2 3 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M12 6L12 14M8.8823 11.8L15.1177 8.2M8.8823 8.2L15.1177 11.8M6 17L18 17" />
     </Icon>
   )
 }
@@ -20970,6 +21357,17 @@ export function TabletPlus(props: IconProps) {
   )
 }
 
+export function TabletRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 20L2 20L2 4L22 4L22 9" strokeOpacity={0.4} />
+      <Path d="M12 7C12.8284 7 13.5 7.6716 13.5 8.5C13.5 9.3284 12.8284 10 12 10C11.1716 10 10.5 9.3284 10.5 8.5C10.5 7.6716 11.1716 7 12 7Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M18 12C20.2091 12 22 13.7909 22 16C22 18.2091 20.2091 20 18 20C15.7909 20 14 18.2091 14 16C14 13.7909 15.7909 12 18 12Z" />
+      <Path d="M18 15C18.5523 15 19 15.4477 19 16C19 16.5523 18.5523 17 18 17C17.4477 17 17 16.5523 17 16C17 15.4477 17.4477 15 18 15Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function TabletVertical(props: IconProps) {
   return (
     <Icon fill="none" {...props}>
@@ -21321,6 +21719,16 @@ export function TerminalPlus(props: IconProps) {
   )
 }
 
+export function TerminalRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M1.7191 4.7593L9.0001 11L1.6508 17.2993M19 19L10 19" strokeOpacity={0.4} />
+      <Path d="M18 5C20.2091 5 22 6.7909 22 9C22 11.2091 20.2091 13 18 13C15.7909 13 14 11.2091 14 9C14 6.7909 15.7909 5 18 5Z" />
+      <Path d="M18 8C18.5523 8 19 8.4477 19 9C19 9.5523 18.5523 10 18 10C17.4477 10 17 9.5523 17 9C17 8.4477 17.4477 8 18 8Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function TerminalSparkles(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -21530,6 +21938,74 @@ export function TextSplit(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M1 7L12 7M3 12L12 12M5 17L12 17M12 3L12 21M15 7L19 7M15 12L21 12M15 17L23 17" fill="none" />
+    </Icon>
+  )
+}
+
+export function TextTo3d2(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M14.1702 7.4419C14.5665 6.8527 15.4335 6.8527 15.8298 7.4419L22.8298 17.8502C23.164 18.3472 22.9894 19.0246 22.4565 19.298L15.4565 22.8897C15.1699 23.0368 14.8301 23.0368 14.5435 22.8897L7.5435 19.298C7.0106 19.0246 6.836 18.3472 7.1702 17.8502L14.1702 7.4419Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M14 7.695L14.1702 7.4419C14.5665 6.8527 15.4335 6.8527 15.8298 7.4419L22.8298 17.8502C23.164 18.3472 22.9894 19.0246 22.4565 19.298L15.4565 22.8897C15.1699 23.0368 14.8301 23.0368 14.5435 22.8897L14 22.6108L14 7.695Z" fill="currentColor" stroke="none" />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
+    </Icon>
+  )
+}
+
+export function TextTo3d(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M15.5528 9.1056C15.8343 8.9648 16.1657 8.9648 16.4472 9.1056L22.4472 12.1056C22.786 12.275 23 12.6212 23 13L23 19C23 19.3788 22.786 19.725 22.4472 19.8944L16.4472 22.8944C16.1657 23.0352 15.8343 23.0352 15.5528 22.8944L9.5528 19.8944C9.214 19.725 9 19.3788 9 19L9 13C9 12.6212 9.214 12.275 9.5528 12.1056L15.5528 9.1056Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M9 13.618L9 13C9 12.6212 9.214 12.275 9.5528 12.1056L15.5528 9.1056C15.8343 8.9648 16.1657 8.9648 16.4472 9.1056L22.4472 12.1056C22.786 12.275 23 12.6212 23 13L23 13.618L16.4472 16.8944C16.1657 17.0352 15.8343 17.0352 15.5528 16.8944L9 13.618Z" fill="currentColor" stroke="none" />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
+    </Icon>
+  )
+}
+
+export function TextToCode(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M12.798 11.669L8 17L12.798 22.331" strokeOpacity={0.4} />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9M17.202 11.669L22 17L17.202 22.331" />
+    </Icon>
+  )
+}
+
+export function TextToImage(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 12L11 12L11 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
+      <Path d="M17 8.5C17.8284 8.5 18.5 9.1716 18.5 10C18.5 10.8284 17.8284 11.5 17 11.5C16.1716 11.5 15.5 10.8284 15.5 10C15.5 9.1716 16.1716 8.5 17 8.5ZM6 20L12 14L19 21L6 21L6 20Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function TextToMusic(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 12L11 12L11 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M14.4914 16.2C14.3885 17.7636 13.0877 19 11.498 19C9.8411 19 8.498 17.6569 8.498 16C8.498 14.3431 9.8411 13 11.498 13C11.8494 13 12.1867 13.0604 12.5 13.1714L12.5 9C12.5 8.4477 12.9477 8 13.5 8C13.6552 8 13.8084 8.0361 13.9472 8.1056L17.9472 10.1056C18.286 10.275 18.5 10.6212 18.5 11L18.5 14L16.5 14L16.5 11.618L14.5 10.618L14.5 16.2L14.4914 16.2Z" fill="currentColor" stroke="none" />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
+    </Icon>
+  )
+}
+
+export function TextToSpeech(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 12L11 12L11 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9M9.5 13.5L9.5 16.5M13.5 8.5L13.5 18.5M17.5 10.5L17.5 16.5" />
+    </Icon>
+  )
+}
+
+export function TextToVideo(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 4L22 4C22.5523 4 23 4.4477 23 5L23 22C23 22.5523 22.5523 23 22 23L5 23C4.4477 23 4 22.5523 4 22L4 12L8.33 12L11 9.33L11 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M11 10.9L16 13.5L11 16.1L11 10.9Z" fill="currentColor" stroke="none" />
+      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
     </Icon>
   )
 }
@@ -22545,6 +23021,16 @@ export function UserQuestion(props: IconProps) {
   )
 }
 
+export function UserRecord(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M10 22L2 22C1.4477 22 1 21.5523 1 21L1 19C1 15.134 4.134 12 8 12L10 12L10 22ZM9 2C11.2091 2 13 3.7909 13 6C13 8.2091 11.2091 10 9 10C6.7909 10 5 8.2091 5 6C5 3.7909 6.7909 2 9 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M17.5 12C19.9853 12 22 14.0147 22 16.5C22 18.9853 19.9853 21 17.5 21C15.0147 21 13 18.9853 13 16.5C13 14.0147 15.0147 12 17.5 12Z" />
+      <Path d="M17.5 15C18.3284 15 19 15.6716 19 16.5C19 17.3284 18.3284 18 17.5 18C16.6716 18 16 17.3284 16 16.5C16 15.6716 16.6716 15 17.5 15Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function UserScan(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -22727,12 +23213,68 @@ export function VectorDistort(props: IconProps) {
   )
 }
 
+export function VectorLine(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 17L17 7" strokeOpacity={0.4} />
+      <Path d="M2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function VectorPath(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M17 4.5L4.5 4.5L4.5 17" strokeOpacity={0.4} />
+      <Path d="M17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function VectorPointCursor(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 17L2 16C2 12 4.5 8 8 8M14 8C18 8 22 6 22 2L22 1" strokeOpacity={0.4} />
+      <Path d="M8 4L14 4C14.5523 4 15 4.4477 15 5L15 11C15 11.5523 14.5523 12 14 12L8 12C7.4477 12 7 11.5523 7 11L7 5C7 4.4477 7.4477 4 8 4ZM18.8223 15.2779L22.3358 16.5304C22.7341 16.6723 23 17.0495 23 17.4723C23 17.8556 22.7809 18.2053 22.4358 18.3723L19.755 19.6705L18.2408 22.4751C18.0663 22.7984 17.7284 23 17.3609 23C16.9325 23 16.5517 22.7271 16.414 22.3215L14.0262 15.2888C13.991 15.1853 13.9731 15.0766 13.9731 14.9673C13.9731 14.415 14.4208 13.9673 14.9731 13.9673C15.0875 13.9673 15.2011 13.9869 15.3089 14.0254L18.8223 15.2779Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
 export function VectorPointMinus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M2 20L2 19C2 15 4.5 11 8 11M14 11C18 11 22 9 22 5L22 4" strokeOpacity={0.4} />
       <Path d="M8 7L14 7C14.5523 7 15 7.4477 15 8L15 14C15 14.5523 14.5523 15 14 15L8 15C7.4477 15 7 14.5523 7 14L7 8C7 7.4477 7.4477 7 8 7Z" fill="currentColor" stroke="none" />
       <Path d="M15 19L23 19" />
+    </Icon>
+  )
+}
+
+export function VectorPointPen(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 17L2 16C2 12 4.5 8 8 8M14 8C18 8 22 6 22 2L22 1" strokeOpacity={0.4} />
+      <Path d="M8 4L14 4C14.5523 4 15 4.4477 15 5L15 11C15 11.5523 14.5523 12 14 12L8 12C7.4477 12 7 11.5523 7 11L7 5C7 4.4477 7.4477 4 8 4ZM15.7573 15.2186L17.8787 13.0973C18.4413 12.5348 19.2043 12.2186 20 12.2186C21.6569 12.2186 23 13.5618 23 15.2186C23 16.0143 22.684 16.7774 22.1213 17.34L17.8786 21.5826C17.7582 21.7031 17.6089 21.7907 17.4451 21.8373L13.4925 22.9616C13.4035 22.987 13.3114 22.9998 13.2189 22.9998C12.6666 22.9998 12.2189 22.5521 12.2189 21.9998C12.2189 21.9073 12.2317 21.8152 12.257 21.7262L13.3812 17.7735C13.4278 17.6097 13.5155 17.4605 13.636 17.34L15.7573 15.2186Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function VectorPointPlus(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 19L2 18C2 14 4.5 10 8 10M14 10C18 10 22 8 22 4L22 3" strokeOpacity={0.4} />
+      <Path d="M8 6L14 6C14.5523 6 15 6.4477 15 7L15 13C15 13.5523 14.5523 14 14 14L8 14C7.4477 14 7 13.5523 7 13L7 7C7 6.4477 7.4477 6 8 6Z" fill="currentColor" stroke="none" />
+      <Path d="M19 13L19 21M15 17L23 17" />
+    </Icon>
+  )
+}
+
+export function VectorPointX(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M2 18L2 17C2 13 4.5 9 8 9M14 9C18 9 22 7 22 3L22 2" strokeOpacity={0.4} />
+      <Path d="M8 5L14 5C14.5523 5 15 5.4477 15 6L15 12C15 12.5523 14.5523 13 14 13L8 13C7.4477 13 7 12.5523 7 12L7 6C7 5.4477 7.4477 5 8 5Z" fill="currentColor" stroke="none" />
+      <Path d="M15.7071 14.7071L22.2929 21.2929M22.2929 14.7071L15.7071 21.2929" />
     </Icon>
   )
 }
@@ -22760,6 +23302,63 @@ export function VectorSquare(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M7 4.5L17 4.5M19.5 7L19.5 17M17 19.5L7 19.5M4.5 17L4.5 7" strokeOpacity={0.4} />
       <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM17 16L22 16C22.5523 16 23 16.4477 23 17L23 22C23 22.5523 22.5523 23 22 23L17 23C16.4477 23 16 22.5523 16 22L16 17C16 16.4477 16.4477 16 17 16ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function VectorTriangleCursor(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 4.5L17 4.5M4.5 7L4.5 17" strokeOpacity={0.4} />
+      <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16ZM18.2504 14.3369L22.3358 15.7933C22.7341 15.9352 23 16.3124 23 16.7352C23 17.1185 22.7809 17.4681 22.4358 17.6352L19.2713 19.1677L17.4856 22.4751C17.3111 22.7984 16.9732 23 16.6057 23C16.1773 23 15.7965 22.7271 15.6588 22.3215L12.8823 14.144C12.8471 14.0405 12.8292 13.9318 12.8292 13.8225C12.8292 13.2702 13.2769 12.8225 13.8292 12.8225C13.9436 12.8225 14.0572 12.8421 14.165 12.8806L18.2504 14.3369Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function VectorTriangleMinus(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 4.5L17 4.5M4.5 7L4.5 17" strokeOpacity={0.4} />
+      <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16Z" fill="currentColor" stroke="none" />
+      <Path d="M15 19L23 19" />
+    </Icon>
+  )
+}
+
+export function VectorTrianglePen(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 4.5L17 4.5M4.5 7L4.5 17" strokeOpacity={0.4} />
+      <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16ZM15.7573 15.2186L17.8787 13.0973C18.4413 12.5348 19.2043 12.2186 20 12.2186C21.6569 12.2186 23 13.5618 23 15.2186C23 16.0143 22.684 16.7774 22.1213 17.34L17.8786 21.5826C17.7582 21.7031 17.6089 21.7907 17.4451 21.8373L13.4925 22.9616C13.4035 22.987 13.3114 22.9998 13.2189 22.9998C12.6666 22.9998 12.2189 22.5521 12.2189 21.9998C12.2189 21.9073 12.2317 21.8152 12.257 21.7262L13.3812 17.7735C13.4278 17.6097 13.5155 17.4605 13.636 17.34L15.7573 15.2186Z" fill="currentColor" stroke="none" />
+    </Icon>
+  )
+}
+
+export function VectorTrianglePlus(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 4.5L17 4.5M4.5 7L4.5 17" strokeOpacity={0.4} />
+      <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16Z" fill="currentColor" stroke="none" />
+      <Path d="M19 15L19 23M15 19L23 19" />
+    </Icon>
+  )
+}
+
+export function VectorTriangleX(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 4.5L17 4.5M4.5 7L4.5 17" strokeOpacity={0.4} />
+      <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16Z" fill="currentColor" stroke="none" />
+      <Path d="M15.7071 15.7071L22.2929 22.2929M22.2929 15.7071L15.7071 22.2929" />
+    </Icon>
+  )
+}
+
+export function VectorTriangle(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M7 4.5L17 4.5M17 7L7 17M4.5 17L4.5 7" strokeOpacity={0.4} />
+      <Path d="M2 1L7 1C7.5523 1 8 1.4477 8 2L8 7C8 7.5523 7.5523 8 7 8L2 8C1.4477 8 1 7.5523 1 7L1 2C1 1.4477 1.4477 1 2 1ZM17 1L22 1C22.5523 1 23 1.4477 23 2L23 7C23 7.5523 22.5523 8 22 8L17 8C16.4477 8 16 7.5523 16 7L16 2C16 1.4477 16.4477 1 17 1ZM2 16L7 16C7.5523 16 8 16.4477 8 17L8 22C8 22.5523 7.5523 23 7 23L2 23C1.4477 23 1 22.5523 1 22L1 17C1 16.4477 1.4477 16 2 16Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -22808,6 +23407,16 @@ export function VideoSparkles(props: IconProps) {
       <Path d="M16 14L16 22L2 22L2 13L7 13M16 16L22 13L22 22L16 19M8 6.5C8 7.8807 6.8807 9 5.5 9C4.1193 9 3 7.8807 3 6.5C3 5.1193 4.1193 4 5.5 4C6.8807 4 8 5.1193 8 6.5Z" />
       <Path d="M15.5492 1.3739L16.4196 3.5804L18.6261 4.4508C18.8518 4.5397 19 4.7576 19 5C19 5.2424 18.8518 5.4603 18.6261 5.5492L16.4196 6.4196L15.5492 8.6261C15.4603 8.8518 15.2424 9 15 9C14.7576 9 14.5397 8.8518 14.4508 8.6261L13.5804 6.4196L11.3739 5.5492C11.1482 5.4603 11 5.2424 11 5C11 4.7576 11.1482 4.5397 11.3739 4.4508L13.5804 3.5804L14.4508 1.3739C14.5397 1.1482 14.7576 1 15 1C15.2424 1 15.4603 1.1482 15.5492 1.3739Z" fill="currentColor" stroke="none" />
       <Path d="M11.8433 10.2337L12.3873 11.6127L13.7663 12.1567C13.9074 12.2123 14 12.3485 14 12.5C14 12.6515 13.9074 12.7877 13.7663 12.8433L12.3873 13.3873L11.8433 14.7663C11.7877 14.9074 11.6515 15 11.5 15C11.3485 15 11.2123 14.9074 11.1567 14.7663L10.6127 13.3873L9.2337 12.8433C9.0926 12.7877 9 12.6515 9 12.5C9 12.3485 9.0926 12.2123 9.2337 12.1567L10.6127 11.6127L11.1567 10.2337C11.2123 10.0926 11.3485 10 11.5 10C11.6515 10 11.7877 10.0926 11.8433 10.2337Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+    </Icon>
+  )
+}
+
+export function VideoUser(props: IconProps) {
+  return (
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+      <Path d="M11 20L2 20L2 4L22 4L22 8" strokeOpacity={0.4} />
+      <Path d="M6.033 7.5C6.36 7.33 6.757 7.35 7.062 7.56L12.376 11.17C12.649 11.36 12.813 11.67 12.813 12C12.813 12.33 12.649 12.64 12.376 12.83L7.062 16.44C6.757 16.65 6.36 16.67 6.033 16.5C5.748 16.35 5.545 16 5.5 15.69L5.5 8.38C5.5 8.01 5.706 7.67 6.033 7.5Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M18 9C19.6569 9 21 10.3431 21 12C21 13.6569 19.6569 15 18 15C16.3431 15 15 13.6569 15 12C15 10.3431 16.3431 9 18 9ZM13 21L13 20C13 18.3431 14.3431 17 16 17L20 17C21.6569 17 23 18.3431 23 20L23 21L13 21Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -23680,6 +24289,7 @@ export {
   AppWindowMinus as AppWindowMinusIcon,
   AppWindowOff as AppWindowOffIcon,
   AppWindowPlus as AppWindowPlusIcon,
+  AppWindowRecord as AppWindowRecordIcon,
   AppWindowShield as AppWindowShieldIcon,
   AppWindowSparkles as AppWindowSparklesIcon,
   AppWindowTerminal as AppWindowTerminalIcon,
@@ -23774,6 +24384,11 @@ export {
   AudioLinesSearch as AudioLinesSearchIcon,
   AudioLinesSparkles as AudioLinesSparklesIcon,
   AudioLines as AudioLinesIcon,
+  AudioTo3d2 as AudioTo3d2Icon,
+  AudioTo3d as AudioTo3dIcon,
+  AudioToImage as AudioToImageIcon,
+  AudioToMusic as AudioToMusicIcon,
+  AudioToVideo as AudioToVideoIcon,
   Avocado as AvocadoIcon,
   Award as AwardIcon,
   Baby2Boy as Baby2BoyIcon,
@@ -23991,6 +24606,7 @@ export {
   CalendarPen as CalendarPenIcon,
   CalendarPlus as CalendarPlusIcon,
   CalendarQuestion as CalendarQuestionIcon,
+  CalendarRecord as CalendarRecordIcon,
   CalendarSearch as CalendarSearchIcon,
   CalendarSparkles as CalendarSparklesIcon,
   CalendarStar as CalendarStarIcon,
@@ -23998,10 +24614,14 @@ export {
   CalendarX as CalendarXIcon,
   CalendarZap as CalendarZapIcon,
   Calendar as CalendarIcon,
+  CameraCheck as CameraCheckIcon,
   CameraOff as CameraOffIcon,
+  CameraPlus as CameraPlusIcon,
   CameraSparkles as CameraSparklesIcon,
+  CameraX as CameraXIcon,
   Camera as CameraIcon,
   CanSoda as CanSodaIcon,
+  CanvasSize as CanvasSizeIcon,
   Cap as CapIcon,
   CaptionsOff as CaptionsOffIcon,
   CaptionsSparkles as CaptionsSparklesIcon,
@@ -24273,6 +24893,7 @@ export {
   ClockArrowUp as ClockArrowUpIcon,
   ClockCheck as ClockCheckIcon,
   ClockFading as ClockFadingIcon,
+  ClockFast as ClockFastIcon,
   ClockMinus as ClockMinusIcon,
   ClockPlus as ClockPlusIcon,
   ClockSparkles as ClockSparklesIcon,
@@ -24322,6 +24943,7 @@ export {
   Club as ClubIcon,
   CocktailTropical as CocktailTropicalIcon,
   CodePanel as CodePanelIcon,
+  CodePlayhead as CodePlayheadIcon,
   CodeXml as CodeXmlIcon,
   Code as CodeIcon,
   CoffeeMaker as CoffeeMakerIcon,
@@ -24341,6 +24963,7 @@ export {
   Compact as CompactIcon,
   CompassOff as CompassOffIcon,
   Compass as CompassIcon,
+  Compress as CompressIcon,
   ComputerClassic as ComputerClassicIcon,
   ConciergeBell as ConciergeBellIcon,
   Cone as ConeIcon,
@@ -24387,6 +25010,8 @@ export {
   CreditCard as CreditCardIcon,
   CricketBat as CricketBatIcon,
   Croissant as CroissantIcon,
+  CropMarks as CropMarksIcon,
+  CropOutside as CropOutsideIcon,
   Crop as CropIcon,
   Cross as CrossIcon,
   CrosshairX as CrosshairXIcon,
@@ -24399,6 +25024,7 @@ export {
   CursorDashedPanel as CursorDashedPanelIcon,
   CursorOff as CursorOffIcon,
   CursorPanel as CursorPanelIcon,
+  CursorRecord as CursorRecordIcon,
   CursorSignal as CursorSignalIcon,
   CursorSparkles as CursorSparklesIcon,
   CursorText as CursorTextIcon,
@@ -24682,10 +25308,12 @@ export {
   FolderCog as FolderCogIcon,
   FolderDashed as FolderDashedIcon,
   FolderLines as FolderLinesIcon,
+  FolderLock as FolderLockIcon,
   FolderMinus as FolderMinusIcon,
   FolderOpen as FolderOpenIcon,
   FolderPen as FolderPenIcon,
   FolderPlus as FolderPlusIcon,
+  FolderRecord as FolderRecordIcon,
   FolderSearch as FolderSearchIcon,
   FolderSparkles as FolderSparklesIcon,
   FolderTree as FolderTreeIcon,
@@ -24736,6 +25364,7 @@ export {
   Gauge as GaugeIcon,
   Gavel as GavelIcon,
   Gearbox as GearboxIcon,
+  GemSparkle as GemSparkleIcon,
   Gem as GemIcon,
   Ghost as GhostIcon,
   Gif as GifIcon,
@@ -24939,8 +25568,10 @@ export {
   IdCard as IdCardIcon,
   IframeOff as IframeOffIcon,
   Iframe as IframeIcon,
+  ImageAlert as ImageAlertIcon,
   ImageAlignLeft as ImageAlignLeftIcon,
   ImageAlignRight as ImageAlignRightIcon,
+  ImageAltText as ImageAltTextIcon,
   ImageArrowDown as ImageArrowDownIcon,
   ImageArrowLeft as ImageArrowLeftIcon,
   ImageArrowRight as ImageArrowRightIcon,
@@ -24949,6 +25580,7 @@ export {
   ImageCheck as ImageCheckIcon,
   ImageExtend as ImageExtendIcon,
   ImageInline as ImageInlineIcon,
+  ImageLock as ImageLockIcon,
   ImageMinus as ImageMinusIcon,
   ImageOff as ImageOffIcon,
   ImagePen as ImagePenIcon,
@@ -24991,16 +25623,19 @@ export {
   KeyboardOff as KeyboardOffIcon,
   Keyboard as KeyboardIcon,
   Keyframes as KeyframesIcon,
+  Knob as KnobIcon,
   Lambda as LambdaIcon,
   LampCeiling as LampCeilingIcon,
   LampDesk as LampDeskIcon,
   LampFloor as LampFloorIcon,
   Lamp as LampIcon,
   Landmark as LandmarkIcon,
+  Landscape as LandscapeIcon,
   LanguageSparkles as LanguageSparklesIcon,
   LanguageVoice as LanguageVoiceIcon,
   Language as LanguageIcon,
   LaptopOff as LaptopOffIcon,
+  LaptopRecord as LaptopRecordIcon,
   LaptopSmartphoneOff as LaptopSmartphoneOffIcon,
   LaptopSmartphone as LaptopSmartphoneIcon,
   LaptopSparkles as LaptopSparklesIcon,
@@ -25047,7 +25682,9 @@ export {
   LineDashed as LineDashedIcon,
   LineDiamondLeftHorizontal as LineDiamondLeftHorizontalIcon,
   LineDotLeftHorizontal as LineDotLeftHorizontalIcon,
+  LineStyle as LineStyleIcon,
   LineTriangleLeftHorizontal as LineTriangleLeftHorizontalIcon,
+  LineWeight as LineWeightIcon,
   Link2Off as Link2OffIcon,
   Link2 as Link2Icon,
   LinkPlus as LinkPlusIcon,
@@ -25210,6 +25847,7 @@ export {
   Monitor2Pause as Monitor2PauseIcon,
   Monitor2Play as Monitor2PlayIcon,
   Monitor2Plus as Monitor2PlusIcon,
+  Monitor2Record as Monitor2RecordIcon,
   Monitor2Return as Monitor2ReturnIcon,
   Monitor2Stop as Monitor2StopIcon,
   Monitor2User as Monitor2UserIcon,
@@ -25365,6 +26003,7 @@ export {
   PhoneOutgoing as PhoneOutgoingIcon,
   PhonePause as PhonePauseIcon,
   PhonePlus as PhonePlusIcon,
+  PhoneRecord as PhoneRecordIcon,
   PhoneSparkles as PhoneSparklesIcon,
   Phone as PhoneIcon,
   Pi as PiIcon,
@@ -25408,6 +26047,7 @@ export {
   Podium3 as Podium3Icon,
   Podium as PodiumIcon,
   Popcorn as PopcornIcon,
+  Portrait as PortraitIcon,
   Postcard as PostcardIcon,
   PoundSterling as PoundSterlingIcon,
   PowerOff as PowerOffIcon,
@@ -25448,6 +26088,9 @@ export {
   Redirect as RedirectIcon,
   RedoDot as RedoDotIcon,
   Redo as RedoIcon,
+  ReduceMotion as ReduceMotionIcon,
+  ReframeVertical as ReframeVerticalIcon,
+  Reframe as ReframeIcon,
   RefreshCcwDot as RefreshCcwDotIcon,
   RefreshCcwSparkles as RefreshCcwSparklesIcon,
   RefreshCcw as RefreshCcwIcon,
@@ -25510,8 +26153,10 @@ export {
   SaveX as SaveXIcon,
   Save as SaveIcon,
   Scale3d as Scale3dIcon,
+  ScaleDown as ScaleDownIcon,
   ScaleUnbalancedFlip as ScaleUnbalancedFlipIcon,
   ScaleUnbalanced as ScaleUnbalancedIcon,
+  ScaleUp as ScaleUpIcon,
   Scale as ScaleIcon,
   Scaling as ScalingIcon,
   ScanBarcode as ScanBarcodeIcon,
@@ -25658,9 +26303,11 @@ export {
   SmartphoneCast as SmartphoneCastIcon,
   SmartphoneCheck as SmartphoneCheckIcon,
   SmartphoneHorizontal as SmartphoneHorizontalIcon,
+  SmartphoneLock as SmartphoneLockIcon,
   SmartphoneMinus as SmartphoneMinusIcon,
   SmartphoneNfc as SmartphoneNfcIcon,
   SmartphonePlus as SmartphonePlusIcon,
+  SmartphoneRecord as SmartphoneRecordIcon,
   SmartphoneRinging as SmartphoneRingingIcon,
   SmartphoneSparkles as SmartphoneSparklesIcon,
   SmartphoneX as SmartphoneXIcon,
@@ -25691,6 +26338,7 @@ export {
   Split as SplitIcon,
   Spool as SpoolIcon,
   SportsCourt as SportsCourtIcon,
+  Spotlight as SpotlightIcon,
   SprayCan as SprayCanIcon,
   Sprint as SprintIcon,
   Sprout as SproutIcon,
@@ -25774,6 +26422,7 @@ export {
   SquareNavigation as SquareNavigationIcon,
   SquareNoise as SquareNoiseIcon,
   SquarePadding as SquarePaddingIcon,
+  SquarePassword as SquarePasswordIcon,
   SquarePause as SquarePauseIcon,
   SquarePen as SquarePenIcon,
   SquarePercent as SquarePercentIcon,
@@ -25892,6 +26541,7 @@ export {
   TabletCheck as TabletCheckIcon,
   TabletMinus as TabletMinusIcon,
   TabletPlus as TabletPlusIcon,
+  TabletRecord as TabletRecordIcon,
   TabletVertical as TabletVerticalIcon,
   TabletX as TabletXIcon,
   TabletZap as TabletZapIcon,
@@ -25930,6 +26580,7 @@ export {
   TerminalCursor as TerminalCursorIcon,
   TerminalLock as TerminalLockIcon,
   TerminalPlus as TerminalPlusIcon,
+  TerminalRecord as TerminalRecordIcon,
   TerminalSparkles as TerminalSparklesIcon,
   Terminal as TerminalIcon,
   TestTubeDiagonal as TestTubeDiagonalIcon,
@@ -25953,6 +26604,13 @@ export {
   TextQuote as TextQuoteIcon,
   TextSelect as TextSelectIcon,
   TextSplit as TextSplitIcon,
+  TextTo3d2 as TextTo3d2Icon,
+  TextTo3d as TextTo3dIcon,
+  TextToCode as TextToCodeIcon,
+  TextToImage as TextToImageIcon,
+  TextToMusic as TextToMusicIcon,
+  TextToSpeech as TextToSpeechIcon,
+  TextToVideo as TextToVideoIcon,
   TextWordSpacing as TextWordSpacingIcon,
   TextWrap as TextWrapIcon,
   ThermometerSnowflake as ThermometerSnowflakeIcon,
@@ -26064,6 +26722,7 @@ export {
   UserPen as UserPenIcon,
   UserPlus as UserPlusIcon,
   UserQuestion as UserQuestionIcon,
+  UserRecord as UserRecordIcon,
   UserScan as UserScanIcon,
   UserSearch as UserSearchIcon,
   UserShield as UserShieldIcon,
@@ -26084,15 +26743,28 @@ export {
   VectorCircle as VectorCircleIcon,
   VectorCorner as VectorCornerIcon,
   VectorDistort as VectorDistortIcon,
+  VectorLine as VectorLineIcon,
+  VectorPath as VectorPathIcon,
+  VectorPointCursor as VectorPointCursorIcon,
   VectorPointMinus as VectorPointMinusIcon,
+  VectorPointPen as VectorPointPenIcon,
+  VectorPointPlus as VectorPointPlusIcon,
+  VectorPointX as VectorPointXIcon,
   VectorPolygon as VectorPolygonIcon,
   VectorSkew as VectorSkewIcon,
   VectorSquare as VectorSquareIcon,
+  VectorTriangleCursor as VectorTriangleCursorIcon,
+  VectorTriangleMinus as VectorTriangleMinusIcon,
+  VectorTrianglePen as VectorTrianglePenIcon,
+  VectorTrianglePlus as VectorTrianglePlusIcon,
+  VectorTriangleX as VectorTriangleXIcon,
+  VectorTriangle as VectorTriangleIcon,
   Venus as VenusIcon,
   Video2 as Video2Icon,
   VideoFrame as VideoFrameIcon,
   VideoOff as VideoOffIcon,
   VideoSparkles as VideoSparklesIcon,
+  VideoUser as VideoUserIcon,
   Video as VideoIcon,
   Virus as VirusIcon,
   VisionPro as VisionProIcon,
