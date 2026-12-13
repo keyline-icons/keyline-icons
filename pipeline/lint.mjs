@@ -248,9 +248,6 @@ const SIZE_KNOWN = new Set([
   // 3.3.0: the -start and -end pair's 20 x 22 with the bar moved to the middle. Symmetric both ways, its
   // four empty corners read as a circle's, layer-arrow-up's misreading; the pair is not flagged.
   'align-horizontal-justify-center',
-  // 3.3.0: circle's 22 with vector-square's node boxes on its four diagonals. The sharp boxes' square
-  // corners put ink in all four box corners, so only the sharp half classifies as a square.
-  'vector-circle',
   // 3.3.0: one note on music-note's own line, 2 to 22 with the head at the same height. Run to the
   // vertical band's 22 it would stand a unit past the beamed pair it sits beside, at both ends.
   'eighth-note',

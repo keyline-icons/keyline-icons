@@ -21,7 +21,7 @@ export function VectorCorner({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M10 5L14 5L14 9L10 9ZM10 8L1.8126 19.4172M14 8L22.1874 19.4172" fill="none"/>
+      <path d="M9 5L15 5L15 11L9 11L9 5ZM9 10L1.7933 19.3912M15 10L22.2067 19.3912"/>
     </svg>
   )
 }

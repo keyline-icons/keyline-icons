@@ -21,9 +21,9 @@ export function VectorPointMinus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 20V19C2 15 5 11 9 11M13 11C17 11 22 9 22 5V4" strokeOpacity="0.4"/>
-      <path d="M11 8H13C13.552 8 14 8.448 14 9V13C14 13.552 13.552 14 13 14H9C8.448 14 8 13.552 8 13V9C8 8.448 8.448 8 9 8H11Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none"/>
-      <path d="M15 19H23"/>
+      <path d="M2 20L2 19C2 15 4.5 11 8 11M14 11C18 11 22 9 22 5L22 4" strokeOpacity="0.4"/>
+      <path d="M8 7L14 7C14.5523 7 15 7.4477 15 8L15 14C15 14.5523 14.5523 15 14 15L8 15C7.4477 15 7 14.5523 7 14L7 8C7 7.4477 7.4477 7 8 7Z" fill="currentColor" stroke="none"/>
+      <path d="M15 19L23 19"/>
     </svg>
   )
 }

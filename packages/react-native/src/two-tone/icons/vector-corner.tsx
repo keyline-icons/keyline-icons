@@ -9,8 +9,8 @@ export type { IconProps }
 export function VectorCorner(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M12 4L13 4C14.1046 4 15 4.8954 15 6L15 8C15 9.1046 14.1046 10 13 10L11 10C9.8954 10 9 9.1046 9 8L9 6C9 4.8954 9.8954 4 11 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M11 5L13 5C13.5523 5 14 5.4477 14 6L14 8C14 8.5523 13.5523 9 13 9L11 9C10.4477 9 10 8.5523 10 8L10 6C10 5.4477 10.4477 5 11 5ZM10 8L2 19M14 8L22 19" />
+      <Path d="M10 4L14 4C15.1046 4 16 4.8954 16 6L16 10C16 11.1046 15.1046 12 14 12L10 12C8.8954 12 8 11.1046 8 10L8 6C8 4.8954 8.8954 4 10 4Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <Path d="M10 5L14 5C14.5523 5 15 5.4477 15 6L15 10C15 10.5523 14.5523 11 14 11L10 11C9.4477 11 9 10.5523 9 10L9 6C9 5.4477 9.4477 5 10 5ZM9 10L2 19M15 10L22 19" />
     </Icon>
   )
 }

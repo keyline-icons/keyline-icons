@@ -17108,8 +17108,8 @@ export function Spiral(props: IconProps) {
 export function Spline(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 14L6 14L6 18L2 18ZM18 6L22 6L22 10L18 10ZM6 16C15 16 9 8 18 8" fill="none" />
-      <Path d="M17.5 17C17.5 17.8285 16.8285 18.5 16 18.5C15.1715 18.5 14.5 17.8285 14.5 17C14.5 16.1715 15.1715 15.5 16 15.5C16.8285 15.5 17.5 16.1715 17.5 17ZM9.5 7C9.5 7.8285 8.8285 8.5 8 8.5C7.1715 8.5 6.5 7.8285 6.5 7C6.5 6.1715 7.1715 5.5 8 5.5C8.8285 5.5 9.5 6.1715 9.5 7Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
+      <Path d="M2 14L7 14L7 19L2 19L2 14ZM17 5L22 5L22 10L17 10L17 5ZM7 16.5C15.5 16.5 8.5 7.5 17 7.5" />
+      <Path d="M16 15.5C16.8284 15.5 17.5 16.1716 17.5 17C17.5 17.8284 16.8284 18.5 16 18.5C15.1716 18.5 14.5 17.8284 14.5 17C14.5 16.1716 15.1716 15.5 16 15.5ZM8 5.5C8.8284 5.5 9.5 6.1716 9.5 7C9.5 7.8284 8.8284 8.5 8 8.5C7.1716 8.5 6.5 7.8284 6.5 7C6.5 6.1716 7.1716 5.5 8 5.5Z" fill="currentColor" stroke="none" />
     </Icon>
   )
 }
@@ -20407,7 +20407,7 @@ export function Vault(props: IconProps) {
 export function VectorCircle(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L7 3L7 7L3 7ZM17 3L21 3L21 7L17 7ZM17 17L21 17L21 21L17 21ZM3 17L7 17L7 21L3 21ZM7.0007 3.3394C8.5197 2.4625 10.2437 2 12 2C13.7563 2 15.4803 2.4625 16.9993 3.3394M20.6606 7.0007C21.5375 8.5197 22 10.2437 22 12C22 13.7563 21.5375 15.4803 20.6606 16.9993M16.9993 20.6606C15.4803 21.5375 13.7563 22 12 22C10.2437 22 8.5197 21.5375 7.0007 20.6606M3.3394 16.9993C2.4625 15.4803 2 13.7563 2 12C2 10.2437 2.4625 8.5197 3.3394 7.0007" fill="none" />
+      <Path d="M16 3L21 3L21 8L16 8L16 3ZM3 16L8 16L8 21L3 21L3 16ZM3.9372 15.9989C2.2207 12.538 2.9044 8.3677 5.636 5.636C8.3677 2.9044 12.538 2.2207 15.9989 3.9372M20.0628 8.0011C21.7793 11.462 21.0956 15.6323 18.364 18.364C15.6323 21.0956 11.462 21.7793 8.0011 20.0628" />
     </Icon>
   )
 }
@@ -20415,7 +20415,7 @@ export function VectorCircle(props: IconProps) {
 export function VectorCorner(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M10 5L14 5L14 9L10 9ZM10 8L1.8126 19.4172M14 8L22.1874 19.4172" fill="none" />
+      <Path d="M9 5L15 5L15 11L9 11L9 5ZM9 10L1.7933 19.3912M15 10L22.2067 19.3912" />
     </Icon>
   )
 }
@@ -20423,7 +20423,7 @@ export function VectorCorner(props: IconProps) {
 export function VectorDistort(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L7 3L7 7L3 7ZM17 6L21 6L21 10L17 10ZM15 17L19 17L19 21L15 21ZM5 13L9 13L9 17L5 17ZM7 5L17 8M19 10L17 17M15 19L9 15M7 13L5 7" fill="none" />
+      <Path d="M2 2L7 2L7 7L2 7L2 2ZM17 5L22 5L22 10L17 10L17 5ZM14 17L19 17L19 22L14 22L14 17ZM4 13L9 13L9 18L4 18L4 13ZM7 5L17 7M18.875 10L17.125 17M14 18.5L9 16.5M6.0455 13L4.9545 7" />
     </Icon>
   )
 }
@@ -20431,7 +20431,7 @@ export function VectorDistort(props: IconProps) {
 export function VectorPointMinus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M9 9L13 9L13 13L9 13ZM2 20L2 19C2 15 5 11 9 11M13 11C17 11 22 9 22 5L22 4M15 19L23 19" fill="none" />
+      <Path d="M8 8L14 8L14 14L8 14L8 8ZM2 20L2 19C2 15 4.5 11 8 11M14 11C18 11 22 9 22 5L22 4M15 19L23 19" />
     </Icon>
   )
 }
@@ -20439,7 +20439,7 @@ export function VectorPointMinus(props: IconProps) {
 export function VectorPolygon(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M10 2L14 2L14 6L10 6ZM18 8L22 8L22 12L18 12ZM15 18L19 18L19 22L15 22ZM5 18L9 18L9 22L5 22ZM2 8L6 8L6 12L2 12ZM14 5.5L18 8.5M19.4 12L17.6 18M15 20L9 20M6.4 18L4.6 12M6 8.5L10 5.5" fill="none" />
+      <Path d="M9.5 2L14.5 2L14.5 7L9.5 7L9.5 2ZM14.5 17L19.5 17L19.5 22L14.5 22L14.5 17ZM4.5 17L9.5 17L9.5 22L4.5 22L4.5 17ZM14.5 6.2L21 10.5L18 17M9.5 6.2L3 10.5L6 17M14.5 19.5L9.5 19.5" />
     </Icon>
   )
 }
@@ -20447,7 +20447,7 @@ export function VectorPolygon(props: IconProps) {
 export function VectorSkew(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M8 3L12 3L12 7L8 7ZM17 3L21 3L21 7L17 7ZM12 17L16 17L16 21L12 21ZM3 17L7 17L7 21L3 21ZM12 5L17 5M19 7L14 17M12 19L7 19M5 17L10 7" fill="none" />
+      <Path d="M7 2L12 2L12 7L7 7L7 2ZM17 2L22 2L22 7L17 7L17 2ZM12 17L17 17L17 22L12 22L12 17ZM2 17L7 17L7 22L2 22L2 17ZM12 4.5L17 4.5M18.6667 7L15.3333 17M12 19.5L7 19.5M5.3333 17L8.6667 7" />
     </Icon>
   )
 }
@@ -20455,7 +20455,7 @@ export function VectorSkew(props: IconProps) {
 export function VectorSquare(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L7 3L7 7L3 7ZM17 3L21 3L21 7L17 7ZM3 17L7 17L7 21L3 21ZM17 17L21 17L21 21L17 21ZM7 5L17 5M7 19L17 19M5 7L5 17M19 7L19 17" fill="none" />
+      <Path d="M2 2L7 2L7 7L2 7L2 2ZM17 2L22 2L22 7L17 7L17 2ZM17 17L22 17L22 22L17 22L17 17ZM2 17L7 17L7 22L2 22L2 17ZM7 4.5L17 4.5M19.5 7L19.5 17M17 19.5L7 19.5M4.5 17L4.5 7" />
     </Icon>
   )
 }
