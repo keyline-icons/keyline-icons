@@ -1216,7 +1216,7 @@
       "width": 742,
       "icons": 57,
       "variants": 16,
-      "bytes": 32376
+      "bytes": 32444
     },
     {
       "file": "art-2.html",
@@ -1804,7 +1804,7 @@
       "width": 742,
       "icons": 18,
       "variants": 24,
-      "bytes": 29819
+      "bytes": 29855
     },
     {
       "file": "controls-2.html",
@@ -3424,7 +3424,7 @@
       "width": 742,
       "icons": 195,
       "variants": 48,
-      "bytes": 39139
+      "bytes": 39212
     },
     {
       "file": "layout-2.html",
@@ -4288,7 +4288,7 @@
       "width": 742,
       "icons": 162,
       "variants": 48,
-      "bytes": 41667
+      "bytes": 41808
     },
     {
       "file": "media-2.html",
@@ -5392,7 +5392,7 @@
       "width": 742,
       "icons": 84,
       "variants": 72,
-      "bytes": 42609
+      "bytes": 42685
     },
     {
       "file": "text-2.html",

@@ -307,7 +307,7 @@ export const CATEGORIES = [
     // 13 Dec 2026 (3.7.0): `audio-to-*` by the sound it starts from, where `text-to-*` is Text by its T; the
     // person in a tall and a wide frame as the two ways a picture is held; `reframe` beside the ratios.
     blurb:
-      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
+      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, sound turned into a picture, a song, a video or a 3D object, the portrait and landscape frames, a video cut to another shape, a stage light, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
   },
   // `activity` is a pulse trace, not a transport control — it reads against the
   // bar charts and the signal bars, which is where the design file files it too.
@@ -379,7 +379,7 @@ export const CATEGORIES = [
     label: "Text",
     match:
       /^(?:baseline|case-lower|replace|type-fast|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
-    blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path and what sets a paragraph.",
+    blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path, text turned into a picture, a video, a song, a voice, code or a 3D object, and what sets a paragraph.",
   },
   {
     label: "Layout",
@@ -399,7 +399,7 @@ export const CATEGORIES = [
     // `context-menu` joined on 9 Dec 2026 (3.4.0): the right-click menu, beside the menus.
     // `crop-marks`, `crop-outside` and `canvas-size` joined `crop`, and `compress` the minimize corners, on 13 Dec 2026 (3.7.0).
     match: /^(?:border-bottom|border-inside|border-inside-horizontal|border-inside-vertical|border-left|border-right|border-top|fit-height|fit-width|rows-2|crop|crop-marks|crop-outside|canvas-size|compress|guidepoint|guidepoint-arrow-down|guidepoint-arrow-up|guidepoint-vertical-arrow-left|guidepoint-vertical-arrow-right|mount|perspective|triangles-centerline-horizontal|triangles-centerline-inward-horizontal|triangles-centerline-inward-vertical|triangles-centerline-vertical|layer-boxes|before-and-after|group|ungroup|context-menu)$|^(layer-(?:mask|arrow)|separator-|unfold-|panel|layout|layers|grid|table(-|$)|list|align|menu|maximize|minimize|fullscreen|columns-|blocks(-|$)|flip-|fold-|symmetry-)/,
-    blurb: "Panels, layers, grids, blocks, columns, tables, their borders and their row, column and cell edits, lists, alignment and the space between, the flips and the symmetry axes, the folds and unfolds, grouping, the layer masks, a separator, a before and after split, the menu marks and the fullscreen corners.",
+    blurb: "Panels, layers, grids, blocks, columns, tables, their borders and their row, column and cell edits, lists, alignment and the space between, the flips and the symmetry axes, the folds and unfolds, grouping, the crop with its trim marks and the canvas size, a box pressed smaller, the layer masks, a separator, a before and after split, the menu marks and the fullscreen corners.",
   },
   {
     label: "Users",
@@ -494,7 +494,7 @@ export const CATEGORIES = [
     // `grip` anchored on 20 Oct 2026 (2.1.0), so `gripper`, the claw, falls through to Tools.
     // `knob` and `reduce-motion` joined on 13 Dec 2026 (3.7.0): a dial is turned, and the ball runs over a slider.
     match: /^(?:light-max|light-min|knob|reduce-motion)$|^(toggle|slider|grip(?=-|$)|power)/,
-    blurb: "Toggles, sliders and the drag handle.",
+    blurb: "Toggles, sliders, a dial, the reduced motion setting and the drag handle.",
   },
   {
     // A shelf of one, and that is fine: Zafar's rule is that a drawing sits on
@@ -579,7 +579,7 @@ export const CATEGORIES = [
     // `bezier-curve` beside the spline and `shader` beside the gradient, 12 Dec 2026 (3.6.0).
     // `scale-down` and `scale-up` beside the scale tool and the two stroke settings beside the dashed line, 13 Dec 2026 (3.7.0).
     match: /^(?:bezier-curve|shader|blur|brush|corner-chamfer|corner-inverted|corner-notch|corner-sharp|gradient-linear|line-dashed|line-diamond-left-horizontal|line-dot-left-horizontal|line-triangle-left-horizontal|scaling|scale-down|scale-up|line-style|line-weight|spool|curves|lasso|pipette|scribble|spline|square-round-corner|tangent)$|^(stroke-line-join-|paint|palette|easel|swatch-book$|wand$|frame$|vector-)/,
-    blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool and the vector nodes with a curve's tangent, blur, curves, the spline, a bezier curve, a linear gradient, a shader, a dashed line and the line ends, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
+    blurb: "The brush, the roller, the paint bucket, the palette, the pipette, the swatch book, the easel, the magic wand, the lasso, the frame tool, the scale tool, scaling up and down, the vector line, path, points and shapes with a curve's tangent, blur, curves, the spline, a bezier curve, a linear gradient, a shader, a dashed line, the line ends, the stroke style and weight, a spool of thread, the corner radius controls, the corner cuts and the stroke joins.",
   },
   {
     // The shelf follows what the thing is, not what the drawing is made of: a
