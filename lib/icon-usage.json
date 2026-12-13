@@ -2301,7 +2301,7 @@
     "variable": "An x in parentheses, for variables, formula fields and placeholders in an expression.",
     "vault": "A safe with its door and handle, for secure storage, valuables, banking and a room safe.",
     "vault-2": "A square safe door with a dial for savings and secure storage.",
-    "vector-circle": "A circle with two nodes on its diagonal, for editing an ellipse and circular paths.",
+    "vector-circle": "A circle with nodes on its diagonals, for editing an ellipse and circular paths.",
     "vector-corner": "A path meeting at a corner point, for anchors and corner nodes in a vector tool.",
     "vector-distort": "Four nodes on a skewed outline, for distorting a shape by dragging its corners.",
     "vector-point-minus": "A path with a node and a minus, for deleting an anchor point.",

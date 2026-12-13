@@ -1287,8 +1287,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38402
+      "variants": 48,
+      "bytes": 36686
     },
     {
       "file": "art-8.html",
@@ -1299,8 +1299,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 33267
+      "variants": 40,
+      "bytes": 38031
     },
     {
       "file": "art-9.html",
@@ -6252,7 +6252,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 34683
+      "bytes": 35041
     },
     {
       "file": "changelog-earlier.html",
