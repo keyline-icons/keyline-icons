@@ -1435,24 +1435,6 @@ export function AudioLines(props: IconProps) {
   )
 }
 
-export function AudioTo3d2(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M14.1891 7.4148C14.5882 6.8617 15.4118 6.8617 15.8109 7.4148L22.6215 16.8522C23.3514 17.8636 22.9877 19.2889 21.8625 19.827L15.4314 22.9022C15.1586 23.0326 14.8414 23.0326 14.5686 22.9022L8.1375 19.827C7.0123 19.2889 6.6486 17.8636 7.3785 16.8522L14.1891 7.4148Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M15 8L21.8107 17.4374C22.1756 17.9431 21.9937 18.6558 21.4311 18.9248L15 22L8.5689 18.9248C8.0063 18.6558 7.8244 17.9431 8.1893 17.4374L15 8ZM15 8L15 22M2 3.5L2 5.5M6 2L6 7M10 3.5L10 5.5" />
-    </Icon>
-  )
-}
-
-export function AudioTo3d(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M14.882 9.2639C15.5858 8.912 16.4142 8.912 17.118 9.2639L21.618 11.5139C22.465 11.9374 23 12.8031 23 13.75L23 18.25C23 19.1969 22.465 20.0626 21.618 20.4861L17.118 22.7361C16.4142 23.088 15.5858 23.088 14.882 22.7361L10.382 20.4861C9.535 20.0626 9 19.1969 9 18.25L9 13.75C9 12.8031 9.535 11.9374 10.382 11.5139L14.882 9.2639Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M15.3292 10.1584C15.7515 9.9472 16.2485 9.9472 16.6708 10.1584L21.1708 12.4084C21.679 12.6624 22 13.1818 22 13.75L22 18.25C22 18.8182 21.679 19.3376 21.1708 19.5916L16.6708 21.8416C16.2485 22.0528 15.7515 22.0528 15.3292 21.8416L10.8292 19.5916C10.321 19.3376 10 18.8182 10 18.25L10 13.75C10 13.1818 10.321 12.6624 10.8292 12.4084L15.3292 10.1584ZM10.3 12.9729L16 15.8229L21.7 12.9729M16 15.8229L16 22M2 3.5L2 5.5M6 2L6 7M10 3.5L10 5.5" />
-    </Icon>
-  )
-}
-
 export function AudioToImage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -21977,33 +21959,6 @@ export function TextSplit(props: IconProps) {
   )
 }
 
-export function TextTo3d2(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M14.1891 7.4148C14.5882 6.8617 15.4118 6.8617 15.8109 7.4148L22.6215 16.8522C23.3514 17.8636 22.9877 19.2889 21.8625 19.827L15.4314 22.9022C15.1586 23.0326 14.8414 23.0326 14.5686 22.9022L8.1375 19.827C7.0123 19.2889 6.6486 17.8636 7.3785 16.8522L14.1891 7.4148Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M15 8L21.8107 17.4374C22.1756 17.9431 21.9937 18.6558 21.4311 18.9248L15 22L8.5689 18.9248C8.0063 18.6558 7.8244 17.9431 8.1893 17.4374L15 8ZM15 8L15 22M2 4L2 3C2 2.4477 2.4477 2 3 2L7 2C7.5523 2 8 2.4477 8 3L8 4M5 2L5 9M3.5 9L6.5 9" />
-    </Icon>
-  )
-}
-
-export function TextTo3d(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M14.882 9.2639C15.5858 8.912 16.4142 8.912 17.118 9.2639L21.618 11.5139C22.465 11.9374 23 12.8031 23 13.75L23 18.25C23 19.1969 22.465 20.0626 21.618 20.4861L17.118 22.7361C16.4142 23.088 15.5858 23.088 14.882 22.7361L10.382 20.4861C9.535 20.0626 9 19.1969 9 18.25L9 13.75C9 12.8031 9.535 11.9374 10.382 11.5139L14.882 9.2639Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M15.3292 10.1584C15.7515 9.9472 16.2485 9.9472 16.6708 10.1584L21.1708 12.4084C21.679 12.6624 22 13.1818 22 13.75L22 18.25C22 18.8182 21.679 19.3376 21.1708 19.5916L16.6708 21.8416C16.2485 22.0528 15.7515 22.0528 15.3292 21.8416L10.8292 19.5916C10.321 19.3376 10 18.8182 10 18.25L10 13.75C10 13.1818 10.321 12.6624 10.8292 12.4084L15.3292 10.1584ZM10.3 12.9729L16 15.8229L21.7 12.9729M16 15.8229L16 22M2 4L2 3C2 2.4477 2.4477 2 3 2L7 2C7.5523 2 8 2.4477 8 3L8 4M5 2L5 9M3.5 9L6.5 9" />
-    </Icon>
-  )
-}
-
-export function TextToCode(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M12.5 12L8 17L12.5 22" strokeOpacity={0.4} />
-      <Path d="M2 4L2 3C2 2.4477 2.4477 2 3 2L7 2C7.5523 2 8 2.4477 8 3L8 4M5 2L5 9M3.5 9L6.5 9M17.5 12L22 17L17.5 22" />
-    </Icon>
-  )
-}
-
 export function TextToImage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -23384,7 +23339,7 @@ export function VectorTriangle(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
       <Path d="M3 1L6 1C7.1046 1 8 1.8954 8 3L8 6C8 7.1046 7.1046 8 6 8L3 8C1.8954 8 1 7.1046 1 6L1 3C1 1.8954 1.8954 1 3 1ZM18 1L21 1C22.1046 1 23 1.8954 23 3L23 6C23 7.1046 22.1046 8 21 8L18 8C16.8954 8 16 7.1046 16 6L16 3C16 1.8954 16.8954 1 18 1ZM3 16L6 16C7.1046 16 8 16.8954 8 18L8 21C8 22.1046 7.1046 23 6 23L3 23C1.8954 23 1 22.1046 1 21L1 18C1 16.8954 1.8954 16 3 16Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M3 2L6 2C6.5523 2 7 2.4477 7 3L7 6C7 6.5523 6.5523 7 6 7L3 7C2.4477 7 2 6.5523 2 6L2 3C2 2.4477 2.4477 2 3 2ZM18 2L21 2C21.5523 2 22 2.4477 22 3L22 6C22 6.5523 21.5523 7 21 7L18 7C17.4477 7 17 6.5523 17 6L17 3C17 2.4477 17.4477 2 18 2ZM3 17L6 17C6.5523 17 7 17.4477 7 18L7 21C7 21.5523 6.5523 22 6 22L3 22C2.4477 22 2 21.5523 2 21L2 18C2 17.4477 2.4477 17 3 17ZM7 4.5L17 4.5M17 7L7 17M4.5 17L4.5 7" />
+      <Path d="M3 2L6 2C6.5523 2 7 2.4477 7 3L7 6C7 6.5523 6.5523 7 6 7L3 7C2.4477 7 2 6.5523 2 6L2 3C2 2.4477 2.4477 2 3 2ZM18 2L21 2C21.5523 2 22 2.4477 22 3L22 6C22 6.5523 21.5523 7 21 7L18 7C17.4477 7 17 6.5523 17 6L17 3C17 2.4477 17.4477 2 18 2ZM3 17L6 17C6.5523 17 7 17.4477 7 18L7 21C7 21.5523 6.5523 22 6 22L3 22C2.4477 22 2 21.5523 2 21L2 18C2 17.4477 2.4477 17 3 17ZM7 4.5L17 4.5M4.5 17L4.5 7" />
     </Icon>
   )
 }
@@ -24401,8 +24356,6 @@ export {
   AudioLinesSearch as AudioLinesSearchIcon,
   AudioLinesSparkles as AudioLinesSparklesIcon,
   AudioLines as AudioLinesIcon,
-  AudioTo3d2 as AudioTo3d2Icon,
-  AudioTo3d as AudioTo3dIcon,
   AudioToImage as AudioToImageIcon,
   AudioToMusic as AudioToMusicIcon,
   AudioToVideo as AudioToVideoIcon,
@@ -26621,9 +26574,6 @@ export {
   TextQuote as TextQuoteIcon,
   TextSelect as TextSelectIcon,
   TextSplit as TextSplitIcon,
-  TextTo3d2 as TextTo3d2Icon,
-  TextTo3d as TextTo3dIcon,
-  TextToCode as TextToCodeIcon,
   TextToImage as TextToImageIcon,
   TextToMusic as TextToMusicIcon,
   TextToSpeech as TextToSpeechIcon,

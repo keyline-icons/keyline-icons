@@ -73,14 +73,14 @@ Keyline Icons
 ## Tagline
 
 ```
-2,614 icons, four styles, rounded or sharp corners. Searchable in Figma and FigJam.
+2,609 icons, four styles, rounded or sharp corners. Searchable in Figma and FigJam.
 ```
 
 Capped at 100 characters. The line above is 81, so there is still room. A
 shorter alternative if it ever needs one:
 
 ```
-2,614 icons in four styles, cut rounded or sharp.
+2,609 icons in four styles, cut rounded or sharp.
 ```
 
 ## Description
@@ -94,20 +94,20 @@ which only ever shows the newest entry. Someone deciding whether to install
 wants to see the set is maintained, and that is what a history says.
 
 ```
-Search 2,614 icons and drop one on the canvas. No library to publish, no file to duplicate, no plan requirement.
+Search 2,609 icons and drop one on the canvas. No library to publish, no file to duplicate, no plan requirement.
 
 Four styles
 
-* Stroke: 2,614 icons, 2px, round caps and joins
-* Two-tone: 2,614 icons, a 40% plate under the line
-* Duotone: 2,614 icons, no outline, a grey body with the detail in black
-* Fill: 2,614 icons, solid where the glyph has a region to fill
+* Stroke: 2,609 icons, 2px, round caps and joins
+* Two-tone: 2,609 icons, a 40% plate under the line
+* Duotone: 2,609 icons, no outline, a grey body with the detail in black
+* Fill: 2,609 icons, solid where the glyph has a region to fill
 
-Two corner treatments, and every drawing has both. Rounded is the keyline the set was drawn on; sharp takes every corner to a true point and ends each stroke square. Coverage is identical, so switching never costs you a drawing. 20,912 SVGs in total.
+Two corner treatments, and every drawing has both. Rounded is the keyline the set was drawn on; sharp takes every corner to a true point and ends each stroke square. Coverage is identical, so switching never costs you a drawing. 20,872 SVGs in total.
 
 81 icons also come in a square- form and 82 in a circle- form, so a container is a search away rather than a second drawing.
 
-Search knows more than the file names. 2,451 icons carry curated words, so "south" finds arrow-down, "torch" finds flashlight and "trash" finds bin. Paste a component name straight out of your code and it resolves: CheckCircle2 finds circle-check.
+Search knows more than the file names. 2,446 icons carry curated words, so "south" finds arrow-down, "torch" finds flashlight and "trash" finds bin. Paste a component name straight out of your code and it resolves: CheckCircle2 finds circle-check.
 
 Browse the set the way the site files it, shelf by shelf, with every shelf a click away from wherever you are. The icons you used last wait at the top, and the panel opens next time on the style, corners and size you left it on.
 
@@ -125,10 +125,10 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 Changelog
 
 3.7.0
-63 new icons, taking the set to 2,614 names and 20,912 SVGs.
+58 new icons, taking the set to 2,609 names and 20,872 SVGs.
 
-* Text and sound into something else: text to a picture, a video, a song, a voice, code or a 3D object, and sound to a picture, a song, a video or a 3D object
-* Vector tools: a line, a path and a triangle with a box on every point, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
+* Text and sound into something else: text to a picture, a video, a song or a voice, and sound to a picture, a song or a video
+* Vector tools: a line, a path and the three points of a triangle, each point with a box, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
 * Recording: a record button on the app window, the laptop, the monitor, the phone, the tablet, the call, the prompt, the cursor, the folder, the calendar and a person
 * Pictures and video: trim marks, the room outside a crop, the canvas size, compress, reframing to tall and to wide, portrait and landscape, a presenter, alt text, a broken image, a locked one, the camera with a tick, a plus and a cross, and a stage light
 * And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle
@@ -213,7 +213,7 @@ expectation for an icon set. `free icons` overlaps `open source`, and page four
 marks the plugin Free natively.
 
 That leaves the five that actually distinguish it: FigJam support is rare among
-icon plugins, 2,614 duotone drawings are rare among icon sets, a set that ships
+icon plugins, 2,609 duotone drawings are rare among icon sets, a set that ships
 every drawing rounded *and* sharp is rarer still, and the rest name the audience
 rather than the artefact.
 
@@ -766,13 +766,13 @@ Keyline Icons
 ### Description
 
 ```
-2,614 icons on a 24×24 grid, in four styles and two corner treatments: stroke, two-tone, duotone and fill, cut rounded or sharp. MIT licensed, free for commercial work, no attribution required.
+2,609 icons on a 24×24 grid, in four styles and two corner treatments: stroke, two-tone, duotone and fill, cut rounded or sharp. MIT licensed, free for commercial work, no attribution required.
 
-2,451 component sets, each with three variant properties, Container, Style and Corners, so you switch between regular, square and circle, between the four styles, and between rounded and sharp, without swapping components. 81 icons carry a square- form and 82 a circle-.
+2,446 component sets, each with three variant properties, Container, Style and Corners, so you switch between regular, square and circle, between the four styles, and between rounded and sharp, without swapping components. 81 icons carry a square- form and 82 a circle-.
 
-Every name comes in all four styles. Two-tone keeps the outline over a 40% plate, which is what duotone meant until 0.9.0; duotone now drops the outline and puts the part that matters in black. The four counts: stroke 2,614, two-tone 2,614, duotone 2,614, fill 2,614.
+Every name comes in all four styles. Two-tone keeps the outline over a 40% plate, which is what duotone meant until 0.9.0; duotone now drops the outline and puts the part that matters in black. The four counts: stroke 2,609, two-tone 2,609, duotone 2,609, fill 2,609.
 
-Every drawing exists in both treatments, so sharp is a switch rather than a second library: 20,912 variants over the same 2,614 names.
+Every drawing exists in both treatments, so sharp is a switch rather than a second library: 20,872 variants over the same 2,609 names.
 
 The Catalog page files every icon under one of 42 categories, each card laid out as a matrix so a name's rounded and sharp forms sit side by side, and the Changelog page records what landed in each version, so the file says what is in it without anyone having to count.
 
@@ -782,10 +782,10 @@ keylineicons.com
 github.com/keyline-icons/keyline-icons
 
 v3.7.0
-63 new icons, taking the set to 2,614 names and 20,912 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+58 new icons, taking the set to 2,609 names and 20,872 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
-* Text and sound into something else: text to a picture, a video, a song, a voice, code or a 3D object, and sound to a picture, a song, a video or a 3D object
-* Vector tools: a line, a path and a triangle with a box on every point, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
+* Text and sound into something else: text to a picture, a video, a song or a voice, and sound to a picture, a song or a video
+* Vector tools: a line, a path and the three points of a triangle, each point with a box, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
 * Recording: a record button on the app window, the laptop, the monitor, the phone, the tablet, the call, the prompt, the cursor, the folder, the calendar and a person
 * Pictures and video: trim marks, the room outside a crop, the canvas size, compress, reframing to tall and to wide, portrait and landscape, a presenter, alt text, a broken image, a locked one, the camera with a tick, a plus and a cross, and a stage light
 * And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle

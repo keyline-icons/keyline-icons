@@ -1313,22 +1313,6 @@ export function AudioLines(props: IconProps) {
   )
 }
 
-export function AudioTo3d2(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M15 8L22 18.4083L15 22L8 18.4083L15 8ZM15 8L15 22M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
-    </Icon>
-  )
-}
-
-export function AudioTo3d(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M16 10L22 13L22 19L16 22L10 19L10 13L16 10ZM10 13L16 16L22 13M16 16L16 22M2 2.5L2 6.5M6 1L6 8M10 2.5L10 6.5" />
-    </Icon>
-  )
-}
-
 export function AudioToImage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -19714,30 +19698,6 @@ export function TextSplit(props: IconProps) {
   )
 }
 
-export function TextTo3d2(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M15 8L22 18.4083L15 22L8 18.4083L15 8ZM15 8L15 22M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
-    </Icon>
-  )
-}
-
-export function TextTo3d(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M16 10L22 13L22 19L16 22L10 19L10 13L16 10ZM10 13L16 16L22 13M16 16L16 22M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9" />
-    </Icon>
-  )
-}
-
-export function TextToCode(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 5L2 2L8 2L8 5M5 2L5 10M2.5 9L7.5 9M12.798 11.669L8 17L12.798 22.331M17.202 11.669L22 17L17.202 22.331" />
-    </Icon>
-  )
-}
-
 export function TextToImage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
@@ -20975,7 +20935,7 @@ export function VectorTriangleX(props: IconProps) {
 export function VectorTriangle(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 2L7 2L7 7L2 7L2 2ZM17 2L22 2L22 7L17 7L17 2ZM2 17L7 17L7 22L2 22L2 17ZM7 4.5L17 4.5M17 7L7 17M4.5 17L4.5 7" />
+      <Path d="M2 2L7 2L7 7L2 7L2 2ZM17 2L22 2L22 7L17 7L17 2ZM2 17L7 17L7 22L2 22L2 17ZM7 4.5L17 4.5M4.5 17L4.5 7" />
     </Icon>
   )
 }
@@ -21924,8 +21884,6 @@ export {
   AudioLinesSearch as AudioLinesSearchIcon,
   AudioLinesSparkles as AudioLinesSparklesIcon,
   AudioLines as AudioLinesIcon,
-  AudioTo3d2 as AudioTo3d2Icon,
-  AudioTo3d as AudioTo3dIcon,
   AudioToImage as AudioToImageIcon,
   AudioToMusic as AudioToMusicIcon,
   AudioToVideo as AudioToVideoIcon,
@@ -24144,9 +24102,6 @@ export {
   TextQuote as TextQuoteIcon,
   TextSelect as TextSelectIcon,
   TextSplit as TextSplitIcon,
-  TextTo3d2 as TextTo3d2Icon,
-  TextTo3d as TextTo3dIcon,
-  TextToCode as TextToCodeIcon,
   TextToImage as TextToImageIcon,
   TextToMusic as TextToMusicIcon,
   TextToSpeech as TextToSpeechIcon,

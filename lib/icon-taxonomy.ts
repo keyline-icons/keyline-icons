@@ -307,7 +307,7 @@ export const CATEGORIES = [
     // 13 Dec 2026 (3.7.0): `audio-to-*` by the sound it starts from, where `text-to-*` is Text by its T; the
     // person in a tall and a wide frame as the two ways a picture is held; `reframe` beside the ratios.
     blurb:
-      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, sound turned into a picture, a song, a video or a 3D object, the portrait and landscape frames, a video cut to another shape, a stage light, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
+      "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette and the disc, a guitar, a piano, a clarinet and a drum, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, sound turned into a picture, a song or a video, the portrait and landscape frames, a video cut to another shape, a stage light, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
   },
   // `activity` is a pulse trace, not a transport control — it reads against the
   // bar charts and the signal bars, which is where the design file files it too.
@@ -379,7 +379,7 @@ export const CATEGORIES = [
     label: "Text",
     match:
       /^(?:baseline|case-lower|replace|type-fast|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
-    blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path, text turned into a picture, a video, a song, a voice, code or a 3D object, and what sets a paragraph.",
+    blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path, text turned into a picture, a video, a song or a voice, and what sets a paragraph.",
   },
   {
     label: "Layout",

@@ -2200,34 +2200,6 @@
       ]
     },
     {
-      "name": "sharp/two-tone/audio-to-3d",
-      "type": "registry:component",
-      "title": "AudioTo3d",
-      "description": "AudioTo3d, the two-tone drawing of audio-to-3d on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
-      "docs": "Every style and both corners of audio-to-3d: https://keylineicons.com/icons/audio-to-3d",
-      "files": [
-        {
-          "path": "icons/audio-to-3d.tsx",
-          "type": "registry:component",
-          "target": "@components/icons/sharp/two-tone/audio-to-3d.tsx"
-        }
-      ]
-    },
-    {
-      "name": "sharp/two-tone/audio-to-3d-2",
-      "type": "registry:component",
-      "title": "AudioTo3d2",
-      "description": "AudioTo3d2, the two-tone drawing of audio-to-3d-2 on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
-      "docs": "Every style and both corners of audio-to-3d-2: https://keylineicons.com/icons/audio-to-3d-2",
-      "files": [
-        {
-          "path": "icons/audio-to-3d-2.tsx",
-          "type": "registry:component",
-          "target": "@components/icons/sharp/two-tone/audio-to-3d-2.tsx"
-        }
-      ]
-    },
-    {
       "name": "sharp/two-tone/audio-to-image",
       "type": "registry:component",
       "title": "AudioToImage",
@@ -33276,48 +33248,6 @@
           "path": "icons/text-split.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/two-tone/text-split.tsx"
-        }
-      ]
-    },
-    {
-      "name": "sharp/two-tone/text-to-3d",
-      "type": "registry:component",
-      "title": "TextTo3d",
-      "description": "TextTo3d, the two-tone drawing of text-to-3d on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
-      "docs": "Every style and both corners of text-to-3d: https://keylineicons.com/icons/text-to-3d",
-      "files": [
-        {
-          "path": "icons/text-to-3d.tsx",
-          "type": "registry:component",
-          "target": "@components/icons/sharp/two-tone/text-to-3d.tsx"
-        }
-      ]
-    },
-    {
-      "name": "sharp/two-tone/text-to-3d-2",
-      "type": "registry:component",
-      "title": "TextTo3d2",
-      "description": "TextTo3d2, the two-tone drawing of text-to-3d-2 on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
-      "docs": "Every style and both corners of text-to-3d-2: https://keylineicons.com/icons/text-to-3d-2",
-      "files": [
-        {
-          "path": "icons/text-to-3d-2.tsx",
-          "type": "registry:component",
-          "target": "@components/icons/sharp/two-tone/text-to-3d-2.tsx"
-        }
-      ]
-    },
-    {
-      "name": "sharp/two-tone/text-to-code",
-      "type": "registry:component",
-      "title": "TextToCode",
-      "description": "TextToCode, the two-tone drawing of text-to-code on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
-      "docs": "Every style and both corners of text-to-code: https://keylineicons.com/icons/text-to-code",
-      "files": [
-        {
-          "path": "icons/text-to-code.tsx",
-          "type": "registry:component",
-          "target": "@components/icons/sharp/two-tone/text-to-code.tsx"
         }
       ]
     },

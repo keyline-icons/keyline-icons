@@ -1309,22 +1309,6 @@ export function AudioLines(props: IconProps) {
   )
 }
 
-export function AudioTo3d2(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M15 8L21.8107 17.4374C22.1756 17.9431 21.9937 18.6558 21.4311 18.9248L15 22L8.5689 18.9248C8.0063 18.6558 7.8244 17.9431 8.1893 17.4374L15 8ZM15 8L15 22M2 3.5L2 5.5M6 2L6 7M10 3.5L10 5.5" />
-    </Icon>
-  )
-}
-
-export function AudioTo3d(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M15.3292 10.1584C15.7515 9.9472 16.2485 9.9472 16.6708 10.1584L21.1708 12.4084C21.679 12.6624 22 13.1818 22 13.75L22 18.25C22 18.8182 21.679 19.3376 21.1708 19.5916L16.6708 21.8416C16.2485 22.0528 15.7515 22.0528 15.3292 21.8416L10.8292 19.5916C10.321 19.3376 10 18.8182 10 18.25L10 13.75C10 13.1818 10.321 12.6624 10.8292 12.4084L15.3292 10.1584ZM10.3 12.9729L16 15.8229L21.7 12.9729M16 15.8229L16 22M2 3.5L2 5.5M6 2L6 7M10 3.5L10 5.5" />
-    </Icon>
-  )
-}
-
 export function AudioToImage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -19695,30 +19679,6 @@ export function TextSplit(props: IconProps) {
   )
 }
 
-export function TextTo3d2(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M15 8L21.8107 17.4374C22.1756 17.9431 21.9937 18.6558 21.4311 18.9248L15 22L8.5689 18.9248C8.0063 18.6558 7.8244 17.9431 8.1893 17.4374L15 8ZM15 8L15 22M2 4L2 3C2 2.4477 2.4477 2 3 2L7 2C7.5523 2 8 2.4477 8 3L8 4M5 2L5 9M3.5 9L6.5 9" />
-    </Icon>
-  )
-}
-
-export function TextTo3d(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M15.3292 10.1584C15.7515 9.9472 16.2485 9.9472 16.6708 10.1584L21.1708 12.4084C21.679 12.6624 22 13.1818 22 13.75L22 18.25C22 18.8182 21.679 19.3376 21.1708 19.5916L16.6708 21.8416C16.2485 22.0528 15.7515 22.0528 15.3292 21.8416L10.8292 19.5916C10.321 19.3376 10 18.8182 10 18.25L10 13.75C10 13.1818 10.321 12.6624 10.8292 12.4084L15.3292 10.1584ZM10.3 12.9729L16 15.8229L21.7 12.9729M16 15.8229L16 22M2 4L2 3C2 2.4477 2.4477 2 3 2L7 2C7.5523 2 8 2.4477 8 3L8 4M5 2L5 9M3.5 9L6.5 9" />
-    </Icon>
-  )
-}
-
-export function TextToCode(props: IconProps) {
-  return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M2 4L2 3C2 2.4477 2.4477 2 3 2L7 2C7.5523 2 8 2.4477 8 3L8 4M5 2L5 9M3.5 9L6.5 9M12.5 12L8 17L12.5 22M17.5 12L22 17L17.5 22" />
-    </Icon>
-  )
-}
-
 export function TextToImage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -20956,7 +20916,7 @@ export function VectorTriangleX(props: IconProps) {
 export function VectorTriangle(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M3 2L6 2C6.5523 2 7 2.4477 7 3L7 6C7 6.5523 6.5523 7 6 7L3 7C2.4477 7 2 6.5523 2 6L2 3C2 2.4477 2.4477 2 3 2ZM18 2L21 2C21.5523 2 22 2.4477 22 3L22 6C22 6.5523 21.5523 7 21 7L18 7C17.4477 7 17 6.5523 17 6L17 3C17 2.4477 17.4477 2 18 2ZM3 17L6 17C6.5523 17 7 17.4477 7 18L7 21C7 21.5523 6.5523 22 6 22L3 22C2.4477 22 2 21.5523 2 21L2 18C2 17.4477 2.4477 17 3 17ZM7 4.5L17 4.5M17 7L7 17M4.5 17L4.5 7" />
+      <path d="M3 2L6 2C6.5523 2 7 2.4477 7 3L7 6C7 6.5523 6.5523 7 6 7L3 7C2.4477 7 2 6.5523 2 6L2 3C2 2.4477 2.4477 2 3 2ZM18 2L21 2C21.5523 2 22 2.4477 22 3L22 6C22 6.5523 21.5523 7 21 7L18 7C17.4477 7 17 6.5523 17 6L17 3C17 2.4477 17.4477 2 18 2ZM3 17L6 17C6.5523 17 7 17.4477 7 18L7 21C7 21.5523 6.5523 22 6 22L3 22C2.4477 22 2 21.5523 2 21L2 18C2 17.4477 2.4477 17 3 17ZM7 4.5L17 4.5M4.5 17L4.5 7" />
     </Icon>
   )
 }
@@ -21905,8 +21865,6 @@ export {
   AudioLinesSearch as AudioLinesSearchIcon,
   AudioLinesSparkles as AudioLinesSparklesIcon,
   AudioLines as AudioLinesIcon,
-  AudioTo3d2 as AudioTo3d2Icon,
-  AudioTo3d as AudioTo3dIcon,
   AudioToImage as AudioToImageIcon,
   AudioToMusic as AudioToMusicIcon,
   AudioToVideo as AudioToVideoIcon,
@@ -24125,9 +24083,6 @@ export {
   TextQuote as TextQuoteIcon,
   TextSelect as TextSelectIcon,
   TextSplit as TextSplitIcon,
-  TextTo3d2 as TextTo3d2Icon,
-  TextTo3d as TextTo3dIcon,
-  TextToCode as TextToCodeIcon,
   TextToImage as TextToImageIcon,
   TextToMusic as TextToMusicIcon,
   TextToSpeech as TextToSpeechIcon,

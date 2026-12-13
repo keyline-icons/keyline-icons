@@ -5276,7 +5276,7 @@
    ]
   },
   "3.7.0": {
-   "title": "2,614 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 20,912 total",
+   "title": "2,609 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 20,872 total",
    "sections": [
     {
      "title": "New drawings",
@@ -5291,7 +5291,7 @@
       },
       {
        "title": "Art",
-       "text": "The pen tool in pieces: a line, a bent path and a triangle, each with a box on every point, and the plus, minus, cross, pen and cursor for changing a point or the whole triangle. Beside them, an arrow that scales a box down or up, and three lines for picking a stroke's style or its weight.",
+       "text": "The pen tool in pieces: a line, a bent path and the three points of a triangle, each point with a box, and the plus, minus, cross, pen and cursor for changing a point or the whole triangle. Beside them, an arrow that scales a box down or up, and three lines for picking a stroke's style or its weight.",
        "names": [
         "vector-line",
         "vector-path",
@@ -5354,13 +5354,11 @@
       },
       {
        "title": "Media",
-       "text": "Sound turned into a picture, a song, a video or a 3D object. The camera with a check, a plus and a cross, the picture with a warning, a padlock and a line of alt text, a person held upright and wide, a frame cut tall from wide and wide from tall, a presenter in the corner of a video, and a stage light.",
+       "text": "Sound turned into a picture, a song or a video. The camera with a check, a plus and a cross, the picture with a warning, a padlock and a line of alt text, a person held upright and wide, a frame cut tall from wide and wide from tall, a presenter in the corner of a video, and a stage light.",
        "names": [
         "audio-to-image",
         "audio-to-music",
         "audio-to-video",
-        "audio-to-3d",
-        "audio-to-3d-2",
         "camera-check",
         "camera-plus",
         "camera-x",
@@ -5391,15 +5389,12 @@
       },
       {
        "title": "Text",
-       "text": "A letter T beside what the words become: a picture, a video, a song, a voice, code or a 3D object.",
+       "text": "A letter T beside what the words become: a picture, a video, a song or a voice.",
        "names": [
         "text-to-image",
         "text-to-video",
         "text-to-music",
-        "text-to-speech",
-        "text-to-code",
-        "text-to-3d",
-        "text-to-3d-2"
+        "text-to-speech"
        ]
       },
       {
