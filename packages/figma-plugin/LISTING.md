@@ -124,6 +124,17 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.7.0
+63 new icons, taking the set to 2,614 names and 20,912 SVGs.
+
+* Text and sound into something else: text to a picture, a video, a song, a voice, code or a 3D object, and sound to a picture, a song, a video or a 3D object
+* Vector tools: a line, a path and a triangle with a box on every point, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
+* Recording: a record button on the app window, the laptop, the monitor, the phone, the tablet, the call, the prompt, the cursor, the folder, the calendar and a person
+* Pictures and video: trim marks, the room outside a crop, the canvas size, compress, reframing to tall and to wide, portrait and landscape, a presenter, alt text, a broken image, a locked one, the camera with a tick, a plus and a cross, and a stage light
+* And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle
+
+Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes that stay open at small sizes, and the play in a square sits in the middle.
+
 3.6.0
 26 new icons, taking the set to 2,551 names and 20,408 SVGs.
 
@@ -170,14 +181,6 @@ Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres
 * Design tools: the arrange menu, layer masks, group and ungroup, two squares united, subtracted, intersected and excluded, the three stroke joins, a spline, curves, blur, distort and skew, and kerning, letter spacing and baseline shift
 * Symbols: the twelve signs of the zodiac, drawn as their marks
 * And more: the tabletop dice from four sides to twenty, a sword, crossed swords, a pistol and an explosion, a gem, a scroll, a highlighter, a hex bolt and crossed tools, the three easing curves, a camera aperture, a standing figure, a frustrated face and one in sunglasses, and new states for books, terminals, conversations, users, clouds and the desktop display
-
-3.0.0
-73 new drawings, taking the set to 2,013 names and 16,104 SVGs, and a Symbols category for the peace sign and the yin and yang.
-
-* Drinks: bottles of beer, soda and champagne, a baby's bottle, a champagne flute, a martini, a tropical cocktail, a tumbler, a glass of water, a cracked wine glass, a pitcher and a teapot
-* Home and clothes: a bunk bed, an armchair, stairs, an elevator and an escalator, a toaster, a hair dryer and a laundry basket; a jacket, a necktie, a coat button, a skirt, a bikini, a bra and briefs, a lipstick and a perfume bottle
-* Shapes: the hexagon in shares from a quarter to full, the circle in three, five and seven eighths, and a dashed pentagon and triangle
-* And more: a clapperboard, the theatre mask, a clarinet and a drum; a volcano, a pine on fire, a mushroom, a tulip, a potted plant, a clover and a shamrock; a double-decker bus, a fire engine, a helicopter and a ship's wheel; an ice skate, a snorkel, a whistle, the club and spade suits, a frying pan, a cupcake, an avocado, a pear, a cash machine, a postage stamp, a bomb, a tower crane, a screwdriver and a cracked house
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -778,6 +781,17 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.7.0
+63 new icons, taking the set to 2,614 names and 20,912 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Text and sound into something else: text to a picture, a video, a song, a voice, code or a 3D object, and sound to a picture, a song, a video or a 3D object
+* Vector tools: a line, a path and a triangle with a box on every point, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
+* Recording: a record button on the app window, the laptop, the monitor, the phone, the tablet, the call, the prompt, the cursor, the folder, the calendar and a person
+* Pictures and video: trim marks, the room outside a crop, the canvas size, compress, reframing to tall and to wide, portrait and landscape, a presenter, alt text, a broken image, a locked one, the camera with a tick, a plus and a cross, and a stage light
+* And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle
+
+Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes that stay open at small sizes, and the play in a square sits in the middle.
+
 v3.6.0
 26 new icons, taking the set to 2,551 names and 20,408 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -824,14 +838,6 @@ v3.1.0
 * Design tools: the arrange menu, layer masks, group and ungroup, two squares united, subtracted, intersected and excluded, the three stroke joins, a spline, curves, blur, distort and skew, and kerning, letter spacing and baseline shift
 * Symbols: the twelve signs of the zodiac, drawn as their marks
 * And more: the tabletop dice from four sides to twenty, a sword, crossed swords, a pistol and an explosion, a gem, a scroll, a highlighter, a hex bolt and crossed tools, the three easing curves, a camera aperture, a standing figure, a frustrated face and one in sunglasses, and new states for books, terminals, conversations, users, clouds and the desktop display
-
-v3.0.0
-73 new drawings, taking the set to 2,013 names and 16,104 SVGs, and a Symbols category on the Catalog page for the peace sign and the yin and yang. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Drinks: bottles of beer, soda and champagne, a baby's bottle, a champagne flute, a martini, a tropical cocktail, a tumbler, a glass of water, a cracked wine glass, a pitcher and a teapot
-* Home and clothes: a bunk bed, an armchair, stairs, an elevator and an escalator, a toaster, a hair dryer and a laundry basket; a jacket, a necktie, a coat button, a skirt, a bikini, a bra and briefs, a lipstick and a perfume bottle
-* Shapes: the hexagon in shares from a quarter to full, the circle in three, five and seven eighths, and a dashed pentagon and triangle
-* And more: a clapperboard, the theatre mask, a clarinet and a drum; a volcano, a pine on fire, a mushroom, a tulip, a potted plant, a clover and a shamrock; a double-decker bus, a fire engine, a helicopter and a ship's wheel; an ice skate, a snorkel, a whistle, the club and spade suits, a frying pan, a cupcake, an avocado, a pear, a cash machine, a postage stamp, a bomb, a tower crane, a screwdriver and a cracked house
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
