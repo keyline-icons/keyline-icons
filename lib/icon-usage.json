@@ -2305,7 +2305,7 @@
     "vector-corner": "A path meeting at a corner point, for anchors and corner nodes in a vector tool.",
     "vector-distort": "Four nodes on a skewed outline, for distorting a shape by dragging its corners.",
     "vector-point-minus": "A path with a node and a minus, for deleting an anchor point.",
-    "vector-polygon": "A pentagon with nodes at three corners, for vector paths, polygon tools and shape editing.",
+    "vector-polygon": "A pentagon with a node on every corner, for vector paths, polygon tools and shape editing.",
     "vector-skew": "Four nodes on a slanted box, for skewing a shape along one side.",
     "vector-square": "A square of corner nodes, for vector editing, bounding boxes and transform handles.",
     "venus": "The Venus sign, for the female option in a gender field and a women's section.",

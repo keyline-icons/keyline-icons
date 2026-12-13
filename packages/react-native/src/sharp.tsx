@@ -20439,7 +20439,7 @@ export function VectorPointMinus(props: IconProps) {
 export function VectorPolygon(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M9.5 2L14.5 2L14.5 7L9.5 7L9.5 2ZM14.5 17L19.5 17L19.5 22L14.5 22L14.5 17ZM4.5 17L9.5 17L9.5 22L4.5 22L4.5 17ZM14.5 6.2L21 10.5L18 17M9.5 6.2L3 10.5L6 17M14.5 19.5L9.5 19.5" />
+      <Path d="M9.75 2L14.25 2L14.25 6.5L9.75 6.5L9.75 2ZM17.5 8.5L22 8.5L22 13L17.5 13L17.5 8.5ZM14.75 17.5L19.25 17.5L19.25 22L14.75 22L14.75 17.5ZM4.75 17.5L9.25 17.5L9.25 22L4.75 22L4.75 17.5ZM2 8.5L6.5 8.5L6.5 13L2 13L2 8.5ZM14.25 6.1371L17.5 8.8629M19.0625 13L17.6875 17.5M14.75 19.75L9.25 19.75M6.3125 17.5L4.9375 13M6.5 8.8629L9.75 6.1371" />
     </Icon>
   )
 }
