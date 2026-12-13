@@ -17914,7 +17914,7 @@ export function SquarePi(props: IconProps) {
 export function SquarePlayOff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M21 21L3 21L3 3M7.6569 3L21 3L21 16.3431M8.9627 8.9627L8.9627 16.6987L13.7233 13.7233M1.7071 1.7071L22.2929 22.2929" />
+      <Path d="M21 21L3 21L3 3M7.6569 3L21 3L21 16.3431M8.241 8.241L8.241 16.6987L13.4458 13.4458M1.7071 1.7071L22.2929 22.2929" />
     </Icon>
   )
 }
@@ -17922,7 +17922,7 @@ export function SquarePlayOff(props: IconProps) {
 export function SquarePlay(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21L3 3ZM8.9627 7.3013L16.4807 12L8.9627 16.6987L8.9627 7.3013Z" />
+      <Path d="M3 3L21 3L21 21L3 21L3 3ZM8.241 7.3013L15.759 12L8.241 16.6987L8.241 7.3013Z" />
     </Icon>
   )
 }

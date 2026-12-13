@@ -9,7 +9,7 @@ export type { IconProps }
 export function SquarePlay(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21L3 3ZM8.9627 7.3013L16.4807 12L8.9627 16.6987L8.9627 7.3013Z" />
+      <Path d="M3 3L21 3L21 21L3 21L3 3ZM8.241 7.3013L15.759 12L8.241 16.6987L8.241 7.3013Z" />
     </Icon>
   )
 }

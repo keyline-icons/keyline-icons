@@ -23,7 +23,7 @@ export function SquarePlay({ size = 24, ...props }: IconProps) {
     >
       <path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
       <path d="M3 3L21 3L21 21L3 21L3 3Z"/>
-      <path d="M8.9627 8.1039L16.0373 12L8.9627 15.8961L8.9627 8.1039Z"/>
+      <path d="M8.4627 8.1039L15.5373 12L8.4627 15.8961L8.4627 8.1039Z"/>
     </svg>
   )
 }

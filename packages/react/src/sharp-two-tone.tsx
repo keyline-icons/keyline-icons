@@ -19958,7 +19958,7 @@ export function SquarePlayOff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M21.7071 21.7071C21.5196 21.8946 21.2652 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.7348 2.1054 2.4804 2.2929 2.2929ZM5.6569 2L21 2C21.5523 2 22 2.4477 22 3L22 18.3431Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M21 21L3 21L3 3M8.9627 8.9627L8.9627 16.6987L13.7233 13.7233M1.7071 1.7071L22.2929 22.2929" />
+      <path d="M21 21L3 21L3 3M8.241 8.241L8.241 16.6987L13.4458 13.4458M1.7071 1.7071L22.2929 22.2929" />
     </Icon>
   )
 }
@@ -19968,7 +19968,7 @@ export function SquarePlay(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <path d="M3 3L21 3L21 21L3 21L3 3Z" />
-      <path d="M8.9627 8.1039L16.0373 12L8.9627 15.8961L8.9627 8.1039Z" />
+      <path d="M8.4627 8.1039L15.5373 12L8.4627 15.8961L8.4627 8.1039Z" />
     </Icon>
   )
 }

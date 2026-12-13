@@ -412,16 +412,22 @@ construction, so the drawing inside it can sit anywhere and the build stays
 green. `play` sat 0.22 to the left in all six of its contained variants and
 nothing said so; it took someone looking at the six tiles side by side.
 
-Centring it by the box did not settle it either. A right-pointing triangle
-carries its mass on the flat edge and tapers to a point — its centroid is at
-10.6 where its box centre is 12 — so box-centred it still reads left-heavy. It
-ships **half a unit right of centre**, painted 3.96 against the left wall and
-2.96 against the right, one unit more daylight on the left. That number was set
-by eye.
+Centring it by the box did not settle it for the circle. A right-pointing
+triangle carries its mass on the flat edge and tapers to a point: its centroid
+is at 10.6 where its box centre is 12, so box-centred in a ring it still reads
+left-heavy. `circle-play` ships **half a unit right of centre**, a number set by
+eye, and so does `circle-play-off`.
 
-This is `play` and nothing else. Every other contained glyph is centred by its
-box, and the asymmetry here is deliberate, invisible to the linter, and exactly
-the kind of thing a later tidy-up would undo.
+A square says the opposite. Its walls are straight and parallel to the play's
+own flat edge, so the two gaps are compared directly and the half unit reads as
+a mistake. `square-play` shipped that way until 3.7.0, 3.96 against the left
+wall and 2.96 against the right, beside a `gallery-play` centred by its box, and
+the pair side by side is what gave it away. `square-play` and `square-play-off`
+are now **centred by the box** in all eight variants, middle at 12.
+
+So the half unit belongs to the circle. `house-play` and `home-play` still carry
+it too, undecided. In the circle it is deliberate, invisible to the linter, and
+exactly the kind of thing a later tidy-up would undo.
 
 ### An open container is exempt from CONSISTENCY and CENTERING
 
