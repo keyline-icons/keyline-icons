@@ -5260,7 +5260,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38598
+      "bytes": 38312
     },
     {
       "file": "sport-7.html",
@@ -6372,7 +6372,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 88412
+      "bytes": 6664
     },
     {
       "file": "changelog-earlier.html",
@@ -6383,7 +6383,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 32251
+      "bytes": 33347
     }
   ]
 }
