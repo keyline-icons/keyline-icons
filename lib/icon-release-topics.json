@@ -5444,6 +5444,25 @@
      ]
     }
    ]
+  },
+  "3.7.1": {
+   "title": "The sprinter gets a solid head",
+   "sections": [
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "One drawing that already shipped was drawn again. Before and after below.",
+     "sections": [
+      {
+       "title": "Sport",
+       "text": "The sprinter takes the solid head that the skier, the cyclist and the wheelchair already had, and it is clearer at 16px. With no ring left to shade, two-tone greys the back leg, as duotone does.",
+       "redraws": [
+        "sprint"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }
