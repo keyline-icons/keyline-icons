@@ -14,9 +14,9 @@
     "The drawings to rename are the createdNodes with component === 'SVG'. Do not match on the name or on /svg/i — the nested paths come back as SVGVisualElement and a loose filter catches those too, which is 18 candidates on the catalogue sheet where there are 7 drawings.",
     "rename_nodes takes updates: [{ nodeId, name }] — nodeId singular here, unlike update_styles, which takes nodeIds as an array. The two are inconsistent and each rejects the other's shape."
   ],
-  "icons": 2446,
-  "names": 2609,
-  "variants": 20872,
+  "icons": 2482,
+  "names": 2646,
+  "variants": 21168,
   "sheets": [
     {
       "file": "actions-1.html",
@@ -4228,7 +4228,7 @@
       "width": 742,
       "icons": 0,
       "variants": 64,
-      "bytes": 37038
+      "bytes": 38587
     },
     {
       "file": "math-6.html",
@@ -4240,7 +4240,7 @@
       "width": 742,
       "icons": 0,
       "variants": 64,
-      "bytes": 37610
+      "bytes": 40040
     },
     {
       "file": "math-7.html",
@@ -4252,7 +4252,7 @@
       "width": 742,
       "icons": 0,
       "variants": 64,
-      "bytes": 39501
+      "bytes": 36836
     },
     {
       "file": "math-8.html",
@@ -4263,8 +4263,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38543
+      "variants": 48,
+      "bytes": 35420
     },
     {
       "file": "math-9.html",
@@ -4275,8 +4275,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 21446
+      "variants": 64,
+      "bytes": 30663
     },
     {
       "file": "media-1.html",
@@ -4745,6 +4745,114 @@
       "icons": 0,
       "variants": 16,
       "bytes": 30398
+    },
+    {
+      "file": "new-1.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 1,
+      "parts": 9,
+      "into": "artboard",
+      "width": 742,
+      "icons": 36,
+      "variants": 40,
+      "bytes": 41936
+    },
+    {
+      "file": "new-2.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 2,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 40858
+    },
+    {
+      "file": "new-3.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 3,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 48,
+      "bytes": 38187
+    },
+    {
+      "file": "new-4.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 4,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 40082
+    },
+    {
+      "file": "new-5.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 5,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 16,
+      "bytes": 31575
+    },
+    {
+      "file": "new-6.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 6,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 37674
+    },
+    {
+      "file": "new-7.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 7,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 37505
+    },
+    {
+      "file": "new-8.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 8,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 36147
+    },
+    {
+      "file": "new-9.html",
+      "artboard": "New",
+      "category": "New",
+      "part": 9,
+      "parts": 9,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 8,
+      "bytes": 12462
     },
     {
       "file": "people-1.html",
@@ -6372,7 +6480,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 20992
+      "bytes": 88751
     },
     {
       "file": "changelog-earlier.html",

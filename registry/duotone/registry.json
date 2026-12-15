@@ -842,6 +842,20 @@
       ]
     },
     {
+      "name": "duotone/app-window-lock",
+      "type": "registry:component",
+      "title": "AppWindowLock",
+      "description": "AppWindowLock, the duotone drawing of app-window-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of app-window-lock: https://keylineicons.com/icons/app-window-lock",
+      "files": [
+        {
+          "path": "icons/app-window-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/app-window-lock.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/app-window-minus",
       "type": "registry:component",
       "title": "AppWindowMinus",
@@ -950,6 +964,20 @@
           "path": "icons/app-window-x.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/app-window-x.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/app-window-zap",
+      "type": "registry:component",
+      "title": "AppWindowZap",
+      "description": "AppWindowZap, the duotone drawing of app-window-zap on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of app-window-zap: https://keylineicons.com/icons/app-window-zap",
+      "files": [
+        {
+          "path": "icons/app-window-zap.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/app-window-zap.tsx"
         }
       ]
     },
@@ -3558,6 +3586,20 @@
       ]
     },
     {
+      "name": "duotone/blob",
+      "type": "registry:component",
+      "title": "Blob",
+      "description": "Blob, the duotone drawing of blob on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of blob: https://keylineicons.com/icons/blob",
+      "files": [
+        {
+          "path": "icons/blob.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/blob.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/blocks",
       "type": "registry:component",
       "title": "Blocks",
@@ -3764,6 +3806,20 @@
           "path": "icons/book-lock.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/book-lock.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/book-marked",
+      "type": "registry:component",
+      "title": "BookMarked",
+      "description": "BookMarked, the duotone drawing of book-marked on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-marked: https://keylineicons.com/icons/book-marked",
+      "files": [
+        {
+          "path": "icons/book-marked.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/book-marked.tsx"
         }
       ]
     },
@@ -4702,6 +4758,34 @@
           "path": "icons/brick-wall.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/brick-wall.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/brick-wall-check",
+      "type": "registry:component",
+      "title": "BrickWallCheck",
+      "description": "BrickWallCheck, the duotone drawing of brick-wall-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brick-wall-check: https://keylineicons.com/icons/brick-wall-check",
+      "files": [
+        {
+          "path": "icons/brick-wall-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/brick-wall-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/brick-wall-flame",
+      "type": "registry:component",
+      "title": "BrickWallFlame",
+      "description": "BrickWallFlame, the duotone drawing of brick-wall-flame on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brick-wall-flame: https://keylineicons.com/icons/brick-wall-flame",
+      "files": [
+        {
+          "path": "icons/brick-wall-flame.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/brick-wall-flame.tsx"
         }
       ]
     },
@@ -5766,6 +5850,20 @@
           "path": "icons/card-sim.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/card-sim.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/card-sim-off",
+      "type": "registry:component",
+      "title": "CardSimOff",
+      "description": "CardSimOff, the duotone drawing of card-sim-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of card-sim-off: https://keylineicons.com/icons/card-sim-off",
+      "files": [
+        {
+          "path": "icons/card-sim-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/card-sim-off.tsx"
         }
       ]
     },
@@ -12238,6 +12336,20 @@
       ]
     },
     {
+      "name": "duotone/ear-off",
+      "type": "registry:component",
+      "title": "EarOff",
+      "description": "EarOff, the duotone drawing of ear-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of ear-off: https://keylineicons.com/icons/ear-off",
+      "files": [
+        {
+          "path": "icons/ear-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/ear-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/ear-waveform",
       "type": "registry:component",
       "title": "EarWaveform",
@@ -12826,6 +12938,20 @@
       ]
     },
     {
+      "name": "duotone/eye-dashed",
+      "type": "registry:component",
+      "title": "EyeDashed",
+      "description": "EyeDashed, the duotone drawing of eye-dashed on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eye-dashed: https://keylineicons.com/icons/eye-dashed",
+      "files": [
+        {
+          "path": "icons/eye-dashed.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/eye-dashed.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/eye-off",
       "type": "registry:component",
       "title": "EyeOff",
@@ -12864,6 +12990,20 @@
           "path": "icons/face-angry.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/face-angry.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/face-crying",
+      "type": "registry:component",
+      "title": "FaceCrying",
+      "description": "FaceCrying, the duotone drawing of face-crying on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of face-crying: https://keylineicons.com/icons/face-crying",
+      "files": [
+        {
+          "path": "icons/face-crying.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/face-crying.tsx"
         }
       ]
     },
@@ -15332,6 +15472,20 @@
       ]
     },
     {
+      "name": "duotone/forward-off",
+      "type": "registry:component",
+      "title": "ForwardOff",
+      "description": "ForwardOff, the duotone drawing of forward-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of forward-off: https://keylineicons.com/icons/forward-off",
+      "files": [
+        {
+          "path": "icons/forward-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/forward-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/fountain",
       "type": "registry:component",
       "title": "Fountain",
@@ -16046,6 +16200,20 @@
       ]
     },
     {
+      "name": "duotone/git-branch-off",
+      "type": "registry:component",
+      "title": "GitBranchOff",
+      "description": "GitBranchOff, the duotone drawing of git-branch-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of git-branch-off: https://keylineicons.com/icons/git-branch-off",
+      "files": [
+        {
+          "path": "icons/git-branch-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/git-branch-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/git-branch-plus",
       "type": "registry:component",
       "title": "GitBranchPlus",
@@ -16382,6 +16550,34 @@
       ]
     },
     {
+      "name": "duotone/glass-capsule",
+      "type": "registry:component",
+      "title": "GlassCapsule",
+      "description": "GlassCapsule, the duotone drawing of glass-capsule on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of glass-capsule: https://keylineicons.com/icons/glass-capsule",
+      "files": [
+        {
+          "path": "icons/glass-capsule.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/glass-capsule.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/glass-circle",
+      "type": "registry:component",
+      "title": "GlassCircle",
+      "description": "GlassCircle, the duotone drawing of glass-circle on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of glass-circle: https://keylineicons.com/icons/glass-circle",
+      "files": [
+        {
+          "path": "icons/glass-circle.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/glass-circle.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/glass-water",
       "type": "registry:component",
       "title": "GlassWater",
@@ -16420,6 +16616,20 @@
           "path": "icons/globe.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/globe.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/globe-arrow-in-up-left",
+      "type": "registry:component",
+      "title": "GlobeArrowInUpLeft",
+      "description": "GlobeArrowInUpLeft, the duotone drawing of globe-arrow-in-up-left on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of globe-arrow-in-up-left: https://keylineicons.com/icons/globe-arrow-in-up-left",
+      "files": [
+        {
+          "path": "icons/globe-arrow-in-up-left.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/globe-arrow-in-up-left.tsx"
         }
       ]
     },
@@ -19364,6 +19574,20 @@
       ]
     },
     {
+      "name": "duotone/jellyfish",
+      "type": "registry:component",
+      "title": "Jellyfish",
+      "description": "Jellyfish, the duotone drawing of jellyfish on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of jellyfish: https://keylineicons.com/icons/jellyfish",
+      "files": [
+        {
+          "path": "icons/jellyfish.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/jellyfish.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/jerry-can",
       "type": "registry:component",
       "title": "JerryCan",
@@ -21604,6 +21828,20 @@
       ]
     },
     {
+      "name": "duotone/megaphone-off",
+      "type": "registry:component",
+      "title": "MegaphoneOff",
+      "description": "MegaphoneOff, the duotone drawing of megaphone-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of megaphone-off: https://keylineicons.com/icons/megaphone-off",
+      "files": [
+        {
+          "path": "icons/megaphone-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/megaphone-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/menu",
       "type": "registry:component",
       "title": "Menu",
@@ -22850,6 +23088,20 @@
       ]
     },
     {
+      "name": "duotone/moon-off",
+      "type": "registry:component",
+      "title": "MoonOff",
+      "description": "MoonOff, the duotone drawing of moon-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of moon-off: https://keylineicons.com/icons/moon-off",
+      "files": [
+        {
+          "path": "icons/moon-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/moon-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/moon-sparkles",
       "type": "registry:component",
       "title": "MoonSparkles",
@@ -23410,6 +23662,20 @@
       ]
     },
     {
+      "name": "duotone/network",
+      "type": "registry:component",
+      "title": "Network",
+      "description": "Network, the duotone drawing of network on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of network: https://keylineicons.com/icons/network",
+      "files": [
+        {
+          "path": "icons/network.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/network.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/newspaper",
       "type": "registry:component",
       "title": "Newspaper",
@@ -23550,6 +23816,20 @@
       ]
     },
     {
+      "name": "duotone/octopus",
+      "type": "registry:component",
+      "title": "Octopus",
+      "description": "Octopus, the duotone drawing of octopus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of octopus: https://keylineicons.com/icons/octopus",
+      "files": [
+        {
+          "path": "icons/octopus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/octopus.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/omega",
       "type": "registry:component",
       "title": "Omega",
@@ -23574,6 +23854,34 @@
           "path": "icons/option.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/option.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/orb-infinity",
+      "type": "registry:component",
+      "title": "OrbInfinity",
+      "description": "OrbInfinity, the duotone drawing of orb-infinity on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of orb-infinity: https://keylineicons.com/icons/orb-infinity",
+      "files": [
+        {
+          "path": "icons/orb-infinity.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/orb-infinity.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/orb-wave",
+      "type": "registry:component",
+      "title": "OrbWave",
+      "description": "OrbWave, the duotone drawing of orb-wave on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of orb-wave: https://keylineicons.com/icons/orb-wave",
+      "files": [
+        {
+          "path": "icons/orb-wave.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/orb-wave.tsx"
         }
       ]
     },
@@ -24670,6 +24978,20 @@
       ]
     },
     {
+      "name": "duotone/person-hiking",
+      "type": "registry:component",
+      "title": "PersonHiking",
+      "description": "PersonHiking, the duotone drawing of person-hiking on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of person-hiking: https://keylineicons.com/icons/person-hiking",
+      "files": [
+        {
+          "path": "icons/person-hiking.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/person-hiking.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/person-standing",
       "type": "registry:component",
       "title": "PersonStanding",
@@ -24680,6 +25002,48 @@
           "path": "icons/person-standing.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/person-standing.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/person-treadmill",
+      "type": "registry:component",
+      "title": "PersonTreadmill",
+      "description": "PersonTreadmill, the duotone drawing of person-treadmill on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of person-treadmill: https://keylineicons.com/icons/person-treadmill",
+      "files": [
+        {
+          "path": "icons/person-treadmill.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/person-treadmill.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/person-walking",
+      "type": "registry:component",
+      "title": "PersonWalking",
+      "description": "PersonWalking, the duotone drawing of person-walking on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of person-walking: https://keylineicons.com/icons/person-walking",
+      "files": [
+        {
+          "path": "icons/person-walking.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/person-walking.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/person-walking-fast",
+      "type": "registry:component",
+      "title": "PersonWalkingFast",
+      "description": "PersonWalkingFast, the duotone drawing of person-walking-fast on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of person-walking-fast: https://keylineicons.com/icons/person-walking-fast",
+      "files": [
+        {
+          "path": "icons/person-walking-fast.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/person-walking-fast.tsx"
         }
       ]
     },
@@ -27596,6 +27960,20 @@
       ]
     },
     {
+      "name": "duotone/seesaw",
+      "type": "registry:component",
+      "title": "Seesaw",
+      "description": "Seesaw, the duotone drawing of seesaw on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of seesaw: https://keylineicons.com/icons/seesaw",
+      "files": [
+        {
+          "path": "icons/seesaw.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/seesaw.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/semicolon",
       "type": "registry:component",
       "title": "Semicolon",
@@ -27956,6 +28334,20 @@
           "path": "icons/share-2.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/share-2.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/shark-fin",
+      "type": "registry:component",
+      "title": "SharkFin",
+      "description": "SharkFin, the duotone drawing of shark-fin on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shark-fin: https://keylineicons.com/icons/shark-fin",
+      "files": [
+        {
+          "path": "icons/shark-fin.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/shark-fin.tsx"
         }
       ]
     },
@@ -29374,6 +29766,20 @@
       ]
     },
     {
+      "name": "duotone/sparkle-off",
+      "type": "registry:component",
+      "title": "SparkleOff",
+      "description": "SparkleOff, the duotone drawing of sparkle-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of sparkle-off: https://keylineicons.com/icons/sparkle-off",
+      "files": [
+        {
+          "path": "icons/sparkle-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/sparkle-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/sparkles",
       "type": "registry:component",
       "title": "Sparkles",
@@ -30396,6 +30802,20 @@
       ]
     },
     {
+      "name": "duotone/square-dashed-terminal",
+      "type": "registry:component",
+      "title": "SquareDashedTerminal",
+      "description": "SquareDashedTerminal, the duotone drawing of square-dashed-terminal on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-dashed-terminal: https://keylineicons.com/icons/square-dashed-terminal",
+      "files": [
+        {
+          "path": "icons/square-dashed-terminal.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/square-dashed-terminal.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/square-dashed-three-quarter",
       "type": "registry:component",
       "title": "SquareDashedThreeQuarter",
@@ -30546,6 +30966,20 @@
           "path": "icons/square-heart.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/square-heart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/square-lambda",
+      "type": "registry:component",
+      "title": "SquareLambda",
+      "description": "SquareLambda, the duotone drawing of square-lambda on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-lambda: https://keylineicons.com/icons/square-lambda",
+      "files": [
+        {
+          "path": "icons/square-lambda.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/square-lambda.tsx"
         }
       ]
     },
@@ -33406,6 +33840,20 @@
       ]
     },
     {
+      "name": "duotone/thumbs-down-off",
+      "type": "registry:component",
+      "title": "ThumbsDownOff",
+      "description": "ThumbsDownOff, the duotone drawing of thumbs-down-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of thumbs-down-off: https://keylineicons.com/icons/thumbs-down-off",
+      "files": [
+        {
+          "path": "icons/thumbs-down-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/thumbs-down-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/thumbs-up",
       "type": "registry:component",
       "title": "ThumbsUp",
@@ -33416,6 +33864,20 @@
           "path": "icons/thumbs-up.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/thumbs-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/thumbs-up-off",
+      "type": "registry:component",
+      "title": "ThumbsUpOff",
+      "description": "ThumbsUpOff, the duotone drawing of thumbs-up-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of thumbs-up-off: https://keylineicons.com/icons/thumbs-up-off",
+      "files": [
+        {
+          "path": "icons/thumbs-up-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/thumbs-up-off.tsx"
         }
       ]
     },
@@ -35660,6 +36122,20 @@
       ]
     },
     {
+      "name": "duotone/wallet-off",
+      "type": "registry:component",
+      "title": "WalletOff",
+      "description": "WalletOff, the duotone drawing of wallet-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-off: https://keylineicons.com/icons/wallet-off",
+      "files": [
+        {
+          "path": "icons/wallet-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/wallet-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/wallet-sparkles",
       "type": "registry:component",
       "title": "WalletSparkles",
@@ -35884,6 +36360,20 @@
       ]
     },
     {
+      "name": "duotone/whale",
+      "type": "registry:component",
+      "title": "Whale",
+      "description": "Whale, the duotone drawing of whale on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of whale: https://keylineicons.com/icons/whale",
+      "files": [
+        {
+          "path": "icons/whale.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/whale.tsx"
+        }
+      ]
+    },
+    {
       "name": "duotone/whale-tail",
       "type": "registry:component",
       "title": "WhaleTail",
@@ -35908,6 +36398,20 @@
           "path": "icons/wheelchair.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/wheelchair.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/wheelchair-fast",
+      "type": "registry:component",
+      "title": "WheelchairFast",
+      "description": "WheelchairFast, the duotone drawing of wheelchair-fast on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wheelchair-fast: https://keylineicons.com/icons/wheelchair-fast",
+      "files": [
+        {
+          "path": "icons/wheelchair-fast.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/wheelchair-fast.tsx"
         }
       ]
     },
@@ -36202,6 +36706,20 @@
           "path": "icons/wine-crack.tsx",
           "type": "registry:component",
           "target": "@components/icons/duotone/wine-crack.tsx"
+        }
+      ]
+    },
+    {
+      "name": "duotone/wing",
+      "type": "registry:component",
+      "title": "Wing",
+      "description": "Wing, the duotone drawing of wing on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wing: https://keylineicons.com/icons/wing",
+      "files": [
+        {
+          "path": "icons/wing.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/duotone/wing.tsx"
         }
       ]
     },

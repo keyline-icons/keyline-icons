@@ -2609,9 +2609,6 @@
     "loader": [
       "loader-pinwheel"
     ],
-    "megaphone": [
-      "megaphone-off"
-    ],
     "mic": [
       "mic-audio-lines",
       "mic-vocal"
@@ -2731,9 +2728,6 @@
     "database": [
       "database-backup",
       "database-search"
-    ],
-    "eye": [
-      "eye-dashed"
     ],
     "file": [
       "file-axis-3d",

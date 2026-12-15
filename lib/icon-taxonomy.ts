@@ -104,6 +104,18 @@ export const CATEGORIES = [
   // Layout; map-pin-2 in Maps, nfc in Web and workflow in Diagrams. zap, star and dot keep their shelves and
   // gain their circle and square forms. Actions now wants a hyphen after `octagon`, so the plain one files
   // in Shapes while octagon-x and octagon-alert stay.
+  // Opened 15 Dec 2026 for 3.8.0: the 37 drafts in the Figma New band, put on
+  // the site so Zafar can review them there. Five animals, five person figures,
+  // four glass and orb shapes, nine -off forms and fourteen drawings from the
+  // Vercel sweep. Unlike earlier batches, none is matched by a real shelf below
+  // yet: which shelf each joins waits on his verdict, so graduation has to file
+  // every survivor before it deletes this row, or each falls to whatever shelf
+  // its first word happens to match.
+  {
+    label: "New",
+    match: /^(app-window-lock|app-window-zap|blob|book-marked|brick-wall-check|brick-wall-flame|card-sim-off|ear-off|eye-dashed|face-crying|forward-off|git-branch-off|glass-capsule|glass-circle|globe-arrow-in-up-left|jellyfish|megaphone-off|moon-off|network|octopus|orb-infinity|orb-wave|person-hiking|person-treadmill|person-walking|person-walking-fast|seesaw|shark-fin|sparkle-off|square-dashed-terminal|square-lambda|thumbs-down-off|thumbs-up-off|wallet-off|whale|wheelchair-fast|wing)$/,
+    blurb: "Drafts under review.",
+  },
   // The machine that thinks: the bots, the brain wired to a circuit and the
   // brain turning a cog. The bare `brain` is an organ and goes to Health,
   // which is why this is anchored on the two names rather than on `brain`.
