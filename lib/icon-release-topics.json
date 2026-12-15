@@ -5446,18 +5446,29 @@
    ]
   },
   "3.7.1": {
-   "title": "The sprinter gets a solid head",
+   "title": "The sprinter gets a solid head, and five globes close cleanly",
    "sections": [
     {
      "title": "Redrawn",
      "icon": "pen",
-     "text": "One drawing that already shipped was drawn again. Before and after below.",
+     "text": "Six drawings that already shipped were drawn again. Before and after below.",
      "sections": [
       {
        "title": "Sport",
        "text": "The sprinter takes the solid head that the skier, the cyclist and the wheelchair already had, and it is clearer at 16px. With no ring left to shade, two-tone greys the back leg, as duotone does.",
        "redraws": [
         "sprint"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "The globe with a check, a cursor, a plus, a magnifier and a cross. In sharp corners the rim, the equator and the meridian meet as one line, without a step where two flat ends touched. In fill the black ends at the cut-outs, without a hairline past them.",
+       "redraws": [
+        "globe-check",
+        "globe-cursor",
+        "globe-plus",
+        "globe-search",
+        "globe-x"
        ]
       }
      ]
