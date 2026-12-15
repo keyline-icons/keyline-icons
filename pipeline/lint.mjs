@@ -392,6 +392,11 @@ const SIZE_KNOWN = new Set([
   // the back's and the roof's corners, putting ink in all four corners, so sharp reads them as squares
   // (bus-front's reason).
   'armchair', 'bus-double-decker',
+  // 3.8.0: jellyfish (20 x 22) and network (22 x 20) leave all four corners empty and classify as
+  // circles, but each is at 22 on its long axis and its proportion is the subject's: the bell over
+  // its tentacles stands taller than it is wide, and a machine on its network line is a wide
+  // drawing. Scaled to 22 both ways either would pass the canvas: hexagon's reason.
+  'jellyfish', 'network',
 ]);
 /**
  * Drawings of a real product, which keep the product's proportions and radii

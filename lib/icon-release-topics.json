@@ -5446,8 +5446,165 @@
    ]
   },
   "3.8.0": {
-   "title": "The sprinter gets a solid head, and five globes close cleanly",
+   "title": "2,646 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 21,168 total",
    "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "AI",
+       "text": "The assistant's orb with a sound wave and with an infinity loop, and the sparkle struck off, for AI turned off.",
+       "names": [
+        "orb-wave",
+        "orb-infinity",
+        "sparkle-off"
+       ]
+      },
+      {
+       "title": "Actions",
+       "text": "An eye drawn in dashes, for something only partly shown.",
+       "names": [
+        "eye-dashed"
+       ]
+      },
+      {
+       "title": "Animals",
+       "text": "A whale, an octopus, a jellyfish, a shark's fin above the water and a feathered wing.",
+       "names": [
+        "whale",
+        "octopus",
+        "jellyfish",
+        "shark-fin",
+        "wing"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The app window with a padlock and with a bolt, the SIM card struck off, a machine on its network line, and a prompt in a dashed square.",
+       "names": [
+        "app-window-lock",
+        "app-window-zap",
+        "card-sim-off",
+        "network",
+        "square-dashed-terminal"
+       ]
+      },
+      {
+       "title": "Emoji",
+       "text": "A crying face, and the thumbs up and the thumbs down struck off.",
+       "names": [
+        "face-crying",
+        "thumbs-up-off",
+        "thumbs-down-off"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "A book with its ribbon marker.",
+       "names": [
+        "book-marked"
+       ]
+      },
+      {
+       "title": "Finance",
+       "text": "The wallet struck off.",
+       "names": [
+        "wallet-off"
+       ]
+      },
+      {
+       "title": "Git",
+       "text": "The branch struck off.",
+       "names": [
+        "git-branch-off"
+       ]
+      },
+      {
+       "title": "Health",
+       "text": "The ear struck off.",
+       "names": [
+        "ear-off"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "The brick wall with a check and with a flame, for a firewall that passed and one at work.",
+       "names": [
+        "brick-wall-check",
+        "brick-wall-flame"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "The forward arrow struck off.",
+       "names": [
+        "forward-off"
+       ]
+      },
+      {
+       "title": "Math",
+       "text": "Lambda in a square.",
+       "names": [
+        "square-lambda"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "The megaphone struck off.",
+       "names": [
+        "megaphone-off"
+       ]
+      },
+      {
+       "title": "People",
+       "text": "A person walking, and walking fast.",
+       "names": [
+        "person-walking",
+        "person-walking-fast"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "A free blob, and a circle and a capsule of glass, each with its highlight.",
+       "names": [
+        "blob",
+        "glass-circle",
+        "glass-capsule"
+       ]
+      },
+      {
+       "title": "Sport",
+       "text": "A hiker, a run on a treadmill and a seesaw.",
+       "names": [
+        "person-hiking",
+        "person-treadmill",
+        "seesaw"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "The wheelchair at speed.",
+       "names": [
+        "wheelchair-fast"
+       ]
+      },
+      {
+       "title": "Weather",
+       "text": "The moon struck off.",
+       "names": [
+        "moon-off"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "A globe with an arrow coming in.",
+       "names": [
+        "globe-arrow-in-up-left"
+       ]
+      }
+     ]
+    },
     {
      "title": "Redrawn",
      "icon": "pen",

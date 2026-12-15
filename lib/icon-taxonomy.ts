@@ -104,29 +104,17 @@ export const CATEGORIES = [
   // Layout; map-pin-2 in Maps, nfc in Web and workflow in Diagrams. zap, star and dot keep their shelves and
   // gain their circle and square forms. Actions now wants a hyphen after `octagon`, so the plain one files
   // in Shapes while octagon-x and octagon-alert stay.
-  // Opened 15 Dec 2026 for 3.8.0: the drafts in the Figma New band, put on the
-  // site so Zafar can review them there. Five animals, five person figures,
-  // four glass and orb shapes, nine -off forms and thirteen drawings from the
-  // Vercel sweep. Its fourteenth, square-lambda, is lambda in the square
-  // container, so it files under lambda however this row is written and
-  // reviews on its own page. Unlike earlier batches, none is matched by a real
-  // shelf below yet: which shelf each joins waits on his verdict, so graduation
-  // has to file every survivor before it deletes this row, or each falls to
-  // whatever shelf its first word happens to match.
-  {
-    label: "New",
-    match: /^(app-window-lock|app-window-zap|blob|book-marked|brick-wall-check|brick-wall-flame|card-sim-off|ear-off|eye-dashed|face-crying|forward-off|git-branch-off|glass-capsule|glass-circle|globe-arrow-in-up-left|jellyfish|megaphone-off|moon-off|network|octopus|orb-infinity|orb-wave|person-hiking|person-treadmill|person-walking|person-walking-fast|seesaw|shark-fin|sparkle-off|square-dashed-terminal|thumbs-down-off|thumbs-up-off|wallet-off|whale|wheelchair-fast|wing)$/,
-    blurb: "Drafts under review.",
-  },
   // The machine that thinks: the bots, the brain wired to a circuit and the
   // brain turning a cog. The bare `brain` is an organ and goes to Health,
   // which is why this is anchored on the two names rather than on `brain`.
   {
     label: "AI",
     // `bot-plus` joined on 9 Dec 2026 (3.4.0), anchored beside the other bot signs.
-    match: /(^|(?<!bubbles)-)sparkles?$|^(bot(-off|-plus|-circle|-square|-heart|-droplet|-star|-message|-cloud|-simple|-network|-frown)?$|brain-circuit|brain-cog)/,
+    // `sparkle-off`, `orb-wave` and `orb-infinity` joined on 15 Dec 2026 (3.8.0): the sparkle struck
+    // off beside the sparkle, and the voice assistant's orb with a wave and with a loop in it.
+    match: /^(?:orb-infinity|orb-wave|sparkle-off)$|(^|(?<!bubbles)-)sparkles?$|^(bot(-off|-plus|-circle|-square|-heart|-droplet|-star|-message|-cloud|-simple|-network|-frown)?$|brain-circuit|brain-cog)/,
     blurb:
-      "The bots, the brain wired to a circuit and turning a cog, the sparkles and everything they mark as AI.",
+      "The bots, the brain wired to a circuit and turning a cog, the assistant's orb with a wave and with a loop, the sparkles, one struck off, and everything they mark as AI.",
   },
   {
     label: "Arrows",
@@ -361,8 +349,11 @@ export const CATEGORIES = [
     // `plug` pulled from its socket. `router` joined on 25 Oct 2026 (2.2.0), beside the server.
     // `sd-card`, `gamepad-retro` and four `hard-drive-*` signs joined on 9 Dec 2026 (3.4.0), each
     // anchored beside the card, controller or drive it is drawn on.
-    match: /^(?:binary|circuit-board|computer-classic|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
-    blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers and a router, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
+    // `card-sim-off`, `network` and `square-dashed-terminal` joined on 15 Dec 2026 (3.8.0): the SIM
+    // struck off, a machine on its network line beside the router, and a terminal in a dashed square,
+    // which Shapes would take by its first word if it were not anchored here first.
+    match: /^(?:binary|card-sim-off|circuit-board|computer-classic|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|network|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|square-dashed-terminal|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
+    blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers, a router and a network, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
   },
   {
     label: "Pointers",
@@ -418,8 +409,9 @@ export const CATEGORIES = [
   {
     label: "Users",
     // `scan-user` joined on 20 Oct 2026 (2.1.0): scan-face's frame round a user, beside it.
-    match: /^(user|square-user$|scan-(?:face|user)|contacts$|id-(?:card|badge)$|accessibility$|wheelchair$|fingerprint-pattern$|hat-glasses$)/,
-    blurb: "People, accounts, contacts, the ID card, a fingerprint, the incognito hat, the accessibility figure, the wheelchair and the signs that badge them.",
+    // `wheelchair-fast` joined on 15 Dec 2026 (3.8.0): the wheelchair in motion, beside it.
+    match: /^(user|square-user$|scan-(?:face|user)|contacts$|id-(?:card|badge)$|accessibility$|wheelchair(-fast)?$|fingerprint-pattern$|hat-glasses$)/,
+    blurb: "People, accounts, contacts, the ID card, a fingerprint, the incognito hat, the accessibility figure, the wheelchair, one at speed, and the signs that badge them.",
   },
   // Opened 14 Sep 2026 with the six faces of 1.0.0. NOT Users: `user` is an
   // account, a silhouette standing for whoever signs in, and these are drawn
@@ -428,8 +420,10 @@ export const CATEGORIES = [
   {
     label: "People",
     // `mustache` joined on 16 Nov 2026 (2.7.0): hair on a face, drawn like the faces here.
-    match: /^(person-standing|boy|girl|baby(-2)?-(boy|girl)|mustache)$/,
-    blurb: "A standing person, the boy, the girl and the babies, with a curl, a bow or a pacifier, and a mustache.",
+    // `person-walking` and `person-walking-fast` joined on 15 Dec 2026 (3.8.0): the standing figure in
+    // motion. Hiking and the treadmill are exercise and file under Sport beside the sprinter.
+    match: /^(person-standing|person-walking|person-walking-fast|boy|girl|baby(-2)?-(boy|girl)|mustache)$/,
+    blurb: "A person standing, walking and walking fast, the boy, the girl and the babies, with a curl, a bow or a pacifier, and a mustache.",
   },
   // Two marks, opened 11 Sep 2026. NOT Users: a Mars glyph is not a person, it
   // is the sign for one, and a shelf holds what the drawing is. Anchored on
@@ -562,8 +556,10 @@ export const CATEGORIES = [
     // board, a goal hit, beside the trophies. Anchored, so it takes its own name.
     // `chess-rook` and `dumbbell` joined on 25 Oct 2026 (2.2.0): a board game's piece and the gym's weight.
     // `volleyball` joined on 9 Dec 2026 (3.4.0), on the shipped balls' construction.
-    match: /^(?:bowling-ball|club|sports-court|gun|ice-skate|ping-pong|snorkel|spade|sprint|sword|swords|volleyball|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
-    blurb: "Trophies, awards, crowns and the places on the podium, the balls of seven games, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, the whistle, the pool's ladder and a court.",
+    // `person-hiking`, `person-treadmill` and `seesaw` joined on 15 Dec 2026 (3.8.0): a hike and a
+    // treadmill run beside the sprinter, and the seesaw as play, which this shelf already holds.
+    match: /^(?:bowling-ball|club|sports-court|gun|ice-skate|person-hiking|person-treadmill|ping-pong|seesaw|snorkel|spade|sprint|sword|swords|volleyball|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
+    blurb: "Trophies, awards, crowns and the places on the podium, the balls of seven games, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, a hiker, a run on a treadmill, a seesaw, the whistle, the pool's ladder and a court.",
   },
   {
     // The four of them are the objects, not the act of eating: a mug, a cake, a
@@ -627,9 +623,11 @@ export const CATEGORIES = [
   {
     label: "Shapes",
     // `cone`, `cuboid`, `cylinder` and `pyramid` joined on 20 Oct 2026 (2.1.0): the solids, beside the flat shapes.
+    // `blob`, `glass-circle` and `glass-capsule` joined on 15 Dec 2026 (3.8.0): a free shape, and a
+    // circle and a capsule as glass, each with its highlight.
     match:
-      /^(circle|square|triangle|shapes|dashed|dice|dot$|full|half|quarter|three-quarter|hexagon|puzzle(?:-check|-crack|-off)?$|spiral$|diamond|octagon(-dot)?$|pentagon(-dashed)?$|shadows$|cone$|cuboid$|cylinder$|pyramid$|parallelogram$)/,
-    blurb: "Squares, circles, triangles, hexagons, a pentagon, an octagon, a parallelogram, a diamond, a spiral, a square of noise, a dot and the shapes that hold one, puzzle pieces, dashes and the progress states drawn from them, and the solids: a cone, a cuboid, a cylinder and a pyramid.",
+      /^(circle|square|triangle|shapes|dashed|dice|dot$|full|half|quarter|three-quarter|hexagon|puzzle(?:-check|-crack|-off)?$|spiral$|diamond|octagon(-dot)?$|pentagon(-dashed)?$|shadows$|cone$|cuboid$|cylinder$|pyramid$|parallelogram$|blob$|glass-capsule$|glass-circle$)/,
+    blurb: "Squares, circles, triangles, hexagons, a pentagon, an octagon, a parallelogram, a diamond, a spiral, a blob, a circle and a capsule of glass, a square of noise, a dot and the shapes that hold one, puzzle pieces, dashes and the progress states drawn from them, and the solids: a cone, a cuboid, a cylinder and a pyramid.",
   },
   {
     // `wifi` is here rather than in Charts beside `signal`, which is the sibling
@@ -697,8 +695,10 @@ export const CATEGORIES = [
     // `pig` is anchored so it cannot reach `piggy-bank`, which is Finance's and
     // sits earlier in any case.
     label: "Animals",
-    match: /^(?:bee|beehouse|fish|whale-tail)$|^(bird|pig|paw)(-|$)/,
-    blurb: "The creatures: a bird, a pig and a bee, the bees' house, and a paw print.",
+    // `jellyfish`, `octopus`, `shark-fin`, `whale` and `wing` joined on 15 Dec 2026 (3.8.0), the first
+    // creatures drawn whole since the bee; the fin and the wing are parts, as the paw and the tail are.
+    match: /^(?:bee|beehouse|fish|jellyfish|octopus|shark-fin|whale|whale-tail|wing)$|^(bird|pig|paw)(-|$)/,
+    blurb: "The creatures: a bird and a wing, a pig, a bee and the bees' house, a fish, a whale and its tail, a shark's fin, an octopus, a jellyfish, and a paw print.",
   },
 ] as const
 
