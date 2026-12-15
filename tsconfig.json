@@ -31,5 +31,5 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
-  "exclude": ["node_modules", "packages", "registry"]
+  "exclude": ["node_modules", "packages", "registry", "tools/v5/scratch"]
 }
