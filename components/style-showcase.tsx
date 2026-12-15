@@ -17,6 +17,7 @@ import {
   STYLE_SAMPLE_ICON_NAMES,
   type StyleSampleSet,
 } from "@/lib/home"
+import { styleHref, stylePageOf } from "@/lib/style-pages"
 
 /**
  * The three style cards: the same twelve drawings, in the same twelve places,
@@ -174,13 +175,22 @@ function Card({
   icons: StyleSampleSet
   corners: Corners
 }) {
+  const page = stylePageOf(style)
+
   return (
     /*
       The whole card is the link, and the destination is the grid already
       showing this weight. `?style=` is a seed rather than an address: the
       browser reads it into its filter and still declares `/icons` as its
-      canonical, so the three cards do not create three indexed pages. See
+      canonical, so the cards do not create indexed pages of their own. See
       `app/icons/page.tsx`.
+
+      Two-tone and duotone are the exception while the cards show rounded:
+      each has a page of its own (`lib/style-pages.ts`), and this is the
+      strongest link the site can give it, since the landing page is where
+      nearly every outside link points. That page opens the same seeded grid
+      from its first button. Sharp still goes straight to the grid, because
+      the style pages draw rounded and the reader has just asked for sharp.
 
       `?corners=` rides along on the same terms, and only where it has something
       to say: the treatment is a persisted setting, so a card showing the
@@ -197,7 +207,9 @@ function Card({
       href={
         corners === "sharp"
           ? `/icons?style=${style}&corners=sharp`
-          : `/icons?style=${style}`
+          : page
+            ? styleHref(page)
+            : `/icons?style=${style}`
       }
       aria-label={
         corners === "sharp"

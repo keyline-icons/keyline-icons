@@ -1,7 +1,7 @@
 import Link from "next/link"
 
-import { Glyph } from "@/components/glyph"
-import { iconHref, stylesOf } from "@/lib/icon-pages"
+import { Glyph, type Style } from "@/components/glyph"
+import { iconHref, iconSvgHref, stylesOf } from "@/lib/icon-pages"
 import type { Icon } from "@/lib/icons"
 import { cn } from "@/lib/utils"
 
@@ -16,8 +16,22 @@ export const ICON_LINK_GRID =
  * link graph of every page that draws them. The icon page links its family and
  * its shelf, a category page its whole shelf, so a crawler that finds one icon
  * finds the set without the sitemap having to carry it alone.
+ *
+ * With a `style`, the drawing is that style's file from `/svg/` rather than
+ * inline stroke: a style page is a page of pictures of the style, and only an
+ * `<img>` is a picture image search can index. A plain `<img>`, for the reason
+ * the icon page's styles row gives: `next/image` changes the address with
+ * every deploy. The file's ink is fixed, so dark mode inverts it.
  */
-export function IconLink({ icon, current }: { icon: Icon; current?: boolean }) {
+export function IconLink({
+  icon,
+  current,
+  style,
+}: {
+  icon: Icon
+  current?: boolean
+  style?: Style
+}) {
   const art = icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!
 
   return (
@@ -32,7 +46,20 @@ export function IconLink({ icon, current }: { icon: Icon; current?: boolean }) {
       )}
     >
       <span className="flex h-12 items-center justify-center text-foreground">
-        <Glyph art={art} size={24} stroke={2} />
+        {style ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={iconSvgHref(icon.name, style)}
+            alt={`${icon.name} icon, ${style} style`}
+            width={24}
+            height={24}
+            loading="lazy"
+            decoding="async"
+            className="size-6 dark:invert"
+          />
+        ) : (
+          <Glyph art={art} size={24} stroke={2} />
+        )}
       </span>
       <span className="w-full truncate text-center text-xs leading-tight text-muted-foreground group-hover:text-foreground">
         {icon.name}

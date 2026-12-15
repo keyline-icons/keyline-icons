@@ -17,6 +17,7 @@ import {
 import { loadIcons, SET_RELEASES } from "@/lib/icons"
 import { absoluteUrl } from "@/lib/seo"
 import { SITE_LINKS } from "@/lib/site-chrome"
+import { STYLE_PAGES, styleHref } from "@/lib/style-pages"
 
 /**
  * The sitemap, derived from the same list the nav and the footer render.
@@ -129,6 +130,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }))
 
   /*
+    The two styles with a page of their own (see `lib/style-pages.ts`). Each
+    shows a count and a sample drawn from every shelf, so what changes it is
+    any new drawing in the set: dated by the set's newest, and ranked with the
+    shelves, since a style answers as broad a search as a shelf does.
+  */
+  const styles = STYLE_PAGES.map((page) => ({
+    url: absoluteUrl(styleHref(page)),
+    lastModified: shelfDate(all.filter((icon) => icon.art[page.style])),
+    changeFrequency: "weekly" as const,
+    priority: 0.7,
+  }))
+
+  /*
     Pages 2 and on of the grid, which canonical to themselves (see
     `app/icons/page.tsx`). They are what links the icon pages past the first
     120 from the grid, so they are listed with the grid's own cadence. Page 1
@@ -170,6 +184,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...pages,
     ...categories,
+    ...styles,
     ...gridPages,
     ...blogPages,
     ...releases,

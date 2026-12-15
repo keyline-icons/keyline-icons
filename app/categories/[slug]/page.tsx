@@ -27,6 +27,7 @@ import { iconHref } from "@/lib/icon-pages"
 import { loadIcons } from "@/lib/icons"
 import { pageJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_LICENSE } from "@/lib/site-chrome"
+import { styleHref, stylePageOf } from "@/lib/style-pages"
 
 /**
  * One shelf at its own address: its sentence, and every drawing on it as a
@@ -80,6 +81,11 @@ export default async function Page({ params }: Props) {
     count: categoryIcons(other, all).length,
   })).filter((other) => other.slug !== page.slug && other.count > 0)
 
+  // The two styles with pages of their own, linked where the sentence below
+  // names them: one link from each shelf, in words that say where it goes.
+  const twoTone = stylePageOf("two-tone")!
+  const duotone = stylePageOf("duotone")!
+
   return (
     <>
       <JsonLd
@@ -130,8 +136,21 @@ export default async function Page({ params }: Props) {
           </p>
           <p className="text-base leading-relaxed text-muted-foreground">
             {icons.length.toLocaleString("en-US")}{" "}
-            {icons.length === 1 ? "icon" : "icons"}, each in stroke, two-tone,
-            duotone and fill, rounded or sharp, and free under the {SET_LICENSE}{" "}
+            {icons.length === 1 ? "icon" : "icons"}, each in stroke,{" "}
+            <Link
+              href={styleHref(twoTone)}
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              two-tone
+            </Link>
+            ,{" "}
+            <Link
+              href={styleHref(duotone)}
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              duotone
+            </Link>{" "}
+            and fill, rounded or sharp, and free under the {SET_LICENSE}{" "}
             licence. Open one for its SVG, its JSX and the command that{" "}
             <Link
               href="/install"
