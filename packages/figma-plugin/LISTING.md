@@ -124,6 +124,17 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.8.0
+37 new icons, taking the set to 2,646 names and 21,168 SVGs.
+
+* Sea creatures: a whale, an octopus, a jellyfish, a shark's fin above the water and a feathered wing
+* People on the move: walking, walking fast, a hiker, a run on a treadmill and a wheelchair at speed
+* Struck off: the sparkle, the SIM card, the ear, forward, the megaphone, the moon, the thumbs up and down, the wallet and the branch
+* Glass and shapes: the assistant's orb with a sound wave and with a loop, a circle and a capsule of glass, and a free blob
+* And more: the app window with a padlock and with a bolt, a firewall that passed and one at work, a crying face, a book with its ribbon, a network, a prompt in a dashed square, lambda in a square, a seesaw, an eye drawn in dashes and a globe with an arrow coming in
+
+Also redrawn: 6 drawings. The sprinter takes the solid head the other figures have, and five globes close cleanly at their rim.
+
 3.7.0
 58 new icons, taking the set to 2,609 names and 20,872 SVGs.
 
@@ -173,14 +184,6 @@ Also redrawn: 83 drawings now fill the face their outline closes, among them the
 * And more: seven faces, an abacus, a lotus, a wreath, a hockey puck and a court, a piano, a gearbox, an IV bag, a ceiling lamp, a signpost, a spiral and puzzle pieces
 
 Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres, the star sits on 22 by 22, and undo and redo open out to 20 wide. brush-plus and brush-minus leave the set.
-
-3.1.0
-156 new drawings, taking the set to 2,169 names and 17,352 SVGs, the largest update since the first.
-
-* Diagrams: the flowchart's shapes, from the terminator and the document to the manual input and the off-page link, the logic gates with the tri-state buffer, and a square wave
-* Design tools: the arrange menu, layer masks, group and ungroup, two squares united, subtracted, intersected and excluded, the three stroke joins, a spline, curves, blur, distort and skew, and kerning, letter spacing and baseline shift
-* Symbols: the twelve signs of the zodiac, drawn as their marks
-* And more: the tabletop dice from four sides to twenty, a sword, crossed swords, a pistol and an explosion, a gem, a scroll, a highlighter, a hex bolt and crossed tools, the three easing curves, a camera aperture, a standing figure, a frustrated face and one in sunglasses, and new states for books, terminals, conversations, users, clouds and the desktop display
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -781,6 +784,17 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.8.0
+37 new icons, taking the set to 2,646 names and 21,168 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Sea creatures: a whale, an octopus, a jellyfish, a shark's fin above the water and a feathered wing
+* People on the move: walking, walking fast, a hiker, a run on a treadmill and a wheelchair at speed
+* Struck off: the sparkle, the SIM card, the ear, forward, the megaphone, the moon, the thumbs up and down, the wallet and the branch
+* Glass and shapes: the assistant's orb with a sound wave and with a loop, a circle and a capsule of glass, and a free blob
+* And more: the app window with a padlock and with a bolt, a firewall that passed and one at work, a crying face, a book with its ribbon, a network, a prompt in a dashed square, lambda in a square, a seesaw, an eye drawn in dashes and a globe with an arrow coming in
+
+Also redrawn: 6 drawings. The sprinter takes the solid head the other figures have, and five globes close cleanly at their rim.
+
 v3.7.0
 58 new icons, taking the set to 2,609 names and 20,872 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -830,14 +844,6 @@ v3.2.0
 * And more: seven faces, an abacus, a lotus, a wreath, a hockey puck and a court, a piano, a gearbox, an IV bag, a ceiling lamp, a signpost, a spiral and puzzle pieces
 
 Also redrawn: 63 drawings, the person family among them, now 20 tall so every sign on it centres. The vectors were swapped inside the existing sets, so their instances pick the new drawings up.
-
-v3.1.0
-156 new drawings, taking the set to 2,169 names and 17,352 SVGs, the largest update since the first. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Diagrams: the flowchart's shapes, from the terminator and the document to the manual input and the off-page link, the logic gates with the tri-state buffer, and a square wave
-* Design tools: the arrange menu, layer masks, group and ungroup, two squares united, subtracted, intersected and excluded, the three stroke joins, a spline, curves, blur, distort and skew, and kerning, letter spacing and baseline shift
-* Symbols: the twelve signs of the zodiac, drawn as their marks
-* And more: the tabletop dice from four sides to twenty, a sword, crossed swords, a pistol and an explosion, a gem, a scroll, a highlighter, a hex bolt and crossed tools, the three easing curves, a camera aperture, a standing figure, a frustrated face and one in sunglasses, and new states for books, terminals, conversations, users, clouds and the desktop display
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
