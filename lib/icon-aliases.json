@@ -2307,6 +2307,15 @@
       "note": "Empty searches, 16 Aug to 16 Nov 2026: sending 2. The singular rule folds plurals, not -ing."
     },
     {
+      "match": "^rotate-(cw|ccw)(-square)?$",
+      "terms": [
+        "undo",
+        "redo",
+        "revert"
+      ],
+      "note": "His ask, 16 Dec 2026: undo, redo and the like should find the rotate drawings. Apps draw both actions as one circular arrow as often as a hook, so either direction answers either word: `undo` reached only `rotate-ccw` and `redo` only `rotate-cw`, neither reached the square pair, and `revert` reached none of the four."
+    },
+    {
       "match": "^rotate-(cw|ccw)$",
       "terms": [
         "rotation",

@@ -321,6 +321,7 @@ const FINDS = [
   ["cc", "captions", "the two letters the drawing shows"],
   ["cc", "captions-sparkles", "missed until 22 Sep 2026: only the plain one carried the letters"],
   ["cc", "subtitles-sparkles", "and its sibling, same"],
+  ["revert", "rotate-ccw", "reached none of the four rotate drawings until 3.9.0; undo and redo reached one each"],
 
   // The plural, which is what the category rail is written in and what every
   // other set answers. `arrows` matched `git-compare-arrows` and nothing else:
