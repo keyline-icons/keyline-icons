@@ -1,6 +1,45 @@
+import {
+  inStyle,
+  KEYLINE,
+  LINK_CARD_SIZE,
+  LINK_CARD_TYPE,
+  linkCard,
+  named,
+  SITE_CARD_ALT,
+} from "@/components/link-card"
+import { loadIcons } from "@/lib/icons"
+
 /**
- * The root card, claimed for this segment. See `app/demo/opengraph-image.tsx`:
- * `opengraph-image` does not inherit downward, so a route without one unfurls
- * as a bare title beside a blank rectangle and nothing in the build says so.
+ * The install page's card: the drawings of getting a package into a project,
+ * under the page's heading.
  */
-export { default, alt, size, contentType } from "../opengraph-image"
+export const alt = SITE_CARD_ALT
+export const size = LINK_CARD_SIZE
+export const contentType = LINK_CARD_TYPE
+
+export default async function Image() {
+  const icons = await loadIcons()
+
+  return linkCard({
+    tone: KEYLINE,
+    head: ["Install", "the icons"],
+    tail: ["in React or", "shadcn/ui"],
+    cells: inStyle(
+      named(icons, [
+        "terminal",
+        "package",
+        "code",
+        "copy",
+        "download",
+        "check",
+        "braces",
+        "folder",
+        "file-code",
+        "clipboard",
+        "package-check",
+        "cloud-download",
+      ]),
+      "stroke"
+    ),
+  })
+}

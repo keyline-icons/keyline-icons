@@ -1,17 +1,47 @@
+import {
+  inStyle,
+  KEYLINE,
+  LINK_CARD_SIZE,
+  LINK_CARD_TYPE,
+  linkCard,
+  SITE_CARD_ALT,
+  spread,
+} from "@/components/link-card"
+import { loadIcons } from "@/lib/icons"
+
 /**
- * The root card, claimed for this segment.
+ * The browser's card: twelve drawings stepped evenly through the whole set,
+ * under the page's own heading. A sibling of `[name]/opengraph-image.tsx`,
+ * not a parent of it.
  *
- * `opengraph-image` does **not** inherit downward, so the file in `app/` gives
- * the origin a card and gives `/icons` nothing at all. That matters more here
- * than on any other route: the grid is the page people paste into Slack.
- *
- * This note used to add "`/` is a redirect now", which it was when the browser
- * lived at the origin and `/` was a 308 to here. Both are gone: `/` is a real
- * page again, with its own hero, and the card that hero is now built from is the
- * one this file re-exports.
- *
- * A sibling of `[name]/opengraph-image.tsx`, not a parent of it. That one draws
- * the icon it is about; this one is the set's card, shared with `/install` and
- * the two demos through the same re-export.
+ * The heading carries the count, and the count changes with every release
+ * while this file does not, so the count is the image's id: a new number is a
+ * new address, and no cache goes on showing the old one.
  */
-export { default, alt, size, contentType } from "../opengraph-image"
+export async function generateImageMetadata() {
+  const total = (await loadIcons()).length
+
+  return [
+    {
+      id: `n${total}`,
+      alt: SITE_CARD_ALT,
+      size: LINK_CARD_SIZE,
+      contentType: LINK_CARD_TYPE,
+    },
+  ]
+}
+
+export const size = LINK_CARD_SIZE
+export const contentType = LINK_CARD_TYPE
+
+export default async function Image() {
+  const icons = await loadIcons()
+  const pool = icons.filter((icon) => icon.container === "regular")
+
+  return linkCard({
+    tone: KEYLINE,
+    head: [`Browse ${icons.length.toLocaleString("en-US")}`, "free icons"],
+    sub: "Stroke, two-tone, duotone and fill, rounded or sharp",
+    cells: inStyle(spread(pool, 12), "stroke"),
+  })
+}

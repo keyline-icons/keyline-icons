@@ -1,6 +1,9 @@
 /**
- * The root card, claimed for this segment. `opengraph-image` applies to the
- * segment it sits in and does not reach a child, so a route without one unfurls
- * as a bare title beside a blank rectangle and nothing in the build says so.
+ * The legal pages keep the homepage's card: a privacy policy has no drawings
+ * of its own to show.
+ *
+ * This text changed with the 3.9.0 link cards on purpose. Next addresses the
+ * picture by this file's source, not by the picture, so an unchanged file
+ * would have kept X, Slack and LinkedIn on the old one.
  */
 export { default, alt, size, contentType } from "../../opengraph-image"

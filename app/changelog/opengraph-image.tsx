@@ -1,6 +1,32 @@
+import {
+  inStyle,
+  KEYLINE,
+  LINK_CARD_SIZE,
+  LINK_CARD_TYPE,
+  linkCard,
+  named,
+  SITE_CARD_ALT,
+} from "@/components/link-card"
+import { loadIcons, SET_RELEASES } from "@/lib/icons"
+
 /**
- * The root card, claimed for this segment. `opengraph-image` applies to the
- * segment it sits in and does not reach a child, so a route without one unfurls
- * as a bare title beside a blank rectangle and nothing in the build says so.
+ * The changelog's card: the first new drawing of each of the latest releases,
+ * newest first, as the page lists them.
  */
-export { default, alt, size, contentType } from "../opengraph-image"
+export const alt = SITE_CARD_ALT
+export const size = LINK_CARD_SIZE
+export const contentType = LINK_CARD_TYPE
+
+export default async function Image() {
+  const icons = await loadIcons()
+  const leads = [
+    ...new Set(SET_RELEASES.flatMap((release) => release.names.slice(0, 1))),
+  ]
+
+  return linkCard({
+    tone: KEYLINE,
+    head: ["Changelog"],
+    sub: "Releases, new drawings and announcements, newest first",
+    cells: inStyle(named(icons, leads).slice(0, 12), "stroke"),
+  })
+}

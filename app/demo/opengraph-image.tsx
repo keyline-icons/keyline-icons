@@ -1,15 +1,45 @@
+import {
+  inStyle,
+  KEYLINE,
+  LINK_CARD_SIZE,
+  LINK_CARD_TYPE,
+  linkCard,
+  named,
+  SITE_CARD_ALT,
+} from "@/components/link-card"
+import { loadIcons } from "@/lib/icons"
+
 /**
- * The root card, claimed for this segment.
- *
- * `opengraph-image` does **not** inherit downward. The file in `app/` gives
- * `/` an `og:image` and gives `/demo` nothing at all. A link to the dashboard
- * demo unfurls as a bare title with a blank rectangle where the card should
- * be, and nothing in the build says so. The only signal is the absence of a
- * tag.
- *
- * So each segment that should have a card names one. This re-export means the
- * three routes share one generator (`app/opengraph-image.tsx`) rather than
- * three copies of it; if a demo ever earns its own card, this file is where it
- * gets drawn.
+ * The dashboard demo's card: twelve of the drawings its sidebar, table and
+ * cards are built from.
  */
-export { default, alt, size, contentType } from "../opengraph-image"
+export const alt = SITE_CARD_ALT
+export const size = LINK_CARD_SIZE
+export const contentType = LINK_CARD_TYPE
+
+export default async function Image() {
+  const icons = await loadIcons()
+
+  return linkCard({
+    tone: KEYLINE,
+    head: ["Icons in a", "shadcn/ui", "dashboard"],
+    sub: "Drawn at the 16px they actually ship at",
+    cells: inStyle(
+      named(icons, [
+        "home",
+        "bar-chart",
+        "folder",
+        "users",
+        "settings",
+        "search",
+        "bell",
+        "calendar",
+        "credit-card",
+        "file-text",
+        "globe",
+        "mail",
+      ]),
+      "stroke"
+    ),
+  })
+}

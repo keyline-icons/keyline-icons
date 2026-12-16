@@ -1,12 +1,9 @@
 /**
- * The same card again, under the name X looks for.
+ * The same card under the name X looks for. `alt`, `size` and `contentType`
+ * come across too: Next reads them off this module.
  *
- * `opengraph-image` emits `og:image` and nothing else. X falls back to
- * `og:image` in practice, but only after checking `twitter:image`, and the
- * fallback is the kind of thing that works until a platform tightens up. One
- * re-export costs nothing and makes both tags explicit.
- *
- * `alt`, `size` and `contentType` have to come across too: Next reads them off
- * this module, not off the one it forwards to.
+ * Its text changed with the 3.9.0 link cards on purpose: Next addresses the
+ * picture by this file's source, so an unchanged file would have kept X on
+ * the old picture.
  */
 export { default, alt, size, contentType } from "./opengraph-image"
