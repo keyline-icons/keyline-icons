@@ -62,7 +62,18 @@ git tag --sort=-creatordate | head -1   # the last release; the next one names t
 git switch -c release/0.1.5
 ```
 
-`main` is never committed to directly, and the merge back is Zafar's.
+`main` is never committed to directly. A branch reaches it as a fast-forward,
+`git push origin <branch>:main`, never `--force`, once CI is green on that
+exact SHA. The session that did the work runs the merge.
+
+**Ready branches go out together, in one merge.** Every push to `main` is one
+production build on Vercel, and builds, not visitors, are most of what hosting
+costs. Two sessions each merging their own branch is two builds for one
+afternoon's work. When more than one branch is ready, cut one branch off the
+first, cherry-pick the others onto it (check `git diff --stat
+origin/main...<branch>` for overlapping files first), run CI on the result and
+merge that once. Branch pushes build nothing, since `vercel.json` turns
+previews off.
 
 **Changed a drawing? Use `pnpm ship -m "..."` rather than committing by hand.**
 
