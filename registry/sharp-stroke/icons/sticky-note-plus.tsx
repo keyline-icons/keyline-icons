@@ -21,7 +21,7 @@ export function StickyNotePlus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M15 3L3 3L3 21L12 21M15 3L21 9L21 12M15 3L15 9L21 9M18 14L18 22M14 18L22 18"/>
+      <path d="M12 21L3 21L3 3L15 3L21 9L21 12M15 3L15 9L21 9M18 14L18 22M14 18L22 18"/>
     </svg>
   )
 }

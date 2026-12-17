@@ -21,7 +21,7 @@ export function FileZap({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 2L4 2L4 22L11 22M14 2L20 8L20 13M14 2L14 8L20 8M18.2929 15.7071L15 19L19 19L15.7071 22.2929"/>
+      <path d="M11 22L4 22L4 2L14 2L20 8L20 13M14 2L14 8L20 8M18.2929 15.7071L15 19L19 19L15.7071 22.2929"/>
     </svg>
   )
 }

@@ -21,7 +21,7 @@ export function FileAlert({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 2L4 2L4 22L11 22M14 2L20 8L20 13M14 2L14 8L20 8M17 15L17 19" fill="none"/>
+      <path d="M11 22L4 22L4 2L14 2L20 8L20 13M14 2L14 8L20 8M17 15L17 19" fill="none"/>
       <path d="M18 22C18 22.5523 17.5523 23 17 23C16.4477 23 16 22.5523 16 22C16 21.4477 16.4477 21 17 21C17.5523 21 18 21.4477 18 22Z" fill="currentColor" stroke="none"/>
     </svg>
   )

@@ -880,7 +880,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 28881
+      "bytes": 28857
     },
     {
       "file": "ai-47.html",
@@ -1828,7 +1828,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38769
+      "bytes": 38733
     },
     {
       "file": "commerce-16.html",
@@ -1840,7 +1840,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39604
+      "bytes": 39514
     },
     {
       "file": "commerce-17.html",
@@ -1852,7 +1852,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 33454
+      "bytes": 33382
     },
     {
       "file": "commerce-18.html",
@@ -1864,7 +1864,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 34675
+      "bytes": 34657
     },
     {
       "file": "controls-1.html",
@@ -2116,7 +2116,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39548
+      "bytes": 39573
     },
     {
       "file": "devices-18.html",
@@ -2608,7 +2608,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38265
+      "bytes": 38224
     },
     {
       "file": "files-8.html",
@@ -2620,7 +2620,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 35916
+      "bytes": 35866
     },
     {
       "file": "files-9.html",
@@ -2632,7 +2632,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34786
+      "bytes": 34732
     },
     {
       "file": "files-10.html",
@@ -2692,7 +2692,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36186
+      "bytes": 36176
     },
     {
       "file": "files-15.html",
@@ -2704,7 +2704,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36774
+      "bytes": 36754
     },
     {
       "file": "files-16.html",
@@ -2716,7 +2716,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38195
+      "bytes": 38185
     },
     {
       "file": "files-17.html",
@@ -2728,7 +2728,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38976
+      "bytes": 38908
     },
     {
       "file": "files-18.html",
@@ -2764,7 +2764,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39386
+      "bytes": 39366
     },
     {
       "file": "files-21.html",
@@ -2776,7 +2776,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 40706
+      "bytes": 40696
     },
     {
       "file": "files-22.html",
@@ -4624,7 +4624,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 30009
+      "bytes": 30001
     },
     {
       "file": "media-19.html",
@@ -5476,7 +5476,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 40072
+      "bytes": 40032
     },
     {
       "file": "stationery-4.html",
@@ -5524,7 +5524,7 @@
       "width": 742,
       "icons": 81,
       "variants": 72,
-      "bytes": 42666
+      "bytes": 42686
     },
     {
       "file": "text-2.html",
@@ -5848,7 +5848,7 @@
       "width": 742,
       "icons": 54,
       "variants": 32,
-      "bytes": 38220
+      "bytes": 38332
     },
     {
       "file": "transport-2.html",
@@ -5908,7 +5908,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 35242
+      "bytes": 35262
     },
     {
       "file": "transport-7.html",
@@ -6528,7 +6528,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 59594
+      "bytes": 97200
     },
     {
       "file": "changelog-earlier.html",
@@ -6539,7 +6539,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 33347
+      "bytes": 33897
     }
   ]
 }
