@@ -8,6 +8,13 @@ import zafarlabFace from "@/public/featured/avatars/zafarlab.jpg"
 import valence from "@/public/featured/valence.png"
 import marquescodingFace from "@/public/featured/avatars/MarquesCoding.jpg"
 
+import cilo from "@/public/featured/cilo.png"
+import useciloFace from "@/public/featured/avatars/usecilo.jpg"
+
+import greenhouse from "@/public/featured/greenhouse.png"
+
+import iconShoal from "@/public/featured/icon-shoal.png"
+
 /**
  * The showcase: screenshots of the set shipping in real interfaces, rendered on
  * `/examples` and, for the entries that earn it, on the landing page.
@@ -153,6 +160,52 @@ export const FEATURED: FeaturedExample[] = [
     added: "2026-12-09",
     image: glassTabBar,
     video: "/featured/glass-tab-bar.mp4",
+  },
+  /*
+    Three featured the same day, so the sort leaves them in the order written
+    here, and this order was picked by eye. Columns fill top to bottom, so it
+    decides the layout: the tall shoal opens the first column with Cilo under
+    it, and Greenhouse heads the second over the glass tab bar. Cilo first
+    stacked the two short cards together and left the three older entries to
+    pile down the last column, 604, 560 and 1123px at 1600px. A fourth column
+    levels this set within 43px but shrinks every card, and was turned down.
+  */
+  {
+    slug: "icon-shoal",
+    title: "Icon shoal",
+    alt: "A shoal of icons on black that gathers into an octopus, swims apart into a whale and then a jellyfish, turning from red to blue to violet as it goes.",
+    name: "Zafar Ismatullaev",
+    x: "zafarlab",
+    post: "https://x.com/keylineicons/status/2133171141816758371",
+    avatar: zafarlabFace,
+    added: "2026-12-17",
+    image: iconShoal,
+    video: "/featured/icon-shoal.mp4",
+  },
+  {
+    slug: "cilo",
+    title: "Cilo",
+    url: "https://cilo.sh",
+    alt: "Cilo's launch film: its title over a wall of components, the two shadcn commands that install one, a grid of 67 component types, then a chart, a help search, a sortable board and an agent asked for a date range picker.",
+    name: "Cilo",
+    x: "usecilo",
+    post: "https://x.com/usecilo/status/2130721236489736356",
+    avatar: useciloFace,
+    added: "2026-12-17",
+    image: cilo,
+    video: "/featured/cilo.mp4",
+  },
+  {
+    slug: "greenhouse",
+    title: "Greenhouse",
+    alt: "Greenhouse, a plant care app on a sunlit wall of swaying leaf shadows: the rooms open in the sidebar, and Monstera opens to a hero of plant icons over its water, light and temperature cards and a care log.",
+    name: "Zafar Ismatullaev",
+    x: "zafarlab",
+    post: "https://x.com/keylineicons/status/2131336559823823233",
+    avatar: zafarlabFace,
+    added: "2026-12-17",
+    image: greenhouse,
+    video: "/featured/greenhouse.mp4",
   },
 ]
 
