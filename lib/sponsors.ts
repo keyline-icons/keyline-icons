@@ -32,6 +32,12 @@ export type Sponsor = {
   login: string
   /** Their own URL, when they would rather the link went there. */
   web?: string
+  /**
+   * Their mark, as a key of `MAKER_LOGOS` in `components/brand-logos.tsx`,
+   * which holds one-ink forms in `currentColor`. Without one the name stands
+   * alone, which is the right fallback rather than a borrowed glyph.
+   */
+  mark?: string
   /** ISO month they started, e.g. "2026-09". */
   since: string
   /** Which tier, because only `website` earns a place on the site. */
@@ -50,13 +56,27 @@ export type Sponsor = {
  * is fetched from. The library itself lives under a different org, so the two
  * do not match and that is not a mistake: this is who sponsors, not where the
  * code is.
+ *
+ * cilo has no organisation of its own on GitHub, so its `login` is
+ * `htmlstreamofficial`, the one its code is published under. With `web` set
+ * it only keys the list. The name is lower case because cilo writes it so,
+ * the same spelling `MAKER_PROJECTS` in `lib/site-chrome.ts` uses.
  */
 export const SPONSORS: Sponsor[] = [
   {
     name: "Preline",
     login: "preline",
     web: "https://preline.co",
+    mark: "preline",
     since: "2026-08",
+    tier: "website",
+  },
+  {
+    name: "cilo",
+    login: "htmlstreamofficial",
+    web: "https://cilo.sh",
+    mark: "cilo",
+    since: "2026-12",
     tier: "website",
   },
 ]

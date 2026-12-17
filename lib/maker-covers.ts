@@ -1,7 +1,7 @@
 import type { StaticImageData } from "next/image"
 
 import cilo from "@/public/maker/cilo.png"
-import overflow from "@/public/maker/overflow.png"
+import overflow from "@/public/maker/overflow.jpg"
 import preline from "@/public/maker/preline.png"
 
 /**
@@ -24,7 +24,10 @@ import preline from "@/public/maker/preline.png"
  * pictures. A project with no entry here gets a card without one.
  *
  * Overflow's is the card of its isometric page, the page its link opens
- * (`page` in `MAKER_PROJECTS`), not the front page's.
+ * (`page` in `MAKER_PROJECTS`), not the front page's: `/img/links/isometric.jpg`
+ * on overflow.design, copied as the JPEG it publishes rather than re-encoded.
+ * It was swapped on 17 Dec 2026 for the light card that page took on 14 Dec,
+ * which replaced the dark one with the search bar.
  *
  * cilo's is the exception: it publishes no `og:image` yet, so its card is its
  * own landing page, the hero and the top of its component cards, captured at

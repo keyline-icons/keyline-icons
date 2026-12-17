@@ -4,6 +4,7 @@ import Link from "next/link"
 
 import {
   GitHubLogo,
+  MAKER_LOGOS,
   MakerMark,
   MakerSoon,
   NpmLogo,
@@ -1028,39 +1029,51 @@ export default async function Page() {
               that tier makes necessary.
 
               The tier was published before this existed, so the promise was
-              live with nowhere to keep it. It is a list rather than a logo wall
-              because a wall of one logo looks worse than a sentence, and
-              because the set is drawn in keylines: a row of full-colour company
-              marks under a page arguing for consistent weight would be the one
-              thing on it that ignores its own rule.
+              live with nowhere to keep it. Each sponsor is its mark and its
+              name, a step above the card's own sentence. They were muted 14px
+              text links until 17 Dec 2026, and read as a footnote: a place on
+              the site that nobody notices is not the place the tier sells.
+
+              The marks are the one-ink forms in `MAKER_LOGOS`, in the text's
+              own colour, not each company's full-colour logo. The set is drawn
+              in keylines, and a row of coloured marks under a page arguing for
+              consistent weight would be the one thing on it that ignores its
+              own rule. A sponsor with no mark there stands by name alone.
 
               It renders when empty rather than hiding, so the slot is visibly
               real. A section that appears only once someone has paid asks
               people to trust a promise they cannot see being kept.
             */}
-            <div className="flex flex-col gap-2 border-t pt-6 text-sm">
-              <p className="font-medium text-foreground">Sponsors</p>
+            <div className="flex flex-col gap-4 border-t pt-6">
+              <p className="text-sm font-medium text-foreground">Sponsors</p>
               {sponsors.length === 0 ? (
-                <p className="text-muted-foreground">
+                <p className="text-sm text-muted-foreground">
                   Nobody yet. Yours would be the first name here.
                 </p>
               ) : (
-                <ul className="flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
-                  {sponsors.map((sponsor) => (
-                    <li key={sponsor.login}>
-                      <a
-                        href={sponsorHref(sponsor)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="underline underline-offset-2 hover:text-foreground"
-                      >
-                        {sponsor.name}
-                        <span className="sr-only">
-                          {" (opens in a new tab)"}
-                        </span>
-                      </a>
-                    </li>
-                  ))}
+                <ul className="flex flex-wrap gap-x-8 gap-y-4">
+                  {sponsors.map((sponsor) => {
+                    const Mark = sponsor.mark
+                      ? MAKER_LOGOS[sponsor.mark]
+                      : undefined
+
+                    return (
+                      <li key={sponsor.login}>
+                        <a
+                          href={sponsorHref(sponsor)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center gap-2.5 text-xl font-medium text-foreground transition-colors hover:text-muted-foreground"
+                        >
+                          {Mark && <Mark className="size-7 shrink-0" />}
+                          {sponsor.name}
+                          <span className="sr-only">
+                            {" (opens in a new tab)"}
+                          </span>
+                        </a>
+                      </li>
+                    )
+                  })}
                 </ul>
               )}
             </div>
