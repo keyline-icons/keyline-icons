@@ -10,10 +10,11 @@ import { CLI_PACKAGE, MCP_PACKAGE, REACT_PACKAGE } from "@/lib/icon-code"
  *
  * Built the way `repoStars` in `lib/github.ts` is, for the same reasons:
  * server-side so the number is in the HTML at first paint and costs the browser
- * nothing, `revalidate` so the whole site spends a handful of calls an hour
+ * nothing, `revalidate` so the whole site spends a handful of calls a day
  * rather than one per visit, and never throwing, because a download count is
- * not worth a 500. The landing page already revalidates hourly for the star
- * count in the bar, so this adds no renders.
+ * not worth a 500. A day matches the star count in the bar, which is why it is
+ * not an hour (see `repoStars`): a shorter timer here would set the landing
+ * page rebuilding on it instead.
  *
  * `null` for any failure, including one package of three. A partial sum would
  * be a number that looks right and is quietly low, and the badge simply not
@@ -86,7 +87,7 @@ async function downloads(period: string, name: string): Promise<number | null> {
   try {
     const response = await fetch(
       `https://api.npmjs.org/downloads/point/${period}/${name}`,
-      { next: { revalidate: 3600 } }
+      { next: { revalidate: 86400 } }
     )
 
     if (!response.ok) return null

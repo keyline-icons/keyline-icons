@@ -11,10 +11,12 @@ import { SiteNavBar } from "@/components/site-nav-bar"
  * can be server-rendered: they are in the first paint, they cost the browser no
  * request, and neither can arrive late and shift the controls beside it.
  *
- * Doing it here rather than in each page keeps the calls in one place. Four
- * pages render a bar, `repoStars` caches for an hour across all of them and
- * `loadIcons` is memoised per request, so this is one GitHub call an hour for
- * the site and no extra disk read at all.
+ * Doing it here rather than in each page keeps the calls in one place. Most
+ * pages render a bar, `repoStars` caches for a day across all of them and
+ * `loadIcons` is memoised per request, so this is one GitHub call a day for
+ * the site and no extra disk read at all. Every page that renders the bar
+ * inherits that day as its own rebuild timer; `repoStars` says why it is not
+ * an hour.
  *
  * The pages are unchanged by any of it: they still render `<SiteNav />`.
  */

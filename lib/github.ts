@@ -14,7 +14,7 @@ import { SET_REPO_SLUG } from "@/lib/site-chrome"
  * is a fresh call, `revalidate` does not survive a restart and is not shared
  * between two servers, so a few reloads across a few dev servers spend the 60
  * an IP is allowed and the number disappears from localhost for the rest of the
- * hour. Deployed, one call an hour per region is nowhere near it.
+ * hour. Deployed, one call a day per region is nowhere near it.
  *
  * Server-side on purpose. A count fetched in the browser is one more request on
  * every page load, it arrives after the first paint and shifts the bar when it
@@ -33,11 +33,20 @@ export async function repoStars(): Promise<number | null> {
       `https://api.github.com/repos/${SET_REPO_SLUG}`,
       {
         headers: { Accept: "application/vnd.github+json" },
-        // One call an hour across the whole site, shared by every page that
+        // One call a day across the whole site, shared by every page that
         // renders the bar. Without this each request would spend one of the 60
         // anonymous calls the IP is allowed per hour, and a burst of traffic
         // would rate-limit the count away for the rest of it.
-        next: { revalidate: 3600 },
+        //
+        // A day, not an hour, because this timer is not the fetch's alone:
+        // every page that renders the bar inherits it. On Vercel such a page
+        // is stored, then rebuilt and stored again in full on the first visit
+        // after the timer runs out. Hourly, that was about 1.8K rebuilds every
+        // 12 hours across the bar's pages, and the largest line on the bill
+        // (ISR writes, $7.59 of $24.37 for Nov 2026), to move a number that
+        // gains a few stars a day. Not "once per deploy" either: the count
+        // would then freeze through any stretch without one.
+        next: { revalidate: 86400 },
       }
     )
 
