@@ -124,6 +124,17 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.9.0
+56 new icons, taking the set to 2,702 names and 21,616 SVGs.
+
+* Signs: the shop front with a check, a minus, a plus and a cross, the filter with a check, a minus and a plus, the database with a pen and with a person, the envelope with a ban sign and with a key, the message bubble with an alert and with a star, the link with a check, a bookmark with a heart, a house and two people with a padlock, and a cog with a play button
+* Drawn in dashes: a circle with an arrow in each of eight directions, a square with a check, a cross and struck off, a file alone and with a plus, and a clock
+* AI at work: a bookmark, a text file, a music note and a pipette, each with sparkles
+* Struck off: the envelope, the paper plane, the paperclip, a speaking person and the wheelchair
+* And more: a cooker hood, a dishwasher, a multicooker, a set-top box, a screen beside a phone, two meshing gears, the cloud with a wifi signal, the globe with a minus, the camera with an arrow up, the microphone with an alert, a clipboard with a magnifier, paragraph spacing, a transcript, the type sign with a plus and a person beside angle brackets
+
+Also redrawn: 93 drawings, all in sharp corners. Where two lines met at a corner they now run through it as one, on the file and sticky-note folds, the trucks and a few more, and the black fold of the sharp file duotones stays inside the grey.
+
 3.8.0
 37 new icons, taking the set to 2,646 names and 21,168 SVGs.
 
@@ -174,16 +185,6 @@ Also redrawn: 83 drawings now fill the face their outline closes, among them the
 * Music and video: a single note, in a square and with a plus for a playlist, an artist, the speaker turned low in a circle, and video, a speaker and a clapperboard crossed out
 * Design apps: line ends with a dot, a diamond and a triangle, the scale tool, tangent handles, a circle's vector nodes, type on a path, justify start, centre and end, and the table's inner borders one way at a time
 * And more: a coin, a student, the copyright mark, a classic computer, the ethernet port, a d-pad, a stack of files, a clock fading, history paused, an inbox all done, and the heart and the diff mark in a square and a circle
-
-3.2.0
-213 new icons, taking the set to 2,380 names and 19,040 SVGs.
-
-* Mail and Time: mail with an arrow each way, an alert, a cog, a search, a shield and an asterisk, mail forwarded, inboxes, a bell snoozed with a Z, and calendars with an alert, a cog, a lock, a pen, a question, a search, a star and a person
-* Layout and Text: the table's borders one edge at a time, four columns, two rows, fit to width and height, the space between, lower case, the pilcrow both ways and vertical type
-* Security and devices: a password field, a security key, locks checked, timed and added, shields for settings, search and a site, a circuit board, a fax, the serial port, and the printer, router, database and gamepad crossed out
-* And more: seven faces, an abacus, a lotus, a wreath, a hockey puck and a court, a piano, a gearbox, an IV bag, a ceiling lamp, a signpost, a spiral and puzzle pieces
-
-Also redrawn: 63 drawings. The person stands 20 tall so every sign on it centres, the star sits on 22 by 22, and undo and redo open out to 20 wide. brush-plus and brush-minus leave the set.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -784,6 +785,17 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.9.0
+56 new icons, taking the set to 2,702 names and 21,616 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Signs: the shop front with a check, a minus, a plus and a cross, the filter with a check, a minus and a plus, the database with a pen and with a person, the envelope with a ban sign and with a key, the message bubble with an alert and with a star, the link with a check, a bookmark with a heart, a house and two people with a padlock, and a cog with a play button
+* Drawn in dashes: a circle with an arrow in each of eight directions, a square with a check, a cross and struck off, a file alone and with a plus, and a clock
+* AI at work: a bookmark, a text file, a music note and a pipette, each with sparkles
+* Struck off: the envelope, the paper plane, the paperclip, a speaking person and the wheelchair
+* And more: a cooker hood, a dishwasher, a multicooker, a set-top box, a screen beside a phone, two meshing gears, the cloud with a wifi signal, the globe with a minus, the camera with an arrow up, the microphone with an alert, a clipboard with a magnifier, paragraph spacing, a transcript, the type sign with a plus and a person beside angle brackets
+
+Also redrawn: 93 drawings, all in sharp corners. Where two lines met at a corner they now run through it as one, on the file and sticky-note folds, the trucks and a few more, and the black fold of the sharp file duotones stays inside the grey. The vectors were swapped inside the existing sets, so their instances update in place.
+
 v3.8.0
 37 new icons, taking the set to 2,646 names and 21,168 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -827,23 +839,6 @@ v3.4.0
 * Storage and devices: the hard drive with a plus, a cross, a tick and an alert, a monitor with an alert, a phone with a tick and with a plus, a database joined to a network, a memory card and a classic game pad on its cord
 * The road and the sky: a cable car, a car battery, the hazard switch and a headlight; the moon rising and setting, a windsock and a flag on a hill
 * And more: an alarm clock and a clock with an alert, a stopwatch, a light bulb, a bin and a house crossed out, a house with an alert, a padlock with a cross, a shield with a bolt, a microphone with a plus and with a cross, a film reel, a bot with a plus, a person and a page with a question mark, a folder with an arrow out and a dashed folder, a pull request ticked, a right click menu, a bag and a trolley with a minus, a fast trainer, a ball with speed lines, a volleyball, a smoke alarm, a drill, a fence and a virus
-
-v3.3.0
-49 new icons, taking the set to 2,429 names and 19,432 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Music and video: a single note, in a square and with a plus for a playlist, an artist, the speaker turned low in a circle, and video, a speaker and a clapperboard crossed out
-* Design apps: line ends with a dot, a diamond and a triangle, the scale tool, tangent handles, a circle's vector nodes, type on a path, justify start, centre and end, and the table's inner borders one way at a time
-* And more: a coin, a student, the copyright mark, a classic computer, the ethernet port, a d-pad, a stack of files, a clock fading, history paused, an inbox all done, and the heart and the diff mark in a square and a circle
-
-v3.2.0
-213 new icons, taking the set to 2,380 names and 19,040 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link; brush-plus and brush-minus leave the set.
-
-* Mail and Time: mail with an arrow each way, an alert, a cog, a search, a shield and an asterisk, mail forwarded, inboxes, a bell snoozed with a Z, and calendars with an alert, a cog, a lock, a pen, a question, a search, a star and a person
-* Layout and Text: the table's borders one edge at a time, four columns, two rows, fit to width and height, the space between, lower case, the pilcrow both ways and vertical type
-* Security and devices: a password field, a security key, locks checked, timed and added, shields for settings, search and a site, a circuit board, a fax, the serial port, and the printer, router, database and gamepad crossed out
-* And more: seven faces, an abacus, a lotus, a wreath, a hockey puck and a court, a piano, a gearbox, an IV bag, a ceiling lamp, a signpost, a spiral and puzzle pieces
-
-Also redrawn: 63 drawings, the person family among them, now 20 tall so every sign on it centres. The vectors were swapped inside the existing sets, so their instances pick the new drawings up.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
