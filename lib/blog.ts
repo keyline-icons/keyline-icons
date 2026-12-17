@@ -8299,6 +8299,315 @@ const REACT_NATIVE_ICONS: BlogPost = {
   ],
 }
 
+export const BLOG_NEXTJS_THUMBNAIL_ICON_NAMES = [
+  "camera",
+  "server",
+  "code",
+  "file-code",
+  "package",
+  "image",
+  "zap",
+  "gauge",
+  "terminal",
+  "braces",
+  "globe",
+  "monitor",
+  "download",
+  "images",
+  "box",
+  "rocket",
+] as const
+
+export const BLOG_NEXTJS_STYLES_ICON_NAMES = [
+  "camera",
+  "server",
+  "code",
+  "image",
+  "package",
+] as const
+
+const NEXTJS_ICONS: BlogPost = {
+  /* A guide, so no `version`. Every byte count comes from one throwaway
+     Next.js 16.3.6 app built with Turbopack on 17 Dec 2026: a page with one
+     button, an icon rendered from a Server Component, from a Client
+     Component and passed from one into the other, each measured against the
+     same page with no icon, in `next build` and in `next dev`; and a grid of
+     500 icons inline against the same 500 as `<img>`. What each package does
+     in a Server Component is read off its published files that day:
+     lucide-react 1.94.0's `Icon.mjs` and `context.mjs` open with
+     "use client", Phosphor 2.1.10's README sends Server Components to its
+     `/ssr` entry. The list of optimized packages is Next's own default in
+     `next/dist/server/config.js`, and the `?dpl=` behaviour is
+     `generateImgAttrs` in `next/dist/shared/lib/get-img-props.js`. One URL,
+     re-read each year, the year in the title and never in the slug. */
+  slug: "nextjs-icons",
+  title: "How to use icons in Next.js (2026): Server Components and bundle size",
+  description:
+    "What an icon costs in the Next.js App Router, measured: 0 bytes from a " +
+    "Server Component, which icon packages ship client code anyway, and grids.",
+  standfirst:
+    "Every number here comes from one small Next.js 16.3.6 app, built with " +
+    "Turbopack on 17 December 2026.",
+  kind: "guide",
+  cover: {
+    logos: [
+      { name: "Lucide", src: "/blog/nextjs-icons/logos/lucide.svg" },
+      { name: "Heroicons", src: "/blog/nextjs-icons/logos/heroicons.svg" },
+      { name: "Phosphor", src: "/blog/nextjs-icons/logos/phosphor.svg" },
+      { name: "Tabler Icons", src: "/blog/nextjs-icons/logos/tabler.svg" },
+      { name: "Keyline Icons", src: "/logo/logo.svg" },
+    ],
+    image: { src: "/blog/nextjs-icons/cover.png", width: 1200, height: 670 },
+    bare: true,
+  },
+  date: "2026-12-17",
+  updated: "2026-12-17",
+  readingMinutes: 4,
+  thumbnail: BLOG_NEXTJS_THUMBNAIL_ICON_NAMES,
+  keywords: [
+    "icons in next js",
+    "how to use icons in next js",
+    "next js icons",
+    "react icons in next js",
+    "lucide icons in next js",
+    "svg icons in next js",
+    "server components icons",
+    "optimizePackageImports",
+    "next/image svg",
+  ],
+  body: [
+    {
+      kind: "p",
+      text:
+        "Render icons from Server Components and they cost the browser " +
+        "nothing: the drawing arrives as markup in the HTML, and no icon code " +
+        "comes with it. In a production build, one icon on a Server Component " +
+        "page added 0 bytes of JavaScript. The same icon inside a Client " +
+        "Component added 698 bytes, and in `next dev` that Client Component loaded " +
+        "4.6 MB, every icon in the package's file.",
+    },
+    {
+      kind: "p",
+      text:
+        "So where an icon renders matters more than which package draws it, " +
+        "with one exception: some packages draw every icon with client code " +
+        "before you write a line.",
+    },
+
+    { kind: "h2", text: "Some packages are client code wherever you put them", id: "packages" },
+    {
+      kind: "table",
+      head: ["Package", "In a Server Component", "On Next's optimized list", "Weekly downloads"],
+      rows: [
+        [
+          {
+            text: "lucide-react",
+            href: "https://lucide.dev",
+            logo: "/blog/nextjs-icons/logos/lucide.svg",
+          },
+          "Markup, plus client code",
+          "Yes",
+          "153,086,428",
+        ],
+        [
+          {
+            text: "@heroicons/react",
+            href: "https://heroicons.com",
+            logo: "/blog/nextjs-icons/logos/heroicons.svg",
+          },
+          "Markup only",
+          "Yes",
+          "6,627,360",
+        ],
+        [
+          {
+            text: "@phosphor-icons/react",
+            href: "https://phosphoricons.com",
+            logo: "/blog/nextjs-icons/logos/phosphor.svg",
+          },
+          "Only from `@phosphor-icons/react/ssr`",
+          "No",
+          "9,277,811",
+        ],
+        [
+          {
+            text: "@tabler/icons-react",
+            href: "https://tabler.io/icons",
+            logo: "/blog/nextjs-icons/logos/tabler.svg",
+          },
+          "Markup only",
+          "Yes",
+          "5,933,948",
+        ],
+        [
+          {
+            text: "@keyline-icons/react",
+            href: "/install",
+            logo: "/logo/logo.svg",
+          },
+          "Markup only",
+          "No",
+          "15,459",
+        ],
+      ],
+    },
+    {
+      kind: "list",
+      items: [
+        "`lucide-react` 1.94 marks the one component that draws all its icons " +
+          "`\"use client\"`, for the provider that sets a default size and " +
+          "colour. So in the App Router every Lucide icon renders through a " +
+          "Client Component: that component's code goes to the browser and " +
+          "runs there, even on a page with nothing else to run.",
+        "`@phosphor-icons/react` reads its defaults from React context, which " +
+          "Server Components can't use. Its README sends them to " +
+          "`@phosphor-icons/react/ssr`, whose icons can't take those defaults.",
+        "`@heroicons/react` and `@tabler/icons-react` are plain functions that " +
+          "return an `<svg>`, and Next.js rewrites their imports to one file " +
+          "per icon.",
+        "Keyline's icons are plain functions too, with no context and no " +
+          "`\"use client\"`. They come in stroke, two-tone, duotone and fill, " +
+          "each with rounded or sharp corners, under the same names. Each style is one " +
+          "file, which a production build cuts down to the icons a page uses.",
+      ],
+    },
+    {
+      kind: "p",
+      text:
+        "Downloads are npm's own count for 10 to 16 December 2026.",
+    },
+
+    { kind: "h2", text: "A Server Component sends the drawing, not the code", id: "server-components" },
+    {
+      kind: "p",
+      text:
+        "The test page was one button with a camera on it, built three ways " +
+        "with `@keyline-icons/react`. Each cell is JavaScript the browser " +
+        "downloaded beyond the same page with no icon:",
+    },
+    {
+      kind: "table",
+      head: ["Where the icon renders", "Production build", "next dev"],
+      rows: [
+        ["In a Server Component", "0 bytes", "0 bytes"],
+        ["In a Client Component", "698 bytes, 368 gzipped", "4.6 MB"],
+        ["In a Server Component, passed to a Client Component", "14 bytes", "49 bytes"],
+      ],
+    },
+    {
+      kind: "p",
+      text:
+        "The last row is the one to copy. A Client Component that needs an " +
+        "icon takes it as a prop, and the Server Component above it draws it:",
+    },
+    {
+      kind: "code",
+      code:
+        `// app/page.tsx, a Server Component\n` +
+        `import { Camera } from "@keyline-icons/react"\n` +
+        `import { ToggleButton } from "./toggle-button"\n` +
+        `\n` +
+        `export default function Page() {\n` +
+        `  return <ToggleButton icon={<Camera size={16} />} />\n` +
+        `}\n` +
+        `\n` +
+        `// app/toggle-button.tsx\n` +
+        `"use client"\n` +
+        `import { useState, type ReactNode } from "react"\n` +
+        `\n` +
+        `export function ToggleButton({ icon }: { icon: ReactNode }) {\n` +
+        `  const [on, setOn] = useState(false)\n` +
+        `  return (\n` +
+        `    <button type="button" onClick={() => setOn(!on)}>\n` +
+        `      {icon}\n` +
+        `      {on ? "On" : "Off"}\n` +
+        `    </button>\n` +
+        `  )\n` +
+        `}`,
+    },
+    {
+      kind: "p",
+      text:
+        "The button still toggles. The camera arrives already drawn, and the " +
+        "button's own file never imports an icon package.",
+    },
+
+    { kind: "h2", text: "next dev loads the whole file", id: "next-dev" },
+    {
+      kind: "p",
+      text:
+        "A production build drops every icon a page doesn't use. `next dev` " +
+        "doesn't, so a Client Component that imports one icon loads the whole " +
+        "file it lives in. For Keyline's stroke style that is 2,702 icons and " +
+        "4.6 MB, for one camera. None of it reaches your users, but every " +
+        "reload while you work carries it.",
+    },
+    {
+      kind: "p",
+      text:
+        "Next.js fixes this for the packages on its `optimizePackageImports` " +
+        "list by pointing each import at the icon's own file. Lucide, " +
+        "Heroicons, Tabler and react-icons are on it. Adding a package in " +
+        "`next.config.ts` only helps when it publishes a file per icon. The " +
+        "prop above makes the list irrelevant: the Client Component imports " +
+        "nothing.",
+    },
+    {
+      kind: "figure",
+      figure: {
+        kind: "styles",
+        names: BLOG_NEXTJS_STYLES_ICON_NAMES,
+        caption:
+          "One import path per style, from `@keyline-icons/react` to " +
+          "`@keyline-icons/react/fill`, and one file behind each.",
+      },
+    },
+
+    { kind: "h2", text: "A grid of icons arrives twice", id: "grids" },
+    {
+      kind: "p",
+      text:
+        "Everything a Server Component renders is in the page twice: once as " +
+        "HTML, and once in the data Next.js reads to take the page over in " +
+        "the browser. One icon won't notice. A grid of 500 inline icons came " +
+        "to 657 KB of HTML, 53 KB gzipped, with every icon's outline in it " +
+        "twice. The same 500 as `<img>` tags pointing at SVG files came to " +
+        "189 KB, 16 KB gzipped.",
+    },
+    {
+      kind: "p",
+      text:
+        "An `<img>` can't take the colour of the text around it, so it suits " +
+        "a gallery or a picker, not a button. Use a plain `<img>` for those " +
+        "files rather than `next/image`. `next/image` serves an SVG as it is " +
+        "anyway, and on Vercel it adds `?dpl=` and the deployment's ID to the " +
+        "address. Every deploy gives every image a new address, and image " +
+        "search loses track of them. This site's icon pages moved to a plain " +
+        "`<img>` on 29 November 2026 for that reason.",
+    },
+
+    { kind: "h2", text: "Getting it", id: "getting-it" },
+    {
+      kind: "link",
+      href: "/install",
+      label: "Install the React package",
+      text: "One command, the import path for each style, and the shadcn/ui setup.",
+    },
+    {
+      kind: "link",
+      href: "/blog/shadcn-ui-icon-library",
+      label: "Change the shadcn/ui icon library",
+      text: "The field that picks it, and what the migrate command rewrites.",
+    },
+    {
+      kind: "link",
+      href: "/icons",
+      label: "Browse the icons",
+      text: "Every drawing, all four styles, both corner shapes.",
+    },
+  ],
+}
+
 export const BLOG_V290_THUMBNAIL_ICON_NAMES = [
   "rss",
   "bee",
@@ -10256,6 +10565,7 @@ const RELEASE_3_5_0: BlogPost = {
 }
 
 export const BLOG_POSTS: readonly BlogPost[] = [
+  NEXTJS_ICONS,
   SHADCN_ICON_LIBRARY,
   REACT_NATIVE_ICONS,
   LUCIDE_ALTERNATIVES,
