@@ -22,6 +22,30 @@ import {
   SITE_FOOTER_COLUMNS,
   SITE_LEGAL_LINKS,
 } from "@/lib/site-chrome"
+import { STYLE_PAGES, styleHref } from "@/lib/style-pages"
+
+/**
+ * The two style pages, listed under Categories in the Product column.
+ *
+ * The footer is on every page, so this is the one link to them that every page
+ * passes, with the search each one answers as its words. Until 17 Dec 2026 the
+ * landing page and the 42 shelves were all that linked them.
+ *
+ * Not rows in `SITE_LINKS`, for the reason the shelves are not: the sitemap
+ * derives them from `STYLE_PAGES`, dated by the newest drawing in the style,
+ * and a row there would list them twice. No `/styles` hub either, while there
+ * are two: a page of two links is thinner than the footer that already holds
+ * them.
+ */
+const STYLE_LINKS = STYLE_PAGES.map((page) => ({
+  href: styleHref(page),
+  label: page.heading,
+}))
+
+const withStyleLinks = (links: readonly { href: string; label: string }[]) =>
+  links.flatMap((link) =>
+    link.href === "/categories" ? [link, ...STYLE_LINKS] : [link]
+  )
 
 /**
  * The set's own accounts, the fourth column.
@@ -149,7 +173,7 @@ export function SiteFooter() {
           >
             {SITE_FOOTER_COLUMNS.map((column) => (
               <FooterColumn key={column.title} title={column.title}>
-                {column.links.map((link) => (
+                {withStyleLinks(column.links).map((link) => (
                   <li key={link.href}>
                     <Link href={link.href} prefetch={false} className={LINK}>
                       {link.label}

@@ -20,6 +20,7 @@ import { searchSuggestions } from "@/lib/search-suggestions"
 import { pageMetadata } from "@/lib/seo"
 import { IconLibrary } from "@/components/icon-library"
 import { SET_LICENSE, SET_TAGLINE } from "@/lib/site-chrome"
+import { STYLE_PAGES, styleHref as stylePageHref } from "@/lib/style-pages"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { StarPrompt } from "@/components/star-prompt"
@@ -410,6 +411,26 @@ export default async function Page({
           >
             Browse by category
           </Link>
+          .
+        </p>
+        {/*
+          The style pages, the same way. Until 17 Dec 2026 the grid, the page
+          a style is chosen on, never linked to either of them; the anchor
+          text is the search each page is for.
+        */}
+        <p className="mt-2 text-center text-sm text-muted-foreground">
+          Looking for one style?{" "}
+          {STYLE_PAGES.map((page, at) => (
+            <span key={page.slug}>
+              {at > 0 && " or "}
+              <Link
+                href={stylePageHref(page)}
+                className="underline underline-offset-2 transition-colors hover:text-foreground"
+              >
+                {at === 0 ? page.heading : `${page.phrase} icons`}
+              </Link>
+            </span>
+          ))}
           .
         </p>
         <p className="mt-2 text-center text-sm text-muted-foreground">

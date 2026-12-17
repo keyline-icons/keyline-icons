@@ -12,7 +12,7 @@
  * same shape plus a `node:fs` import at the top of its module. The dock is a
  * client component and cannot pull that in even for a type.
  */
-import type { BrowserIcon, Style } from "@/components/glyph"
+import type { BrowserIcon, Corners, Style } from "@/components/glyph"
 import { STYLES } from "@/components/glyph"
 import { componentName, importPath } from "@/lib/icon-code"
 import { aliasesFor, categoryOf } from "@/lib/icon-taxonomy"
@@ -25,12 +25,19 @@ export const ICONS_SEGMENT = "/icons"
 export const iconHref = (name: string) => `${ICONS_SEGMENT}/${name}`
 
 /**
- * One drawing as a standalone file, served by `app/svg/[style]/[file]`. What
- * the icon page's styles row and the sitemap's image entries point at, so that
- * image search has a file to index where the page itself draws inline SVG.
+ * One drawing as a standalone file, served by `app/svg/[style]/[file]`, or
+ * `app/svg/sharp/[style]/[file]` for the sharp twin. What the icon page's
+ * styles rows and the sitemap's image entries point at, so that image search
+ * has a file to index where the page itself draws inline SVG.
+ *
+ * Sharp takes a folder rather than a `-sharp` suffix: a suffix could collide
+ * with a name that ends in one, a folder cannot.
  */
-export const iconSvgHref = (name: string, style: string) =>
-  `/svg/${style}/${name}.svg`
+export const iconSvgHref = (
+  name: string,
+  style: string,
+  corners: Corners = "regular"
+) => `/svg/${corners === "sharp" ? "sharp/" : ""}${style}/${name}.svg`
 
 /**
  * Tiles per page of the grid at `/icons`. Here rather than in the browser
@@ -62,6 +69,10 @@ export const gridPageHref = (page: number) =>
 /** The styles this drawing actually has, in weight order. */
 export const stylesOf = (icon: Pick<BrowserIcon, "art">): Style[] =>
   STYLES.filter((style) => icon.art[style])
+
+/** The styles this drawing has a sharp twin of, in the same order. */
+export const sharpStylesOf = (icon: Pick<BrowserIcon, "sharp">): Style[] =>
+  STYLES.filter((style) => icon.sharp?.[style])
 
 /**
  * "stroke, duotone and fill" — an Oxford-less list, because it is read as
@@ -567,6 +578,16 @@ export function iconFaq(icon: BrowserIcon, all: BrowserIcon[]): IconQuestion[] {
   const name = icon.name
   const styles = stylesOf(icon)
   const missing = STYLES.filter((style) => !icon.art[style])
+  const sharp = sharpStylesOf(icon)
+  // Before 17 Dec 2026 sharp was on the icon page only as the panel's switch
+  // label: no sentence, no picture, so the page answered nothing for "sharp
+  // <name> icon". Said here because this answer is also the `FAQPage` markup.
+  const sharpLine =
+    sharp.length === 0
+      ? ``
+      : sharp.length === styles.length
+        ? ` Each one also comes with sharp corners, shown under Styles.`
+        : ` The ${listOf(sharp)} also come with sharp corners, shown under Styles.`
   const aliases = aliasesFor(icon.base)
   const category = categoryOf(icon.base)
   const usage = usageOf(icon.base)
@@ -591,12 +612,13 @@ export function iconFaq(icon: BrowserIcon, all: BrowserIcon[]): IconQuestion[] {
     {
       question: `What styles does the ${name} icon come in?`,
       answer:
-        missing.length === 0
+        (missing.length === 0
           ? `All four: stroke, two-tone, duotone and fill. They are drawn from the same geometry, so swapping style never moves anything.`
           : `${listOf(styles.map((style, at) => (at === 0 ? `${style[0].toUpperCase()}${style.slice(1)}` : style)))}. ` +
             `There ${missing.length > 1 ? "are" : "is"} no ${norListOf(missing)} ` +
             `drawing${missing.length > 1 ? "s" : ""} of this one: a filled style needs an enclosed area, ` +
-            `either in the glyph itself or from a square or circle container.`,
+            `either in the glyph itself or from a square or circle container.`) +
+        sharpLine,
     },
     containerQuestion(icon, family),
   ]

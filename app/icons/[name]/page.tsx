@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 
 import { ArrowLeft } from "@/components/icons"
 import { BrandMark } from "@/components/brand-mark"
+import type { Corners, Style } from "@/components/glyph"
 import { CopyName } from "@/components/copy-name"
 import { DesignFileLinks } from "@/components/design-file-links"
 import { Faq } from "@/components/faq"
@@ -39,6 +40,7 @@ import {
   listOf,
   relatedIcons,
   relatedOrder,
+  sharpStylesOf,
   stylesOf,
 } from "@/lib/icon-pages"
 import { categoryHref, categoryPageOf } from "@/lib/icon-categories"
@@ -47,6 +49,8 @@ import { paperFileForCategory } from "@/lib/paper-files"
 import { authorsOf, isNewSince, loadIcons, type Icon } from "@/lib/icons"
 import { iconJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_LICENSE, SET_TITLE } from "@/lib/site-chrome"
+import { styleHref, stylePageOf } from "@/lib/style-pages"
+import { cn } from "@/lib/utils"
 
 /**
  * A page per drawing, which this site deliberately did not have.
@@ -127,6 +131,66 @@ function Section({
       )}
       <div className="mt-6">{children}</div>
     </section>
+  )
+}
+
+/**
+ * One style of the drawing as an image file, in one corner treatment.
+ *
+ * Two-tone and duotone link to their own pages. Until 17 Dec 2026 those pages
+ * were linked from the landing page and the 42 shelves only, while every icon
+ * page showed both styles and pointed nowhere: some 2,700 pages about the
+ * style, none passing a link to the page that ranks for it. Stroke and fill
+ * have no page, so their tiles stay pictures.
+ */
+function StyleTile({
+  name,
+  style,
+  corners,
+}: {
+  name: string
+  style: Style
+  corners: Corners
+}) {
+  const page = stylePageOf(style)
+  const tile = "flex flex-col items-center gap-3 rounded-lg bg-muted px-2 py-6"
+  const body = (
+    <>
+      {/* A plain `<img>`, not `next/image`: on Vercel that appends
+          `?dpl=<deployment>` to the address, so the image would change URL
+          with every deploy and never match the one the sitemap lists (seen
+          live, 29 Nov 2026). */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={iconSvgHref(name, style, corners)}
+        alt={`${name} icon, ${style} style${corners === "sharp" ? ", sharp corners" : ""}`}
+        width={48}
+        height={48}
+        loading="lazy"
+        decoding="async"
+        className="size-12 dark:invert"
+      />
+      <span
+        className={cn(
+          "text-sm text-muted-foreground",
+          page && "transition-colors group-hover:text-foreground"
+        )}
+      >
+        {style}
+      </span>
+    </>
+  )
+
+  if (!page) return <li className={tile}>{body}</li>
+  return (
+    <li>
+      <Link
+        href={styleHref(page)}
+        className={cn(tile, "group transition-colors hover:bg-muted-hover")}
+      >
+        {body}
+      </Link>
+    </li>
   )
 }
 
@@ -406,35 +470,41 @@ export default async function Page({
             set had never earned an image-search click when they were added
             (29 Nov 2026). Plain files, so their colour is fixed ink, inverted
             in dark mode; the interactive panel above stays the live drawing.
+
+            Sharp has its own row from 17 Dec 2026. Before it the page had the
+            word only as the panel's switch label and never showed the drawing,
+            so a search for a sharp icon had little here to find.
           */}
           <Section
             title="Styles"
-            description={`${icon.name} in each of the styles it is drawn in, as SVG files.`}
+            description={`${icon.name} in each of the styles it is drawn in, with rounded and with sharp corners, as SVG files.`}
           >
-            <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-              {stylesOf(icon).map((style) => (
-                <li
-                  key={style}
-                  className="flex flex-col items-center gap-3 rounded-lg bg-muted px-2 py-6"
-                >
-                  {/* A plain `<img>`, not `next/image`: on Vercel that appends
-                      `?dpl=<deployment>` to the address, so the image would
-                      change URL with every deploy and never match the one
-                      the sitemap lists (seen live, 29 Nov 2026). */}
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={iconSvgHref(icon.name, style)}
-                    alt={`${icon.name} icon, ${style} style`}
-                    width={48}
-                    height={48}
-                    loading="lazy"
-                    decoding="async"
-                    className="size-12 dark:invert"
-                  />
-                  <span className="text-sm text-muted-foreground">{style}</span>
-                </li>
-              ))}
-            </ul>
+            <div className="flex flex-col gap-6">
+              {(
+                [
+                  ["regular", "Rounded", stylesOf(icon)],
+                  ["sharp", "Sharp", sharpStylesOf(icon)],
+                ] as const
+              )
+                .filter(([, , styles]) => styles.length > 0)
+                .map(([corners, label, styles]) => (
+                  <div key={corners}>
+                    <h3 className="text-sm font-medium text-muted-foreground">
+                      {label}
+                    </h3>
+                    <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                      {styles.map((style) => (
+                        <StyleTile
+                          key={style}
+                          name={icon.name}
+                          style={style}
+                          corners={corners}
+                        />
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+            </div>
           </Section>
 
           {aliases.length > 0 && (

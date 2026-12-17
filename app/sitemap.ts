@@ -12,6 +12,7 @@ import {
   gridPageHref,
   iconHref,
   iconSvgHref,
+  sharpStylesOf,
   stylesOf,
 } from "@/lib/icon-pages"
 import { loadIcons, SET_RELEASES } from "@/lib/icons"
@@ -78,11 +79,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     lastModified: icon.history ? new Date(icon.history.updated) : lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.6,
-    // The page's styles row, as files image search can index: the drawings
-    // themselves are inline SVG, which it cannot (`app/svg/[style]/[file]`).
-    images: stylesOf(icon).map((style) =>
-      absoluteUrl(iconSvgHref(icon.name, style))
-    ),
+    // The page's styles rows, rounded then sharp, as files image search can
+    // index: the drawings themselves are inline SVG, which it cannot
+    // (`lib/icon-svg.ts`).
+    images: [
+      ...stylesOf(icon).map((style) =>
+        absoluteUrl(iconSvgHref(icon.name, style))
+      ),
+      ...sharpStylesOf(icon).map((style) =>
+        absoluteUrl(iconSvgHref(icon.name, style, "sharp"))
+      ),
+    ],
   }))
 
   /*
