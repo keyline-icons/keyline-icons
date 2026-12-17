@@ -84,8 +84,8 @@ The file is the icon's name as the site spells it, `circle-check` for
 in a production Metro bundle, `icons/check` adds under a kilobyte where the root
 import adds 1,004 KB. Expo strips unused icons from production builds from SDK
 54, where its docs still call that experimental; development builds and plain
-React Native keep them all. The per-icon paths are native only, because web
-bundlers already drop what nobody imports. Names renamed since 1.0 keep working
+React Native keep them all. `@keyline-icons/react` has the same paths, for web
+dev servers, which keep every icon too. Names renamed since 1.0 keep working
 from the style imports, not from a path of their own.
 
 **React Native 0.79 or Expo SDK 53, or newer.** The style entry points are

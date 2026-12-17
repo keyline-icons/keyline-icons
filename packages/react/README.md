@@ -91,6 +91,25 @@ over every knockout.
 **`sideEffects: false` and ESM.** Named imports from the single entry point
 tree-shake in any modern bundler, so an app importing three icons ships three.
 
+**One path per icon, for dev servers.** Tree-shaking happens in production
+builds only. A dev server serves the whole module a component imports, so
+`import { Check } from "@keyline-icons/react"` in a Client Component loads
+every stroke drawing into the browser, several megabytes, to show one. Each
+drawing also has a module of its own, under the style it belongs to:
+
+```tsx
+import { Check } from "@keyline-icons/react/icons/check"
+import { Folder } from "@keyline-icons/react/duotone/icons/folder"
+import { Bell } from "@keyline-icons/react/sharp/fill/icons/bell"
+```
+
+The file is the icon's name as the site spells it, `circle-check` for
+`CircleCheck`, and exports the drawing, its `Icon` twin and a default. The
+paths are the same as `@keyline-icons/react-native`'s. A production build ships
+the same bytes either way, and a Server Component sends the browser markup
+rather than the module, so the root import is fine in both. Names renamed since
+1.0 keep working from the style imports, not from a path of their own.
+
 **Generated, not written.** The components come from `icons/stroke/*.svg` via
 `pipeline/build-react.mjs`, which emits this package and the site's own module
 in one pass so the two cannot drift.

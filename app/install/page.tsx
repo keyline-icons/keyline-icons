@@ -321,6 +321,26 @@ export default async function Page() {
 <Check className="size-4" />
 <Plus size={16} />
 <Settings strokeWidth={1.5} />`}</Code>
+            {/*
+              A dev server serves the whole module an import names and drops
+              nothing, so the root import inside a `"use client"` component
+              loaded every stroke drawing into the browser under `next dev`:
+              3.1 MB of JavaScript for one icon (the 1.7 MB stroke module in
+              Turbopack's dev wrapping), against 19 KB from its own
+              path and 1.0 KB either way in a production build (Next 16.3.6,
+              Turbopack, measured 17 Dec 2026). A reader
+              who never learns the paths below exist pays that on every reload
+              without knowing why the page is slow.
+            */}
+            <p>
+              A production build keeps only the icons you import, and a Server
+              Component sends the browser none of the module. A dev server
+              keeps every icon, so in a Client Component, import each one from
+              its own path:
+            </p>
+            <Code>{`import { Check } from "@keyline-icons/react/icons/check"
+import { Folder } from "@keyline-icons/react/duotone/icons/folder"
+import { Bell } from "@keyline-icons/react/sharp/fill/icons/bell"`}</Code>
           </Section>
 
           {/*
