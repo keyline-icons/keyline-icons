@@ -274,7 +274,9 @@ export const CATEGORIES = [
     // shut: the fabric and fittings of a room, beside the doors and the blinds.
     // 3.4.0 (9 Dec 2026) added the smoke alarm, which a listing names among a stay's safety amenities, and
     // the fence round the garden, beside the brick wall.
-    match: /^(?:alarm-smoke|armchair|wardrobe|bubbles|lamp-ceiling|bubbles-sparkles|electric-kettle|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
+    // `cooker-hood`, `dishwasher` and `multicooker` joined on 17 Dec 2026 (3.9.0): kitchen machines,
+    // beside the oven, the microwave and the kettle.
+    match: /^(?:alarm-smoke|armchair|wardrobe|bubbles|lamp-ceiling|bubbles-sparkles|cooker-hood|dishwasher|electric-kettle|multicooker|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|stairs|toaster|towel-rack|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
     blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a wardrobe, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a hair dryer, a heater, an air vent, a safe, a smoke alarm, the garage, a fence, a sun lounger and a table outside.",
   },
   {
@@ -352,7 +354,9 @@ export const CATEGORIES = [
     // `card-sim-off`, `network` and `square-dashed-terminal` joined on 15 Dec 2026 (3.8.0): the SIM
     // struck off, a machine on its network line beside the router, and a terminal in a dashed square,
     // which Shapes would take by its first word if it were not anchored here first.
-    match: /^(?:binary|card-sim-off|circuit-board|computer-classic|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|network|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|serial-port-off|square-dashed-terminal|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
+    // `devices` and `set-top-box` joined on 17 Dec 2026 (3.9.0): a phone before a laptop, and the box
+    // under the television, beside `tv`.
+    match: /^(?:binary|card-sim-off|circuit-board|computer-classic|devices|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|network|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|set-top-box|serial-port-off|square-dashed-terminal|touchpad-mouse|touchpad-mouse-off)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
     blurb: "Phones, tablets, laptops, handsets, printers, keyboards, servers, a router and a network, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
   },
   {
@@ -383,7 +387,9 @@ export const CATEGORIES = [
     // the stack they redraw.
     label: "Text",
     match:
-      /^(?:baseline|case-lower|replace|type-fast|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
+      // `paragraph-spacing`, `transcript` and `type-plus` joined on 17 Dec 2026 (3.9.0): the space between
+      // paragraphs beside line-height, speech written out beside text-to-speech, and type with a plus.
+      /^(?:baseline|case-lower|paragraph-spacing|replace|transcript|type-fast|type-on-path|type-variable|type-vertical)$|^(bold|italic|underline|strikethrough|heading|pilcrow|kerning$|baseline-shift$|subscript$|superscript$|indent|letter-|line-height|text-|type$|type-(height|width|size|off|plus)$|square-type$|quote|language|slash$|case-(sensitive|upper)$|a-(?:arrow-(?:up|down)|text-cursor)$|spell-check$|type-outline$|whole-word$|input(-|$)|compact$|ampersand$|accent-grave$|colon$|semicolon$|comma$|hyphen$|pipe$|tilde$)/,
     blurb: "The quotation marks and the punctuation, the formatting marks, the case marks with the text-size arrows, the type size marks, kerning and the baseline shift, the letter at the cursor and the spell check, the slash, the alignment stack, vertical type, type on a path, text turned into a picture, a video, a song or a voice, and what sets a paragraph.",
   },
   {
@@ -410,7 +416,8 @@ export const CATEGORIES = [
     label: "Users",
     // `scan-user` joined on 20 Oct 2026 (2.1.0): scan-face's frame round a user, beside it.
     // `wheelchair-fast` joined on 15 Dec 2026 (3.8.0): the wheelchair in motion, beside it.
-    match: /^(user|square-user$|scan-(?:face|user)|contacts$|id-(?:card|badge)$|accessibility$|wheelchair(-fast)?$|fingerprint-pattern$|hat-glasses$)/,
+    // `wheelchair-off` joined on 17 Dec 2026 (3.9.0): the wheelchair struck off, beside them.
+    match: /^(user|square-user$|scan-(?:face|user)|contacts$|id-(?:card|badge)$|accessibility$|wheelchair(-fast|-off)?$|fingerprint-pattern$|hat-glasses$)/,
     blurb: "People, accounts, contacts, the ID card, a fingerprint, the incognito hat, the accessibility figure, the wheelchair, one at speed, and the signs that badge them.",
   },
   // Opened 14 Sep 2026 with the six faces of 1.0.0. NOT Users: `user` is an
@@ -644,9 +651,11 @@ export const CATEGORIES = [
     // upload and download (1.5.0) are a sync in either direction.
     // `connection`, its plural and `webhook` joined on 11 Oct 2026 (1.8.0): nodes
     // linked, beside `link` and `share`.
+    // `cog-play`, `cogs` and `cloud-wifi` joined on 17 Dec 2026 (3.9.0): the settings cog running
+    // and doubled, beside `cog`, and the cloud reached over wifi, beside its badged siblings.
     label: "Web",
     match:
-      /^(?:cog|cog-dot|iframe|iframe-off|tab)$|^(globe|link|unlink|share|navigation|home|house|search|settings|bookmark|wifi|cloud-(?:check|x|plus|alert|dot|off|arrow|backup|cog|package|play|shield|terminal|download|upload|search|network|sync|clock|signal)|earth$|connections?$|webhook$|nfc$|rss$)/,
+      /^(?:cog|cog-dot|cog-play|cogs|iframe|iframe-off|tab)$|^(globe|link|unlink|share|navigation|home|house|search|settings|bookmark|wifi|cloud-(?:check|x|plus|alert|dot|off|arrow|backup|cog|package|play|shield|terminal|download|upload|search|network|sync|clock|signal|wifi)|earth$|connections?$|webhook$|nfc$|rss$)/,
     blurb: "Globes and the earth, links, bookmarks, tabs and frames, connectivity, the RSS feed, cloud services, sync states and web-scoped actions.",
   },
   {

@@ -245,6 +245,10 @@ const SIZE_KNOWN = new Set([
   'speakers', 'train-front-tunnel',
   // 3.3.0: clapperboard is 20 x 20 and its -off paints the slash's 1..23, table-off's reason above.
   'clapperboard-off',
+  // 3.9.0: -off forms whose slash sets the box, table-off's reason above. square-dashed's 20 x 20
+  // frame and the speaking figure paint the slash's 1..23 in both corners; mail's 20 x 16 envelope
+  // only in sharp, where the butt corners put ink in all four corners and it reads as a square.
+  'mail-off', 'square-dashed-off', 'user-voice-off',
   // 3.3.0: the -start and -end pair's 20 x 22 with the bar moved to the middle. Symmetric both ways, its
   // four empty corners read as a circle's, layer-arrow-up's misreading; the pair is not flagged.
   'align-horizontal-justify-center',
