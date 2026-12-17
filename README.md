@@ -250,6 +250,8 @@ gets switched off. Run both locally.
 
 [Preline](https://preline.co), since August 2026.
 
+[cilo](https://cilo.sh), since December 2026.
+
 <!-- SPONSORS:end -->
 
 The set is free, has no paid tier, and is not getting one. Sponsorship pays for

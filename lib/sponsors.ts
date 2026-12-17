@@ -50,6 +50,11 @@ export type Sponsor = {
  * is fetched from. The library itself lives under a different org, so the two
  * do not match and that is not a mistake: this is who sponsors, not where the
  * code is.
+ *
+ * cilo has no organisation of its own on GitHub, so its `login` is
+ * `htmlstreamofficial`, the one its code is published under. With `web` set
+ * it only keys the list. The name is lower case because cilo writes it so,
+ * the same spelling `MAKER_PROJECTS` in `lib/site-chrome.ts` uses.
  */
 export const SPONSORS: Sponsor[] = [
   {
@@ -57,6 +62,13 @@ export const SPONSORS: Sponsor[] = [
     login: "preline",
     web: "https://preline.co",
     since: "2026-08",
+    tier: "website",
+  },
+  {
+    name: "cilo",
+    login: "htmlstreamofficial",
+    web: "https://cilo.sh",
+    since: "2026-12",
     tier: "website",
   },
 ]
