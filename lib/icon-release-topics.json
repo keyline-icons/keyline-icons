@@ -5930,6 +5930,16 @@
      ]
     }
    ]
+  },
+  "3.9.1": {
+   "title": "Import one icon at a time",
+   "sections": [
+    {
+     "title": "React",
+     "logo": "react",
+     "text": "Every icon in `@keyline-icons/react` now has a path of its own in every style, `/icons/check`, `/duotone/icons/folder`, `/sharp/fill/icons/bell`, the same paths `@keyline-icons/react-native` already had. A production build ships only the icons it imports either way, but a dev server loads the whole style a Client Component imports: under `next dev`, one icon from the root import loaded 3.1 MB of JavaScript, and from its own path 19 KB. Every import that worked in 3.9.0 resolves to the same component as before."
+    }
+   ]
   }
  }
 }
