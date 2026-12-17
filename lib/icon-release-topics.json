@@ -5631,6 +5631,305 @@
      ]
     }
    ]
+  },
+  "3.9.0": {
+   "title": "2,702 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 21,616 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "AI",
+       "text": "A bookmark, a text file, a music note and a pipette, each with sparkles, for AI at work on them.",
+       "names": [
+        "bookmark-sparkles",
+        "file-text-sparkles",
+        "music-sparkles",
+        "pipette-sparkles"
+       ]
+      },
+      {
+       "title": "Actions",
+       "text": "The filter with a check, a minus and a plus, for a filter applied, taken off or added.",
+       "names": [
+        "filter-check",
+        "filter-minus",
+        "filter-plus"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "The shop front with a check, a minus, a plus and a cross.",
+       "names": [
+        "store-check",
+        "store-minus",
+        "store-plus",
+        "store-x"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The database with a pen and with a person, a screen beside a phone, and a set-top box on its feet.",
+       "names": [
+        "database-pen",
+        "database-user",
+        "devices",
+        "set-top-box"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "A clipboard with a magnifier, a file drawn in dashes, alone and with a plus, and the paperclip struck off.",
+       "names": [
+        "clipboard-search",
+        "file-dashed",
+        "file-dashed-plus",
+        "paperclip-off"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "A cooker hood over the hob, a dishwasher and a multicooker.",
+       "names": [
+        "cooker-hood",
+        "dishwasher",
+        "multicooker"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "The envelope with a ban sign, with a key and struck off, the message bubble with an alert and with a star, and the paper plane struck off.",
+       "names": [
+        "mail-ban",
+        "mail-key",
+        "mail-off",
+        "message-alert",
+        "message-star",
+        "send-off"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "The camera with an arrow up, for an upload, and the microphone with an alert.",
+       "names": [
+        "camera-arrow-up",
+        "mic-alert"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "A dashed circle with an arrow in each of eight directions, and the dashed square with a check, with a cross and struck off.",
+       "names": [
+        "circle-dashed-arrow-up",
+        "circle-dashed-arrow-up-right",
+        "circle-dashed-arrow-right",
+        "circle-dashed-arrow-down-right",
+        "circle-dashed-arrow-down",
+        "circle-dashed-arrow-down-left",
+        "circle-dashed-arrow-left",
+        "circle-dashed-arrow-up-left",
+        "square-dashed-check",
+        "square-dashed-x",
+        "square-dashed-off"
+       ]
+      },
+      {
+       "title": "Text",
+       "text": "Paragraph spacing, a page of lines beside sound bars for a transcript, and the type sign with a plus.",
+       "names": [
+        "paragraph-spacing",
+        "transcript",
+        "type-plus"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "A clock drawn in dashes.",
+       "names": [
+        "clock-dashed"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "A person beside angle brackets, a speaking person struck off, two people with a padlock and the wheelchair struck off.",
+       "names": [
+        "user-code",
+        "user-voice-off",
+        "users-lock",
+        "wheelchair-off"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "A bookmark with a heart, the cloud with a wifi signal, the cog with a play button, two meshing gears, the globe with a minus, the house with a padlock and the link with a check.",
+       "names": [
+        "bookmark-heart",
+        "cloud-wifi",
+        "cog-play",
+        "cogs",
+        "globe-minus",
+        "house-lock",
+        "link-check"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "Ninety-three drawings that already shipped were drawn again, all in sharp corners. Before and after below.",
+     "sections": [
+      {
+       "title": "AI",
+       "text": "In sharp corners the truck's box line and the line down to the wheel met as two flat ends, with a small bite at the corner. They now run through it as one line, as on the other trucks.",
+       "redraws": [
+        "truck-sparkles"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "In sharp corners the truck's box line and the line down to the wheel met as two flat ends, with a small bite at the corner. They now run through it as one line.",
+       "redraws": [
+        "truck",
+        "truck-arrow-down",
+        "truck-arrow-left",
+        "truck-arrow-right",
+        "truck-arrow-up",
+        "truck-check",
+        "truck-electric",
+        "truck-fast",
+        "truck-minus",
+        "truck-off",
+        "truck-plus",
+        "truck-x"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "In sharp corners a line of the laptop ended under the slash, and its corner stood past the slash's end. The line now stops where the two corners meet.",
+       "redraws": [
+        "laptop-smartphone-off"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "In sharp corners the fold met the page's lines as two flat ends, with a small bite at each corner. The lines now run through as one. In the sharp duotone the black fold had two points past the grey outline; it now follows the grey's rounded tips. The box of copy-off stops at the slash instead of passing it.",
+       "redraws": [
+        "file-check",
+        "file-plus",
+        "file-pen",
+        "file",
+        "file-pdf",
+        "file-image",
+        "copy-off",
+        "file-aac",
+        "file-ai",
+        "file-alert",
+        "file-arrow-down",
+        "file-arrow-left",
+        "file-arrow-right",
+        "file-arrow-up",
+        "file-audio",
+        "file-bmp",
+        "file-chart-column",
+        "file-code",
+        "file-cog",
+        "file-cs",
+        "file-css",
+        "file-csv",
+        "file-doc",
+        "file-exe",
+        "file-gif",
+        "file-heic",
+        "file-html",
+        "file-java",
+        "file-jpg",
+        "file-js",
+        "file-json",
+        "file-jsx",
+        "file-key",
+        "file-m4p",
+        "file-md",
+        "file-mdx",
+        "file-minus",
+        "file-mov",
+        "file-mp3",
+        "file-mp4",
+        "file-otf",
+        "file-php",
+        "file-png",
+        "file-ppt",
+        "file-psd",
+        "file-py",
+        "file-question",
+        "file-raw",
+        "file-rb",
+        "file-search",
+        "file-sh",
+        "file-signature",
+        "file-spreadsheet",
+        "file-sql",
+        "file-svg",
+        "file-terminal",
+        "file-text",
+        "file-tiff",
+        "file-tsx",
+        "file-ttf",
+        "file-txt",
+        "file-type-corner",
+        "file-video",
+        "file-wav",
+        "file-x",
+        "file-xls",
+        "file-xml",
+        "file-yml",
+        "file-zap",
+        "file-zip"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "In sharp corners the lines of the mouth now meet as one line, without a bite at the corner.",
+       "redraws": [
+        "mask-theater"
+       ]
+      },
+      {
+       "title": "Pointers",
+       "text": "In sharp corners one finger line stepped past its neighbour at a gap. It now stops inside it, so the gap keeps the flat end the others have.",
+       "redraws": [
+        "hand-closed"
+       ]
+      },
+      {
+       "title": "Stationery",
+       "text": "In sharp corners the folded corner now turns as one line, without a bite where two flat ends met.",
+       "redraws": [
+        "sticky-note-check",
+        "sticky-note-minus",
+        "sticky-note-plus",
+        "sticky-note-x"
+       ]
+      },
+      {
+       "title": "Text",
+       "text": "In sharp corners the lines of the B now meet as one line, without a bite at the corner.",
+       "redraws": [
+        "bold"
+       ]
+      },
+      {
+       "title": "Transport",
+       "text": "In sharp corners the bike's stem now meets the frame as one line, and the charger's box line stops where its corner meets the slash.",
+       "redraws": [
+        "bike-2-off",
+        "ev-charger-off"
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }
