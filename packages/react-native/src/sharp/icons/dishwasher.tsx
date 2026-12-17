@@ -9,7 +9,7 @@ export type { IconProps }
 export function Dishwasher(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M4 2L20 2L20 22L4 22L4 2ZM4 7H20M9.6 13.7L12 10.5L14.4 13.7C14.7895 14.2193 15 14.8509 15 15.5C15 17.1569 13.6569 18.5 12 18.5C10.3431 18.5 9 17.1569 9 15.5C9 14.8509 9.2105 14.2193 9.6 13.7Z" />
+      <Path d="M4 2L20 2L20 22L4 22L4 2ZM4 6H20M9.6 13.2L12 10L14.4 13.2C14.7895 13.7193 15 14.3509 15 15C15 16.6569 13.6569 18 12 18C10.3431 18 9 16.6569 9 15C9 14.3509 9.2105 13.7193 9.6 13.2Z" />
     </Icon>
   )
 }

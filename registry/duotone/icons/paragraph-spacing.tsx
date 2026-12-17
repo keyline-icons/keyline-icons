@@ -22,7 +22,7 @@ export function ParagraphSpacing({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M13 3L21 3M13 7L17 7M13 17L21 17M13 21L17 21" strokeOpacity="0.4"/>
-      <path d="M6 7L6 17M3 10L6 7L9 10M3 14L6 17L9 14"/>
+      <path d="M6 3L6 21M3 6L6 3L9 6M3 18L6 21L9 18"/>
     </svg>
   )
 }
