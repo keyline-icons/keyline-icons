@@ -3,6 +3,9 @@
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
+/* A phone once its browser's bars are counted (553px on the smallest iPhone,
+   about 660 on most), or a small window. For a screen that cannot scroll. */
+@custom-variant short (@media (max-height: 719px));
 
 @theme inline {
   --font-heading: var(--font-sans);

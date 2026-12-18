@@ -62,8 +62,9 @@ export type Events = {
     icon: string
     style: Style
     format: Format
-    /** Which surface it was taken from: the dock over the grid, or the page. */
-    surface: "dock" | "page"
+    /** Where it was taken: the dock over the grid, the icon's page, or the star
+        game on the 404 (`sky`). */
+    surface: "dock" | "page" | "sky"
   }
   /** An SVG file was saved. */
   icon_download: {
