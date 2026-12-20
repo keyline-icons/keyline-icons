@@ -1155,6 +1155,11 @@ const out =
         const note = fill(NOTES.unreleased)
         const removed = since ? retired(since.tag, known.get(since.version), live) : []
         if (!names.length && !updated.length && !removed.length && !note) return null
+        /* Until the packages are bumped, `current` is the version already out.
+           Its title and topics belong to that entry, and reading them here
+           announced a shipped release a second time above the new drawings.
+           Null is the flat list, until the version this work ships as is named. */
+        const heading = current === since?.version ? null : current
         return {
           note,
           since: since?.version ?? null,
@@ -1162,8 +1167,10 @@ const out =
           sinceLabel: since ? show(since.date) : null,
           count: Object.keys(icons).length,
           names,
-          title: titleFor(current),
-          topics: topicsFor(current, names, updated.map((u) => u.name), removed.map((g) => g.name)),
+          title: heading ? titleFor(heading) : null,
+          topics: heading
+            ? topicsFor(heading, names, updated.map((u) => u.name), removed.map((g) => g.name))
+            : null,
           updatedNames: updated.map((u) => u.name),
           updated,
           ...(removed.length && { removed }),

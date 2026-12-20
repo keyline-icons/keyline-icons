@@ -8,8 +8,8 @@ export type { IconProps }
 export function HistoryX(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M13 22H12C6.477 22 2 17.52 2 12C2 8.96 3.358 6.23 5.5 4.4C5.662 4.26 5.828 4.13 5.999 4L6.151 3.89M2.32 2.79L6.543 4L5.338 8.22" strokeOpacity={0.4} />
-      <path d="M22 13V12C22 6.48 17.523 2 12 2C11.662 2 11.329 2.02 11 2.05L10.099 2.14M12 5V12H18M15.707 15.707L22.293 22.293M22.293 15.707L15.707 22.293" />
+      <path d="M2.4508 8.8672L2.2352 9.8437C2.0789 10.5518 2 11.2748 2 12C2 17.5228 6.4772 22 12 22H13M22 13V12C22 6.4772 17.5228 2 12 2C9.241 2 6.6046 3.1399 4.7147 5.1499L4.2582 5.6354M3.4346 1.4564L4.0714 5.9149L8.5301 5.2781" strokeOpacity={0.4} />
+      <path d="M12 5V12H18M15.707 15.707L22.293 22.293M22.293 15.707L15.707 22.293" />
     </Icon>
   )
 }

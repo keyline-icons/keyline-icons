@@ -5872,7 +5872,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 39601
+      "bytes": 37214
     },
     {
       "file": "time-10.html",
@@ -5884,7 +5884,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39002
+      "bytes": 39200
     },
     {
       "file": "time-11.html",
@@ -6484,7 +6484,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38511
+      "bytes": 38901
     },
     {
       "file": "web-12.html",
@@ -6672,7 +6672,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 1986
+      "bytes": 14150
     },
     {
       "file": "changelog-earlier.html",
@@ -6683,7 +6683,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 34448
+      "bytes": 34922
     }
   ]
 }

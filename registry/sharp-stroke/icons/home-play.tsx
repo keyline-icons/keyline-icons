@@ -21,7 +21,7 @@ export function HomePlay({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 3L21 9.95V21H3V9.95L12 3Z"/>
+      <path d="M12 3L21 9.95V21H3V9.95L12 3ZM9.498 9.28L15.874 13.5L9.498 17.72V9.28Z"/>
     </svg>
   )
 }

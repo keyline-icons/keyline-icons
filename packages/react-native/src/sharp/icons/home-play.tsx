@@ -9,7 +9,7 @@ export type { IconProps }
 export function HomePlay(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 3L21 9.95V21H3V9.95L12 3Z" />
+      <Path d="M12 3L21 9.95V21H3V9.95L12 3ZM9.498 9.28L15.874 13.5L9.498 17.72V9.28Z" />
     </Icon>
   )
 }
