@@ -7590,6 +7590,12 @@ const SHADCN_ICON_LIBRARY: BlogPost = {
     },
     {
       kind: "link",
+      href: "/compare/keyline-vs-lucide",
+      label: "Keyline vs Lucide",
+      text: "The same icons from both, what each gives away, and when to stay.",
+    },
+    {
+      kind: "link",
       href: "/install#lucide",
       label: "Switch from Lucide",
       text: "Every name and prop that differs, and the shadcn registry setup.",
@@ -8013,6 +8019,12 @@ const LUCIDE_ALTERNATIVES: BlogPost = {
     { kind: "h2", text: "Getting it", id: "getting-it" },
     {
       kind: "link",
+      href: "/compare/keyline-vs-lucide",
+      label: "Keyline vs Lucide",
+      text: "The same icons from both, what each gives away, and when to stay.",
+    },
+    {
+      kind: "link",
       href: "/install#lucide",
       label: "Switch from Lucide",
       text: "Every name and prop that differs, and the shadcn registry setup.",
@@ -8295,6 +8307,12 @@ const REACT_NATIVE_ICONS: BlogPost = {
       href: "/demo/mobile",
       label: "Icons on a phone screen",
       text: "A whole phone app drawn with the set, switchable between styles.",
+    },
+    {
+      kind: "link",
+      href: "/compare",
+      label: "Compare the sets",
+      text: "Keyline beside Lucide, Phosphor, Tabler Icons and three more, on one page each.",
     },
     {
       kind: "link",
@@ -8604,6 +8622,12 @@ const NEXTJS_ICONS: BlogPost = {
       href: "/blog/shadcn-ui-icon-library",
       label: "Change the shadcn/ui icon library",
       text: "The field that picks it, and what the migrate command rewrites.",
+    },
+    {
+      kind: "link",
+      href: "/compare",
+      label: "Compare the sets",
+      text: "Keyline beside Lucide, Heroicons, Phosphor and three more, on one page each.",
     },
     {
       kind: "link",

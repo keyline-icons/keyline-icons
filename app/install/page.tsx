@@ -713,6 +713,9 @@ import IconBellSharpFill from "~icons/${ICONIFY_PREFIX}/bell-sharp-fill"
             <p>
               <Link href="/compare/keyline-vs-lucide">Keyline vs Lucide</Link>{" "}
               shows the two drawn side by side, with what each gives away.
+              There is a page like it for{" "}
+              <Link href="/compare">five other sets</Link>, with the code that
+              changes for each.
             </p>
           </Section>
 

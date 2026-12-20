@@ -129,7 +129,7 @@ export const RIVALS: readonly Rival[] = [
       "Keyline's four styles and sharp corners are all free under MIT. Hugeicons gives away one style of 11, and the other ten need Pro, from $99 a year.",
     tail: "four free styles or one",
     lead: "Everything in Keyline is free: four styles, two corners, every icon. Hugeicons draws more icons, and gives away one of its 11 styles.",
-    summary: "6,000+ free icons, one free style of 11",
+    summary: "6,000+ free icons in 1 of 11 styles",
     styles: [{ folder: "stroke", label: "Stroke" }],
     paid: "Solid, duotone, twotone, bulk and every sharp style are in Hugeicons Pro, from $99 a year.",
     facts: {

@@ -9,6 +9,7 @@ import {
   MakerSoon,
   NpmLogo,
 } from "@/components/brand-logos"
+import { Comparisons } from "@/components/compare-page"
 import { ArrowRight, ArrowUpRight } from "@/components/icons"
 import { Glyph } from "@/components/glyph"
 import { HomeSearch } from "@/components/home-search"
@@ -859,6 +860,22 @@ export default async function Page() {
             </div>
           </section>
         )}
+
+        {/*
+          Someone here is usually choosing between this set and the one already
+          in their project, and the page never said how the two differ. One card
+          per set, into the page that shows both. In the FAQ's column, since the
+          two are read together: last doubts, after the page has made its case.
+        */}
+        <section className={`${CONTAINER} py-16 lg:py-24`}>
+          <SectionHead
+            title="How it compares"
+            lead="Keyline beside the set you use now: the same icons from both, what each gives away, and what changes in your code."
+          />
+          <div className="mx-auto mt-8 max-w-3xl">
+            <Comparisons className="grid gap-2 sm:grid-cols-2" />
+          </div>
+        </section>
 
         {/*
           The questions, last, and the same array the page's `FAQPage` node

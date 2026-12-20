@@ -3,6 +3,7 @@ import Link from "next/link"
 import { ReactLogo } from "@/components/brand-logos"
 import { CodeBlock } from "@/components/code-block"
 import { CommandBlock } from "@/components/command-block"
+import { CompareLine } from "@/components/compare-page"
 import { FaqSection } from "@/components/faq"
 import { IconPlayground } from "@/components/icon-playground"
 import { JsonLd } from "@/components/json-ld"
@@ -164,7 +165,9 @@ export default async function Page() {
           </div>
         </PackageSection>
 
-        <FaqSection items={faq} className="px-6 pt-16 lg:px-8 lg:pt-20" />
+        <FaqSection items={faq} className="px-6 pt-16 lg:px-8 lg:pt-20">
+          <CompareLine />
+        </FaqSection>
 
         <OtherWays current="/react-icons" />
       </main>

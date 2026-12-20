@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { Fragment } from "react"
 
 import { BrowseAll } from "@/components/browse-all"
 import { ArrowRight, Check } from "@/components/icons"
@@ -273,10 +274,17 @@ export function FactsTable({
   )
 }
 
-/** Every comparison but the one being read. */
-export function Comparisons({ current }: { current?: Rival }) {
+/** Every comparison but the one being read. Two across where it is a section of
+    a longer page, one where it is the page. */
+export function Comparisons({
+  current,
+  className = "flex flex-col gap-2",
+}: {
+  current?: Rival
+  className?: string
+}) {
   return (
-    <ul className="flex flex-col gap-2">
+    <ul className={className}>
       {RIVALS.filter((rival) => rival !== current).map((rival) => (
         <li key={rival.slug}>
           <Link
@@ -299,6 +307,25 @@ export function Comparisons({ current }: { current?: Rival }) {
         </li>
       ))}
     </ul>
+  )
+}
+
+/**
+ * The same six as a sentence, for a page whose reader is choosing a set and
+ * whose subject is something else.
+ */
+export function CompareLine() {
+  return (
+    <>
+      Still choosing? Keyline next to{" "}
+      {RIVALS.map((rival, index) => (
+        <Fragment key={rival.slug}>
+          {index > 0 && (index === RIVALS.length - 1 ? " and " : ", ")}
+          <Link href={compareHref(rival)}>{rival.name}</Link>
+        </Fragment>
+      ))}
+      .
+    </>
   )
 }
 

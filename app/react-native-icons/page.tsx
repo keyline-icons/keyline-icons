@@ -2,6 +2,7 @@ import Link from "next/link"
 
 import { ExpoLogo, ReactLogo } from "@/components/brand-logos"
 import { CodeTabs } from "@/components/code-tabs"
+import { CompareLine } from "@/components/compare-page"
 import { FaqSection } from "@/components/faq"
 import { IconPlayground } from "@/components/icon-playground"
 import { JsonLd } from "@/components/json-ld"
@@ -178,7 +179,9 @@ export default async function Page() {
           </div>
         </PackageSection>
 
-        <FaqSection items={faq} className="px-6 pt-16 lg:px-8 lg:pt-20" />
+        <FaqSection items={faq} className="px-6 pt-16 lg:px-8 lg:pt-20">
+          <CompareLine />
+        </FaqSection>
 
         <OtherWays current="/react-native-icons" />
       </main>
