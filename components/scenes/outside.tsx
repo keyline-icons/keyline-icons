@@ -219,7 +219,7 @@ const science: Scene = {
         </span>
       </div>
       <Glass
-        bend={["scope", 248, 281]}
+        bend={["scope.svg", 248, 281]}
         className="absolute top-7 right-7 w-62 rounded-[2rem] p-5 @max-xl:hidden"
       >
         <span className="flex size-12 items-center justify-center rounded-full bg-white text-black">

@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react"
+import { Fragment, type CSSProperties, type ReactNode } from "react"
 
 import { PhoneShell } from "@/components/phone-shell"
 import { cn } from "@/lib/utils"
@@ -30,19 +30,6 @@ export type Scene = {
 }
 
 export const range = (n: number) => Array.from({ length: n }, (_, k) => k)
-
-/** A smooth line through points, as an SVG path. */
-export function curve(points: readonly (readonly [number, number])[]): string {
-  const at = (k: number) => points[Math.min(points.length - 1, Math.max(0, k))]!
-  const n = (v: number) => +v.toFixed(1)
-  return points
-    .map(([x, y], k) => {
-      if (!k) return `M${n(x)} ${n(y)}`
-      const [a, b, c, d] = [at(k - 2), at(k - 1), at(k), at(k + 1)]
-      return `C${n(b[0] + (c[0] - a[0]) / 6)} ${n(b[1] + (c[1] - a[1]) / 6)} ${n(c[0] - (d[0] - b[0]) / 6)} ${n(c[1] - (d[1] - b[1]) / 6)} ${n(x)} ${n(y)}`
-    })
-    .join("")
-}
 
 /** The raised thing: a window, a card, a menu. */
 export function Panel({
@@ -227,6 +214,13 @@ export function Face({
   )
 }
 
+/** How far each colour is bent, and what keeps that colour alone. */
+const FRINGE = [
+  [96, "1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"],
+  [80, "0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0"],
+  [64, "0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0"],
+] as const
+
 /**
  * Liquid glass, for a screen whose ground is a photo.
  *
@@ -237,6 +231,7 @@ export function Face({
  */
 export function Glass({
   bend,
+  fringe,
   className,
   children,
 }: {
@@ -246,6 +241,11 @@ export function Glass({
    * where the map runs out. A narrower stage goes without.
    */
   bend?: readonly [map: string, width: number, height: number]
+  /**
+   * Splits the light at the rim into colours, for glass over thin pale lines.
+   * The middle is left clear rather than soft, so the lines can be followed.
+   */
+  fringe?: boolean
   className?: string
   children?: ReactNode
 }) {
@@ -260,7 +260,7 @@ export function Glass({
         <>
           <svg className="absolute size-0" aria-hidden="true">
             <filter
-              id={`bend-${bend[0]}`}
+              id={`bend-${bend[0].split(".")[0]}`}
               x="0"
               y="0"
               width="1"
@@ -268,24 +268,43 @@ export function Glass({
               colorInterpolationFilters="sRGB"
             >
               <feImage
-                href={`/scenes/bend/${bend[0]}.svg`}
+                href={`/scenes/bend/${bend[0]}`}
                 width={bend[1]}
                 height={bend[2]}
                 preserveAspectRatio="none"
                 result="bend"
               />
-              <feDisplacementMap
-                in="SourceGraphic"
-                in2="bend"
-                scale="90"
-                xChannelSelector="R"
-                yChannelSelector="G"
-              />
+              {fringe ? (
+                <>
+                  {FRINGE.map(([scale, only], k) => (
+                    <Fragment key={scale}>
+                      <feDisplacementMap
+                        in="SourceGraphic"
+                        in2="bend"
+                        scale={scale}
+                        xChannelSelector="R"
+                        yChannelSelector="G"
+                      />
+                      <feColorMatrix values={only} result={`c${k}`} />
+                    </Fragment>
+                  ))}
+                  <feBlend in="c0" in2="c1" mode="screen" result="c3" />
+                  <feBlend in="c3" in2="c2" mode="screen" />
+                </>
+              ) : (
+                <feDisplacementMap
+                  in="SourceGraphic"
+                  in2="bend"
+                  scale="90"
+                  xChannelSelector="R"
+                  yChannelSelector="G"
+                />
+              )}
             </filter>
           </svg>
           <span
             data-glass="bend"
-            style={{ backdropFilter: `url(#bend-${bend[0]})` }}
+            style={{ backdropFilter: `url(#bend-${bend[0].split(".")[0]})` }}
             className="absolute inset-0 -z-10 rounded-[inherit] @max-3xl:hidden"
           />
         </>
@@ -293,8 +312,11 @@ export function Glass({
       <span
         data-glass="body"
         className={cn(
-          "absolute -z-10 rounded-[inherit] bg-[#0b1020]/30 backdrop-blur-[7px] backdrop-saturate-150",
-          bend ? "inset-2.5 blur-[3px]" : "inset-0"
+          "absolute -z-10 rounded-[inherit]",
+          fringe
+            ? "inset-0 bg-black/55"
+            : "bg-[#0b1020]/30 backdrop-blur-[7px] backdrop-saturate-150",
+          !fringe && (bend ? "inset-2.5 blur-[3px]" : "inset-0")
         )}
       />
       <span className="glass-rim" />
@@ -386,6 +408,40 @@ export function Ring({
       </svg>
       {children}
     </span>
+  )
+}
+
+/**
+ * A drawing from `public/scenes` with live marks set on it, both in the stage's
+ * own pixels: 768 by 480, and 60 more above and below that only a phone shows.
+ * A phone gets it at four fifths, moved so that `focus` is in the middle.
+ */
+export function Drawn({
+  name,
+  focus,
+  children,
+}: {
+  name: string
+  /** Across the stage, 0 to 768. */
+  focus: number
+  children: ReactNode
+}) {
+  return (
+    <div className="absolute inset-0 bg-[#0a0a0b]">
+      <div
+        style={{ "--shift": `${(384 - focus) * 0.8}px` } as CSSProperties}
+        className="absolute top-1/2 left-1/2 h-150 w-200 -translate-1/2 @max-xl:translate-x-[calc(-50%+var(--shift))] @max-xl:scale-80"
+      >
+        <Photo name={name} />
+        <svg
+          viewBox="-16 -60 800 600"
+          className="absolute inset-0 size-full text-white"
+          aria-hidden="true"
+        >
+          {children}
+        </svg>
+      </div>
+    </div>
   )
 }
 

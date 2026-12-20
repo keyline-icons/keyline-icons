@@ -91,66 +91,50 @@ const actions: Scene = {
   ),
 }
 
-/* Built around one portrait, and what a line of writing did to it. */
+/* Built around one picture, and the line of writing that made it. */
 const ai: Scene = {
-  alt: "A portrait whose long hair blows away as dust, beside the photo as it was taken and the prompt that did it",
+  alt: "A picture of someone standing in a cloud of blue dust, over the line of writing that made it",
   draw: (i) => (
-    <div className="absolute inset-0 bg-[#161c25] text-white">
-      <div className="absolute inset-0 @max-xl:bottom-24">
-        <Photo name="dust" className="@max-xl:object-[86%_50%]" />
-        <span className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-[#161c25] to-transparent @xl:hidden" />
-      </div>
-      <span className="absolute top-5 left-5 w-24 rounded-2xl bg-white p-1.5 text-[#1b1b1d] shadow-[0_12px_30px_rgb(0_0_0/0.35)] @max-xl:top-4 @max-xl:left-4 @max-xl:w-18">
-        <span className="relative block aspect-square overflow-hidden rounded-xl">
-          <Photo name="people/sitter" className="absolute inset-0" />
+    <div className="absolute inset-0 bg-[#111109] text-[#1b1b1d]">
+      <Photo name="figure" />
+      <div className="absolute inset-x-5 top-5 flex items-center gap-2 text-white">
+        <span className="flex h-9 items-center gap-2 rounded-full bg-white/12 px-3.5 text-[13px] font-medium">
+          {i("sparkles", 17)} Third try
         </span>
-        <span className="block pt-1.5 pb-0.5 text-center text-xs leading-none font-medium @max-xl:text-[11px]">
-          As taken
-        </span>
-      </span>
-      <div className="absolute bottom-5 left-5 w-104 @max-xl:inset-x-4 @max-xl:bottom-4 @max-xl:w-auto">
-        <div className="mb-2.5 flex gap-2">
-          {(
-            [
-              ["bubbles-sparkles", "More dust", ""],
-              ["moon-sparkles", "Darker", ""],
-              ["expand-sparkles", "More room", "@max-xl:hidden"],
-            ] as const
-          ).map(([icon, label, hide]) => (
+        <span className="flex-1" />
+        {["wand-sparkles", "eraser-sparkles", "expand-sparkles"].map(
+          (name, k) => (
             <span
-              key={icon}
+              key={name}
               className={cn(
-                "flex h-9 items-center gap-2 rounded-full bg-white px-3.5 text-[13px] font-medium whitespace-nowrap text-[#1b1b1d]",
-                hide
+                "flex size-9 items-center justify-center rounded-full bg-white/12",
+                k < 2 && "@max-xl:hidden"
               )}
             >
-              {i(icon, 17)} {label}
+              {i(name, 18)}
             </span>
-          ))}
-        </div>
-        <Panel className="p-3 text-foreground">
-          <p className="px-1.5 pt-1.5 text-[17px] font-medium tracking-tight @max-xl:text-[15px]">
-            Turn the hair to dust, keep the face
-            <span className="ml-0.5 inline-block h-5 w-px translate-y-1 bg-foreground" />
-          </p>
-          <div className="mt-5 flex items-center gap-1.5 @max-xl:mt-3">
-            {[
-              "image-sparkles",
-              "wand-sparkles",
-              "eraser-sparkles",
-              "mic-sparkles",
-            ].map((name) => (
-              <Tile key={name}>{i(name, 19)}</Tile>
-            ))}
-            <span className="ml-auto flex items-center gap-1.5 px-2 text-[13px] text-muted-foreground @max-xl:hidden">
-              {i("bot", 18)} Quick
-            </span>
-            <Press solid className="size-9 rounded-xl px-0 @max-xl:ml-auto">
-              {i("arrow-up", 19)}
-            </Press>
-          </div>
-        </Panel>
+          )
+        )}
       </div>
+      <Panel className="absolute bottom-6 left-1/2 w-130 -translate-x-1/2 p-3 text-foreground @max-xl:inset-x-4 @max-xl:bottom-4 @max-xl:w-auto @max-xl:translate-x-0">
+        <p className="px-1.5 pt-1.5 text-[17px] font-medium tracking-tight @max-xl:text-[15px]">
+          Someone in a field at night, lit by blue dust
+          <span className="ml-0.5 inline-block h-5 w-px translate-y-1 bg-foreground" />
+        </p>
+        <div className="mt-5 flex items-center gap-1.5 @max-xl:mt-3">
+          {["image-sparkles", "palette-sparkles", "mic-sparkles"].map(
+            (name) => (
+              <Tile key={name}>{i(name, 19)}</Tile>
+            )
+          )}
+          <span className="ml-auto flex items-center gap-1.5 px-2 text-[13px] text-muted-foreground @max-xl:hidden">
+            {i("bot", 18)} Quick
+          </span>
+          <Press solid className="size-9 rounded-xl px-0 @max-xl:ml-auto">
+            {i("arrow-up", 19)}
+          </Press>
+        </div>
+      </Panel>
     </div>
   ),
 }
