@@ -106,7 +106,7 @@ const ai: Scene = {
       <span className="absolute top-[22%] left-1/2 flex size-12 -translate-1/2 items-center justify-center rounded-full bg-white text-[#1b1b1d] shadow-[0_6px_20px_rgb(0_0_0/0.25)]">
         {i("chevrons-left-right", 22, "", true)}
       </span>
-      <span className="absolute top-5 left-5 flex h-8 items-center rounded-lg bg-black/55 px-3 text-[13px] font-medium text-white">
+      <span className="absolute top-5 left-5 flex h-8 items-center rounded-lg bg-white/15 px-3 text-[13px] font-medium text-white">
         As taken
       </span>
       <span className="absolute top-5 right-5 flex h-8 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-medium text-[#1b1b1d]">

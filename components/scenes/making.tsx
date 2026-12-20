@@ -315,7 +315,7 @@ const math: Scene = {
       <Photo name="line-keys" className="absolute inset-0" />
       <Middle className="gap-4">
         <Glass
-          bend={["keys.svg", 320, 428]}
+          bend={["keys.webp", 320, 428]}
           className="w-80 rounded-[2.25rem] p-3.5"
         >
           <div className="px-2.5 pt-2 pb-4 text-right">
@@ -374,7 +374,7 @@ const math: Scene = {
           </div>
         </Glass>
         <div className="w-64 space-y-3 @max-xl:hidden">
-          <Glass bend={["graph.svg", 256, 152]} className="p-4">
+          <Glass bend={["graph.webp", 256, 152]} className="p-4">
             <span className="flex items-center gap-1 text-sm font-medium">
               {i("function", 18, "text-[#ffb35c]")}
               {i("parenthesis-left", 16)} x {i("parenthesis-right", 16)}
@@ -455,7 +455,7 @@ const media: Scene = {
         ))}
       </div>
       <Glass
-        bend={["player.svg", 640, 268]}
+        bend={["player.webp", 640, 268]}
         className="absolute inset-x-16 bottom-7 rounded-[2.25rem] p-5 @max-xl:inset-x-4 @max-xl:bottom-4"
       >
         <div className="flex items-center gap-4.5">
@@ -957,9 +957,9 @@ const NEARBY = [
   ["Ines", -258, -44, 84, "Sending", 0.7],
   ["Sol", 150, -112, 72, "Opened it", 1],
   ["Yara", 268, 38, 84, "On Wi-Fi", 0],
-  ["Otto", -132, 72, 64, "On Wi-Fi", 0],
+  ["Otto", -132, 72, 64, "Nearby", 0],
   ["Emil", 126, 92, 60, "Asleep", 0],
-  ["Mara", -120, -132, 60, "On Wi-Fi", 0],
+  ["Mara", -120, -132, 60, "Nearby", 0],
 ] as const
 
 /* Built around a page, and the people near enough to be handed it. */
@@ -997,7 +997,7 @@ const web: Scene = {
             key={name}
             style={{ left: x, top: y }}
             className={cn(
-              "absolute flex w-24 -translate-1/2 flex-col items-center text-center",
+              "absolute flex w-24 -translate-1/2 flex-col items-center text-center [text-shadow:0_0_3px_#0a0a0b,0_0_5px_#0a0a0b,0_0_8px_#0a0a0b,0_0_10px_#0a0a0b]",
               (k === 0 || k === 2) && "@max-xl:hidden"
             )}
           >
@@ -1037,7 +1037,7 @@ const web: Scene = {
         {i("settings", 20)}
       </span>
       <Glass
-        bend={["bar.png", 496, 76]}
+        bend={["bar.webp", 496, 76]}
         fringe
         className="absolute bottom-6 left-1/2 flex h-19 w-124 -translate-x-1/2 items-center gap-3 rounded-full pr-3.5 pl-6 text-[17px] font-medium @max-xl:inset-x-4 @max-xl:bottom-4 @max-xl:h-16 @max-xl:w-auto @max-xl:translate-x-0 @max-xl:pl-5 @max-xl:text-[15px]"
       >

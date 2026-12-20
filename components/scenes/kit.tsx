@@ -256,7 +256,7 @@ export function Glass({
   bend?: readonly [map: string, width: number, height: number]
   /**
    * Splits the light at the rim into colours, for glass over thin pale lines.
-   * The middle is left clear rather than soft, so the lines can be followed.
+   * The middle goes dark, so that no line runs through the words.
    */
   fringe?: boolean
   className?: string
@@ -317,7 +317,9 @@ export function Glass({
           </svg>
           <span
             data-glass="bend"
-            style={{ backdropFilter: `url(#bend-${bend[0].split(".")[0]})` }}
+            style={{
+              backdropFilter: `url(#bend-${bend[0].split(".")[0]}) blur(0.7px)`,
+            }}
             className="absolute inset-0 -z-10 rounded-[inherit] @max-3xl:hidden"
           />
         </>
@@ -327,7 +329,7 @@ export function Glass({
         className={cn(
           "absolute -z-10 rounded-[inherit]",
           fringe
-            ? "inset-0 bg-white/4"
+            ? "inset-x-5 inset-y-4 bg-[#161618]/90 blur-[9px]"
             : "bg-[#0b1020]/30 backdrop-blur-[7px] backdrop-saturate-150",
           !fringe && (bend ? "inset-2.5 blur-[3px]" : "inset-0")
         )}
