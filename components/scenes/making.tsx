@@ -3,7 +3,6 @@ import {
   Board,
   Caption,
   Dots,
-  Drawn,
   Face,
   Glass,
   Middle,
@@ -11,7 +10,9 @@ import {
   Phone,
   Photo,
   Press,
+  Ring,
   Two,
+  curve,
   range,
   type DrawIcon,
   type Scene,
@@ -302,128 +303,198 @@ const mail: Scene = {
   ),
 }
 
-/** The calculator's keys, a row at a time. One character is its own label. */
-const KEYS = [
-  "parenthesis-left parenthesis-right radical pi divide",
-  "sigma 7 8 9 asterisk",
-  "function 4 5 6 minus",
-  "angle 1 2 3 plus",
-  "infinity 0 . plus-forward-slash-minus equal",
-].map((row) => row.split(" "))
+const wave = range(33).map(
+  (k) => [k * 10, 60 - Math.sin((k * Math.PI) / 8) * 40] as [number, number]
+)
 
-/**
- * A place on the calculator in `keypad.webp`, which lies flat and is seen from
- * above: along its width, down its length, and up off it.
- */
-const lying = (x: number, y: number, up = 0) =>
-  `matrix(.866 .5 -.866 .5 ${(427.5 + (x - y) * 0.866).toFixed(1)} ${34 + (x + y) / 2 - up})`
-
-/* Built around one sum, on a calculator lying on the digits of pi. */
+/* Built around one sum, on glass over a keyboard lying on the digits of pi. */
 const math: Scene = {
-  alt: "A calculator lying on the digits of pi, working out the square root of 144 divided by pi",
+  alt: "A glass calculator over a keyboard drawn in lines, working out the square root of 144 divided by pi",
   draw: (i) => (
-    <Drawn name="keypad" focus={545}>
-      <g className="fill-white font-medium tabular-nums">
-        <g className="text-white/75">
-          <g transform={lying(194, 31)}>{i("radical", 22)}</g>
-          <text
-            transform={lying(258, 49)}
-            textAnchor="end"
-            fontSize="20"
-            fillOpacity="0.75"
-          >
-            144
-          </text>
-          <g transform={lying(264, 33)}>{i("divide", 18)}</g>
-          <g transform={lying(288, 31)}>{i("pi", 22)}</g>
-        </g>
-        <g transform={lying(122, 65)} className="text-[#f5ad42]">
-          {i("equal-approximately", 28)}
-        </g>
-        <text
-          transform={lying(312, 95)}
-          textAnchor="end"
-          fontSize="45"
-          className="font-semibold tracking-tight"
+    <>
+      <Photo name="line-keys" className="absolute inset-0" />
+      <Middle className="gap-4">
+        <Glass
+          bend={["keys.svg", 320, 428]}
+          className="w-80 rounded-[2.25rem] p-3.5"
         >
-          3.8197
-        </text>
-        {KEYS.map((row, r) =>
-          row.map((key, c) => {
-            const [x, y] = [51 + 62 * c, 149 + 62 * r]
-            return key.length === 1 ? (
-              <text
+          <div className="px-2.5 pt-2 pb-4 text-right">
+            <span className="flex items-center justify-end gap-1 text-lg text-white/75">
+              {i("radical", 21)} 144 {i("divide", 17, "mx-1")} {i("pi", 20)}
+            </span>
+            <span className="mt-1 flex items-center justify-end gap-2 text-[3.25rem] leading-none font-semibold tracking-tight tabular-nums">
+              {i("equal-approximately", 28, "text-[#ffb35c]")} 3.8197
+            </span>
+          </div>
+          <div className="grid grid-cols-5 gap-2 text-xl font-medium *:flex *:aspect-square *:items-center *:justify-center *:rounded-full *:shadow-[inset_0_1px_0_rgb(255_255_255/0.4),inset_0_0_0_1px_rgb(255_255_255/0.1)]">
+            {(
+              [
+                "parenthesis-left",
+                "parenthesis-right",
+                "radical",
+                "pi",
+                "divide",
+                "sigma",
+                "7",
+                "8",
+                "9",
+                "asterisk",
+                "function",
+                "4",
+                "5",
+                "6",
+                "minus",
+                "angle",
+                "1",
+                "2",
+                "3",
+                "plus",
+                "infinity",
+                "0",
+                ".",
+                "plus-forward-slash-minus",
+                "equal",
+              ] as const
+            ).map((key, k) => (
+              <span
                 key={key}
-                transform={lying(x, y + 10, 15)}
-                textAnchor="middle"
-                fontSize="29"
+                className={
+                  k === 24
+                    ? "bg-white text-black"
+                    : k % 5 === 4
+                      ? "bg-[#ff9f2e] text-black"
+                      : key.length === 1
+                        ? "bg-white/22"
+                        : "bg-white/8 text-white/85"
+                }
               >
-                {key}
-              </text>
-            ) : (
-              <g
-                key={key}
-                transform={lying(x - 14, y - 14, 15)}
-                className={c === 4 ? "text-black" : undefined}
-              >
-                {i(key, 28)}
-              </g>
-            )
-          })
-        )}
-      </g>
-    </Drawn>
+                {key.length === 1 ? key : i(key, 22)}
+              </span>
+            ))}
+          </div>
+        </Glass>
+        <div className="w-64 space-y-3 @max-xl:hidden">
+          <Glass bend={["graph.svg", 256, 152]} className="p-4">
+            <span className="flex items-center gap-1 text-sm font-medium">
+              {i("function", 18, "text-[#ffb35c]")}
+              {i("parenthesis-left", 16)} x {i("parenthesis-right", 16)}
+              {i("equal", 16, "mx-1")} sin x
+            </span>
+            <svg
+              viewBox="0 0 320 120"
+              className="mt-4 h-auto w-full overflow-visible"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M0 20H320M0 100H320M80 0V120M160 0V120M240 0V120"
+                stroke="#fff"
+                opacity="0.14"
+              />
+              <path d="M0 60H320" stroke="#fff" opacity="0.5" />
+              <path
+                d={curve(wave)}
+                stroke="#ffb35c"
+                strokeWidth="4"
+                strokeLinecap="round"
+              />
+              <circle cx={wave[4]![0]} cy={wave[4]![1]} r="7" fill="#fff" />
+            </svg>
+          </Glass>
+          {[
+            ["sigma", "1 to 100", "5,050"],
+            ["circle-pi", "Circle of 4 cm", "50.27 cm²"],
+            ["tally-5", "Days counted", "5"],
+          ].map(([icon, label, value]) => (
+            <Glass
+              key={icon}
+              className="flex h-13 items-center gap-3 rounded-full px-4.5 text-[13px]"
+            >
+              {i(icon!, 20)}
+              <span className="flex-1">{label}</span>
+              <span className="font-medium tabular-nums">{value}</span>
+            </Glass>
+          ))}
+        </div>
+      </Middle>
+    </>
   ),
 }
 
-/**
- * A place on the face of the player in `blocks.webp`, which stands up and is
- * turned to the left: along it, down it, and out from it.
- */
-const standing = (x: number, y: number, out = 0) =>
-  `matrix(.866 .5 0 1 ${(196 + (x - out) * 0.866).toFixed(1)} ${35 + y + (x + out) / 2})`
+/** A made-up sound wave: loud in the middle of each phrase. */
+const LOUD = range(64).map((k) =>
+  Math.round(
+    10 +
+      34 *
+        Math.abs(Math.sin(k / 5.1)) *
+        (0.55 + 0.45 * Math.abs(Math.sin(k * 1.9)))
+  )
+)
 
-/* Built around the player, and the sound running out through the blocks. */
+/* Built around the sound wave, on glass over blocks that light up with it. */
 const media: Scene = {
-  alt: "A music player standing on a field of blocks that rise and light up with the song",
+  alt: "A glass music player over a field of dark blocks, some of them lit, part way through a song",
   draw: (i) => (
-    <Drawn name="blocks" focus={384}>
-      <text
-        transform={standing(118, 59)}
-        fontSize="25"
-        className="fill-white font-semibold tracking-tight"
+    <>
+      <Photo name="lit-blocks" className="absolute inset-0" />
+      <div className="absolute inset-x-6 top-6 flex items-center gap-2 @max-xl:inset-x-4 @max-xl:top-4">
+        <Glass className="flex h-11 items-center gap-2.5 rounded-full pr-5 pl-4 text-[13px] font-medium">
+          {i("speakers", 20)} Hall speakers
+        </Glass>
+        <span className="flex-1" />
+        {["captions", "airplay", "list-music"].map((name, k) => (
+          <Glass
+            key={name}
+            className={cn(
+              "flex size-11 items-center justify-center rounded-full",
+              k < 2 && "@max-xl:hidden"
+            )}
+          >
+            {i(name, 20)}
+          </Glass>
+        ))}
+      </div>
+      <Glass
+        bend={["player.svg", 640, 268]}
+        className="absolute inset-x-16 bottom-7 rounded-[2.25rem] p-5 @max-xl:inset-x-4 @max-xl:bottom-4"
       >
-        Heat lightning
-      </text>
-      <text
-        transform={standing(118, 83)}
-        fontSize="14.5"
-        className="fill-white/65"
-      >
-        Saltmarsh, live
-      </text>
-      <g className="text-white/85">
-        <g transform={standing(316, 39)}>{i("list-music", 22)}</g>
-        <g transform={standing(352, 39)}>{i("airplay", 22)}</g>
-      </g>
-      {(
-        [
-          ["shuffle", 51, 23, false],
-          ["skip-back", 115, 25, true],
-          ["pause", 200, 31, true],
-          ["skip-forward", 285, 25, true],
-          ["repeat", 349, 23, false],
-        ] as const
-      ).map(([name, x, size, on]) => (
-        <g
-          key={name}
-          transform={standing(x - size / 2, 187 - size / 2, 11)}
-          className={name === "pause" ? "text-black" : undefined}
-        >
-          {i(name, size, undefined, on)}
-        </g>
-      ))}
-    </Drawn>
+        <div className="flex items-center gap-4.5">
+          <span className="relative size-24 shrink-0 overflow-hidden rounded-2xl shadow-lg @max-xl:size-18">
+            <Photo name="storm-cover" className="absolute inset-0" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="text-3xl leading-tight font-semibold tracking-tight @max-xl:text-2xl">
+              Heat lightning
+            </p>
+            <p className="mt-0.5 text-sm text-white/75">Saltmarsh, live</p>
+          </div>
+          <span className="flex w-40 items-center gap-3 @max-xl:hidden">
+            {i("volume", 21)}
+            <span className="h-1.5 flex-1 rounded-full bg-white/25">
+              <span className="block h-full w-3/5 rounded-full bg-white" />
+            </span>
+          </span>
+        </div>
+        <div className="mt-4 flex h-12 items-center gap-[3px] *:flex-1 *:rounded-full *:bg-white @max-xl:[&>:nth-child(even)]:hidden [&>:nth-child(n+27)]:bg-white/30">
+          {LOUD.map((height, k) => (
+            <span key={k} style={{ height }} />
+          ))}
+        </div>
+        <div className="mt-3 flex items-center justify-between text-xs tabular-nums">
+          <span className="w-9 text-white/75">1:34</span>
+          <span className="flex items-center gap-7 @max-xl:gap-4">
+            <span className="@max-xl:hidden">{i("shuffle", 21)}</span>
+            {i("skip-back", 26, undefined, true)}
+            <span className="flex size-14 items-center justify-center rounded-full bg-white text-black">
+              {i("pause", 27, undefined, true)}
+            </span>
+            {i("skip-forward", 26, undefined, true)}
+            <span className="@max-xl:hidden">{i("repeat", 21)}</span>
+          </span>
+          <span className="w-9 text-right text-white/75">3:52</span>
+        </div>
+      </Glass>
+    </>
   ),
 }
 
@@ -879,92 +950,107 @@ const tools: Scene = {
 }
 
 /**
- * Where the visitors came from, and the city each group is lit in: how far from
- * the middle of `globe.webp` it is, worked out as the globe was drawn.
+ * Who is near enough, and how far the page has got to them: a place on the
+ * stage, how wide their face is, and what their phone says.
  */
-const VISITS = [
-  ["link", "512", "From a link", "var(--sc-blue)", [-45, -67.6]],
-  ["search", "438", "From search", "var(--sc-green)", [46, -108.6]],
-  ["bookmark", "211", "Bookmarked", "var(--sc-amber)", [-28, 163.9]],
-  ["rss", "123", "From the feed", "var(--sc-red)", [54.9, 93.6]],
+const NEARBY = [
+  ["Ines", -258, -44, 84, "Sending", 0.7],
+  ["Sol", 150, -112, 72, "Opened it", 1],
+  ["Yara", 268, 38, 84, "On Wi-Fi", 0],
+  ["Otto", -132, 72, 64, "On Wi-Fi", 0],
+  ["Emil", 126, 92, 60, "Asleep", 0],
+  ["Mara", -120, -132, 60, "On Wi-Fi", 0],
 ] as const
 
-/* Built around everyone on the site at once, behind its own address. */
+/* Built around a page, and the people near enough to be handed it. */
 const web: Scene = {
-  alt: "A globe of thin lines behind a glass address bar: 1,284 people on the site now, and how they found it",
+  alt: "A web page being sent to six people nearby, over the bar that holds its link",
   draw: (i) => (
     <div className="dark absolute inset-0 bg-[#0a0a0b] text-white">
-      <div className="absolute top-1/2 left-1/2 size-115 -translate-1/2 @max-xl:top-4 @max-xl:size-78 @max-xl:translate-y-0">
-        <Photo name="globe" />
+      <div className="absolute top-[41%] left-1/2 @max-xl:scale-80">
         <svg
-          viewBox="-230 -230 460 460"
-          className="absolute inset-0 size-full overflow-visible"
+          viewBox="-460 -460 920 920"
+          className="absolute size-230 -translate-1/2"
           fill="none"
+          stroke="#fff"
           aria-hidden="true"
         >
-          {VISITS.map(([icon, , , ink, [x, y]], k) => {
-            // Out from the city to the words beside it, level with their middle.
-            const [side, end] = [k % 2 ? 1 : -1, k < 2 ? -156 : 156]
-            return (
-              <g key={icon}>
-                <path
-                  d={`M${x} ${y}L${side * 128} ${end}H${side * 206}`}
-                  stroke="#fff"
-                  strokeOpacity="0.7"
-                  strokeWidth="1.25"
-                  className="@max-xl:hidden"
-                />
-                <circle cx={x} cy={y} r="17" fill="#0a0a0b" fillOpacity="0.6" />
-                <circle cx={x} cy={y} r="17" stroke="#fff" strokeWidth="1.25" />
-                <rect
-                  x={x - 8}
-                  y={y - 8}
-                  width="16"
-                  height="16"
-                  rx="3"
-                  transform={`rotate(14 ${x} ${y})`}
-                  fill={ink}
-                />
-              </g>
-            )
-          })}
+          <radialGradient id="near">
+            <stop stopColor="#7fb0e6" stopOpacity="0.34" />
+            <stop offset="0.6" stopColor="#7fb0e6" stopOpacity="0" />
+          </radialGradient>
+          <circle r="330" fill="url(#near)" stroke="none" />
+          {range(8).map((k) => (
+            <circle
+              key={k}
+              r={86 + 48 * k}
+              strokeOpacity={+(0.5 - 0.055 * k).toFixed(3)}
+              strokeWidth="1.25"
+            />
+          ))}
         </svg>
-      </div>
-      <div className="absolute inset-8 grid grid-cols-2 content-between @max-xl:inset-x-5 @max-xl:top-auto @max-xl:bottom-5 @max-xl:gap-4">
-        {VISITS.map(([icon, count, label, ink], k) => (
+        <span className="absolute flex size-27 -translate-1/2 items-center justify-center rounded-[2rem] bg-[#7fb0e6] text-black shadow-[0_0_60px_rgb(127_176_230/0.55)]">
+          {i("globe", 60)}
+        </span>
+        {NEARBY.map(([name, x, y, size, says, sent], k) => (
           <span
-            key={icon}
+            key={name}
+            style={{ left: x, top: y }}
             className={cn(
-              "flex h-24 w-34 items-center gap-3 @max-xl:h-auto @max-xl:w-auto",
-              k % 2 && "justify-self-end @max-xl:justify-self-auto"
+              "absolute flex w-24 -translate-1/2 flex-col items-center text-center",
+              (k === 0 || k === 2) && "@max-xl:hidden"
             )}
           >
             <span
-              style={{ background: ink }}
-              className="flex size-10 shrink-0 items-center justify-center rounded-xl text-black"
+              className={cn(
+                "relative",
+                sent === 1 ? "text-sc-green" : "text-[#7fb0e6]"
+              )}
             >
-              {i(icon, 21)}
+              <Ring
+                value={sent || 0.001}
+                size={size + 12}
+                width={3}
+                className={sent ? undefined : "opacity-0"}
+              >
+                <span style={{ width: size, height: size }}>
+                  <Face name={name} tone="blue" className="size-full" />
+                </span>
+              </Ring>
+              {sent === 1 && (
+                <span className="absolute right-0 bottom-0 flex size-6.5 items-center justify-center rounded-full border-2 border-[#0a0a0b] bg-sc-green text-black">
+                  {i("check", 15)}
+                </span>
+              )}
             </span>
-            <span>
-              <span className="block text-2xl leading-none font-semibold tracking-tight tabular-nums">
-                {count}
-              </span>
-              <span className="mt-1.5 block text-[13px] leading-none whitespace-nowrap text-white/65">
-                {label}
-              </span>
+            <span className="mt-1.5 text-sm leading-tight font-medium">
+              {name}
             </span>
+            <span className="text-xs leading-tight text-white/60">{says}</span>
           </span>
         ))}
       </div>
+      <span className="absolute top-6 left-6 flex items-center gap-2.5 text-[15px] font-medium @max-xl:top-5 @max-xl:left-5">
+        {i("wifi", 22)} Harbour Wi-Fi
+      </span>
+      <span className="absolute top-5 right-5 flex size-10 items-center justify-center rounded-full bg-white/12">
+        {i("settings", 20)}
+      </span>
       <Glass
-        bend={["bar.png", 372, 76]}
+        bend={["bar.png", 496, 76]}
         fringe
-        className="absolute top-1/2 left-1/2 flex h-19 w-93 -translate-1/2 items-center gap-3 rounded-full px-6 text-[19px] font-medium @max-xl:top-43 @max-xl:h-15 @max-xl:w-72 @max-xl:gap-2.5 @max-xl:px-4.5 @max-xl:text-base"
+        className="absolute bottom-6 left-1/2 flex h-19 w-124 -translate-x-1/2 items-center gap-3 rounded-full pr-3.5 pl-6 text-[17px] font-medium @max-xl:inset-x-4 @max-xl:bottom-4 @max-xl:h-16 @max-xl:w-auto @max-xl:translate-x-0 @max-xl:pl-5 @max-xl:text-[15px]"
       >
-        {i("globe", 24)}
+        {i("link", 23)}
         <span className="flex-1">skerryline.example</span>
-        <span className="size-2 rounded-full bg-sc-green" />
-        <span className="-ml-1 font-semibold tabular-nums">1,284</span>
+        <span className="flex items-center gap-4.5 pr-2 text-white/85 @max-xl:hidden">
+          {["bookmark", "qr-code", "rss"].map((name) => (
+            <span key={name}>{i(name, 22)}</span>
+          ))}
+        </span>
+        <span className="flex size-12 items-center justify-center rounded-full bg-white text-black @max-xl:size-11">
+          {i("share", 22)}
+        </span>
       </Glass>
     </div>
   ),
