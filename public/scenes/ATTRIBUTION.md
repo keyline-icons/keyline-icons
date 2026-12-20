@@ -19,7 +19,8 @@ the [Unsplash License](https://unsplash.com/license), cropped and saved as WebP.
 
 `lake.webp` is from Unsplash too, as
 [photo-1601134467661-3d775b999c8b](https://images.unsplash.com/photo-1601134467661-3d775b999c8b).
-That address does not name its photographer.
+That address does not name its photographer. Four birds were
+painted out.
 
 `moon.webp` is NASA's (NASA/GSFC/Arizona State University), the Lunar
 Reconnaissance Orbiter's mosaic of the near side, in the public domain, from
