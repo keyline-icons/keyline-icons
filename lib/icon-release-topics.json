@@ -5940,6 +5940,40 @@
      "text": "Every icon in `@keyline-icons/react` now has a path of its own in every style, `/icons/check`, `/duotone/icons/folder`, `/sharp/fill/icons/bell`, the same paths `@keyline-icons/react-native` already had. A production build ships only the icons it imports either way, but a dev server loads the whole style a Client Component imports: under `next dev`, one icon from the root import loaded 3.1 MB of JavaScript, and from its own path 19 KB. Every import that worked in 3.9.0 resolves to the same component as before."
     }
    ]
+  },
+  "3.9.2": {
+   "title": "Four history arrows turned back, and the house gets its play mark",
+   "sections": [
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "Five drawings that already shipped were drawn again. Before and after below.",
+     "sections": [
+      {
+       "title": "Time",
+       "text": "History with a check, a cog, a pause and a cross. Their arrow ran clockwise, the way redo does. It now turns back, as on history itself, and in two-tone and duotone the whole ring is grey.",
+       "redraws": [
+        "history-check",
+        "history-cog",
+        "history-pause",
+        "history-x"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "The house with a play mark, which 2.6.0 left out of stroke and two-tone, so both were an empty house.",
+       "redraws": [
+        "home-play"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Search",
+     "icon": "search",
+     "text": "Fifteen icons answered to the wrong words, in the search here and in the CLI, the MCP server and the Figma plugin. The six one-line align icons were the worst: \"align right\" found the one that aligns to the bottom."
+    }
+   ]
   }
  }
 }

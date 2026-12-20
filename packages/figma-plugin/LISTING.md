@@ -124,6 +124,14 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.9.2
+Five drawings corrected, with the count where it was.
+
+* History with a check, a cog, a pause and a cross: the arrow now turns back, as on history itself
+* The house with a play mark has the mark in stroke and two-tone too
+
+Fifteen icons also lose search words that were wrong, so "align right" finds the one that aligns right.
+
 3.9.0
 56 new icons, taking the set to 2,702 names and 21,616 SVGs.
 
@@ -784,6 +792,12 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 
 keylineicons.com
 github.com/keyline-icons/keyline-icons
+
+v3.9.2
+Five drawings corrected, with the count where it was. Nothing was renamed and no component was replaced: the vectors were swapped inside the existing sets, so their instances update in place.
+
+* History with a check, a cog, a pause and a cross: the arrow now turns back, as on history itself
+* The house with a play mark has the mark in stroke and two-tone too
 
 v3.9.0
 56 new icons, taking the set to 2,702 names and 21,616 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
