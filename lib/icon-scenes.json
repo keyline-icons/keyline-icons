@@ -1,0 +1,1334 @@
+{
+  "$comment": "The panel on each category page: the rows of one believable app screen, each wearing an icon from the category. Hand-written, read by lib/icon-choices.ts and checked by pipeline/check-choices.mjs. A row has a value, a switch (on), or neither.",
+  "scenes": {
+    "Actions": {
+      "title": "Post",
+      "rows": [
+        {
+          "icon": "triangle-alert",
+          "label": "Upload failed",
+          "value": "Retry"
+        },
+        {
+          "icon": "badge-check",
+          "label": "Verified account"
+        },
+        {
+          "icon": "heart",
+          "label": "Like",
+          "value": "128"
+        },
+        {
+          "icon": "filter",
+          "label": "Filter comments",
+          "value": "3"
+        },
+        {
+          "icon": "more-horizontal",
+          "label": "More actions"
+        },
+        {
+          "icon": "x",
+          "label": "Close"
+        }
+      ]
+    },
+    "AI": {
+      "title": "Assistant",
+      "rows": [
+        {
+          "icon": "bot-message",
+          "label": "Chat with the assistant",
+          "value": "2 new"
+        },
+        {
+          "icon": "pen-sparkles",
+          "label": "Rewrite this paragraph"
+        },
+        {
+          "icon": "image-sparkles",
+          "label": "Create an image",
+          "value": "4 left"
+        },
+        {
+          "icon": "refresh-cw-sparkles",
+          "label": "Try the answer again"
+        },
+        {
+          "icon": "orb-wave",
+          "label": "Listening",
+          "value": "0:12"
+        },
+        {
+          "icon": "sparkle-off",
+          "label": "Turn AI off"
+        }
+      ]
+    },
+    "Animals": {
+      "title": "Nature reserve",
+      "rows": [
+        {
+          "icon": "paw-print",
+          "label": "Animals seen today",
+          "value": "24"
+        },
+        {
+          "icon": "bird",
+          "label": "Bird count",
+          "value": "8"
+        },
+        {
+          "icon": "bee",
+          "label": "Beehives",
+          "value": "3"
+        },
+        {
+          "icon": "fish",
+          "label": "Fishing lake",
+          "value": "Open"
+        },
+        {
+          "icon": "whale",
+          "label": "Whale watching",
+          "value": "9:00"
+        },
+        {
+          "icon": "pig",
+          "label": "Farm visits"
+        }
+      ]
+    },
+    "Arrows": {
+      "title": "Orders",
+      "rows": [
+        {
+          "icon": "square-arrow-out-up-right",
+          "label": "Open in a new tab"
+        },
+        {
+          "icon": "refresh-cw",
+          "label": "Reload",
+          "value": "2 min ago"
+        },
+        {
+          "icon": "arrow-down-wide-narrow",
+          "label": "Largest first",
+          "value": "Amount"
+        },
+        {
+          "icon": "arrow-down-to-line",
+          "label": "Move to the bottom"
+        },
+        {
+          "icon": "corner-down-right",
+          "label": "Reply",
+          "value": "3"
+        },
+        {
+          "icon": "log-out",
+          "label": "Sign out"
+        }
+      ]
+    },
+    "Art": {
+      "title": "Layer",
+      "rows": [
+        {
+          "icon": "palette",
+          "label": "Colours",
+          "value": "12"
+        },
+        {
+          "icon": "paint-bucket",
+          "label": "Fill colour",
+          "value": "Blue"
+        },
+        {
+          "icon": "gradient-linear",
+          "label": "Gradient"
+        },
+        {
+          "icon": "line-weight",
+          "label": "Line thickness",
+          "value": "2"
+        },
+        {
+          "icon": "blur",
+          "label": "Background blur",
+          "value": "8"
+        },
+        {
+          "icon": "pipette",
+          "label": "Pick a colour"
+        }
+      ]
+    },
+    "Charts": {
+      "title": "Reports",
+      "rows": [
+        {
+          "icon": "chart-line",
+          "label": "Visits",
+          "value": "30 days"
+        },
+        {
+          "icon": "chart-bar",
+          "label": "Top countries",
+          "value": "12"
+        },
+        {
+          "icon": "chart-pie",
+          "label": "Traffic sources",
+          "value": "5"
+        },
+        {
+          "icon": "chart-funnel",
+          "label": "Checkout steps",
+          "value": "4"
+        },
+        {
+          "icon": "activity",
+          "label": "Visitors now",
+          "value": "214"
+        },
+        {
+          "icon": "loader-circle",
+          "label": "Loading the rest",
+          "value": "68%"
+        }
+      ]
+    },
+    "Chevrons & Carets": {
+      "title": "Tasks",
+      "rows": [
+        {
+          "icon": "chevron-down",
+          "label": "Show more"
+        },
+        {
+          "icon": "chevrons-up-down",
+          "label": "Sort by name"
+        },
+        {
+          "icon": "chevron-right",
+          "label": "Next level"
+        },
+        {
+          "icon": "chevron-right-to-line",
+          "label": "Last page",
+          "value": "48"
+        },
+        {
+          "icon": "chevrons-down-up",
+          "label": "Collapse everything"
+        },
+        {
+          "icon": "chevrons-up-3",
+          "label": "Highest priority",
+          "value": "2"
+        }
+      ]
+    },
+    "Commerce": {
+      "title": "Your order",
+      "rows": [
+        {
+          "icon": "shopping-cart",
+          "label": "Cart",
+          "value": "3 items"
+        },
+        {
+          "icon": "shopping-cart-plus",
+          "label": "Add to cart",
+          "value": "$24"
+        },
+        {
+          "icon": "coupon",
+          "label": "Discount code",
+          "value": "SAVE10"
+        },
+        {
+          "icon": "truck",
+          "label": "Out for delivery",
+          "value": "Today"
+        },
+        {
+          "icon": "package-check",
+          "label": "Delivered",
+          "value": "Monday"
+        },
+        {
+          "icon": "receipt",
+          "label": "Receipt",
+          "value": "PDF"
+        }
+      ]
+    },
+    "Controls": {
+      "title": "Quick settings",
+      "rows": [
+        {
+          "icon": "toggle-on",
+          "label": "Notifications",
+          "on": true
+        },
+        {
+          "icon": "light-max",
+          "label": "Brightness",
+          "value": "100%"
+        },
+        {
+          "icon": "sliders-horizontal",
+          "label": "Filters",
+          "value": "4"
+        },
+        {
+          "icon": "grip-vertical",
+          "label": "Drag to reorder"
+        },
+        {
+          "icon": "toggles",
+          "label": "All preferences"
+        },
+        {
+          "icon": "power",
+          "label": "Shut down"
+        }
+      ]
+    },
+    "Devices": {
+      "title": "Preview",
+      "rows": [
+        {
+          "icon": "smartphone",
+          "label": "Phone preview",
+          "value": "390 px"
+        },
+        {
+          "icon": "devices",
+          "label": "All screen sizes",
+          "value": "3"
+        },
+        {
+          "icon": "scan-qr-code",
+          "label": "Scan to open"
+        },
+        {
+          "icon": "code",
+          "label": "View the code"
+        },
+        {
+          "icon": "plug",
+          "label": "Connected apps",
+          "value": "6"
+        },
+        {
+          "icon": "phone-off",
+          "label": "End the call",
+          "value": "12:04"
+        }
+      ]
+    },
+    "Diagrams": {
+      "title": "Add a step",
+      "rows": [
+        {
+          "icon": "flow-terminator",
+          "label": "Start"
+        },
+        {
+          "icon": "flow-manual-operation",
+          "label": "Manual step"
+        },
+        {
+          "icon": "flow-delay",
+          "label": "Wait",
+          "value": "2 days"
+        },
+        {
+          "icon": "workflow",
+          "label": "Automation",
+          "on": true
+        },
+        {
+          "icon": "diagram-subtask",
+          "label": "Subtasks",
+          "value": "3"
+        },
+        {
+          "icon": "gate-and",
+          "label": "All conditions met",
+          "value": "2 of 2"
+        }
+      ]
+    },
+    "Education": {
+      "title": "Biology, week 4",
+      "rows": [
+        {
+          "icon": "teacher",
+          "label": "Lessons",
+          "value": "6"
+        },
+        {
+          "icon": "student",
+          "label": "Students",
+          "value": "28"
+        },
+        {
+          "icon": "flashcards",
+          "label": "Flashcards",
+          "value": "40"
+        },
+        {
+          "icon": "abacus",
+          "label": "Practice maths"
+        },
+        {
+          "icon": "backpack",
+          "label": "Packing list"
+        },
+        {
+          "icon": "graduation-cap",
+          "label": "Final exam",
+          "value": "12 June"
+        }
+      ]
+    },
+    "Emoji": {
+      "title": "How was your visit?",
+      "rows": [
+        {
+          "icon": "face-heart-eyes",
+          "label": "Loved it",
+          "value": "64"
+        },
+        {
+          "icon": "face-smile",
+          "label": "Good",
+          "value": "31"
+        },
+        {
+          "icon": "face-neutral",
+          "label": "Fine",
+          "value": "9"
+        },
+        {
+          "icon": "face-frown",
+          "label": "Not great",
+          "value": "4"
+        },
+        {
+          "icon": "thumbs-up",
+          "label": "Would come again",
+          "value": "88%"
+        },
+        {
+          "icon": "face-smile-plus",
+          "label": "Add a reaction"
+        }
+      ]
+    },
+    "Files": {
+      "title": "File",
+      "rows": [
+        {
+          "icon": "file-arrow-up",
+          "label": "Upload a document",
+          "value": "PDF"
+        },
+        {
+          "icon": "pen",
+          "label": "Edit"
+        },
+        {
+          "icon": "copy",
+          "label": "Copy"
+        },
+        {
+          "icon": "paperclip",
+          "label": "Attachments",
+          "value": "2"
+        },
+        {
+          "icon": "archive",
+          "label": "Archive"
+        },
+        {
+          "icon": "bin",
+          "label": "Delete"
+        }
+      ]
+    },
+    "Finance": {
+      "title": "Wallet",
+      "rows": [
+        {
+          "icon": "wallet",
+          "label": "Balance",
+          "value": "$1,280"
+        },
+        {
+          "icon": "credit-card",
+          "label": "Pay by card"
+        },
+        {
+          "icon": "piggy-bank",
+          "label": "Savings",
+          "value": "$640"
+        },
+        {
+          "icon": "hand-coins",
+          "label": "Leave a tip",
+          "value": "$5"
+        },
+        {
+          "icon": "credit-card-off",
+          "label": "Card frozen"
+        },
+        {
+          "icon": "dollar-sign",
+          "label": "Price",
+          "value": "$24"
+        }
+      ]
+    },
+    "Food & Drink": {
+      "title": "Menu",
+      "rows": [
+        {
+          "icon": "coffee",
+          "label": "Coffee and tea",
+          "value": "12"
+        },
+        {
+          "icon": "croissant",
+          "label": "Breakfast",
+          "value": "Until 11"
+        },
+        {
+          "icon": "salad",
+          "label": "Salads",
+          "value": "6"
+        },
+        {
+          "icon": "pizza",
+          "label": "Pizza",
+          "value": "9"
+        },
+        {
+          "icon": "cake",
+          "label": "Desserts",
+          "value": "5"
+        },
+        {
+          "icon": "utensils",
+          "label": "Book a table"
+        }
+      ]
+    },
+    "Git": {
+      "title": "Repository",
+      "rows": [
+        {
+          "icon": "git-pull-request",
+          "label": "Waiting for review",
+          "value": "4"
+        },
+        {
+          "icon": "git-pull-request-draft",
+          "label": "Drafts",
+          "value": "1"
+        },
+        {
+          "icon": "git-pull-request-closed",
+          "label": "Closed",
+          "value": "12"
+        },
+        {
+          "icon": "git-commit-vertical",
+          "label": "Latest commit",
+          "value": "2h"
+        },
+        {
+          "icon": "diff",
+          "label": "Files changed",
+          "value": "9"
+        },
+        {
+          "icon": "git-fork",
+          "label": "Forks",
+          "value": "86"
+        }
+      ]
+    },
+    "Health": {
+      "title": "Today",
+      "rows": [
+        {
+          "icon": "pill",
+          "label": "Medicine",
+          "value": "8:00"
+        },
+        {
+          "icon": "heart-pulse",
+          "label": "Heart rate",
+          "value": "68"
+        },
+        {
+          "icon": "blood-pressure",
+          "label": "Blood pressure",
+          "value": "Normal"
+        },
+        {
+          "icon": "thermometer",
+          "label": "Temperature",
+          "value": "36.8°"
+        },
+        {
+          "icon": "syringe",
+          "label": "Vaccination",
+          "value": "14 May"
+        },
+        {
+          "icon": "stethoscope",
+          "label": "See a doctor"
+        }
+      ]
+    },
+    "Home": {
+      "title": "Living room",
+      "rows": [
+        {
+          "icon": "lamp-ceiling",
+          "label": "Ceiling light",
+          "on": true
+        },
+        {
+          "icon": "lamp-floor",
+          "label": "Floor lamp",
+          "on": false
+        },
+        {
+          "icon": "heater",
+          "label": "Heating",
+          "value": "21°"
+        },
+        {
+          "icon": "curtains-open",
+          "label": "Curtains",
+          "value": "Open"
+        },
+        {
+          "icon": "door",
+          "label": "Front door",
+          "value": "Locked"
+        },
+        {
+          "icon": "alarm-smoke",
+          "label": "Smoke alarm",
+          "value": "Tested"
+        }
+      ]
+    },
+    "Keyboard": {
+      "title": "Shortcuts",
+      "rows": [
+        {
+          "icon": "command",
+          "label": "Command"
+        },
+        {
+          "icon": "option",
+          "label": "Option"
+        },
+        {
+          "icon": "alt",
+          "label": "Alt"
+        },
+        {
+          "icon": "escape",
+          "label": "Leave full screen"
+        },
+        {
+          "icon": "delete-forward",
+          "label": "Delete forward"
+        },
+        {
+          "icon": "space",
+          "label": "Play or pause"
+        }
+      ]
+    },
+    "Law": {
+      "title": "Contract",
+      "rows": [
+        {
+          "icon": "signature",
+          "label": "Sign here",
+          "value": "2 left"
+        },
+        {
+          "icon": "scale",
+          "label": "Terms"
+        },
+        {
+          "icon": "gavel",
+          "label": "Court date",
+          "value": "3 June"
+        },
+        {
+          "icon": "copyright",
+          "label": "Copyright",
+          "value": "2026"
+        }
+      ]
+    },
+    "Layout": {
+      "title": "View",
+      "rows": [
+        {
+          "icon": "layout-dashboard",
+          "label": "Dashboard"
+        },
+        {
+          "icon": "list-todo",
+          "label": "To do",
+          "value": "3 of 8"
+        },
+        {
+          "icon": "list-filter",
+          "label": "Filter the list",
+          "value": "2"
+        },
+        {
+          "icon": "panel-left-close",
+          "label": "Hide the sidebar"
+        },
+        {
+          "icon": "panel-right",
+          "label": "Show details"
+        },
+        {
+          "icon": "menu",
+          "label": "Menu"
+        }
+      ]
+    },
+    "Mail": {
+      "title": "Inbox",
+      "rows": [
+        {
+          "icon": "inbox",
+          "label": "Inbox",
+          "value": "12"
+        },
+        {
+          "icon": "bell-dot",
+          "label": "New notifications",
+          "value": "4"
+        },
+        {
+          "icon": "message",
+          "label": "Comments",
+          "value": "1"
+        },
+        {
+          "icon": "mail-open",
+          "label": "Mark as read"
+        },
+        {
+          "icon": "bell-z",
+          "label": "Snooze",
+          "value": "1 hour"
+        },
+        {
+          "icon": "send-horizontal",
+          "label": "Send"
+        }
+      ]
+    },
+    "Maps": {
+      "title": "Visit us",
+      "rows": [
+        {
+          "icon": "map-pin",
+          "label": "12 Canal Street"
+        },
+        {
+          "icon": "locate",
+          "label": "Use my location"
+        },
+        {
+          "icon": "route",
+          "label": "Directions",
+          "value": "8 min"
+        },
+        {
+          "icon": "building",
+          "label": "Head office",
+          "value": "Floor 3"
+        },
+        {
+          "icon": "landmark",
+          "label": "Nearest bank",
+          "value": "400 m"
+        },
+        {
+          "icon": "construction",
+          "label": "Car park",
+          "value": "Closed"
+        }
+      ]
+    },
+    "Math": {
+      "title": "Formula",
+      "rows": [
+        {
+          "icon": "sigma",
+          "label": "Sum"
+        },
+        {
+          "icon": "divide",
+          "label": "Divide"
+        },
+        {
+          "icon": "radical",
+          "label": "Square root"
+        },
+        {
+          "icon": "pi",
+          "label": "Pi",
+          "value": "3.14159"
+        },
+        {
+          "icon": "function",
+          "label": "Insert a function"
+        },
+        {
+          "icon": "greater-than-equal",
+          "label": "Greater or equal"
+        }
+      ]
+    },
+    "Media": {
+      "title": "Call",
+      "rows": [
+        {
+          "icon": "video-2",
+          "label": "Camera",
+          "on": true
+        },
+        {
+          "icon": "mic-off",
+          "label": "Microphone",
+          "on": false
+        },
+        {
+          "icon": "volume-x",
+          "label": "Sound off"
+        },
+        {
+          "icon": "camera",
+          "label": "Take a photo"
+        },
+        {
+          "icon": "cast",
+          "label": "Play on a TV",
+          "value": "Living room"
+        },
+        {
+          "icon": "repeat-1",
+          "label": "Loop this song"
+        }
+      ]
+    },
+    "Nature": {
+      "title": "Garden",
+      "rows": [
+        {
+          "icon": "sprout",
+          "label": "Seedlings",
+          "value": "14"
+        },
+        {
+          "icon": "plant-pot",
+          "label": "Balcony pots",
+          "value": "6"
+        },
+        {
+          "icon": "tree-pine",
+          "label": "Trees",
+          "value": "3"
+        },
+        {
+          "icon": "droplet",
+          "label": "Watering",
+          "value": "18:00"
+        },
+        {
+          "icon": "solar-panel",
+          "label": "Solar power",
+          "value": "2.4 kW"
+        },
+        {
+          "icon": "recycle",
+          "label": "Compost"
+        }
+      ]
+    },
+    "People": {
+      "title": "Walking group",
+      "rows": [
+        {
+          "icon": "person-walking",
+          "label": "Easy pace",
+          "value": "4 km"
+        },
+        {
+          "icon": "person-walking-fast",
+          "label": "Fast pace",
+          "value": "7 km"
+        },
+        {
+          "icon": "person-standing",
+          "label": "Meeting point",
+          "value": "9:30"
+        },
+        {
+          "icon": "boy",
+          "label": "Boys",
+          "value": "5"
+        },
+        {
+          "icon": "girl",
+          "label": "Girls",
+          "value": "6"
+        },
+        {
+          "icon": "baby-boy",
+          "label": "With a pram",
+          "value": "2"
+        }
+      ]
+    },
+    "Pointers": {
+      "title": "Canvas",
+      "rows": [
+        {
+          "icon": "cursor-click",
+          "label": "Click to start"
+        },
+        {
+          "icon": "cursor-text",
+          "label": "Select text"
+        },
+        {
+          "icon": "cursor-dashed-panel",
+          "label": "Select an area"
+        },
+        {
+          "icon": "hand-open",
+          "label": "Move the canvas"
+        },
+        {
+          "icon": "hand-pointer",
+          "label": "Tap to continue"
+        },
+        {
+          "icon": "cursor-signal",
+          "label": "Mia is here",
+          "value": "Live"
+        }
+      ]
+    },
+    "Science": {
+      "title": "Lab",
+      "rows": [
+        {
+          "icon": "flask-conical",
+          "label": "Samples",
+          "value": "24"
+        },
+        {
+          "icon": "test-tubes",
+          "label": "Test results",
+          "value": "6"
+        },
+        {
+          "icon": "microscope",
+          "label": "Microscope",
+          "value": "Booked"
+        },
+        {
+          "icon": "dna",
+          "label": "Gene report",
+          "value": "PDF"
+        },
+        {
+          "icon": "magnet",
+          "label": "Magnet test"
+        },
+        {
+          "icon": "atom",
+          "label": "Physics notes"
+        }
+      ]
+    },
+    "Shapes": {
+      "title": "Editor",
+      "rows": [
+        {
+          "icon": "squares-unite",
+          "label": "Join shapes"
+        },
+        {
+          "icon": "squares-subtract",
+          "label": "Cut out"
+        },
+        {
+          "icon": "square-dashed",
+          "label": "Empty slot"
+        },
+        {
+          "icon": "circle-progress-half",
+          "label": "In progress",
+          "value": "50%"
+        },
+        {
+          "icon": "circle-dashed",
+          "label": "Not started",
+          "value": "3"
+        },
+        {
+          "icon": "puzzle",
+          "label": "Plugins",
+          "value": "14"
+        }
+      ]
+    },
+    "Sport": {
+      "title": "Match day",
+      "rows": [
+        {
+          "icon": "soccer-ball",
+          "label": "Kick-off",
+          "value": "15:00"
+        },
+        {
+          "icon": "sports-court",
+          "label": "Court",
+          "value": "4"
+        },
+        {
+          "icon": "whistle",
+          "label": "Referee"
+        },
+        {
+          "icon": "podium",
+          "label": "League table",
+          "value": "2nd"
+        },
+        {
+          "icon": "dumbbell",
+          "label": "Training",
+          "value": "Tue"
+        },
+        {
+          "icon": "trophy",
+          "label": "Cups won",
+          "value": "7"
+        }
+      ]
+    },
+    "Stationery": {
+      "title": "Notebook",
+      "rows": [
+        {
+          "icon": "notebook-pen",
+          "label": "New note"
+        },
+        {
+          "icon": "sticky-note",
+          "label": "Sticky notes",
+          "value": "9"
+        },
+        {
+          "icon": "highlighter",
+          "label": "Highlights",
+          "value": "21"
+        },
+        {
+          "icon": "pin",
+          "label": "Pinned",
+          "value": "3"
+        },
+        {
+          "icon": "stamp",
+          "label": "Approved"
+        },
+        {
+          "icon": "eraser",
+          "label": "Clear the page"
+        }
+      ]
+    },
+    "Symbols": {
+      "title": "Birth chart",
+      "rows": [
+        {
+          "icon": "zodiac-leo",
+          "label": "Sun",
+          "value": "Leo"
+        },
+        {
+          "icon": "zodiac-pisces",
+          "label": "Moon",
+          "value": "Pisces"
+        },
+        {
+          "icon": "zodiac-gemini",
+          "label": "Rising",
+          "value": "Gemini"
+        },
+        {
+          "icon": "yin-yang",
+          "label": "Balance"
+        },
+        {
+          "icon": "peace",
+          "label": "Peace"
+        }
+      ]
+    },
+    "Text": {
+      "title": "Format",
+      "rows": [
+        {
+          "icon": "type",
+          "label": "Add text"
+        },
+        {
+          "icon": "a-arrow-up",
+          "label": "Bigger text"
+        },
+        {
+          "icon": "text-quote",
+          "label": "Quote"
+        },
+        {
+          "icon": "case-sensitive",
+          "label": "Match case",
+          "on": false
+        },
+        {
+          "icon": "language",
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "icon": "input",
+          "label": "Text field"
+        }
+      ]
+    },
+    "Time": {
+      "title": "Booking",
+      "rows": [
+        {
+          "icon": "calendar-days",
+          "label": "Pick a date",
+          "value": "12 May"
+        },
+        {
+          "icon": "calendar-clock",
+          "label": "Book a time",
+          "value": "14:30"
+        },
+        {
+          "icon": "timer",
+          "label": "Held for you",
+          "value": "04:59"
+        },
+        {
+          "icon": "history",
+          "label": "Past bookings",
+          "value": "6"
+        },
+        {
+          "icon": "clock-fading",
+          "label": "Offer ends soon",
+          "value": "1 day"
+        },
+        {
+          "icon": "hourglass",
+          "label": "Waiting list"
+        }
+      ]
+    },
+    "Tools": {
+      "title": "Repairs",
+      "rows": [
+        {
+          "icon": "wrench",
+          "label": "Fix the tap",
+          "value": "Today"
+        },
+        {
+          "icon": "hammer",
+          "label": "Hang the shelf"
+        },
+        {
+          "icon": "drill",
+          "label": "Borrow a drill"
+        },
+        {
+          "icon": "ruler",
+          "label": "Measure the wall",
+          "value": "2.4 m"
+        },
+        {
+          "icon": "toolbox",
+          "label": "Toolbox",
+          "value": "18"
+        },
+        {
+          "icon": "hard-hat",
+          "label": "Safety check"
+        }
+      ]
+    },
+    "Transport": {
+      "title": "Your trip",
+      "rows": [
+        {
+          "icon": "car-taxi",
+          "label": "Taxi",
+          "value": "4 min"
+        },
+        {
+          "icon": "plane-takeoff",
+          "label": "Departures",
+          "value": "Gate 14"
+        },
+        {
+          "icon": "tram-front",
+          "label": "Tram",
+          "value": "Line 2"
+        },
+        {
+          "icon": "bus-front",
+          "label": "Bus stop",
+          "value": "Line 7"
+        },
+        {
+          "icon": "ship",
+          "label": "Ferry",
+          "value": "18:15"
+        },
+        {
+          "icon": "ev-charger",
+          "label": "Car charging",
+          "value": "82%"
+        }
+      ]
+    },
+    "Users": {
+      "title": "Account",
+      "rows": [
+        {
+          "icon": "user",
+          "label": "Your account"
+        },
+        {
+          "icon": "user-cog",
+          "label": "Account settings"
+        },
+        {
+          "icon": "user-plus",
+          "label": "Invite people"
+        },
+        {
+          "icon": "contacts",
+          "label": "Contacts",
+          "value": "48"
+        },
+        {
+          "icon": "id-badge",
+          "label": "Staff pass",
+          "value": "No. 207"
+        },
+        {
+          "icon": "accessibility",
+          "label": "Accessibility"
+        }
+      ]
+    },
+    "Weather": {
+      "title": "This week",
+      "rows": [
+        {
+          "icon": "thermometer-sun",
+          "label": "Monday, hot",
+          "value": "33°"
+        },
+        {
+          "icon": "cloud-drizzle",
+          "label": "Tuesday, light rain",
+          "value": "17°"
+        },
+        {
+          "icon": "cloud-lightning-rain",
+          "label": "Wednesday, storms",
+          "value": "19°"
+        },
+        {
+          "icon": "cloud-sleet",
+          "label": "Thursday, sleet",
+          "value": "1°"
+        },
+        {
+          "icon": "sunset",
+          "label": "Sunset",
+          "value": "20:41"
+        },
+        {
+          "icon": "sun-moon",
+          "label": "Light and dark theme"
+        }
+      ]
+    },
+    "Web": {
+      "title": "Browser",
+      "rows": [
+        {
+          "icon": "home-simple",
+          "label": "Home"
+        },
+        {
+          "icon": "bookmark",
+          "label": "Save for later"
+        },
+        {
+          "icon": "share",
+          "label": "Share this page"
+        },
+        {
+          "icon": "link-2",
+          "label": "Insert a link"
+        },
+        {
+          "icon": "globe",
+          "label": "Region",
+          "value": "Europe"
+        },
+        {
+          "icon": "cloud-off",
+          "label": "Not syncing",
+          "value": "3 files"
+        }
+      ]
+    }
+  }
+}

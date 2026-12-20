@@ -1,100 +1,114 @@
 import Link from "next/link"
 
 import { Glyph } from "@/components/glyph"
-import type { IconChoice } from "@/lib/icon-choices"
+import { namesIn, type IconChoice } from "@/lib/icon-choices"
 import { iconHref, stylesOf } from "@/lib/icon-pages"
 import type { Icon } from "@/lib/icons"
+import { cn } from "@/lib/utils"
 
-const artFor = (icon: Icon) => icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!
-
-/**
- * The reason, with every icon it names drawn before the name. The sentence is
- * about how two drawings differ, so it has to show the second one: a name alone
- * sends the reader back up the page to find it.
- */
-function Why({
-  text,
-  icons,
-}: {
-  text: string
-  icons: ReadonlyMap<string, Icon>
-}) {
+/** An icon in its tile with its name beside it, linked to its page. */
+function Named({ icon, quiet }: { icon: Icon; quiet?: boolean }) {
   return (
-    <p className="text-sm leading-relaxed text-muted-foreground">
-      {text.split(/`([^`]+)`/).map((part, index) => {
-        if (index % 2 === 0) return part
-        const icon = icons.get(part)!
-        return (
-          <Link
-            key={part}
-            href={iconHref(part)}
-            className="font-medium text-foreground underline-offset-2 hover:underline"
-          >
-            {/* Kept on one line with the start of the name, so the drawing
-                never ends a line on its own. */}
-            <span className="whitespace-nowrap">
-              <span className="mr-1 inline-flex align-[-0.2em]">
-                <Glyph art={artFor(icon)} size={16} stroke={2} />
-              </span>
-              {part}
-            </span>
-          </Link>
-        )
-      })}
-    </p>
+    <Link
+      href={iconHref(icon.name)}
+      className={cn(
+        "group flex min-w-0 items-center gap-3 transition-colors",
+        quiet && "text-muted-foreground hover:text-foreground"
+      )}
+    >
+      <span
+        className={cn(
+          "flex size-11 shrink-0 items-center justify-center rounded-lg",
+          quiet ? "bg-muted-hover" : "bg-background"
+        )}
+      >
+        <Glyph
+          art={icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!}
+          size={24}
+          stroke={2}
+        />
+      </span>
+      <span
+        className={cn(
+          "min-w-0 text-sm break-words underline-offset-2 group-hover:underline",
+          !quiet && "font-medium"
+        )}
+      >
+        {icon.name}
+      </span>
+    </Link>
   )
 }
 
-/** Which icon to use, one card per job. The copy is `lib/icon-choices.json`. */
+/**
+ * Which icon to use, one row per job: the one that fits, why, and the one it
+ * gets mixed up with, drawn at the same size at the other end of the row.
+ *
+ * These were six cards with the second icon tucked into the sentence at 16px,
+ * which left the reader comparing a drawing with a word. The rows are about the
+ * difference between two drawings, so both get a tile.
+ *
+ * A real table, because that is what it is and what a search engine or an agent
+ * can read back. On a phone each row folds into a block of its own: the job,
+ * the two drawings side by side, then the reason.
+ */
 export function IconChoices({
-  id,
-  title,
   choices,
   all,
 }: {
-  id: string
-  title: string
   choices: readonly IconChoice[]
   all: readonly Icon[]
 }) {
   const icons = new Map(all.map((icon) => [icon.name, icon]))
 
   return (
-    <section id={id} className="mt-12 scroll-mt-19 border-t pt-12">
-      <h2 className="text-xl font-semibold tracking-tight">{title}</h2>
-      <p className="mt-2 text-base text-muted-foreground">
-        Some drawings are easy to mix up. Here is which one fits which job.
-      </p>
-      <ul className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-        {choices.map((choice) => (
-          <li
-            key={choice.job}
-            className="flex flex-col gap-4 rounded-lg bg-muted p-5"
-          >
-            <Link
-              href={iconHref(choice.icon)}
-              className="group flex items-center gap-3"
+    <div className="rounded-lg bg-muted px-5">
+      <table className="w-full text-left max-md:block">
+        <thead className="max-md:sr-only">
+          <tr className="text-sm text-muted-foreground [&>th]:py-3.5 [&>th]:font-normal">
+            <th className="w-48 pr-6">For</th>
+            <th className="w-56 pr-6">Use</th>
+            <th className="pr-6">Because</th>
+            <th className="w-56">Easily mixed up with</th>
+          </tr>
+        </thead>
+        <tbody className="max-md:block">
+          {choices.map((choice) => (
+            <tr
+              key={choice.job}
+              className="border-t max-md:grid max-md:grid-cols-2 max-md:gap-x-3 max-md:gap-y-4 max-md:py-5 max-md:first:border-t-0 md:[&>*]:py-4 md:[&>*]:align-middle"
             >
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-background">
-                <Glyph
-                  art={artFor(icons.get(choice.icon)!)}
-                  size={24}
-                  stroke={2}
-                />
-              </span>
-              <div className="min-w-0">
-                <h3 className="text-base leading-snug font-medium">
-                  {choice.job}
-                </h3>
-                <span className="block text-sm break-words text-muted-foreground underline-offset-2 group-hover:text-foreground group-hover:underline">
-                  {choice.icon}
+              <th
+                scope="row"
+                className="text-base leading-snug font-medium max-md:col-span-2 md:pr-6"
+              >
+                {choice.job}
+              </th>
+              <td className="md:pr-6">
+                <Named icon={icons.get(choice.icon)!} />
+              </td>
+              <td className="text-sm leading-relaxed text-muted-foreground max-md:order-last max-md:col-span-2 md:pr-6">
+                {choice.why.split(/`([^`]+)`/).map((part, index) =>
+                  index % 2 === 0 ? (
+                    part
+                  ) : (
+                    <span key={part} className="font-medium text-foreground">
+                      {part}
+                    </span>
+                  )
+                )}
+              </td>
+              <td>
+                <span className="flex flex-col gap-2">
+                  {namesIn(choice.why).map((name) => (
+                    <Named key={name} icon={icons.get(name)!} quiet />
+                  ))}
                 </span>
-              </div>
-            </Link>
-            <Why text={choice.why} icons={icons} />
-          </li>
-        ))}
-      </ul>
-    </section>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   )
 }

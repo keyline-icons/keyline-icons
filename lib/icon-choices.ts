@@ -1,4 +1,5 @@
 import choices from "@/lib/icon-choices.json"
+import scenes from "@/lib/icon-scenes.json"
 import type { CategoryPage } from "@/lib/icon-categories"
 
 /**
@@ -33,3 +34,33 @@ const CHOICES: Record<string, IconChoice[]> = (
 
 export const choicesFor = (page: Pick<CategoryPage, "label">): IconChoice[] =>
   CHOICES[page.label] ?? []
+
+/** The icons a reason names, in order: the ones the pick gets mixed up with. */
+export const namesIn = (why: string): string[] =>
+  [...why.matchAll(/`([^`]+)`/g)].map((match) => match[1]!)
+
+/**
+ * One row of the panel a category page draws: an icon from the shelf beside
+ * the words an app would put next to it, with a value, a switch, or neither.
+ *
+ * The advice says "A countdown"; the panel says "Held for you, 04:59". Where a
+ * shelf has both, they are the same six icons, so the table explains what the
+ * panel has just shown. The check holds that.
+ */
+export type IconSceneRow = {
+  icon: string
+  label: string
+  value?: string
+  on?: boolean
+}
+
+export type IconScene = { title: string; rows: IconSceneRow[] }
+
+const SCENES: Record<string, IconScene> = (
+  scenes as { scenes: Record<string, IconScene> }
+).scenes
+
+/** Every shelf but Gender, which is two drawings. */
+export const sceneFor = (
+  page: Pick<CategoryPage, "label">
+): IconScene | undefined => SCENES[page.label]

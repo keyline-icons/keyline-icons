@@ -418,3 +418,42 @@ export function cliFaq(icons: number): FaqEntry[] {
     },
   ]
 }
+
+/**
+ * A category page's questions. The same four on every shelf, because they are
+ * about the set and somebody landing on "weather icons" has seen no other page;
+ * what is particular to the shelf is in its table.
+ */
+export function categoryFaq(
+  /** "AI", "food and drink". */
+  phrase: string,
+  count: number
+): FaqEntry[] {
+  return [
+    {
+      question: `Are the ${phrase} icons free for commercial work?`,
+      answer:
+        `Yes. ${count === 2 ? "Both" : `All ${count.toLocaleString("en-US")}`} come under the ${SET_LICENSE_NAME}, which covers commercial and ` +
+        `client work, and an app that uses the icons does not have to credit them.`,
+    },
+    {
+      question: `Can I use them without React?`,
+      answer:
+        `Yes. Open an icon to copy or download its SVG, which works in any project. The command line tool ` +
+        `copies SVG files for you, and Vue and Svelte get the whole set through Iconify.`,
+    },
+    {
+      question: `Which style should I use?`,
+      answer:
+        `Stroke is the safe choice for menus, buttons and forms. Fill marks what is selected or switched ` +
+        `on. Two-tone and duotone suit larger sizes, such as a feature list or an empty screen. Every icon ` +
+        `has the same name in all four, so you can change your mind later.`,
+    },
+    {
+      question: `Can I change the size and colour?`,
+      answer:
+        `Yes. An icon takes the colour of the text around it and stays sharp at any size. The line is 2 ` +
+        `units thick on a 24 unit square, and you can make it thinner or thicker.`,
+    },
+  ]
+}

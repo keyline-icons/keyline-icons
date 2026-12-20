@@ -59,6 +59,58 @@ const PHRASES: Partial<Record<CategoryLabel, string>> = {
   Animals: "animal",
 }
 
+/**
+ * What a shelf is for, as the end of its heading: "AI icons for chat, writing
+ * and images". The blurb lists what is drawn, which is the catalogue's job; a
+ * page somebody lands on from a search has to say what they can do with it.
+ *
+ * Every label has one, so a new shelf fails `tsc` here until it does.
+ */
+const USES: Record<Exclude<CategoryLabel, "New" | "Other">, string> = {
+  AI: "for chat, writing and images",
+  Arrows: "for links, sorting and moving things",
+  "Chevrons & Carets": "for menus, sorting and paging",
+  Git: "for branches, commits and reviews",
+  Files: "for uploads, folders and editing",
+  Time: "for calendars, bookings and timers",
+  Mail: "for inboxes, messages and alerts",
+  Finance: "for payments, cards and savings",
+  Commerce: "for carts, orders and delivery",
+  Maps: "for places, routes and directions",
+  Home: "for rooms, furniture and appliances",
+  Media: "for sound, video and photos",
+  Charts: "for dashboards and reports",
+  Diagrams: "for flowcharts and workflows",
+  Devices: "for phones, screens and code",
+  Pointers: "for clicks, taps and selections",
+  Text: "for editors and formatting",
+  Layout: "for menus, panels and lists",
+  Users: "for accounts, teams and passes",
+  People: "for families, walks and wayfinding",
+  Gender: "for forms and profiles",
+  Math: "for formulas, brackets and counting",
+  Keyboard: "for shortcuts and key hints",
+  Emoji: "for reactions and feedback",
+  Symbols: "for star signs, peace and balance",
+  Actions: "for buttons, alerts and ratings",
+  Controls: "for settings, switches and sliders",
+  Education: "for courses, classes and exams",
+  Law: "for contracts, courts and rights",
+  Science: "for labs, samples and space",
+  Health: "for clinics, medicine and the body",
+  Sport: "for matches, training and medals",
+  "Food & Drink": "for menus, recipes and kitchens",
+  Art: "for drawing, colour and vectors",
+  Tools: "for repairs, building and measuring",
+  Stationery: "for notes, pins and desks",
+  Shapes: "for editors, progress and slots",
+  Web: "for browsers, links and sharing",
+  Weather: "for forecasts and alerts",
+  Transport: "for trips, tickets and traffic",
+  Nature: "for plants, water and clean energy",
+  Animals: "for pets, farms and the sea",
+}
+
 export type CategoryPage = {
   label: CategoryLabel
   slug: string
@@ -66,6 +118,8 @@ export type CategoryPage = {
   phrase: string
   /** "Arrow icons": the page's heading and its name in lists. */
   heading: string
+  /** "for chat, writing and images": the second half of the page's heading. */
+  use: string
   /** The shelf's own sentence, from `CATEGORIES`. */
   blurb: string
 }
@@ -95,6 +149,7 @@ export const CATEGORY_PAGES: readonly CategoryPage[] = CATEGORIES.filter(
       slug: slugOf(category.label),
       phrase,
       heading: `${capitalised(phrase)} icons`,
+      use: USES[category.label as keyof typeof USES],
       blurb: category.blurb,
     }
   })
@@ -162,6 +217,30 @@ export function categorySamples<
         (icon) => icon.base === base && icon.container === "regular"
       ) ?? icons.find((icon) => icon.base === base)!
   )
+}
+
+/** How many tiles a category page shows before it folds the rest away. */
+export const SHELF_LEAD = 32
+
+/**
+ * The shelf in the order its own page shows it: the icons the page recommends,
+ * the ones they get mixed up with, then the drawings that stand for the most of
+ * the shelf, then everything else A to Z.
+ *
+ * Only the first rows are open when the page loads. In plain A to Z those rows
+ * were thirty-two kinds of `align-` on Layout, and on AI not one of the bots.
+ */
+export function categoryLead<
+  T extends Pick<Icon, "name" | "base" | "container">,
+>(icons: readonly T[], first: readonly string[]): T[] {
+  const byName = new Map(icons.map((icon) => [icon.name, icon]))
+  const lead = new Set(
+    [
+      ...first.flatMap((name) => byName.get(name) ?? []),
+      ...categorySamples(icons, SHELF_LEAD),
+    ].slice(0, SHELF_LEAD)
+  )
+  return [...lead, ...icons.filter((icon) => !lead.has(icon))]
 }
 
 /**
