@@ -967,7 +967,7 @@ const web: Scene = {
   alt: "A web page being sent to six people nearby, over the bar that holds its link",
   draw: (i) => (
     <div className="dark absolute inset-0 bg-[#0a0a0b] text-white">
-      <div className="absolute top-[41%] left-1/2 @max-xl:scale-80">
+      <div className="absolute top-[41%] left-1/2 @max-xl:top-[46%] @max-xl:scale-80">
         <svg
           viewBox="-460 -460 920 920"
           className="absolute size-230 -translate-1/2"
