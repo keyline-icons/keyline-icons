@@ -216,17 +216,15 @@ export default async function Page({ params }: Props) {
         {/* The style's own sentence, the one its card on the landing page
             prints under the same name. */}
         <PackageHero
-          title={`${count} free ${page.phrase} icons`}
+          title={
+            // Or a phone breaks the line inside "two-tone".
+            <>
+              {count} free{" "}
+              <span className="whitespace-nowrap">{page.phrase} icons</span>
+            </>
+          }
           lead={`${STYLE_BLURBS[page.style]} Rounded or sharp, for React, Figma and SVG, free under the ${SET_LICENSE} licence.`}
-        >
-          <Button
-            size="lg"
-            render={<Link href={browse} />}
-            nativeButton={false}
-          >
-            Browse all {page.phrase} icons
-          </Button>
-        </PackageHero>
+        />
 
         <div className={ICON_PAGE_CONTAINER}>
           {opening && (
@@ -246,6 +244,17 @@ export default async function Page({ params }: Props) {
             {samples.map((icon) => (
               <IconLink key={icon.name} icon={icon} style={page.style} />
             ))}
+          </div>
+          {/* Under the icons it follows on from, where a category page has its
+              own "Show all" (Zafar, 20 Dec 2026). */}
+          <div className="mt-6 flex justify-center">
+            <Button
+              size="lg"
+              render={<Link href={browse} />}
+              nativeButton={false}
+            >
+              Browse all {page.phrase} icons
+            </Button>
           </div>
         </div>
 

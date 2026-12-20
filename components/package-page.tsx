@@ -30,7 +30,7 @@ export function PackageHero({
   /** The other set's logo, on a comparison. White in both themes: the logos
       are the sets' own files, drawn for a light page. */
   versus?: ReactNode
-  title: string
+  title: ReactNode
   /** The end of the title, in the quieter ink. The two read as one line. */
   tail?: string
   lead: string
