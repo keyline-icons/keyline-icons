@@ -271,7 +271,7 @@ const mail: Scene = {
           Forty-one, and six are good. The ferry is my favourite.
         </p>
         <div className="mx-5 mt-4 grid h-52 grid-cols-2 gap-1.5 overflow-hidden rounded-2xl">
-          {["ferry", "loch", "fog", "monstera"].map((name, k) => (
+          {["ferry", "loch", "lake", "monstera"].map((name, k) => (
             <span key={name} className="relative overflow-hidden">
               <Photo name={name} className="absolute inset-0" />
               {k === 3 && (
@@ -307,12 +307,27 @@ const wave = range(33).map(
   (k) => [k * 10, 60 - Math.sin((k * Math.PI) / 8) * 40] as [number, number]
 )
 
-/* Built around one sum, on glass over the curves it could have drawn. */
+/** Graph paper: a heavier line every fifth square. */
+const GRAPH_PAPER = [0.14, 0.14, 0.06, 0.06]
+  .map(
+    (ink, k) =>
+      `linear-gradient(${k % 2 ? "90deg, " : ""}rgb(255 255 255 / ${ink}) 1px, transparent 1px)`
+  )
+  .join(", ")
+
+/* Built around one sum, on glass over dark graph paper. */
 const math: Scene = {
-  alt: "A glass calculator over glowing sine curves, working out the square root of 144 divided by pi",
+  alt: "A glass calculator on dark graph paper, working out the square root of 144 divided by pi",
   draw: (i) => (
     <>
-      <Photo name="waves" className="absolute inset-0" />
+      <div
+        style={{
+          backgroundImage: GRAPH_PAPER,
+          backgroundSize: "120px 120px, 120px 120px, 24px 24px, 24px 24px",
+        }}
+        className="absolute inset-0 bg-[#121317] bg-center"
+      />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgb(255_255_255/0.1),transparent_60%)]" />
       <Middle className="gap-4">
         <Glass
           bend={["keys", 320, 428]}
@@ -431,12 +446,13 @@ const LOUD = range(64).map((k) =>
   )
 )
 
-/* Built around the sound wave, on glass over the concert it came from. */
+/* Built around the sound wave, on glass over the album cover at full size. */
 const media: Scene = {
-  alt: "A glass music player over a concert lit in blue, part way through a song",
+  alt: "A glass music player over a dark storm, part way through a song, with the lightning as its cover",
   draw: (i) => (
     <>
-      <Photo name="concert" className="absolute inset-0" />
+      <Photo name="storm" className="absolute inset-0" />
+      <div className="absolute inset-0 bg-linear-to-b from-black/45 to-black/30" />
       <div className="absolute inset-x-6 top-6 flex items-center gap-2 @max-xl:inset-x-4 @max-xl:top-4">
         <Glass className="flex h-11 items-center gap-2.5 rounded-full pr-5 pl-4 text-[13px] font-medium">
           {i("speakers", 20)} Hall speakers
@@ -459,29 +475,12 @@ const media: Scene = {
         className="absolute inset-x-16 bottom-7 rounded-[2.25rem] p-5 @max-xl:inset-x-4 @max-xl:bottom-4"
       >
         <div className="flex items-center gap-4.5">
-          <svg
-            viewBox="0 0 160 160"
-            className="size-24 shrink-0 rounded-2xl shadow-lg @max-xl:size-18"
-            aria-hidden="true"
-          >
-            <rect width="160" height="160" fill="#1c3f5f" />
-            <circle cx="104" cy="58" r="34" fill="#f0b463" />
-            {[
-              ["#2d6488", 78],
-              ["#4b8bab", 98],
-              ["#86b9c9", 118],
-              ["#d5e6e6", 138],
-            ].map(([fill, y]) => (
-              <path
-                key={y}
-                d={`M0 ${y}q20-12 40 0t40 0 40 0 40 0V160H0z`}
-                fill={fill as string}
-              />
-            ))}
-          </svg>
+          <span className="relative size-24 shrink-0 overflow-hidden rounded-2xl shadow-lg @max-xl:size-18">
+            <Photo name="storm-cover" className="absolute inset-0" />
+          </span>
           <div className="min-w-0 flex-1">
             <p className="text-3xl leading-tight font-semibold tracking-tight @max-xl:text-2xl">
-              Low tide
+              Heat lightning
             </p>
             <p className="mt-0.5 text-sm text-white/75">Saltmarsh, live</p>
           </div>
@@ -992,9 +991,9 @@ const VISITS = [
 const web: Scene = {
   alt: "A globe with the visitors on a website right now, and how each of them found it",
   draw: (i) => (
-    <div className="absolute inset-0 bg-[linear-gradient(150deg,#0e2f95,#091a55)]">
+    <div className="absolute inset-0 bg-[linear-gradient(150deg,#1a1c21,#08090b)]">
       <div className="absolute -top-14 left-60 size-150 @max-xl:-top-6 @max-xl:left-1/2 @max-xl:size-100 @max-xl:-translate-x-1/2">
-        <span className="absolute inset-[1.8%] rounded-full shadow-[0_0_90px_rgb(90_150_255/0.55)]" />
+        <span className="absolute inset-[1.8%] rounded-full shadow-[0_0_90px_rgb(200_210_230/0.16)]" />
         <Photo name="globe" />
         <svg
           viewBox="-300 -300 600 600"
@@ -1025,7 +1024,7 @@ const web: Scene = {
                     width="68"
                     height="24"
                     rx="12"
-                    fill="#091a55"
+                    fill="#000"
                   />
                   <text
                     x={x}
@@ -1046,7 +1045,7 @@ const web: Scene = {
           </g>
         </svg>
       </div>
-      <Panel className="absolute top-1/2 left-8 w-74 -translate-y-1/2 rounded-3xl p-5 shadow-[0_24px_60px_rgb(4_12_50/0.45)] @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0 @max-xl:p-4">
+      <Panel className="absolute top-1/2 left-8 w-74 -translate-y-1/2 rounded-3xl p-5 shadow-[0_24px_60px_rgb(0_0_0/0.5)] @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0 @max-xl:p-4">
         <span className="flex items-center gap-2 text-[13px] text-muted-foreground">
           {i("globe", 18)} skerryline.example
         </span>

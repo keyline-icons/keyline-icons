@@ -452,51 +452,54 @@ const transport: Scene = {
   ),
 }
 
-/** Low, high and the sky, Sunday first. The scale runs from -4 to 14. */
+/** Low, high and the sky, Sunday first. The scale runs from 8 to 26. */
 const WEEK = [
-  ["Today", "cloud-fog", 2, 8],
-  ["Mon", "cloud-sun", 1, 9],
-  ["Tue", "sun", -1, 11],
-  ["Wed", "cloud-rain", 4, 10],
-  ["Thu", "cloud-snow", -4, 2],
+  ["Today", "cloud-sun", 12, 21],
+  ["Mon", "sun", 13, 24],
+  ["Tue", "cloud-sun-rain", 14, 22],
+  ["Wed", "cloud-lightning-rain", 11, 17],
+  ["Thu", "clouds", 10, 19],
 ] as const
 
 /* Built around the sky itself. */
 const weather: Scene = {
-  alt: "A weather app over a photo of a foggy sunrise: eight degrees now and the next five days",
+  alt: "A weather app over a lake under summer clouds: 21 degrees now and the next five days",
   draw: (i) => (
     <div className="absolute inset-0 text-white">
-      <Photo name="fog" className="absolute inset-0 object-[50%_35%]" />
-      <div className="absolute inset-0 bg-linear-to-b from-[#0d3340]/55 via-[#274750]/25 to-[#3b241a]/70" />
+      <Photo
+        name="lake"
+        className="absolute inset-0 @max-xl:object-[30%_50%]"
+      />
+      <div className="absolute inset-0 bg-linear-to-b from-[#0b2f5c]/45 via-transparent to-black/35" />
       <div className="absolute top-9 left-10 @max-xl:top-6 @max-xl:left-6">
         <span className="flex items-center gap-2 text-[15px] font-medium">
-          {i("cloud-fog", 21)} Fog until ten
+          {i("cloud-sun", 21)} Sun and cloud
         </span>
         <span className="mt-1 block text-8xl font-semibold tracking-tighter @max-xl:text-7xl">
-          8°
+          21°
         </span>
-        <span className="text-sm text-white/80">Feels like 5, Hanko</span>
+        <span className="text-sm font-medium">Feels like 22 by the lake</span>
       </div>
       <div className="absolute bottom-9 left-10 grid grid-cols-2 gap-2 @max-xl:hidden">
         {[
-          ["wind", "Wind", "2 m/s"],
-          ["humidity", "Humidity", "97%"],
-          ["sunrise", "Sunrise", "09:21"],
-          ["sunset", "Sunset", "15:20"],
+          ["wind", "Wind", "3 m/s"],
+          ["humidity", "Humidity", "48%"],
+          ["sunrise", "Sunrise", "05:42"],
+          ["sunset", "Sunset", "20:31"],
         ].map(([icon, label, value]) => (
-          <span
+          <Glass
             key={icon}
-            className="flex w-36 items-center gap-3 rounded-xl bg-black/40 p-3"
+            className="flex w-36 items-center gap-3 rounded-2xl bg-black/30 p-3"
           >
             {i(icon!, 23)}
             <span className="leading-tight">
               <span className="block text-sm font-medium">{value}</span>
               <span className="text-xs text-white/70">{label}</span>
             </span>
-          </span>
+          </Glass>
         ))}
       </div>
-      <div className="absolute top-1/2 right-10 w-72 -translate-y-1/2 rounded-2xl bg-black/45 p-4 @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0 @max-xl:p-3">
+      <Glass className="absolute top-1/2 right-10 w-72 -translate-y-1/2 bg-black/35 p-4.5 @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0 @max-xl:p-3">
         <Caption className="text-white/70">Five days</Caption>
         <div className="mt-2">
           {WEEK.map(([day, icon, low, high]) => (
@@ -510,8 +513,8 @@ const weather: Scene = {
               <span className="relative h-1.5 flex-1 rounded-full bg-white/20">
                 <span
                   style={{
-                    left: `${((low + 4) / 18) * 100}%`,
-                    right: `${((14 - high) / 18) * 100}%`,
+                    left: `${((low - 8) / 18) * 100}%`,
+                    right: `${((26 - high) / 18) * 100}%`,
                   }}
                   className="absolute inset-y-0 rounded-full bg-linear-to-r from-[#8ec5e8] to-[#f3c47c]"
                 />
@@ -520,7 +523,7 @@ const weather: Scene = {
             </span>
           ))}
         </div>
-      </div>
+      </Glass>
     </div>
   ),
 }

@@ -361,33 +361,20 @@ function tip(r: number, turn: number): [number, number] {
   return [+(r * Math.cos(a)).toFixed(1), +(r * Math.sin(a)).toFixed(1)]
 }
 
-/** A watch on its strap, black in both themes as the glass is. */
+/** A watch without its strap, black in both themes as the glass is. */
 function Watch({
-  strap,
   className,
   children,
 }: {
-  strap: string
   className?: string
   children: ReactNode
 }) {
   return (
-    <div className={cn("relative w-50 shrink-0", className)}>
-      <span
-        className={cn(
-          "absolute -top-32 bottom-[calc(50%+60px)] left-1/2 w-39 -translate-x-1/2 [clip-path:polygon(9%_0,91%_0,100%_100%,0_100%)]",
-          strap
-        )}
-      />
-      <span
-        className={cn(
-          "absolute top-[calc(50%+60px)] -bottom-32 left-1/2 w-39 -translate-x-1/2 [clip-path:polygon(0_0,100%_0,91%_100%,9%_100%)]",
-          strap
-        )}
-      />
-      <span className="absolute top-16 -right-1.5 h-10 w-3 rounded-r-md bg-[#3a3a40]" />
-      <div className="relative rounded-[52px] bg-[#3a3a40] p-1 shadow-[0_18px_40px_rgb(20_20_22/0.22)]">
-        <div className="flex h-60 flex-col rounded-[48px] bg-black px-5 py-5 text-white">
+    <div className={cn("relative w-56 shrink-0", className)}>
+      <span className="absolute top-18 -right-1.5 h-12 w-3 rounded-r-lg bg-linear-to-b from-[#1f1f23] via-[#77777f] to-[#1f1f23]" />
+      <span className="absolute top-38 -right-0.5 h-16 w-2 rounded-r-sm bg-[#45454c]" />
+      <div className="relative rounded-[60px] bg-[linear-gradient(155deg,#8b8b94,#34343a_22%,#55555d_55%,#1c1c20)] p-1.5 shadow-[0_24px_50px_rgb(20_20_22/0.28)]">
+        <div className="flex h-68 flex-col rounded-[54px] bg-black px-6 py-6 text-white">
           {children}
         </div>
       </div>
@@ -413,12 +400,12 @@ function Foot({ stats }: { stats: readonly (readonly [string, string])[] }) {
   )
 }
 
-/* Built around the same wrist three times: pills, the day, the night. */
+/* Built around one watch three times: pills, the day, the night. */
 const health: Scene = {
   alt: "Three watch faces: pills taken, heart, breath and temperature, and a night's sleep as rings",
   draw: (i) => (
-    <div className="absolute inset-0 flex items-center justify-center gap-8 overflow-hidden bg-[#c9d8ec] dark:bg-[#222c3a]">
-      <Watch strap="bg-[#4f7f68]" className="@max-xl:hidden">
+    <div className="absolute inset-0 flex items-center justify-center gap-5 overflow-hidden bg-[#c9d8ec] dark:bg-[#222c3a]">
+      <Watch className="@max-xl:hidden">
         <span className="flex items-center justify-between text-[15px] font-medium">
           <span className="flex items-center gap-1.5 text-[#8fd6ab]">
             {i("pill-bottle", 17)} Pills
@@ -427,7 +414,7 @@ const health: Scene = {
         </span>
         <svg
           viewBox="-64 -64 128 128"
-          className="mx-auto mt-2 size-31"
+          className="mx-auto mt-2.5 size-36"
           fill="none"
           strokeWidth="17"
           strokeLinecap="round"
@@ -447,11 +434,11 @@ const health: Scene = {
           ]}
         />
       </Watch>
-      <Watch strap="bg-[#31456b]" className="@max-xl:scale-125">
+      <Watch className="@max-xl:scale-120">
         <span className="text-right text-[13px] leading-none font-semibold">
           <span className="text-[#ff7a68]">SUN</span> 20
         </span>
-        <span className="mt-1 text-right text-[50px] leading-none font-medium tracking-tight tabular-nums">
+        <span className="mt-1 text-right text-[56px] leading-none font-medium tracking-tight tabular-nums">
           16:38
         </span>
         <span className="mt-3.5 flex items-center gap-2 text-[15px] font-semibold">
@@ -475,7 +462,7 @@ const health: Scene = {
             >
               <svg
                 viewBox="-24 -24 48 48"
-                className="size-11.5"
+                className="size-12.5"
                 fill="none"
                 strokeWidth="5"
                 strokeLinecap="round"
@@ -501,14 +488,14 @@ const health: Scene = {
           ))}
         </span>
       </Watch>
-      <Watch strap="bg-[#d9a27c]" className="@max-xl:hidden">
+      <Watch className="@max-xl:hidden">
         <span className="flex items-center justify-between text-[15px] font-medium">
           <span className="text-[#b69be8]">Slept 7:42</span>
           16:38
         </span>
         <svg
           viewBox="-64 -64 128 128"
-          className="mx-auto mt-2 size-31"
+          className="mx-auto mt-2.5 size-36"
           fill="none"
           strokeWidth="14"
           strokeLinecap="round"
