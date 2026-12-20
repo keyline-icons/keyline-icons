@@ -91,34 +91,30 @@ const actions: Scene = {
   ),
 }
 
-/* Built around one photo, half as it was taken and half as it was asked for. */
+/* Built around one portrait, and what a line of writing did to it. */
 const ai: Scene = {
-  alt: "A photo of a loch, grey on the left and relit at dusk on the right, over the prompt that did it",
+  alt: "A portrait whose long hair blows away as dust, beside the photo as it was taken and the prompt that did it",
   draw: (i) => (
-    <>
-      <Photo name="loch" className="absolute inset-0" />
-      <div className="absolute inset-y-0 left-0 w-1/2 overflow-hidden">
-        <div className="h-full w-[200%] brightness-105 contrast-[0.82] hue-rotate-15 saturate-[0.22]">
-          <Photo name="loch" />
-        </div>
+    <div className="absolute inset-0 bg-[#161c25] text-white">
+      <div className="absolute inset-0 @max-xl:bottom-24">
+        <Photo name="dust" className="@max-xl:object-[86%_50%]" />
+        <span className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-[#161c25] to-transparent @xl:hidden" />
       </div>
-      <span className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-white" />
-      <span className="absolute top-[34%] left-1/2 flex size-12 -translate-1/2 items-center justify-center rounded-full bg-white text-[#1b1b1d] shadow-[0_6px_20px_rgb(0_0_0/0.25)]">
-        {i("chevrons-left-right", 22, "", true)}
+      <span className="absolute top-5 left-5 w-24 rounded-2xl bg-white p-1.5 text-[#1b1b1d] shadow-[0_12px_30px_rgb(0_0_0/0.35)] @max-xl:top-4 @max-xl:left-4 @max-xl:w-18">
+        <span className="relative block aspect-square overflow-hidden rounded-xl">
+          <Photo name="people/sitter" className="absolute inset-0" />
+        </span>
+        <span className="block pt-1.5 pb-0.5 text-center text-xs leading-none font-medium @max-xl:text-[11px]">
+          As taken
+        </span>
       </span>
-      <span className="absolute top-5 left-5 flex h-8 items-center rounded-lg bg-black/55 px-3 text-[13px] font-medium text-white">
-        As taken
-      </span>
-      <span className="absolute top-5 right-5 flex h-8 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-medium text-[#1b1b1d]">
-        {i("sparkles", 16)} At dusk
-      </span>
-      <div className="absolute bottom-5 left-1/2 w-124 max-w-[calc(100%-2rem)] -translate-x-1/2">
-        <div className="mb-2.5 flex justify-center gap-2">
+      <div className="absolute bottom-5 left-5 w-104 @max-xl:inset-x-4 @max-xl:bottom-4 @max-xl:w-auto">
+        <div className="mb-2.5 flex gap-2">
           {(
             [
-              ["cloud-sparkles", "Clear the sky", ""],
-              ["moon-sparkles", "Make it night", ""],
-              ["expand-sparkles", "Show more lake", "@max-xl:hidden"],
+              ["bubbles-sparkles", "More dust", ""],
+              ["moon-sparkles", "Darker", ""],
+              ["expand-sparkles", "More room", "@max-xl:hidden"],
             ] as const
           ).map(([icon, label, hide]) => (
             <span
@@ -132,15 +128,15 @@ const ai: Scene = {
             </span>
           ))}
         </div>
-        <Panel className="p-3">
-          <p className="px-1.5 pt-1.5 text-[17px] font-medium tracking-tight">
-            Same lake, an hour before dark
+        <Panel className="p-3 text-foreground">
+          <p className="px-1.5 pt-1.5 text-[17px] font-medium tracking-tight @max-xl:text-[15px]">
+            Turn the hair to dust, keep the face
             <span className="ml-0.5 inline-block h-5 w-px translate-y-1 bg-foreground" />
           </p>
-          <div className="mt-5 flex items-center gap-1.5">
+          <div className="mt-5 flex items-center gap-1.5 @max-xl:mt-3">
             {[
               "image-sparkles",
-              "palette-sparkles",
+              "wand-sparkles",
               "eraser-sparkles",
               "mic-sparkles",
             ].map((name) => (
@@ -155,7 +151,7 @@ const ai: Scene = {
           </div>
         </Panel>
       </div>
-    </>
+    </div>
   ),
 }
 

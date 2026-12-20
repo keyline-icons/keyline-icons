@@ -28,6 +28,8 @@ Reconnaissance Orbiter's mosaic of the near side, in the public domain, from
 The portraits in `people/` come from the demos of [Cilo](https://cilo.sh), by
 the maker of Keyline Icons. The names beside them are invented.
 
+`dust.webp` was made from one of them, `people/sitter.webp`.
+
 `globe.webp` was drawn for these pages. The land on the globe
 follows the country outlines in [Datamaps](https://github.com/markmarkoh/datamaps)
 (MIT licence).

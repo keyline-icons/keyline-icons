@@ -468,7 +468,7 @@ const weather: Scene = {
     <div className="absolute inset-0 text-white">
       <Photo
         name="lake"
-        className="absolute inset-0 @max-xl:object-[30%_50%]"
+        className="absolute inset-0 object-top @max-xl:object-[30%_0%]"
       />
       <div className="absolute inset-0 bg-linear-to-b from-[#0b2f5c]/45 via-transparent to-black/35" />
       <div className="absolute top-9 left-10 @max-xl:top-6 @max-xl:left-6">
