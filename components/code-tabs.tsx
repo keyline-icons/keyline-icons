@@ -80,7 +80,7 @@ export function CodeTabs({ label, tabs }: { label: string; tabs: CodeTab[] }) {
             size="icon-lg"
             variant="ghost"
             onClick={copy}
-            aria-label={`Copy the ${current.label} code`}
+            aria-label={`Copy the code for ${current.label}`}
           >
             {copied ? <Check /> : <Copy />}
           </Button>
