@@ -84,7 +84,14 @@ const MAX_SIZE = 48
  * size in front of you, so `SETTINGS_PREPAINT` hides this island until the
  * saved values are in it, for the readers who have any.
  */
-export function IconDetail({ icon }: { icon: BrowserIcon }) {
+export function IconDetail({
+  icon,
+  facts,
+}: {
+  icon: BrowserIcon
+  /** `dt` and `dd` pairs for the strip under the code, rendered on the server. */
+  facts: React.ReactNode
+}) {
   /**
    * Size, stroke, colour and the corner treatment, shared with the grid through
    * the cookie.
@@ -186,10 +193,10 @@ export function IconDetail({ icon }: { icon: BrowserIcon }) {
   return (
     <div
       data-settings-island=""
-      className="grid gap-4 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] xl:gap-6"
+      className="grid gap-4 md:grid-cols-[16rem_minmax(0,1fr)] lg:grid-cols-[20rem_minmax(0,1fr)] lg:gap-6"
     >
       <InlineScript html={SETTINGS_PREPAINT} />
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-3">
         {/*
           The drawing filling its box, which is the one view the grid cannot
           give you: at 24px a 2px keyline is two pixels and a 1-unit gap is one.
@@ -440,19 +447,25 @@ export function IconDetail({ icon }: { icon: BrowserIcon }) {
         </div>
 
         {/*
-          The code takes its own height between a floor and a ceiling, rather
-          than filling the column.
+          Beside the drawing, the code takes exactly the height that is left, so
+          the block ends level with the drawing and the facts end level with the
+          true-size strip. It is taken out of the flow to do that: a longer
+          snippet scrolls inside it, and changing tabs moves nothing.
 
-          Filling was the first shape, copied from the dock, and on a page it is
-          wrong: the specimen column is 400-odd pixels tall against three lines
-          of SVG, so the block became a large empty grey panel with a snippet in
-          the top corner. The floor keeps a one-line CLI command from reading as
-          a text field; the ceiling keeps the five-line React snippet from
-          moving everything under it on a tab change.
+          It had its own height between a floor and a ceiling until 20 Dec 2026,
+          because the column beside it was twice as tall as three lines of SVG
+          and filling that made a large empty panel. The facts take up the
+          difference now. On a phone the old floor and ceiling still apply.
         */}
-        <pre className="max-h-[26rem] min-h-40 overflow-auto rounded-lg bg-muted p-4 text-[13px] leading-relaxed">
-          <code>{code}</code>
-        </pre>
+        <div className="md:relative md:min-h-40 md:flex-1">
+          <pre className="max-h-[26rem] min-h-40 overflow-auto rounded-lg bg-muted p-4 text-[13px] leading-relaxed md:absolute md:inset-0 md:max-h-none md:min-h-0">
+            <code>{code}</code>
+          </pre>
+        </div>
+
+        <dl className="grid grid-cols-2 content-center gap-x-6 gap-y-3 rounded-lg bg-muted px-4 py-3 md:min-h-24 lg:flex lg:flex-wrap lg:items-center lg:justify-between">
+          {facts}
+        </dl>
       </div>
     </div>
   )

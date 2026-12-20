@@ -4,7 +4,11 @@ import { notFound } from "next/navigation"
 
 import { CodeBlock } from "@/components/code-block"
 import { ArrowRight } from "@/components/icons"
-import { ICON_LINK_GRID, IconLink } from "@/components/icon-link"
+import {
+  ICON_LINK_GRID,
+  ICON_PAGE_CONTAINER,
+  IconLink,
+} from "@/components/icon-link"
 import { JsonLd } from "@/components/json-ld"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
@@ -165,7 +169,7 @@ export default async function Page({ params }: Props) {
       <SiteNav />
 
       {/* The icon page's container, exactly: same box as the bar and grid. */}
-      <main className="mx-auto w-full max-w-360 px-6 pb-16 lg:px-8">
+      <main className={`${ICON_PAGE_CONTAINER} pb-16`}>
         <Breadcrumb className="pt-6">
           <BreadcrumbList>
             <BreadcrumbItem>
@@ -227,7 +231,7 @@ export default async function Page({ params }: Props) {
             grey is the shape, and only the detail stays black.
           </p>
           {specimen && (
-            <ul className="mt-6 grid max-w-3xl grid-cols-2 gap-2 sm:grid-cols-4">
+            <ul className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
               {/* The order the set derives them in, stroke first. */}
               {stylesOf(specimen).map((style) => (
                 <li
@@ -280,7 +284,7 @@ export default async function Page({ params }: Props) {
             </Link>{" "}
             has each.
           </p>
-          <div className="mt-6 max-w-3xl">
+          <div className="mt-6">
             <CodeBlock>
               {`${installSet("npm")}\n\n` +
                 `import { ${example} } from "${importPath(page.style)}"\n` +

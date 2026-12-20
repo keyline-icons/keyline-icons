@@ -3,7 +3,11 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { ArrowLeft } from "@/components/icons"
-import { ICON_LINK_GRID, IconLink } from "@/components/icon-link"
+import {
+  ICON_LINK_GRID,
+  ICON_PAGE_CONTAINER,
+  IconLink,
+} from "@/components/icon-link"
 import { JsonLd } from "@/components/json-ld"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
@@ -103,8 +107,7 @@ export default async function Page({ params }: Props) {
       />
       <SiteNav />
 
-      {/* The icon page's container, exactly: same box as the bar and grid. */}
-      <main className="mx-auto w-full max-w-360 px-6 pb-16 lg:px-8">
+      <main className={`${ICON_PAGE_CONTAINER} pb-16`}>
         <Breadcrumb className="pt-6">
           <BreadcrumbList>
             <BreadcrumbItem>

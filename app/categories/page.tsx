@@ -4,6 +4,7 @@ import Link from "next/link"
 import { Glyph } from "@/components/glyph"
 import { JsonLd } from "@/components/json-ld"
 import { SiteFooter } from "@/components/site-footer"
+import { ICON_PAGE_CONTAINER } from "@/components/icon-link"
 import { SiteNav } from "@/components/site-nav"
 import {
   Breadcrumb,
@@ -67,7 +68,7 @@ export default async function Page() {
       />
       <SiteNav />
 
-      <main className="mx-auto w-full max-w-360 px-6 pb-16 lg:px-8">
+      <main className={`${ICON_PAGE_CONTAINER} pb-16`}>
         <Breadcrumb className="pt-6">
           <BreadcrumbList>
             <BreadcrumbItem>
@@ -93,7 +94,7 @@ export default async function Page() {
           </p>
         </header>
 
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {list.map(({ page, icons }) => (
             <li key={page.slug}>
               <Link

@@ -10,7 +10,11 @@ import { CopyName } from "@/components/copy-name"
 import { DesignFileLinks } from "@/components/design-file-links"
 import { FaqSection } from "@/components/faq"
 import { IconDetail } from "@/components/icon-detail"
-import { ICON_LINK_GRID, IconLink } from "@/components/icon-link"
+import {
+  ICON_LINK_GRID,
+  ICON_PAGE_CONTAINER,
+  IconLink,
+} from "@/components/icon-link"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { Toaster } from "@/components/ui/sonner"
@@ -132,6 +136,24 @@ function Section({
       )}
       <div className="mt-6">{children}</div>
     </section>
+  )
+}
+
+/** One fact about the drawing, in the strip under its code. */
+function Fact({
+  label,
+  children,
+}: {
+  label: string
+  children: React.ReactNode
+}) {
+  return (
+    <div className="flex flex-col gap-1">
+      <dt className="text-xs text-muted-foreground">{label}</dt>
+      <dd className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm tabular-nums">
+        {children}
+      </dd>
+    </div>
   )
 }
 
@@ -281,7 +303,7 @@ export default async function Page({
         scrolling, and the related grid, which fills out to the browser's own
         column count.
       */}
-      <main className="mx-auto w-full max-w-360 px-6 pb-16 lg:px-8">
+      <main className={`${ICON_PAGE_CONTAINER} pb-16`}>
         <Breadcrumb className="pt-6">
           <BreadcrumbList>
             <BreadcrumbItem>
@@ -308,49 +330,25 @@ export default async function Page({
           </BreadcrumbList>
         </Breadcrumb>
 
-        <header className="flex flex-col gap-6 pt-5 pb-8 sm:flex-row sm:items-start sm:justify-between">
-          <div className="flex min-w-0 flex-col gap-3">
-            {/*
+        <header className="flex flex-col gap-3 pt-5 pb-8">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+            <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2">
+              {/*
               The heading is the file name, in the mono face it is written in
               everywhere else on the site. It has to be the name and not a
               prettified "Bell X": the name is what goes in an import, in a CLI
               argument and in the search field, and a heading that disagrees
               with the title is one Google rewrites.
             */}
-            {/* One step down on a phone, like the hero. The longest name in the
+              {/* One step down on a phone, like the hero. The longest name in the
                 set is 35 characters, and at 4xl in a mono face that is four
                 lines of heading before the drawing is even on screen. */}
-            <h1 className="font-mono text-3xl font-semibold tracking-tight sm:text-4xl">
-              {/* The same click as the dock's, from the same component: the
+              <h1 className="min-w-0 font-mono text-3xl font-semibold tracking-tight sm:text-4xl">
+                {/* The same click as the dock's, from the same component: the
                   name is what you came to take, and selecting it out of a
                   heading by hand is the thing this removes. */}
-              <CopyName name={icon.name} iconClassName="size-6" />
-            </h1>
-
-            {/* The same sentence as the meta description, on purpose: a
-                snippet the page does not back up is one Google replaces. */}
-            <p className="max-w-3xl text-lg leading-relaxed text-muted-foreground">
-              {description}
-            </p>
-
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground">
-              {/*
-                The shelf's own page, where it has one: every drawing on the
-                shelf as a link, so the chip is the way from one drawing to the
-                rest of its kind. Other has no page, so it stays a label.
-              */}
-              {shelf ? (
-                <Link
-                  href={categoryHref(shelf)}
-                  className="rounded-md bg-muted px-2 py-0.5 transition-colors hover:bg-muted-hover hover:text-foreground"
-                >
-                  {category}
-                </Link>
-              ) : (
-                <span className="rounded-md bg-muted px-2 py-0.5">
-                  {category}
-                </span>
-              )}
+                <CopyName name={icon.name} iconClassName="size-6" />
+              </h1>
 
               {/*
                 The dock's badge, on the page the dock links out to. The two
@@ -371,56 +369,14 @@ export default async function Page({
                   New
                 </span>
               )}
-
-              {icon.history && (
-                <span className="flex flex-wrap items-center gap-x-2 tabular-nums">
-                  {/* Unreleased until a tag covers it: an icon page that
-                      claims a version anyone can install has to be right. */}
-                  <span>
-                    {icon.history.version
-                      ? `v${icon.history.version}`
-                      : "Unreleased"}
-                  </span>
-                  <span aria-hidden="true">·</span>
-                  <span>
-                    Added{" "}
-                    <time dateTime={icon.history.added}>
-                      {icon.history.addedLabel}
-                    </time>
-                  </span>
-                  {icon.history.updated !== icon.history.added && (
-                    <>
-                      <span aria-hidden="true">·</span>
-                      <span>
-                        Updated{" "}
-                        <time dateTime={icon.history.updated}>
-                          {icon.history.updatedLabel}
-                        </time>
-                      </span>
-                    </>
-                  )}
-                </span>
-              )}
             </div>
-          </div>
 
-          {/*
-            The right of the header: where this drawing came from, and where to
-            open it. Who drew it is a line of text; the design files are
-            buttons, because they leave the site.
-          */}
-          <div className="flex shrink-0 flex-col items-start gap-3 sm:items-end">
             {/*
-              The two design files, as marks with the label in a tooltip.
-
-              It was one wide "Open in Figma" button until Paper's file existed
-              too, and a second button in that shape would have put two labelled
-              outline controls above a line of grey credit. `DesignFileLinks`
-              is where the gating on each URL lives, and where the reasoning for
-              dropping the words is written down.
-
-              `icon-lg` so the pair matches the height of the `lg` controls the
-              specimen column starts with, rather than shrinking against them.
+              Where to open this drawing, level with its name, or under it when
+              a long name leaves no room on a phone. The two design
+              files are marks with the label in a tooltip: `DesignFileLinks` is
+              where the gating on each URL lives, and the reasoning for
+              dropping the words.
             */}
             <DesignFileLinks
               size="icon-lg"
@@ -429,55 +385,105 @@ export default async function Page({
                  here, on the server, so the table stays out of the page's
                  client bundle. */
               paperUrl={paperFileForCategory(category).url}
-              className="flex items-center gap-2"
+              className="flex shrink-0 items-center gap-2"
             />
-
-            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <span>Drawn by</span>
-              {credits.map((person) => {
-                const avatar = avatarUrl(person)
-                const profile = profileUrl(person)
-
-                const face =
-                  person.mark === "brand" ? (
-                    <BrandMark className="size-5" />
-                  ) : avatar ? (
-                    <Image
-                      src={avatar}
-                      alt=""
-                      width={40}
-                      height={40}
-                      className="size-5 rounded-full bg-muted"
-                    />
-                  ) : (
-                    <span className="flex size-5 items-center justify-center rounded-full bg-muted text-[9px] font-medium text-foreground">
-                      {initials(person.name)}
-                    </span>
-                  )
-
-                return profile ? (
-                  <a
-                    key={person.id}
-                    href={profile}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center gap-1.5 transition-colors hover:text-foreground"
-                  >
-                    {face}
-                    {person.name}
-                  </a>
-                ) : (
-                  <span key={person.id} className="flex items-center gap-1.5">
-                    {face}
-                    {person.name}
-                  </span>
-                )
-              })}
-            </div>
           </div>
+
+          {/* The same sentence as the meta description, on purpose: a snippet
+              the page does not back up is one Google replaces. */}
+          <p className="max-w-3xl text-lg leading-relaxed text-muted-foreground">
+            {description}
+          </p>
         </header>
 
-        <IconDetail icon={icon} />
+        <IconDetail
+          icon={icon}
+          facts={
+            <>
+              <Fact label="Category">
+                {/*
+                  The shelf's own page, where it has one: every drawing on the
+                  shelf as a link, so this is the way from one drawing to the
+                  rest of its kind. Other has no page, so it stays a label.
+                */}
+                {shelf ? (
+                  <Link
+                    href={categoryHref(shelf)}
+                    className="underline underline-offset-2 transition-colors hover:text-muted-foreground"
+                  >
+                    {category}
+                  </Link>
+                ) : (
+                  category
+                )}
+              </Fact>
+              {icon.history && (
+                <>
+                  <Fact label="Version">
+                    {/* Unreleased until a tag covers it: an icon page that
+                        claims a version anyone can install has to be right. */}
+                    {icon.history.version
+                      ? `v${icon.history.version}`
+                      : "Unreleased"}
+                  </Fact>
+                  <Fact label="Added">
+                    <time dateTime={icon.history.added}>
+                      {icon.history.addedLabel}
+                    </time>
+                  </Fact>
+                  {icon.history.updated !== icon.history.added && (
+                    <Fact label="Updated">
+                      <time dateTime={icon.history.updated}>
+                        {icon.history.updatedLabel}
+                      </time>
+                    </Fact>
+                  )}
+                </>
+              )}
+              <Fact label="Drawn by">
+                {credits.map((person) => {
+                  const avatar = avatarUrl(person)
+                  const profile = profileUrl(person)
+
+                  const face =
+                    person.mark === "brand" ? (
+                      <BrandMark className="size-5" />
+                    ) : avatar ? (
+                      <Image
+                        src={avatar}
+                        alt=""
+                        width={40}
+                        height={40}
+                        className="size-5 rounded-full bg-muted"
+                      />
+                    ) : (
+                      <span className="flex size-5 items-center justify-center rounded-full bg-muted text-[9px] font-medium text-foreground">
+                        {initials(person.name)}
+                      </span>
+                    )
+
+                  return profile ? (
+                    <a
+                      key={person.id}
+                      href={profile}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="flex items-center gap-1.5 transition-colors hover:text-foreground"
+                    >
+                      {face}
+                      {person.name}
+                    </a>
+                  ) : (
+                    <span key={person.id} className="flex items-center gap-1.5">
+                      {face}
+                      {person.name}
+                    </span>
+                  )
+                })}
+              </Fact>
+            </>
+          }
+        />
 
         <div className="mt-16 flex flex-col gap-14">
           {/*
@@ -496,7 +502,7 @@ export default async function Page({
             title="Styles"
             description={`${icon.name} in each of the styles it is drawn in, with rounded and with sharp corners, as SVG files.`}
           >
-            <div className="flex flex-col gap-6">
+            <div className="grid gap-6 lg:grid-cols-2">
               {(
                 [
                   ["regular", "Rounded", stylesOf(icon)],

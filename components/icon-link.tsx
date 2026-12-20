@@ -5,6 +5,16 @@ import { iconHref, iconSvgHref, stylesOf } from "@/lib/icon-pages"
 import type { Icon } from "@/lib/icons"
 import { cn } from "@/lib/utils"
 
+/**
+ * The column the icon, category and style pages are set in: 1,024px of content,
+ * which is the homepage's, and eight of the tiles below to a row.
+ *
+ * They had the browser's 1,376px until 20 Dec 2026. That width is for a wall of
+ * icons with a rail beside it. On a page with one drawing, or a shelf of twenty,
+ * it left a third of every row empty.
+ */
+export const ICON_PAGE_CONTAINER = "mx-auto w-full max-w-272 px-6 lg:px-8"
+
 /** The column every grid of these uses, so a shelf and a family tile alike. */
 export const ICON_LINK_GRID =
   "grid grid-cols-[repeat(auto-fill,minmax(116px,1fr))] gap-2"

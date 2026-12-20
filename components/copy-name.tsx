@@ -70,11 +70,17 @@ export function CopyName({
         className
       )}
     >
-      {name}
+      {/* A name breaks at its hyphens, and inside a word only when the word
+          alone is wider than the line: `face-expressionless` on a phone. */}
+      <span className="min-w-0 wrap-break-word">{name}</span>
       {copied ? (
-        <Check className={cn("size-4 text-muted-foreground", iconClassName)} />
+        <Check
+          className={cn("size-4 shrink-0 text-muted-foreground", iconClassName)}
+        />
       ) : (
-        <Copy className={cn("size-4 text-muted-foreground", iconClassName)} />
+        <Copy
+          className={cn("size-4 shrink-0 text-muted-foreground", iconClassName)}
+        />
       )}
     </button>
   )
