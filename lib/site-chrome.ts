@@ -668,6 +668,15 @@ export const SITE_LINKS: readonly SiteLink[] = [
     bar: false,
     column: "Product",
   },
+  // This set beside six others, for someone still choosing. The footer only;
+  // the six pages under it are in the sitemap from `app/sitemap.ts`.
+  {
+    href: "/compare",
+    label: "Compare",
+    priority: 0.7,
+    bar: false,
+    column: "Product",
+  },
   // Above the demos at 0.9: the demos show the set working, this one is the
   // page that tells someone how to use it, which is what most visitors arriving
   // from a search for "shadcn icons" actually came for.

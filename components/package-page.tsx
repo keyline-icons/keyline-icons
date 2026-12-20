@@ -19,12 +19,16 @@ const CONTAINER = "mx-auto w-full max-w-360 px-6 lg:px-8"
 
 export function PackageHero({
   mark,
+  versus,
   title,
   tail,
   lead,
   children,
 }: {
   mark: ReactNode
+  /** The other set's logo, on a comparison. White in both themes: the logos
+      are the sets' own files, drawn for a light page. */
+  versus?: ReactNode
   title: string
   /** The end of the title, in the quieter ink. The two read as one line. */
   tail: string
@@ -33,13 +37,28 @@ export function PackageHero({
 }) {
   return (
     <header className={cn(CONTAINER, "pt-8 pb-8 text-center lg:pt-12")}>
-      <span className="mx-auto flex size-14 items-center justify-center rounded-xl bg-muted [&_svg]:size-8">
-        {mark}
+      <span className="flex items-center justify-center gap-3">
+        <span className="flex size-14 items-center justify-center rounded-xl bg-muted [&_svg]:size-8">
+          {mark}
+        </span>
+        {versus && (
+          <>
+            <span className="text-sm text-muted-foreground">vs</span>
+            <span className="flex size-14 items-center justify-center rounded-xl bg-muted dark:bg-white">
+              {versus}
+            </span>
+          </>
+        )}
       </span>
       <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
         {title}{" "}
-        {/* Its own line once there is room, so the two inks never share one. */}
-        <span className="text-muted-foreground sm:block">{tail}</span>
+        {/* Its own line once there is room, so the two inks never share one. A
+            comparison's two names are a line by themselves at every width. */}
+        <span
+          className={cn("text-muted-foreground sm:block", versus && "block")}
+        >
+          {tail}
+        </span>
       </h1>
       <p className="mx-auto mt-4 max-w-2xl text-base text-balance text-muted-foreground sm:text-lg">
         {lead}

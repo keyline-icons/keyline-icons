@@ -88,6 +88,7 @@ ${link("React icons", "/react-icons", "the React package, its props and what rea
 ${link("React Native icons", "/react-native-icons", "the React Native and Expo package")}
 ${link("MCP server", "/mcp", "setup for Claude Code, Codex, Cursor and other clients")}
 ${link("Command line tool", "/cli", "search the set and write SVG files from a terminal")}
+${link("Compare icon sets", "/compare", "Keyline beside Lucide, Hugeicons, Font Awesome, Phosphor, Tabler Icons and Heroicons: free styles, licences, counts")}
 ${link("Icons in Next.js", "/blog/nextjs-icons", "what an icon costs in Server and Client Components, measured")}
 ${link("Browse every icon", "/icons", "search and filter the whole set")}
 

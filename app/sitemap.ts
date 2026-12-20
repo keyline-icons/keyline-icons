@@ -17,6 +17,7 @@ import {
 } from "@/lib/icon-pages"
 import { loadIcons, SET_RELEASES } from "@/lib/icons"
 import { absoluteUrl } from "@/lib/seo"
+import { compareHref, COMPARED_ON, RIVALS } from "@/lib/compare"
 import { SITE_LINKS } from "@/lib/site-chrome"
 import { STYLE_PAGES, styleHref } from "@/lib/style-pages"
 
@@ -136,6 +137,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
+  /* One page per set in `lib/compare.ts`; the hub is a `SITE_LINKS` row. */
+  const comparisons = RIVALS.map((rival) => ({
+    url: absoluteUrl(compareHref(rival)),
+    lastModified: new Date(COMPARED_ON),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }))
+
   /*
     The two styles with a page of their own (see `lib/style-pages.ts`). Each
     shows a count and a sample drawn from every shelf, so what changes it is
@@ -192,6 +201,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...pages,
     ...categories,
     ...styles,
+    ...comparisons,
     ...gridPages,
     ...blogPages,
     ...releases,

@@ -710,6 +710,10 @@ import IconBellSharpFill from "~icons/${ICONIFY_PREFIX}/bell-sharp-fill"
               stroke scales with the icon, which is what keeps an enlarged
               keyline looking drawn rather than hairline.
             </p>
+            <p>
+              <Link href="/compare/keyline-vs-lucide">Keyline vs Lucide</Link>{" "}
+              shows the two drawn side by side, with what each gives away.
+            </p>
           </Section>
 
           <Section id="weight">

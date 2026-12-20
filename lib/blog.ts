@@ -8019,6 +8019,12 @@ const LUCIDE_ALTERNATIVES: BlogPost = {
     },
     {
       kind: "link",
+      href: "/compare",
+      label: "Compare the sets",
+      text: "Keyline beside each of these, and Hugeicons and Font Awesome, on one page each.",
+    },
+    {
+      kind: "link",
       href: "/icons",
       label: "Browse the icons",
       text: "Every drawing, all four styles, both corner shapes.",
