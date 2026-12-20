@@ -10,7 +10,6 @@ import {
   Phone,
   Photo,
   Press,
-  Tile,
   Two,
   curve,
   range,
@@ -271,7 +270,7 @@ const mail: Scene = {
           Forty-one, and six are good. The ferry is my favourite.
         </p>
         <div className="mx-5 mt-4 grid h-52 grid-cols-2 gap-1.5 overflow-hidden rounded-2xl">
-          {["ferry", "loch", "lake", "monstera"].map((name, k) => (
+          {["ferry-sea", "loch", "lake", "monstera"].map((name, k) => (
             <span key={name} className="relative overflow-hidden">
               <Photo name={name} className="absolute inset-0" />
               {k === 3 && (
@@ -949,133 +948,78 @@ const tools: Scene = {
   ),
 }
 
-/**
- * A place on the globe, -1 to 1 from its middle each way. `dot-globe.webp` is drawn
- * looking straight down at 34 north, 18 east, so a pin lands on its own city.
- */
-const place = (lat: number, lon: number) => {
-  const [a, b, c] = [lat, lon - 18, 34].map((v) => (v * Math.PI) / 180) as [
-    number,
-    number,
-    number,
-  ]
-  return [
-    Math.cos(a) * Math.sin(b),
-    Math.sin(c) * Math.cos(a) * Math.cos(b) - Math.cos(c) * Math.sin(a),
-  ].map((v) => +(v * 295).toFixed(1)) as [number, number]
-}
-const HOME = place(60.2, 24.9)
-const VISITS = [
-  ["link", "Lisbon", place(38.7, -9.1), "#4f8bff"],
-  ["search", "Dubai", place(25.2, 55.3), "#3d9162"],
-  ["bookmark", "Nairobi", place(-1.3, 36.8), "#d98a1f"],
-] as const
-
-/* Built around everyone on the site at once. */
+/* Built around a page open in a browser. */
 const web: Scene = {
-  alt: "A globe with the visitors on a website right now, and how each of them found it",
+  alt: "A ferry company's page open in a browser, with the share menu dropped down",
   draw: (i) => (
-    <div className="absolute inset-0 bg-[linear-gradient(150deg,#1a1c21,#08090b)]">
-      <div className="absolute -top-14 left-60 size-150 @max-xl:-top-6 @max-xl:left-1/2 @max-xl:size-100 @max-xl:-translate-x-1/2">
-        <span className="absolute inset-[1.8%] rounded-full shadow-[0_0_90px_rgb(200_210_230/0.16)]" />
-        <Photo name="dot-globe" />
-        <svg
-          viewBox="-300 -300 600 600"
-          className="absolute inset-0 size-full overflow-visible"
-          aria-hidden="true"
-        >
-          {VISITS.map(([icon, city, [x, y], ink]) => {
-            // The line bows away from the middle of the globe, as a flight does.
-            const [mx, my] = [(x + HOME[0]) / 2, (y + HOME[1]) / 2]
-            const lift = 1 + 46 / Math.hypot(mx, my)
-            return (
-              <g key={icon}>
-                <path
-                  d={`M${HOME.join(" ")}Q${(mx * lift).toFixed(1)} ${(my * lift).toFixed(1)} ${x} ${y}`}
-                  fill="none"
-                  stroke="#fff"
-                  strokeWidth="3"
-                />
-                <circle cx={x} cy={y} r="22" fill="#fff" />
-                <circle cx={x} cy={y} r="18" fill={ink} />
-                <g transform={`translate(${x - 11} ${y - 11})`}>
-                  {i(icon, 22, "text-white")}
-                </g>
-                <g className="@max-xl:hidden">
-                  <rect
-                    x={x - 34}
-                    y={y + 28}
-                    width="68"
-                    height="24"
-                    rx="12"
-                    fill="#000"
-                  />
-                  <text
-                    x={x}
-                    y={y + 45}
-                    textAnchor="middle"
-                    className="fill-white text-[14px] font-medium"
-                  >
-                    {city}
-                  </text>
-                </g>
-              </g>
-            )
-          })}
-          <circle cx={HOME[0]} cy={HOME[1]} r="26" fill="#fff" opacity="0.25" />
-          <circle cx={HOME[0]} cy={HOME[1]} r="17" fill="#fff" />
-          <g transform={`translate(${HOME[0] - 11} ${HOME[1] - 11})`}>
-            {i("house", 22, "text-black")}
-          </g>
-        </svg>
-      </div>
-      <Panel className="absolute top-1/2 left-8 w-74 -translate-y-1/2 rounded-3xl p-5 shadow-[0_24px_60px_rgb(0_0_0/0.5)] @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0 @max-xl:p-4">
-        <span className="flex items-center gap-2 text-[13px] text-muted-foreground">
-          {i("globe", 18)} skerryline.example
-        </span>
-        <p className="mt-3 text-6xl leading-none font-semibold tracking-tighter @max-xl:text-5xl">
-          1,284
-        </p>
-        <p className="mt-2 flex items-center gap-2 text-sm">
-          <span className="size-2.5 rounded-full bg-sc-green shadow-[0_0_0_4px_color-mix(in_oklab,var(--sc-green)_25%,transparent)]" />
-          on the site now
-        </p>
-        <div className="mt-5 space-y-2.5">
-          {(
-            [
-              ["link", "From a link", "512", "bg-sc-blue"],
-              ["search", "From search", "438", "bg-sc-green"],
-              ["bookmark", "Bookmarked", "211", "bg-sc-amber"],
-              ["rss", "From the feed", "123", "bg-sc-red"],
-            ] as const
-          ).map(([icon, label, value, ink], k) => (
+    <>
+      <div className="absolute top-9 left-1/2 w-164 max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-t-2xl bg-background shadow-[0_14px_36px_rgb(20_20_22/0.1)] dark:ring-1 dark:ring-white/10">
+        <div className="flex items-center gap-1.5 px-3 pt-2.5">
+          {[
+            ["earth", "Skerry Line"],
+            ["rss", "Harbour news"],
+          ].map(([icon, label], k) => (
             <span
               key={icon}
               className={cn(
-                "flex items-center gap-3 text-sm",
-                k > 1 && "@max-xl:hidden"
+                "flex h-8 w-38 items-center gap-2 rounded-lg px-2.5 text-xs font-medium",
+                k ? "text-muted-foreground @max-xl:hidden" : "bg-muted"
               )}
             >
-              <Tile className={cn("text-white dark:text-black", ink)}>
-                {i(icon, 20)}
-              </Tile>
-              <span className="flex-1">{label}</span>
-              <span className="font-medium tabular-nums">{value}</span>
+              {i(icon!, 15)} {label}
             </span>
           ))}
+          <span className="ml-auto text-muted-foreground">{i("wifi", 17)}</span>
         </div>
-      </Panel>
-      <span className="absolute top-6 right-6 flex gap-2 text-black @max-xl:hidden">
-        {["wifi", "share", "settings"].map((name) => (
+        <div className="flex items-center gap-2.5 border-b p-3 text-muted-foreground">
+          <span className="@max-xl:hidden">{i("house", 19)}</span>
+          <span className="flex h-9 flex-1 items-center gap-2 rounded-lg bg-muted px-3 text-[13px]">
+            {i("search", 16)}
+            <span className="text-foreground">skerryline.example</span>
+            <span className="ml-auto text-sc-amber">
+              {i("bookmark", 17, undefined, true)}
+            </span>
+          </span>
+          <span className="flex size-9 items-center justify-center rounded-lg bg-foreground text-background">
+            {i("share", 18)}
+          </span>
+          <span className="@max-xl:hidden">{i("settings", 19)}</span>
+        </div>
+        <div className="relative h-90 overflow-hidden">
+          <Photo name="ferry-sea" className="absolute inset-0" />
+          <div className="absolute inset-0 bg-linear-to-r from-[#10243c]/75 to-transparent" />
+          <div className="absolute top-12 left-8 max-w-64 text-white">
+            <p className="text-4xl leading-[1.05] font-semibold tracking-tight @max-xl:text-3xl">
+              Out to the islands by noon
+            </p>
+            <p className="mt-3 text-sm text-white/85 @max-xl:hidden">
+              Four boats a day, all winter.
+            </p>
+            <span className="mt-5 inline-flex h-10 items-center gap-2 rounded-lg bg-white px-4 text-sm font-medium text-black @max-xl:hidden">
+              {i("navigation", 17)} See the route
+            </span>
+          </div>
+        </div>
+      </div>
+      <Panel className="absolute top-35 right-[calc(50%-19rem)] w-58 p-1.5 text-[13px] @max-xl:top-auto @max-xl:right-8 @max-xl:bottom-5">
+        {[
+          ["link-2", "Copy the link"],
+          ["bookmark-plus", "Add to bookmarks"],
+          ["nfc", "Send to a phone nearby"],
+          ["globe-search", "Search this site"],
+        ].map(([icon, label], k) => (
           <span
-            key={name}
-            className="flex size-10 items-center justify-center rounded-full bg-white"
+            key={icon}
+            className={cn(
+              "flex h-10 items-center gap-3 rounded-lg px-2.5",
+              !k && "bg-muted font-medium"
+            )}
           >
-            {i(name, 20)}
+            {i(icon!, 19)} {label}
           </span>
         ))}
-      </span>
-    </div>
+      </Panel>
+    </>
   ),
 }
 

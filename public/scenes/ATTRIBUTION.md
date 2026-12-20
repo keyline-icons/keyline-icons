@@ -8,7 +8,7 @@ the [Unsplash License](https://unsplash.com/license), cropped and saved as WebP.
 | File             | Photographer      | Photo                                                                                                                                                    |
 | ---------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | loch.webp        | martin bennie     | [a mountain covered in snow next to a body of water](https://unsplash.com/photos/a-mountain-covered-in-snow-next-to-a-body-of-water-T7HrGjxZ5qQ)         |
-| ferry.webp       | Jaakko Kemppainen | [white and black boat on sea during daytime](https://unsplash.com/photos/white-and-black-boat-on-sea-during-daytime-G7tW3cQo2Og)                         |
+| ferry-sea.webp   | Jaakko Kemppainen | [white and black boat on sea during daytime](https://unsplash.com/photos/white-and-black-boat-on-sea-during-daytime-G7tW3cQo2Og)                         |
 | bag-tan.webp     | Wiser by the Mile | [brown leather backpack on white surface](https://unsplash.com/photos/brown-leather-backpack-on-white-surface-3o-X8WJOP5E)                               |
 | monstera.webp    | feey              | [a potted plant with large green leaves](https://unsplash.com/photos/a-potted-plant-with-large-green-leaves-2cuzrhnuIeE)                                 |
 | stay-sofa.webp   | Spacejoy          | [tan leather sofa in green living room](https://unsplash.com/photos/tan-leather-sofa-in-green-living-room-KSfe2Z4REEM)                                   |
@@ -31,6 +31,4 @@ Reconnaissance Orbiter's mosaic of the near side, in the public domain, from
 The portraits in `people/` come from the demos of [Cilo](https://cilo.sh), by
 the maker of Keyline Icons. The names beside them are invented.
 
-`ember-blocks.webp` and `digits.webp` were drawn for these pages, and so was
-`dot-globe.webp`. The land on the globe follows the country outlines in
-[Datamaps](https://github.com/markmarkoh/datamaps) (MIT licence).
+`ember-blocks.webp` and `digits.webp` were drawn for these pages.
