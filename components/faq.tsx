@@ -1,6 +1,6 @@
 import type { ReactNode } from "react"
 
-import { ChevronDown } from "@/components/icons"
+import { Plus } from "@/components/icons"
 import { SectionHead } from "@/components/section-head"
 import type { FaqEntry } from "@/lib/faq"
 import { cn } from "@/lib/utils"
@@ -20,6 +20,11 @@ import { cn } from "@/lib/utils"
  * No shared `name`, so opening one leaves the others alone: closing a long
  * answer above the pointer would move the row being read.
  *
+ * Each question is its own card. As rows of one block, split by hairlines, an
+ * open answer ran into the question under it and nothing said where the part
+ * being read ended (his note, the same day). The gap says it without an active
+ * colour, which here would be a second grey beside the first.
+ *
  * The first row starts open. A column of closed rows says nothing until it is
  * clicked, and the first question is the one most readers have.
  *
@@ -33,23 +38,23 @@ import { cn } from "@/lib/utils"
  */
 export function Faq({ items }: { items: readonly FaqEntry[] }) {
   return (
-    <div className="divide-y rounded-lg bg-muted px-5">
+    <div className="flex flex-col gap-2">
       {items.map((entry, index) => (
         <details
           key={entry.question}
           open={index === 0}
-          className="faq-row group"
+          className="faq-row group rounded-lg bg-muted transition-colors not-open:hover:bg-muted-hover"
         >
           {/*
             `text-foreground` explicitly, not by inheritance: `/install` wraps
             its sections in `text-muted-foreground`, and a question came out
             the same grey as its answer.
           */}
-          <summary className="-mx-3 flex cursor-pointer list-none items-center justify-between gap-4 rounded-md px-3 py-4 text-base font-medium text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset hover:[&_svg]:text-foreground [&::-webkit-details-marker]:hidden">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg px-5 py-4 text-base font-medium text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset [&::-webkit-details-marker]:hidden">
             {entry.question}
-            <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+            <Plus className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-45" />
           </summary>
-          <p className="pr-8 pb-5 text-base leading-relaxed text-muted-foreground">
+          <p className="pr-13 pb-5 pl-5 text-base leading-relaxed text-muted-foreground">
             {entry.answer}
           </p>
         </details>
