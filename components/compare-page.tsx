@@ -1,6 +1,7 @@
 import Link from "next/link"
-import { Fragment } from "react"
+import { Fragment, type ReactNode } from "react"
 
+import { BrandMark } from "@/components/brand-mark"
 import { BrowseAll } from "@/components/browse-all"
 import { ArrowRight, Check } from "@/components/icons"
 import { PackageSection } from "@/components/package-page"
@@ -39,21 +40,47 @@ export function RivalLogo({
   )
 }
 
+/**
+ * A set's name with its logo in front, wherever the two sets are told apart:
+ * the mark is found faster than the word. This set's own when there is no
+ * `rival`. The other's sits on white in dark mode, where Lucide's and
+ * Phosphor's dark lines would otherwise vanish.
+ */
+function SetName({ rival, children }: { rival?: Rival; children: ReactNode }) {
+  return (
+    <span className="flex items-center gap-2">
+      {rival ? (
+        <RivalLogo
+          rival={rival}
+          className="size-5 shrink-0 dark:rounded-sm dark:bg-white dark:p-0.5"
+        />
+      ) : (
+        <BrandMark className="size-5 shrink-0" />
+      )}
+      <span>{children}</span>
+    </span>
+  )
+}
+
 type Row = { label: string; cells: ({ src: string; alt: string } | null)[] }
 
 function Drawings({
   name,
+  rival,
   note,
   rows,
 }: {
   name: string
+  rival?: Rival
   note: string
   rows: Row[]
 }) {
   return (
     <div className="rounded-md bg-background px-4 py-4 sm:px-5">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h3 className="text-sm font-medium">{name}</h3>
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+        <h3 className="text-sm font-medium">
+          <SetName rival={rival}>{name}</SetName>
+        </h3>
         <p className="text-sm text-muted-foreground">{note}</p>
       </div>
       <ul className="mt-3 divide-y">
@@ -131,6 +158,7 @@ export function ComparedDrawings({
         />
         <Drawings
           name={rival.name}
+          rival={rival}
           note={
             rival.paid
               ? rival.styles.length > 1
@@ -169,12 +197,14 @@ export function Verdict({ rival }: { rival: Rival }) {
     <div className="flex flex-col gap-2">
       {(
         [
-          ["Pick Keyline if", rival.pickUs],
-          [`Pick ${rival.name} if`, rival.pickThem],
+          ["Pick Keyline if", rival.pickUs, undefined],
+          [`Pick ${rival.name} if`, rival.pickThem, rival],
         ] as const
-      ).map(([title, reasons]) => (
+      ).map(([title, reasons, set]) => (
         <div key={title} className="rounded-lg bg-muted px-5 py-4">
-          <h3 className="text-base font-medium">{title}</h3>
+          <h3 className="text-base font-medium">
+            <SetName rival={set}>{title}</SetName>
+          </h3>
           <ul className="mt-3 flex flex-col gap-2.5">
             {reasons.map((reason) => (
               <li
@@ -230,10 +260,10 @@ export function FactsTable({
               <span className="sr-only">What is compared</span>
             </th>
             <th className="font-medium" role="columnheader" scope="col">
-              Keyline
+              <SetName>Keyline</SetName>
             </th>
             <th className="font-medium" role="columnheader" scope="col">
-              {rival.name}
+              <SetName rival={rival}>{rival.name}</SetName>
             </th>
           </tr>
         </thead>
