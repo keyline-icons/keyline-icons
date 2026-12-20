@@ -23,6 +23,7 @@ import {
 } from "@/components/demo-controls"
 import type { Corners } from "@/components/glyph"
 import { MenuPanel } from "@/components/menu-panel"
+import { PHONE_RAIL } from "@/components/phone-shell"
 import { buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import {
@@ -36,13 +37,6 @@ import {
   type Wallpaper,
   type WallpaperValue,
 } from "@/lib/mobile-demo"
-
-/**
- * Brushed titanium. The alternating light and dark stops are what sell it —
- * a single flat grey reads as cardboard no matter how good the radius is.
- */
-const RAIL =
-  "bg-[linear-gradient(155deg,#f4f4f6_0%,#b6b6bd_13%,#e9e9ed_27%,#98989f_44%,#dededf_60%,#a5a5ac_78%,#f1f1f3_100%)]"
 
 /** Shorter than the phone on purpose — the stage shows a little over half. */
 const STAGE_HEIGHT = 460
@@ -129,7 +123,10 @@ function PhoneFrame({
           bezel inside it, then the glass. One flat slab never reads as a
           phone — the giveaway is the metal catching light along the edge. */}
       <div
-        className={cn("rounded-[3.3rem] p-[4px] ring-1 ring-black/20", RAIL)}
+        className={cn(
+          "rounded-[3.3rem] p-[4px] ring-1 ring-black/20",
+          PHONE_RAIL
+        )}
       >
         <div className="rounded-[3.15rem] bg-black p-[9px]">
           {/* Narrower than the frame on small screens rather than scaled: the

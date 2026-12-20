@@ -1,4 +1,5 @@
 import {
+  Glass,
   Backdrop,
   Board,
   Caption,
@@ -174,64 +175,91 @@ const nature: Scene = {
   ),
 }
 
-/* Built around the moon. */
+/** Copernicus on the near side, as a share of the moon's box: 9.6 N, 20.1 W. */
+const CRATER = [0.5 - 0.3388 / 2, 0.5 - 0.1668 / 2] as const
+/** The loupe's width as a share of the moon's, and how much it enlarges. */
+const LOUPE = 0.34
+const ZOOM = 1.6
+const part = (v: number) => `${(v * 100).toFixed(2)}%`
+
+/* Built around the moon, and the crater under the glass. */
 const science: Scene = {
-  alt: "A telescope's view of the full moon, with its controls",
+  alt: "A telescope's view of the full moon, with a round glass enlarging the crater Copernicus",
   draw: (i) => (
     <div className="absolute inset-0 bg-black text-white">
-      <div className="absolute top-1/2 left-[40%] size-118 -translate-1/2 @max-xl:top-[38%] @max-xl:left-1/2 @max-xl:size-80">
-        <Photo name="moon" className="rounded-full mix-blend-lighten" />
-        <svg
-          viewBox="-240 -240 480 480"
-          className="absolute inset-0 size-full"
-          fill="none"
-          stroke="#f0b463"
-          strokeWidth="1.5"
-          aria-hidden="true"
+      <div className="absolute top-1/2 left-[38%] size-140 -translate-1/2 @max-xl:top-[36%] @max-xl:left-[58%] @max-xl:size-100">
+        <Photo name="moon" className="rounded-full" />
+        <div
+          style={{
+            left: part(CRATER[0]),
+            top: part(CRATER[1]),
+            width: part(LOUPE),
+          }}
+          className="absolute aspect-square -translate-1/2 overflow-hidden rounded-full shadow-[0_20px_50px_rgb(0_0_0/0.6)]"
         >
-          <path d="M-40 -70H-60V-50M40 -70H60V-50M-40 70H-60V50M40 70H60V50M-8 0H8M0 -8V8" />
-        </svg>
-        <span className="absolute top-[65.5%] left-1/2 -translate-x-1/2 rounded-sm bg-black/65 px-1.5 py-0.5 font-mono text-[11px] text-[#f0b463]">
-          Sinus Medii
+          <span
+            style={{
+              width: part(ZOOM / LOUPE),
+              left: part(0.5 - (CRATER[0] * ZOOM) / LOUPE),
+              top: part(0.5 - (CRATER[1] * ZOOM) / LOUPE),
+            }}
+            className="absolute aspect-square brightness-115"
+          >
+            <Photo name="moon" />
+          </span>
+          <span className="absolute inset-0 rounded-full shadow-[inset_0_0_0_1.5px_rgb(255_255_255/0.35),inset_2px_3px_2px_rgb(255_255_255/0.85),inset_-2px_-3px_2px_rgb(255_255_255/0.45),inset_0_0_26px_rgb(255_255_255/0.4)]" />
+        </div>
+        <span
+          style={{ left: part(CRATER[0]), top: part(CRATER[1] + LOUPE / 2) }}
+          className="absolute -translate-x-1/2 translate-y-3"
+        >
+          <Glass className="rounded-full px-3.5 py-1.5 text-[13px] font-medium whitespace-nowrap">
+            Copernicus, 93 km
+          </Glass>
         </span>
       </div>
-      <div className="absolute top-1/2 right-6 w-60 -translate-y-1/2 rounded-2xl bg-[#16181e]/92 p-4 ring-1 ring-white/10 @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0">
-        <span className="flex items-center gap-2.5 text-[15px] font-semibold">
-          {i("telescope", 22, "text-[#f0b463]")} Full moon
+      <Glass
+        bend={["scope", 248, 281]}
+        className="absolute top-7 right-7 w-62 rounded-[2rem] p-5 @max-xl:hidden"
+      >
+        <span className="flex size-12 items-center justify-center rounded-full bg-white text-black">
+          {i("telescope", 25)}
         </span>
-        <div className="mt-3.5 space-y-2.5 text-[13px] @max-xl:hidden">
+        <p className="mt-4 text-3xl font-semibold tracking-tight">Full moon</p>
+        <div className="mt-4 space-y-3 text-sm">
           {[
             ["Distance", "356,700 km"],
             ["Lit", "99%"],
             ["Rises", "15:05"],
           ].map(([label, value]) => (
             <span key={label} className="flex justify-between">
-              <span className="text-white/60">{label}</span>
-              <span className="font-mono text-xs">{value}</span>
+              <span className="text-white/70">{label}</span>
+              <span className="font-medium tabular-nums">{value}</span>
             </span>
           ))}
         </div>
-        <div className="mt-4 flex items-center gap-3">
-          {i("binoculars", 19)}
-          <span className="h-1 flex-1 rounded-full bg-white/15">
-            <span className="block h-full w-3/4 rounded-full bg-[#f0b463]" />
+        <div className="mt-5 flex items-center gap-3">
+          {i("binoculars", 21)}
+          <span className="relative h-1.5 flex-1 rounded-full bg-white/25">
+            <span className="block h-full w-3/5 rounded-full bg-white" />
+            <span className="absolute top-1/2 left-3/5 h-5 w-7 -translate-1/2 rounded-full bg-white shadow-md" />
           </span>
-          {i("microscope", 19)}
+          {i("microscope", 21)}
         </div>
-        <div className="mt-4 grid grid-cols-4 gap-1.5">
-          {["planet", "atom", "magnet", "flask-conical"].map((name, k) => (
-            <span
-              key={name}
-              className={cn(
-                "flex h-11 items-center justify-center rounded-xl",
-                k ? "bg-white/8" : "bg-[#f0b463] text-black"
-              )}
-            >
-              {i(name, 21)}
-            </span>
-          ))}
-        </div>
-      </div>
+      </Glass>
+      <Glass className="absolute right-7 bottom-7 flex w-62 justify-between rounded-full p-2 @max-xl:inset-x-4 @max-xl:bottom-4 @max-xl:w-auto">
+        {["planet", "atom", "magnet", "dna", "flask-conical"].map((name, k) => (
+          <span
+            key={name}
+            className={cn(
+              "flex size-11 items-center justify-center rounded-full",
+              !k && "bg-white text-black"
+            )}
+          >
+            {i(name, 23)}
+          </span>
+        ))}
+      </Glass>
     </div>
   ),
 }

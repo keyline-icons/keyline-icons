@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react"
 
+import { PhoneShell } from "@/components/phone-shell"
 import { cn } from "@/lib/utils"
 
 /**
@@ -186,7 +187,10 @@ const TONES = {
 
 export type Tone = keyof typeof TONES
 
-/** A person, by their first letter. */
+/** The people on the screens who have a portrait in `public/scenes/people`. */
+const PORTRAITS = ["Emil", "Ines", "Mara", "Otto", "Sol", "Yara"]
+
+/** A person: the same face on every screen, or their first letter. */
 export function Face({
   name,
   tone,
@@ -196,6 +200,7 @@ export function Face({
   tone: Tone
   className?: string
 }) {
+  const first = name.split(" ")[0]!
   return (
     <span
       className={cn(
@@ -203,15 +208,130 @@ export function Face({
         className
       )}
     >
-      <span
-        className={cn(
-          "flex size-full items-center justify-center rounded-full",
-          TONES[tone]
-        )}
-      >
-        {name.charAt(0)}
-      </span>
+      {PORTRAITS.includes(first) ? (
+        <Photo
+          name={`people/${first.toLowerCase()}`}
+          className="rounded-full"
+        />
+      ) : (
+        <span
+          className={cn(
+            "flex size-full items-center justify-center rounded-full",
+            TONES[tone]
+          )}
+        >
+          {name.charAt(0)}
+        </span>
+      )}
     </span>
+  )
+}
+
+/**
+ * Liquid glass, for a screen whose ground is a photo.
+ *
+ * Three layers behind the content: the rim bends the picture, the middle only
+ * softens it, and a line of light runs round the edge. Bending a backdrop works
+ * in Chromium alone. Elsewhere that layer does nothing and the pane is clear
+ * glass with the same light on it.
+ */
+export function Glass({
+  bend,
+  className,
+  children,
+}: {
+  /**
+   * A map in `public/scenes/bend`, and the size it was drawn for. The pane has
+   * to be exactly that size on a full stage, or the picture behind it steps
+   * where the map runs out. A narrower stage goes without.
+   */
+  bend?: readonly [map: string, width: number, height: number]
+  className?: string
+  children?: ReactNode
+}) {
+  return (
+    <div
+      className={cn(
+        "relative isolate rounded-[1.75rem] text-white shadow-[0_18px_50px_rgb(0_0_0/0.35)]",
+        className
+      )}
+    >
+      {bend && (
+        <>
+          <svg className="absolute size-0" aria-hidden="true">
+            <filter
+              id={`bend-${bend[0]}`}
+              x="0"
+              y="0"
+              width="1"
+              height="1"
+              colorInterpolationFilters="sRGB"
+            >
+              <feImage
+                href={`/scenes/bend/${bend[0]}.svg`}
+                width={bend[1]}
+                height={bend[2]}
+                preserveAspectRatio="none"
+                result="bend"
+              />
+              <feDisplacementMap
+                in="SourceGraphic"
+                in2="bend"
+                scale="90"
+                xChannelSelector="R"
+                yChannelSelector="G"
+              />
+            </filter>
+          </svg>
+          <span
+            data-glass="bend"
+            style={{ backdropFilter: `url(#bend-${bend[0]})` }}
+            className="absolute inset-0 -z-10 rounded-[inherit] @max-3xl:hidden"
+          />
+        </>
+      )}
+      <span
+        data-glass="body"
+        className={cn(
+          "absolute -z-10 rounded-[inherit] bg-[#0b1020]/30 backdrop-blur-[7px] backdrop-saturate-150",
+          bend ? "inset-2.5 blur-[3px]" : "inset-0"
+        )}
+      />
+      <span className="glass-rim" />
+      {children}
+    </div>
+  )
+}
+
+/** An iPhone, 378 by 766, with the time already on it. */
+export function Phone({
+  status,
+  className,
+  children,
+}: {
+  /** Its signal and battery, asked for by the screen it is drawn on. */
+  status: ReactNode
+  className?: string
+  children: ReactNode
+}) {
+  return (
+    <div
+      className={cn(
+        "absolute rounded-[3.3rem] shadow-[0_24px_60px_rgb(20_20_22/0.22)]",
+        className
+      )}
+    >
+      <PhoneShell>
+        <div className="relative h-185 w-88 overflow-hidden rounded-[2.6rem] bg-background">
+          <span className="absolute top-2.5 left-1/2 z-10 h-6.5 w-22 -translate-x-1/2 rounded-full bg-black" />
+          <div className="flex h-13 items-center justify-between px-7 pt-1 text-[15px] font-semibold">
+            9:41
+            <span className="flex items-center gap-1.5">{status}</span>
+          </div>
+          {children}
+        </div>
+      </PhoneShell>
+    </div>
   )
 }
 

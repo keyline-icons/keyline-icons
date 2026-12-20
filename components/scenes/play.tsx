@@ -3,12 +3,12 @@ import {
   Face,
   Middle,
   Panel,
+  Photo,
   Press,
   Tile,
   Two,
   range,
   type Scene,
-  type Tone,
 } from "@/components/scenes/kit"
 import { cn } from "@/lib/utils"
 
@@ -255,81 +255,61 @@ const symbols: Scene = {
 
 /* Built around one person's pass. */
 const users: Scene = {
-  alt: "A visitor pass on its strap, and the people who are in the building",
+  alt: "A visitor pass with a portrait on its strap, and the people who are in the building",
   draw: (i) => (
     <Middle className="gap-12">
-      <div className="relative w-60 shrink-0 pt-16">
-        <span className="absolute -top-20 left-1/2 h-38 w-7 -translate-x-1/2 bg-sc-red" />
-        <span className="absolute top-14 left-1/2 z-10 h-6 w-10 -translate-x-1/2 rounded-md bg-foreground/75" />
-        <Panel className="overflow-hidden">
-          <div className="flex h-34 flex-col items-center justify-end bg-sc-red/15 pb-0">
-            <Face
-              name="Ines"
-              tone="red"
-              className="size-22 translate-y-9 text-3xl ring-4 ring-background"
-            />
+      <div className="relative w-64 shrink-0 pt-14">
+        <span className="absolute -top-20 left-1/2 h-36 w-8 -translate-x-1/2 bg-sc-violet" />
+        <span className="absolute top-11 left-1/2 z-10 h-7 w-12 -translate-x-1/2 rounded-lg bg-linear-to-b from-[#f4f4f6] to-[#a5a5ac] shadow-[0_2px_5px_rgb(0_0_0/0.3)]" />
+        <Panel className="overflow-hidden rounded-3xl p-2">
+          <div className="relative h-58 overflow-hidden rounded-2xl">
+            <Photo name="people/ines" className="absolute inset-0" />
+            <span className="absolute right-2.5 bottom-2.5 flex size-11 items-center justify-center rounded-full bg-sc-green text-white ring-4 ring-background dark:text-black">
+              {i("user-check", 22)}
+            </span>
           </div>
-          <div className="px-5 pt-12 pb-5 text-center">
-            <p className="text-xl font-semibold tracking-tight">Ines Duarte</p>
-            <p className="text-[13px] text-muted-foreground">Printmaker</p>
-            <div className="mt-5 flex items-center justify-between rounded-xl bg-muted px-3.5 py-2.5">
-              <span className="text-left leading-tight">
-                <span className="block font-mono text-xs">K 0482</span>
-                <span className="text-xs text-muted-foreground">
-                  All floors
-                </span>
+          <div className="flex items-end justify-between gap-3 px-3 pt-4 pb-3">
+            <span className="min-w-0">
+              <span className="block text-2xl leading-tight font-semibold tracking-tight">
+                Ines Duarte
               </span>
-              {i("fingerprint-pattern", 30)}
-            </div>
+              <span className="text-sm text-muted-foreground">
+                Printmaker, floor 3
+              </span>
+            </span>
+            {i("fingerprint-pattern", 38, "shrink-0")}
           </div>
         </Panel>
       </div>
-      <div className="w-72 @max-xl:hidden">
+      <div className="w-76 @max-xl:hidden">
         <div className="flex items-center justify-between">
-          <span className="flex items-center gap-2 text-sm font-semibold">
-            {i("users", 19)} In the building
+          <span className="text-xl font-semibold tracking-tight">
+            In the building
           </span>
-          <Press solid>{i("user-plus", 16)} Invite</Press>
+          <Press solid className="h-9">
+            {i("user-plus", 17)} Invite
+          </Press>
         </div>
-        <div className="mt-3.5 space-y-1.5">
+        <div className="mt-4 space-y-2">
           {(
             [
-              [
-                "Otto Brandt",
-                "Runs the studio",
-                "blue",
-                "user-star",
-                "text-sc-amber",
-              ],
-              ["Sol Reyes", "Framing", "green", "user-check", "text-sc-green"],
-              [
-                "Yara Haddad",
-                "Until Friday",
-                "violet",
-                "user-search",
-                "text-sc-blue",
-              ],
-              [
-                "Emil Aro",
-                "Pass has run out",
-                "red",
-                "user-lock",
-                "text-sc-red",
-              ],
-            ] as [string, string, Tone, string, string][]
-          ).map(([name, sub, tone, icon, ink]) => (
+              ["Otto Brandt", "Runs the studio", "user-star", "bg-sc-amber"],
+              ["Sol Reyes", "Came in at 8:40", "user-check", "bg-sc-green"],
+              ["Yara Haddad", "Here until Friday", "user-key", "bg-sc-blue"],
+              ["Emil Aro", "Needs a new pass", "user-lock", "bg-sc-red"],
+            ] as const
+          ).map(([name, sub, icon, ink]) => (
             <span
               key={name}
-              className="flex items-center gap-2.5 rounded-xl bg-background p-2 pr-3.5"
+              className="flex items-center gap-3 rounded-2xl bg-background p-2.5 pr-3"
             >
-              <Face name={name} tone={tone} />
+              <Face name={name} tone="blue" className="size-11" />
               <Two title={name} sub={sub} />
-              {i(icon, 21, ink)}
+              <Tile className={cn("text-white dark:text-black", ink)}>
+                {i(icon, 20)}
+              </Tile>
             </span>
           ))}
-        </div>
-        <div className="mt-3.5 flex items-center gap-2.5 px-2 text-[13px] text-muted-foreground">
-          {i("scan-face", 19)} Look at the door to come in
         </div>
       </div>
     </Middle>

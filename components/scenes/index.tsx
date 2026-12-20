@@ -105,6 +105,8 @@ export function ScenePreview({
       />
     )
   }
+  // Glass is plain tint here. At this scale a blurred backdrop samples the wrong
+  // part of the photo and mirrors it, and forty of them would be slow to draw.
   return (
     <div
       aria-hidden="true"
@@ -114,7 +116,7 @@ export function ScenePreview({
         className
       )}
     >
-      <div className="@container absolute top-0 left-0 h-[calc(100%/0.43)] w-[calc(100%/0.43)] origin-top-left scale-[0.43]">
+      <div className="@container absolute top-0 left-0 h-[calc(100%/0.43)] w-[calc(100%/0.43)] origin-top-left scale-[0.43] [&_[data-glass=bend]]:hidden [&_[data-glass=body]]:inset-0 [&_[data-glass=body]]:bg-[#0b1020]/55 [&_[data-glass=body]]:blur-none [&_[data-glass=body]]:backdrop-filter-none">
         {scene.draw(draw)}
       </div>
     </div>

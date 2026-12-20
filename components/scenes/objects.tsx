@@ -17,181 +17,180 @@ import {
 } from "@/components/scenes/kit"
 import { cn } from "@/lib/utils"
 
-/* Built around the bag. */
+/* Built around where the parcel has got to. */
 const commerce: Scene = {
-  alt: "A shop page for a leather backpack, with a discount, delivery and an add to bag button",
+  alt: "A backpack on its way: ordered, packed and sent, now in the van, at the door at 14:24",
   draw: (i) => (
     <Middle>
-      <Panel className="flex w-full max-w-152 gap-5 p-2.5 @max-xl:gap-0">
-        <div className="relative h-96 w-68 shrink-0 overflow-hidden rounded-xl @max-xl:h-auto @max-xl:w-26">
+      <Panel className="flex w-full max-w-160 gap-7 p-2.5">
+        <div className="relative w-60 shrink-0 overflow-hidden rounded-xl @max-xl:hidden">
           <Photo name="bag-tan" className="absolute inset-0" />
-          <span className="absolute top-3 left-3 flex h-7 items-center gap-1.5 rounded-lg bg-sc-red px-2 text-xs font-medium text-white dark:text-black">
-            {i("badge-percent", 15)} 10% off
+          <span className="absolute inset-x-2.5 bottom-2.5 flex items-center gap-2.5 rounded-xl bg-white p-2 text-[13px] leading-tight font-medium text-black shadow-sm">
+            <Tile className="bg-[#d4584a] text-white">
+              {i("shopping-bag", 19)}
+            </Tile>
+            <span>
+              Field backpack
+              <span className="block text-xs font-normal text-black/55">
+                Order 4418
+              </span>
+            </span>
           </span>
         </div>
-        <div className="flex min-w-0 flex-1 flex-col py-2.5 pr-3 @max-xl:pl-4">
-          <Caption end={i("store", 16)}>Ashgrove</Caption>
-          <p className="mt-2 text-xl font-semibold tracking-tight">
-            Field backpack
+        <div className="min-w-0 flex-1 py-4 pr-4 @max-xl:px-3">
+          <p className="text-[13px] text-muted-foreground">
+            Your parcel arrives
           </p>
-          <p className="mt-0.5 text-[13px] text-muted-foreground">
-            Vegetable tanned, 18 litres
+          <p className="mt-0.5 text-[2.6rem] leading-none font-semibold tracking-tighter">
+            Today, 14:24
           </p>
-          <div className="mt-4 flex gap-2">
-            {["bag-tan", "bag-burgundy", "bag-black"].map((name, k) => (
-              <span
-                key={name}
-                className={cn(
-                  "size-12 overflow-hidden rounded-lg @max-xl:size-10",
-                  !k &&
-                    "ring-2 ring-foreground ring-offset-2 ring-offset-background"
-                )}
-              >
-                <Photo name={name} className="object-[50%_60%]" />
-              </span>
-            ))}
-          </div>
-          <ul className="mt-5 space-y-3 text-[13px]">
+          <ol className="mt-5 -mb-1">
             {[
-              ["truck", "Thursday", "Free"],
-              ["package-check", "Returns", "30 days"],
-              ["coupon", "WINTER10", "-€24"],
-            ].map(([icon, label, value], k) => (
-              <li
-                key={icon}
-                className="flex items-center gap-2.5 whitespace-nowrap @max-xl:gap-2"
-              >
-                {i(icon!, 19)}
-                <span className="flex-1">{label}</span>
-                <span
-                  className={
-                    k === 2 ? "text-sc-green" : "text-muted-foreground"
-                  }
-                >
-                  {value}
+              ["shopping-bag-check", "Ordered", "Thu 09:12"],
+              ["package-check", "Packed in Tampere", "Fri 16:40"],
+              ["truck-fast", "On the road", "Sat 22:05"],
+              ["truck", "Three stops away", "with Sol"],
+              ["package-open", "Your front door", "14:24"],
+            ].map(([icon, title, when], k) => (
+              <li key={icon} className="relative flex h-14 items-center gap-4">
+                {k < 4 && (
+                  <span
+                    className={cn(
+                      "absolute top-1/2 left-[21px] h-14 border-l-2",
+                      k < 3 && "border-sc-green"
+                    )}
+                  />
+                )}
+                <span className="relative flex w-11 shrink-0 justify-center">
+                  <span
+                    className={cn(
+                      "flex size-9 items-center justify-center rounded-full",
+                      k < 3 && "bg-sc-green text-white dark:text-black",
+                      k === 3 &&
+                        "size-11 bg-sc-blue text-white shadow-[0_0_0_6px_color-mix(in_oklab,var(--sc-blue)_20%,var(--background))] dark:text-black",
+                      k === 4 && "bg-muted text-muted-foreground"
+                    )}
+                  >
+                    {i(icon!, k === 3 ? 23 : 19)}
+                  </span>
                 </span>
+                <span
+                  className={cn(
+                    "flex-1 truncate",
+                    k === 3 ? "text-base font-semibold" : "text-sm",
+                    k === 4 && "text-muted-foreground"
+                  )}
+                >
+                  {title}
+                </span>
+                {k === 3 ? (
+                  <Face name="Sol" tone="green" className="size-10" />
+                ) : (
+                  <span className="text-[13px] text-muted-foreground">
+                    {when}
+                  </span>
+                )}
               </li>
             ))}
-          </ul>
-          <div className="mt-auto flex items-baseline gap-2 pt-5">
-            <span className="text-2xl font-semibold tracking-tight">€216</span>
-            <span className="text-sm text-muted-foreground line-through">
-              €240
-            </span>
-          </div>
-          <Press solid className="mt-3 h-11 rounded-xl">
-            {i("shopping-bag", 18)} Add to bag
-          </Press>
+          </ol>
         </div>
       </Panel>
     </Middle>
   ),
 }
 
-/** A dial: 270 degrees of ticks, lit up to its value. */
-function Dial({ value, children }: { value: number; children: string }) {
-  const lit = Math.floor(value * 24) + 1
-  // One path a colour: a hundred lines on one screen is weight, not drawing.
-  const ticks = (from: number, to: number) =>
-    range(to - from)
-      .map((k) => {
-        const turn = ((-225 + (from + k) * 11.25) * Math.PI) / 180
-        const at = (r: number) =>
-          `${+(r * Math.cos(turn)).toFixed(1)} ${+(r * Math.sin(turn)).toFixed(1)}`
-        return `M${at(32)}L${at(38)}`
-      })
-      .join("")
-  return (
-    <span className="flex flex-col items-center">
-      <svg viewBox="-40 -40 80 80" className="size-20" aria-hidden="true">
-        <g strokeWidth="2" strokeLinecap="round">
-          <path d={ticks(0, lit)} className="stroke-sc-amber" />
-          <path d={ticks(lit, 25)} className="stroke-foreground/15" />
-        </g>
-        <circle r="25" className="fill-muted" />
-        <line
-          y1="-20"
-          y2="-11"
-          transform={`rotate(${-135 + value * 270})`}
-          strokeWidth="3"
-          strokeLinecap="round"
-          className="stroke-foreground"
-        />
-      </svg>
-      <span className="mt-1 text-xs text-muted-foreground">{children}</span>
-    </span>
-  )
+/** A point on the dial, 0 to 1 over 270 degrees, with the gap at the foot. */
+const round = (value: number, r: number) => {
+  const turn = ((-225 + value * 270) * Math.PI) / 180
+  return [+(r * Math.cos(turn)).toFixed(1), +(r * Math.sin(turn)).toFixed(1)]
 }
+/** One path for many ticks: sixty lines on one screen is weight. */
+const ticks = (from: number, to: number) =>
+  range(to - from)
+    .map((k) => {
+      const at = (from + k) / 60
+      return `M${round(at, 136).join(" ")}L${round(at, 150).join(" ")}`
+    })
+    .join("")
 
-/* Built around the knobs of a synthesiser. */
+/* Built around one knob, and the lamp it turns up. */
 const controls: Scene = {
-  alt: "A synthesiser with four knobs, eight faders and a few switches",
-  draw: (i) => (
-    <Middle>
-      <Panel className="w-full max-w-160 p-5">
-        <div className="flex items-center gap-3">
-          <Tile className="bg-sc-green/15 text-sc-green">{i("power", 19)}</Tile>
-          <Two title="Dusk 4" sub="Bank B, patch 12" />
-          <span className="flex gap-0.5 rounded-xl bg-muted p-1">
-            {["knob", "sliders-vertical", "toggles"].map((name, k) => (
-              <span
-                key={name}
-                className={cn(
-                  "flex size-8 items-center justify-center rounded-lg",
-                  k ? "text-muted-foreground" : "bg-background"
-                )}
-              >
-                {i(name, 18)}
-              </span>
-            ))}
+  alt: "A large knob at 64%, with the lamp it controls glowing beside it",
+  draw: (i) => {
+    const [x, y] = round(0.64, 88)
+    return (
+      <>
+        <Photo name="lamp" className="absolute inset-0 object-left" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#cbc2ba] via-[#cbc2ba]/95 via-38% to-transparent to-62% @max-xl:bg-[radial-gradient(circle_at_50%_38%,#ffedc4,#cbc2ba_68%)]" />
+        <div className="absolute top-5 left-7 size-90 @max-xl:top-4 @max-xl:left-1/2 @max-xl:size-76 @max-xl:-translate-x-1/2">
+          <svg
+            viewBox="-180 -180 360 360"
+            className="size-full overflow-visible"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="knob-rim" x1="0.2" y1="0" x2="0.8" y2="1">
+                <stop stopColor="#ffffff" />
+                <stop offset="1" stopColor="#bdb4ab" />
+              </linearGradient>
+              <linearGradient id="knob-face" x1="0.2" y1="0" x2="0.8" y2="1">
+                <stop stopColor="#e4ded7" />
+                <stop offset="1" stopColor="#fbf9f6" />
+              </linearGradient>
+            </defs>
+            <g strokeWidth="3.5" strokeLinecap="round">
+              <path d={ticks(0, 39)} stroke="#e0871b" />
+              <path d={ticks(39, 61)} stroke="#000" opacity="0.16" />
+            </g>
+            <circle
+              r="118"
+              fill="url(#knob-rim)"
+              className="drop-shadow-[0_22px_26px_rgb(60_45_30/0.4)]"
+            />
+            <circle r="106" fill="url(#knob-face)" />
+            <circle cx={x} cy={y} r="7" fill="#e0871b" />
+            {(
+              [
+                ["light-min", -0.075],
+                ["light-max", 1.075],
+              ] as const
+            ).map(([name, at]) => {
+              const [left, top] = round(at, 146)
+              return (
+                <g
+                  key={name}
+                  transform={`translate(${left! - 15} ${top! - 15})`}
+                >
+                  {i(name, 30, "text-black/75")}
+                </g>
+              )
+            })}
+          </svg>
+          <span className="absolute inset-0 flex items-center justify-center text-7xl font-semibold tracking-tighter text-black">
+            64<span className="text-3xl">%</span>
           </span>
         </div>
-        <div className="mt-6 flex items-stretch gap-6 @max-xl:justify-center">
-          <div className="grid grid-cols-2 gap-x-4 gap-y-4">
-            <Dial value={0.62}>Cutoff</Dial>
-            <Dial value={0.3}>Drive</Dial>
-            <Dial value={0.85}>Space</Dial>
-            <Dial value={0.46}>Glow</Dial>
-          </div>
-          <div className="flex flex-1 justify-between rounded-xl bg-muted px-4 py-4 @max-xl:hidden">
-            {[70, 45, 82, 60, 34, 55, 76, 28].map((value, k) => (
-              <span key={k} className="relative flex w-5 justify-center">
-                <span className="h-full w-1 rounded-full bg-foreground/12" />
-                <span
-                  className="absolute bottom-0 w-1 rounded-full bg-foreground/60"
-                  style={{ height: `${value}%` }}
-                />
-                <span
-                  className="absolute h-7 w-5 rounded-md bg-background shadow-sm ring-1 ring-foreground/15"
-                  style={{ bottom: `calc(${value}% - 14px)` }}
-                >
-                  <span className="absolute inset-x-1 top-1/2 h-0.5 -translate-y-1/2 rounded-full bg-foreground/60" />
-                </span>
-              </span>
-            ))}
-          </div>
-        </div>
-        <div className="mt-6 grid grid-cols-2 gap-x-8 gap-y-3 text-[13px] @max-xl:grid-cols-1">
-          <span className="flex items-center gap-2.5">
-            {i("toggle-on", 20)} <span className="flex-1">Follow tempo</span>
+        <Panel className="absolute inset-x-6 bottom-6 flex h-18 items-center gap-6 px-4 text-[13px] @max-xl:inset-x-4 @max-xl:bottom-4">
+          <span className="flex items-center gap-3">
+            <Tile className="size-10 bg-sc-amber text-white dark:text-black">
+              {i("power", 21)}
+            </Tile>
+            <Two title="Hall lamp" sub="On since 16:10" />
+          </span>
+          <span className="flex flex-1 items-center gap-3 border-l pl-6 @max-xl:hidden">
+            {i("slider-horizontal", 20)} Warmth
+            <Level value={70} className="bg-sc-amber" />
+          </span>
+          <span className="flex items-center gap-3 border-l pl-6 @max-xl:ml-auto @max-xl:border-0 @max-xl:pl-0">
+            <span className="flex items-center gap-2.5 @max-xl:hidden">
+              {i("reduce-motion", 20)} Fade slowly
+            </span>
             <PhoneToggleFace on />
           </span>
-          <span className="flex items-center gap-2.5">
-            {i("light-min", 20)}
-            <Level value={58} />
-            {i("light-max", 20)}
-          </span>
-          <span className="flex items-center gap-2.5">
-            {i("reduce-motion", 20)} <span className="flex-1">Calm lights</span>
-            <PhoneToggleFace on={false} />
-          </span>
-          <span className="flex items-center gap-2.5 text-muted-foreground @max-xl:hidden">
-            {i("grip-vertical", 20)} Drag to reorder
-          </span>
-        </div>
-      </Panel>
-    </Middle>
-  ),
+        </Panel>
+      </>
+    )
+  },
 }
 
 /* Built around how much charge is left in each. */

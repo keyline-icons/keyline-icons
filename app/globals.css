@@ -299,6 +299,21 @@ html[data-settings-pending] [data-settings-island] {
     stroke-linejoin: round;
   }
 
+  /* The light round the edge of a pane of glass. `Glass` in
+     `components/scenes/kit.tsx` is the one caller, a dozen times a page. */
+  .glass-rim {
+    position: absolute;
+    inset: 0;
+    z-index: -10;
+    border-radius: inherit;
+    background: rgb(255 255 255 / 0.06);
+    box-shadow:
+      inset 0 0 0 1px rgb(255 255 255 / 0.16),
+      inset 1px 1.5px 1px rgb(255 255 255 / 0.65),
+      inset -1px -1.5px 1px rgb(255 255 255 / 0.32),
+      inset 0 0 18px rgb(255 255 255 / 0.12);
+  }
+
   /* A question opening. `::details-content` is the only handle on the part a
      `details` hides, and no utility reaches both it and `interpolate-size`.
      A browser without either opens the row at once, which is the same result

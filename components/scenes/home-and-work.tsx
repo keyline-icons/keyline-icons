@@ -3,9 +3,9 @@ import type { ReactNode } from "react"
 import {
   Caption,
   Face,
-  Level,
   Middle,
   Panel,
+  Photo,
   Press,
   Tile,
   Two,
@@ -545,94 +545,107 @@ const health: Scene = {
   ),
 }
 
-/* Built around the plan of a flat, with one room lit. */
+/* Built around the room, and what comes with it. */
 const home: Scene = {
-  alt: "The plan of a flat with its furniture, the living room lamp switched on",
+  alt: "A flat to rent for three nights: its photos, what is in it, and the price",
   draw: (i) => (
-    <>
-      <div className="absolute top-1/2 left-7 h-86 w-118 -translate-y-1/2 @max-xl:top-4 @max-xl:left-2 @max-xl:origin-top-left @max-xl:translate-y-0 @max-xl:scale-66">
-        <svg viewBox="-4 -4 478 348" className="size-full" aria-hidden="true">
-          <rect width="470" height="340" className="fill-background" />
-          <path d="M0 0H280V200H0z" className="fill-sc-amber/10" />
-          <circle cx="52" cy="54" r="46" className="fill-sc-amber/20" />
-          <circle cx="52" cy="54" r="30" className="fill-sc-amber/25" />
-          <path
-            d="M0 0H470V340H0zM280 0V60M280 108V250M280 296V340M0 200H180M228 200H280M280 130H470M280 236H360M408 236H470"
-            className="stroke-foreground"
-            strokeWidth="6"
-            strokeLinecap="square"
-            fill="none"
-          />
-        </svg>
-        {(
-          [
-            ["lamp-floor", 52, 54, 34, "text-sc-amber"],
-            ["sofa", 140, 56, 46, ""],
-            ["armchair", 226, 60, 34, ""],
-            ["heater", 48, 158, 30, ""],
-            ["bed-double", 92, 270, 52, ""],
-            ["wardrobe", 226, 272, 36, ""],
-            ["oven", 330, 52, 34, ""],
-            ["refrigerator", 424, 52, 34, ""],
-            ["bath", 340, 184, 38, ""],
-            ["washing-machine", 426, 184, 34, ""],
-            ["door", 424, 292, 36, ""],
-          ] as const
-        ).map(([name, x, y, size, ink]) => (
-          <span
-            key={name}
-            style={{ left: x + 4, top: y + 4 }}
-            className={cn(
-              "absolute -translate-1/2",
-              ink || "text-foreground/65"
-            )}
-          >
-            {i(name, size, undefined, !!ink)}
-          </span>
-        ))}
-        {(
-          [
-            ["Living room", 88, 158],
-            ["Bedroom", 136, 316],
-            ["Kitchen", 350, 102],
-            ["Hall", 300, 316],
-          ] as const
-        ).map(([room, x, y]) => (
-          <span
-            key={room}
-            style={{ left: x, top: y }}
-            className="absolute -translate-y-1/2 text-xs text-muted-foreground"
-          >
-            {room}
-          </span>
-        ))}
-      </div>
-      <Panel className="absolute top-1/2 right-7 w-52 -translate-y-1/2 p-4 @max-xl:top-auto @max-xl:right-4 @max-xl:bottom-4 @max-xl:left-4 @max-xl:w-auto @max-xl:translate-y-0">
-        <Caption>Living room</Caption>
-        <span className="mt-2 block text-4xl font-semibold tracking-tight">
-          21.5°
+    <Panel className="absolute inset-x-8 top-7 -bottom-6 p-3 @max-xl:inset-x-4 @max-xl:top-5">
+      <div className="relative grid h-55 grid-cols-[1.75fr_1fr_1fr] grid-rows-2 gap-1.5 overflow-hidden rounded-xl @max-xl:h-42 @max-xl:grid-cols-1">
+        {["stay-sofa", "stay-window", "stay-chair", "monstera", "lamp"].map(
+          (name, k) => (
+            <span
+              key={name}
+              className={cn(
+                "relative overflow-hidden",
+                k ? "@max-xl:hidden" : "row-span-2"
+              )}
+            >
+              <Photo name={name} className="absolute inset-0" />
+            </span>
+          )
+        )}
+        <span className="absolute top-3 left-3 flex h-8 items-center gap-1.5 rounded-lg bg-white px-2.5 text-xs font-medium text-black shadow-sm">
+          {i("window", 16)} Harbour view
         </span>
-        <div className="mt-4 space-y-4 text-[13px]">
-          {(
-            [
-              ["lamp-floor", "Lamp", 60, "bg-sc-amber"],
-              ["heater", "Heater", 35, "bg-sc-red"],
-              ["curtains-open", "Curtains", 80, "bg-foreground"],
-            ] as const
-          ).map(([icon, label, value, ink], k) => (
-            <div key={icon} className={k === 2 ? "@max-xl:hidden" : undefined}>
-              <span className="flex items-center gap-2">
-                {i(icon, 18)} <span className="flex-1">{label}</span>
-                <span className="text-xs text-muted-foreground">{value}%</span>
-              </span>
-              <span className="mt-2.5 flex">
-                <Level value={value} className={ink} />
-              </span>
+        <span className="absolute top-3 left-[calc(46.6%-3.1rem)] flex size-9 items-center justify-center rounded-full bg-white text-[#d4584a] shadow-sm @max-xl:right-3 @max-xl:left-auto">
+          {i("heart", 19, undefined, true)}
+        </span>
+      </div>
+      <div className="flex items-start gap-7 px-2 pt-4">
+        <div className="min-w-0 flex-1">
+          <div className="flex items-center gap-3">
+            <div className="min-w-0 flex-1">
+              <p className="truncate text-xl font-semibold tracking-tight">
+                The green flat
+              </p>
+              <p className="mt-0.5 flex items-center gap-1.5 text-[13px] text-muted-foreground">
+                {i("star", 15, "text-sc-amber", true)}
+                <span className="font-medium text-foreground">4.92</span> Turku,
+                sleeps four
+              </p>
             </div>
-          ))}
+            <Face name="Mara" tone="green" className="size-10" />
+          </div>
+          <div className="mt-5 grid grid-cols-4 gap-y-4 @max-xl:mt-4 @max-xl:gap-y-3">
+            {[
+              ["bed-double", "Two beds"],
+              ["bath", "Bath"],
+              ["sofa", "Sofa bed"],
+              ["oven", "Oven"],
+              ["washing-machine", "Washer"],
+              ["refrigerator", "Fridge"],
+              ["heater", "Heating"],
+              ["door", "Own door"],
+            ].map(([icon, label]) => (
+              <span
+                key={icon}
+                className="flex flex-col items-center gap-1.5 text-xs"
+              >
+                {i(icon!, 26)} {label}
+              </span>
+            ))}
+          </div>
+          <div className="mt-4 flex items-center justify-between border-t pt-3 @xl:hidden">
+            <span>
+              <span className="text-xl font-semibold tracking-tight">€118</span>{" "}
+              <span className="text-[13px] text-muted-foreground">a night</span>
+            </span>
+            <Press solid className="h-10 px-5">
+              Reserve
+            </Press>
+          </div>
         </div>
-      </Panel>
-    </>
+        <div className="relative z-10 -mt-16 w-60 shrink-0 rounded-2xl bg-background p-4 shadow-[0_2px_4px_rgb(20_20_22/0.06),0_14px_40px_rgb(20_20_22/0.18)] @max-xl:hidden dark:ring-1 dark:ring-white/10">
+          <p className="flex items-baseline gap-1.5">
+            <span className="text-3xl font-semibold tracking-tight">€118</span>
+            <span className="text-[13px] text-muted-foreground">a night</span>
+          </p>
+          <div className="mt-3 grid grid-cols-2 rounded-xl bg-muted text-[13px] font-medium">
+            {[
+              ["Arrive", "Fri 8 Jan"],
+              ["Leave", "Mon 11 Jan"],
+            ].map(([label, day], k) => (
+              <span
+                key={label}
+                className={cn("px-3 py-2", k && "border-l-2 border-background")}
+              >
+                <span className="block text-[11px] font-normal text-muted-foreground">
+                  {label}
+                </span>
+                {day}
+              </span>
+            ))}
+          </div>
+          <p className="mt-3 flex justify-between text-[13px]">
+            <span className="text-muted-foreground">Three nights</span>
+            <span className="font-medium">€354</span>
+          </p>
+          <Press solid className="mt-3 h-11 w-full rounded-xl text-sm">
+            Reserve
+          </Press>
+        </div>
+      </div>
+    </Panel>
   ),
 }
 
