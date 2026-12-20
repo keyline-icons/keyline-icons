@@ -101,7 +101,8 @@ export async function generateMetadata({
 
   return pageMetadata({
     path: iconHref(icon.name),
-    // The name and the noun, nothing else. See `iconTitle`.
+    // The name and the noun, and on half the pages what is here. See
+    // `iconTitle` and `titleSide`.
     title: iconTitle(icon.name),
     // The page's own sentence plus whatever synonyms the snippet has room for.
     description: iconMetaDescription(icon),
@@ -134,6 +135,10 @@ function Section({
   )
 }
 
+/** A tile's alt text, and the same file's name in the structured data. */
+const tileAlt = (name: string, style: Style, corners: Corners) =>
+  `${name} icon, ${style} style${corners === "sharp" ? ", sharp corners" : ""}`
+
 /**
  * One style of the drawing as an image file, in one corner treatment.
  *
@@ -163,7 +168,7 @@ function StyleTile({
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={iconSvgHref(name, style, corners)}
-        alt={`${name} icon, ${style} style${corners === "sharp" ? ", sharp corners" : ""}`}
+        alt={tileAlt(name, style, corners)}
         width={48}
         height={48}
         loading="lazy"
@@ -243,6 +248,18 @@ export default async function Page({
                 name: shelf.label,
                 path: categoryHref(shelf),
               },
+              // The same files, in the same order, as the Styles section.
+              images: (
+                [
+                  ["regular", stylesOf(icon)],
+                  ["sharp", sharpStylesOf(icon)],
+                ] as const
+              ).flatMap(([corners, styles]) =>
+                styles.map((style) => ({
+                  path: iconSvgHref(icon.name, style, corners),
+                  alt: tileAlt(icon.name, style, corners),
+                }))
+              ),
             })
           ),
         }}

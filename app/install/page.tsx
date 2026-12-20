@@ -1,5 +1,6 @@
 import Link from "next/link"
 
+import { AGENT_CLIENTS } from "@/lib/agent-setup"
 import { installFaq } from "@/lib/faq"
 import { ICONIFY_PREFIX, ICONIFY_URL, importPath } from "@/lib/icon-code"
 import { artOf, CORNERS } from "@/components/glyph"
@@ -31,6 +32,7 @@ import { Button } from "@/components/ui/button"
 import {
   ArrowUpRight,
   Bell,
+  Bot,
   Check,
   ChevronDown,
   CircleQuestion,
@@ -103,6 +105,7 @@ const SECTIONS = {
   "react-native": { title: "Install in React Native", Mark: ReactLogo },
   frameworks: { title: "Vue, Svelte and everything else", Mark: VueSvelteLogo },
   "unplugin-icons": { title: "Bundle them at build time", Mark: ViteLogo },
+  agent: { title: "Set up a coding agent", Mark: Bot },
   lucide: { title: "Coming from lucide", Mark: OtherSetLogo },
   weight: { title: "Stroke width at small sizes", Mark: PenLine },
   styles: { title: "Four styles, one name", Mark: Shapes },
@@ -645,6 +648,26 @@ import IconBellSharpFill from "~icons/${ICONIFY_PREFIX}/bell-sharp-fill"
               plugin&apos;s default, so it follows the text around it rather
               than the 24px the React package draws at. Pass{" "}
               <code>scale: 1</code> to make that 1em.
+            </p>
+          </Section>
+
+          <Section id="agent">
+            <p>
+              An agent writing your interface can look icons up instead of
+              guessing at names. The MCP server gives it the whole set to
+              search, with the SVG and the import line for each icon. For Claude
+              Code:
+            </p>
+            <Code>{AGENT_CLIENTS[0]!.code}</Code>
+            <p>
+              The setup for Codex, Cursor and other clients is on the{" "}
+              <Link
+                href="/mcp"
+                className="underline underline-offset-2 hover:text-foreground"
+              >
+                MCP server page
+              </Link>
+              .
             </p>
           </Section>
 

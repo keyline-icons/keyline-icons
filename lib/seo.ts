@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import {
   BLOG_DESCRIPTION,
   BLOG_SEGMENT,
+  LEGAL,
   SET_LICENSE,
   SET_LICENSE_URL,
   SET_NAME,
@@ -269,7 +270,7 @@ export const faqJsonLd = (args: Parameters<typeof faqNode>[0]) => ({
 /**
  * One icon page's JSON-LD, as one `@graph`.
  *
- * Three nodes, and none of them is `SoftwareApplication`. That node describes
+ * Three nodes and the page's images, and none is `SoftwareApplication`. That node describes
  * the *set*, it lives on `/` with the zero-price offer that makes "free"
  * machine-readable, and repeating it on 414 pages would be 414 claims to be the
  * application rather than one page inside it. `isPartOf` is how this page says
@@ -291,12 +292,14 @@ export const faqJsonLd = (args: Parameters<typeof faqNode>[0]) => ({
  * violation, and it is the failure mode of every FAQ block written for the
  * markup rather than for the reader.
  *
- * No `ImageObject`. It is the tempting node for an icon page and it wants a
- * `contentUrl` pointing at a real image file. The drawing is inline SVG in the
- * markup and the card is a generated route whose production URL carries a build
- * hash, so any URL written here would be a guess. Structured data may only
- * describe what is actually there, and a broken `contentUrl` is worse than an
- * absent node.
+ * One `ImageObject` per drawing the page shows, since each is a file with a
+ * fixed address, `/svg/<style>/<name>.svg`, and has been since 29 Nov 2026.
+ * Before that the drawing was inline markup with nothing for `contentUrl` to
+ * point at. `license` and `acquireLicensePage` are the two fields Google Images
+ * reads for its Licensable badge, and the licence page is ours rather than
+ * opensource.org's, because it is the one that says what may be done with the
+ * icons. Built from the files the page draws, so none is described that a
+ * reader cannot see.
  */
 export function iconJsonLd({
   name,
@@ -306,6 +309,7 @@ export function iconJsonLd({
   faq,
   path,
   shelf,
+  images,
 }: {
   /** The icon's own name, which is the page's heading. */
   name: string
@@ -318,6 +322,8 @@ export function iconJsonLd({
   path: string
   /** The shelf's page, the middle crumb, where the icon's shelf has one. */
   shelf?: { name: string; path: string }
+  /** Every drawing on the page, by the address and the words its `<img>` has. */
+  images: { path: string; alt: string }[]
 }) {
   const url = absoluteUrl(path)
 
@@ -337,6 +343,17 @@ export function iconJsonLd({
         isPartOf: { "@id": `${SITE_URL}/#website` },
         license: SET_LICENSE_URL,
       },
+      ...images.map((image) => ({
+        "@type": "ImageObject",
+        contentUrl: absoluteUrl(image.path),
+        encodingFormat: "image/svg+xml",
+        name: image.alt,
+        license: absoluteUrl(LEGAL.license),
+        acquireLicensePage: absoluteUrl(LEGAL.license),
+        creditText: SET_TITLE,
+        copyrightNotice: SET_TITLE,
+        creator: { "@type": "Organization", name: SET_TITLE, url: SITE_URL },
+      })),
       {
         "@type": "BreadcrumbList",
         "@id": `${url}#breadcrumb`,

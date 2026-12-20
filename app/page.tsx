@@ -694,6 +694,28 @@ export default async function Page() {
               marks={pickFrameworkHintIcons(icons)}
             />
           </div>
+
+          {/*
+            The two pages this card has no room for. Text links, because the
+            card's own button is the answer most readers came for.
+          */}
+          <p className="mt-6 text-center text-base text-balance text-muted-foreground">
+            More on the{" "}
+            <Link
+              href="/react-icons"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              React icons
+            </Link>
+            , or give a coding agent the whole set with the{" "}
+            <Link
+              href="/mcp"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              MCP server
+            </Link>
+            .
+          </p>
         </section>
 
         {/*

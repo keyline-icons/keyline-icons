@@ -651,6 +651,16 @@ export const SITE_LINKS: readonly SiteLink[] = [
     bar: false,
     column: "Product",
   },
+  // The React package for someone still choosing, where `/install` is for
+  // someone who has chosen. The footer only, like the shelves: the bar's
+  // Install already takes a reader who wants the steps.
+  {
+    href: "/react-icons",
+    label: "React icons",
+    priority: 0.8,
+    bar: false,
+    column: "Product",
+  },
   // Above the demos at 0.9: the demos show the set working, this one is the
   // page that tells someone how to use it, which is what most visitors arriving
   // from a search for "shadcn icons" actually came for.
@@ -663,6 +673,16 @@ export const SITE_LINKS: readonly SiteLink[] = [
   // a second page carrying the term in its address is how two pages end up
   // competing for one query. `next.config.ts` redirects the old URL.
   { href: "/install", label: "Install", priority: 0.9, column: "Resources" },
+  // The MCP server, which had no page at all until 20 Dec 2026. Beside Install
+  // in the footer because it is another way in, and out of the bar because
+  // most readers have no use for it.
+  {
+    href: "/mcp",
+    label: "MCP server",
+    priority: 0.8,
+    bar: false,
+    column: "Resources",
+  },
   // The paid offer, drawn to order on the set's grid. Out of the bar and the
   // phone menu since 9 Dec 2026, at Zafar's word. The footer still lists it,
   // and the landing page, `/icons`, `/install` and an empty search link it.

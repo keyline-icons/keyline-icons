@@ -5,12 +5,12 @@ import { toast } from "sonner"
 
 import Link from "next/link"
 
+import { DownloadMenu } from "@/components/download-menu"
 import {
   ArrowUpRight,
   Check,
   Circle,
   Copy,
-  Download,
   Minus,
   Square,
   X,
@@ -36,7 +36,6 @@ import { track } from "@/lib/analytics"
 import { noteTaken } from "@/lib/star-prompt"
 import { cn } from "@/lib/utils"
 import {
-  downloadName,
   FORMATS,
   PACKAGE_MANAGERS,
   snippet,
@@ -267,26 +266,6 @@ export function IconPreview({
     },
     [icon, style, format]
   )
-
-  const download = React.useCallback(() => {
-    if (!icon || !art?.body) return
-    const file = snippet("svg", icon.name, style, art, {
-      size,
-      stroke,
-      pm,
-      corners,
-    })
-    const url = URL.createObjectURL(
-      new Blob([`${file}\n`], { type: "image/svg+xml" })
-    )
-    const link = document.createElement("a")
-    link.href = url
-    link.download = downloadName(icon.name, style, corners)
-    link.click()
-    URL.revokeObjectURL(url)
-    track("icon_download", { icon: icon.name, style, surface: "dock" })
-    noteTaken()
-  }, [icon, art, style, size, stroke, pm, corners])
 
   /*
     Escape closes, and the arrows walk the grid. Stepping between neighbours
@@ -915,23 +894,19 @@ export function IconPreview({
                 paperUrl={paperFileForCategory(category).url}
                 className="flex items-center gap-2"
               />
-              <Tooltip>
-                <TooltipTrigger
-                  render={
-                    <Button
-                      variant="outline"
-                      size="icon"
-                      onClick={download}
-                      aria-label="Download SVG"
-                    />
-                  }
-                >
-                  <Download />
-                </TooltipTrigger>
-                <TooltipContent>
-                  Download {downloadName(icon.name, style, corners)}
-                </TooltipContent>
-              </Tooltip>
+              <DownloadMenu
+                name={icon.name}
+                style={style}
+                corners={corners}
+                art={art}
+                size={size}
+                stroke={stroke}
+                color={color}
+                pm={pm}
+                surface="dock"
+                buttonSize="icon"
+                onSaved={noteTaken}
+              />
 
               <Button onClick={() => copy(code)}>
                 {copied ? (

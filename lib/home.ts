@@ -140,6 +140,61 @@ export const CORNER_SAMPLE_ICON_NAMES = [
 export const INSTALL_EXAMPLE_ICON_NAMES = ["bell"] as const
 
 /**
+ * The grid at the top of `/react-icons`: the forty-four an app reaches for
+ * first, which is four full rows on a desktop.
+ *
+ * Picked by hand. One drawing from each shelf was the first version, and it
+ * opened the page on `abacus`, `alien` and `easel`, which says the set is wide
+ * and not that it has the icons somebody came for.
+ */
+export const REACT_PAGE_ICON_NAMES = [
+  "house",
+  "search",
+  "settings",
+  "user",
+  "bell",
+  "mail",
+  "calendar",
+  "camera",
+  "heart",
+  "star",
+  "shopping-cart",
+  "credit-card",
+  "lock",
+  "eye",
+  "bin",
+  "copy",
+  "download",
+  "upload",
+  "share",
+  "link",
+  "check",
+  "x",
+  "plus",
+  "arrow-right",
+  "chevron-down",
+  "menu",
+  "image",
+  "file",
+  "folder",
+  "clock",
+  "map-pin",
+  "phone",
+  "message",
+  "globe",
+  "sun",
+  "moon",
+  "terminal",
+  "code",
+  "chart-bar",
+  "log-out",
+  "pen",
+  "bookmark",
+  "video",
+  "sparkles",
+] as const
+
+/**
  * The two marks the framework chips' tooltips carry: a tick for the one chip
  * that installs this project's own package, a warning for the two that install
  * somebody else's.

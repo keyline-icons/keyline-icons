@@ -39,6 +39,7 @@
  */
 import {
   ICONIFY_PREFIX,
+  MCP_PACKAGE,
   REACT_NATIVE_PACKAGE,
   REACT_PACKAGE,
   SVELTE_PACKAGE,
@@ -253,6 +254,100 @@ export function installFaq(): FaqEntry[] {
         `Yes. It is released under the ${SET_LICENSE_NAME}, which covers commercial and client work. The ` +
         `licence asks that its notice travels with copies of the set itself rather than with a product that ` +
         `happens to use an icon; the LICENSE file in the repository is the actual grant.`,
+    },
+  ]
+}
+
+/**
+ * `/mcp`'s questions: what it is, what it needs, and the one client it does
+ * not fit, since a server that only runs on your machine is no use to a chat
+ * in a browser tab and the page is the place to say so.
+ */
+export function mcpFaq(icons: number): FaqEntry[] {
+  return [
+    {
+      question: `What does an icon MCP server do?`,
+      answer:
+        `It is a small program your coding agent starts and asks questions. This one carries every Keyline ` +
+        `icon, so the agent can search the set, read a drawing and get its import line, instead of guessing ` +
+        `at a name that may not exist.`,
+    },
+    {
+      question: `Do I need an API key or an account?`,
+      answer:
+        `No. npx downloads ${MCP_PACKAGE} from npm the first time, and all ` +
+        `${icons.toLocaleString("en-US")} icons are inside it. The server itself makes no network requests.`,
+    },
+    {
+      question: `Which agents does it work with?`,
+      answer:
+        `Any that can start a local MCP server, Claude Code, Codex and Cursor among them. It runs on your ` +
+        `own machine, so a chat in a browser tab that can only connect to a web address cannot use it.`,
+    },
+    {
+      question: `Does my project have to use React?`,
+      answer:
+        `No. The agent can take the SVG itself and paste it into any project. React is the one framework ` +
+        `the server also writes the import line for.`,
+    },
+    {
+      question: `How do I get duotone, fill or sharp icons?`,
+      answer:
+        `Say so when you ask, "use the sharp duotone icons" for example. The SVG and the React import both ` +
+        `take a style and a corner, and an agent told nothing gets rounded stroke.`,
+    },
+    {
+      question: `How do I update it?`,
+      answer:
+        `Add @latest to the package name in your client's config, ${MCP_PACKAGE}@latest, and npx checks npm ` +
+        `for a newer version each time the agent starts.`,
+    },
+  ]
+}
+
+/**
+ * `/react-icons`' questions. The first is the one the address invites: most
+ * people typing "react icons" mean the npm package of that name, and the
+ * honest thing is to say at once that this is something else.
+ */
+export function reactFaq(icons: number): FaqEntry[] {
+  return [
+    {
+      question: `Is this the react-icons package on npm?`,
+      answer:
+        `No. react-icons gathers many sets by different people into one package. This is one set of ` +
+        `${icons.toLocaleString("en-US")} icons drawn on one grid, installed as ${REACT_PACKAGE}.`,
+    },
+    {
+      question: `Do the icons work in Next.js Server Components?`,
+      answer:
+        `Yes. Each icon is a plain function that returns an svg element, with no context and no ` +
+        `"use client" of its own, so it renders on the server and in the browser alike.`,
+    },
+    {
+      question: `Does importing one icon ship them all?`,
+      answer:
+        `Not in production. The package is marked free of side effects, so a build keeps the icons you ` +
+        `import and drops the rest. A dev server does not, so in a Client Component import each icon from ` +
+        `its own path, such as ${REACT_PACKAGE}/icons/check.`,
+    },
+    {
+      question: `How do I change the size, colour or stroke width?`,
+      answer:
+        `size sets the width and height, strokeWidth sets the line, and colour follows the text around the ` +
+        `icon. A className works too, so size-4 and text-muted-foreground do what they do anywhere else.`,
+    },
+    {
+      question: `Is there a provider to set up?`,
+      answer:
+        `No. There is nothing to wrap your app in. To give every icon the same size, put a class on the ` +
+        `element around them or export your own component with the props you want.`,
+    },
+    {
+      question: `Can I use them in a commercial product?`,
+      answer:
+        `Yes. The set is released under the ${SET_LICENSE_NAME}, which covers commercial and client work, ` +
+        `and an app that uses the icons does not have to credit them.`,
     },
   ]
 }

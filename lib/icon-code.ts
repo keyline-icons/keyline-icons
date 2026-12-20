@@ -234,12 +234,13 @@ export function snippet(
 export const downloadName = (
   name: string,
   style: Style,
-  corners: Corners = "regular"
+  corners: Corners = "regular",
+  extension: "svg" | "png" = "svg"
 ) =>
   `${name}` +
   (style === "stroke" ? "" : `-${style}`) +
   (corners === "regular" ? "" : `-${corners}`) +
-  ".svg"
+  `.${extension}`
 
 /**
  * Why a style is missing, in the words the CLI already uses.

@@ -131,7 +131,7 @@ export default async function Page() {
   const googleAnalytics = Boolean(process.env.NEXT_PUBLIC_GA_ID)
 
   return (
-    <LegalPage path={LEGAL.privacy} title="Privacy" updated="2026-11-11">
+    <LegalPage path={LEGAL.privacy} title="Privacy" updated="2026-12-20">
       <JsonLd data={pageJsonLd(metadata)} />
       <LegalSection id="scope" title="What this covers">
         <p>
@@ -199,7 +199,7 @@ export default async function Page() {
         </LegalList>
         <p>
           On top of those, a handful of things you do with the set are counted:
-          copying an icon&apos;s snippet or its name, downloading an SVG,
+          copying an icon&apos;s snippet or its name, downloading an icon,
           copying an install command, sharing the set or copying its link,
           opening the custom icons page and pressing its email button, the
           GitHub star prompt opening and how it was answered, and a search that

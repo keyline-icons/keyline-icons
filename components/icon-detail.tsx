@@ -3,7 +3,8 @@
 import * as React from "react"
 import { toast } from "sonner"
 
-import { Check, Copy, Download, RotateCcw } from "@/components/icons"
+import { DownloadMenu } from "@/components/download-menu"
+import { Check, Copy, RotateCcw } from "@/components/icons"
 import {
   artOf,
   CORNERS,
@@ -30,7 +31,6 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip"
 import {
-  downloadName,
   FORMATS,
   MISSING_STYLE,
   PACKAGE_MANAGERS,
@@ -173,24 +173,6 @@ export function IconDetail({ icon }: { icon: BrowserIcon }) {
       })
     }
   }, [code, icon.name, style, format])
-
-  const download = React.useCallback(() => {
-    const file = snippet("svg", icon.name, style, art, {
-      size,
-      stroke,
-      pm,
-      corners,
-    })
-    const url = URL.createObjectURL(
-      new Blob([`${file}\n`], { type: "image/svg+xml" })
-    )
-    const link = document.createElement("a")
-    link.href = url
-    link.download = downloadName(icon.name, style, corners)
-    link.click()
-    URL.revokeObjectURL(url)
-    track("icon_download", { icon: icon.name, style, surface: "page" })
-  }, [icon.name, style, art, size, stroke, pm, corners])
 
   /*
     The specimen column steps with the window and the code takes the rest.
@@ -433,23 +415,18 @@ export function IconDetail({ icon }: { icon: BrowserIcon }) {
           )}
 
           <div className="ml-auto flex items-center gap-2">
-            <Tooltip>
-              <TooltipTrigger
-                render={
-                  <Button
-                    variant="outline"
-                    size="icon-lg"
-                    onClick={download}
-                    aria-label="Download SVG"
-                  />
-                }
-              >
-                <Download />
-              </TooltipTrigger>
-              <TooltipContent>
-                Download {downloadName(icon.name, style, corners)}
-              </TooltipContent>
-            </Tooltip>
+            <DownloadMenu
+              name={icon.name}
+              style={style}
+              corners={corners}
+              art={art}
+              size={size}
+              stroke={stroke}
+              color={color}
+              pm={pm}
+              surface="page"
+              buttonSize="icon-lg"
+            />
 
             <Button size="lg" onClick={copy}>
               {copied ? (

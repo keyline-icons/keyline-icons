@@ -17,6 +17,7 @@ import { STYLES } from "@/components/glyph"
 import { componentName, importPath } from "@/lib/icon-code"
 import { aliasesFor, categoryOf } from "@/lib/icon-taxonomy"
 import { usageOf } from "@/lib/icon-usage"
+import { PNG_SIZE } from "@/lib/save-icon"
 import { SET_TITLE } from "@/lib/site-chrome"
 
 /** The segment every icon page hangs off. Written once, read by the sitemap. */
@@ -366,18 +367,55 @@ export const relatedOrder = (icon: BrowserIcon) =>
   `Closest to ${icon.name} first: its name counts most, then what people ` +
   `search for it by, then the rest of the ${categoryOf(icon.base)} shelf.`
 
+/** What the test adds to a title, after the name and the noun. */
+const TITLE_OFFER = ", free SVG and PNG"
+
+/** Where a search result starts cutting a title off. */
+const TITLE_LIMIT = 60
+
+/**
+ * Which side of the title test an icon's page is on.
+ *
+ * In the four weeks to 18 Dec 2026 a search that did not name the set and
+ * found it fourth to tenth led to a click about once in five hundred. `home
+ * icon` says what the page is and not what you get there, so half the pages
+ * now say it: `home icon, free SVG and PNG`. The other half keep the old
+ * title, because without them a rise is anybody's guess: a season, a release,
+ * an update at Google.
+ *
+ * The side comes from the name alone, so a page never changes sides between
+ * builds and the two lists can be worked out again when Search Console is read.
+ * A name too long for the added words to fit is on neither side: those pages
+ * could not take the new title if it won, so counting them against it would
+ * compare short names with long ones. On the day it started that was 1,245
+ * with the words, 1,269 without and 188 outside.
+ *
+ * To end it, give `iconTitle` the side that won and delete this.
+ */
+export function titleSide(name: string): "offer" | "plain" | "outside" {
+  const offered = `${name} icon${TITLE_OFFER} · ${SET_TITLE}`
+  if (offered.length > TITLE_LIMIT) return "outside"
+
+  // FNV-1a, read from its upper half. The low bit is only the parity of the
+  // letters, which would put `circle-x` and `square-x` on fixed sides of `x`.
+  let hash = 0x811c9dc5
+  for (const char of name) {
+    hash = Math.imul(hash ^ char.charCodeAt(0), 0x01000193)
+  }
+  return (hash >>> 16) & 1 ? "offer" : "plain"
+}
+
 /**
  * The page's title, which the root layout's template turns into
  * `arrow-down icon · Keyline Icons`.
  *
- * Deliberately just the name and the noun. The obvious additions — "free SVG",
- * the category — read well after a 10-character name and push a 30-character
- * one such as `smartphone-arrow-in-down-right` past the ~60 characters a result
- * shows, where the brand is what gets cut. A title that truncates differently
- * on a third of the set is worse than one that is short everywhere, and "free"
- * is already doing its work in the description.
+ * Just the name and the noun, plus what the page offers on the half that
+ * `titleSide` picks. Nothing longer: a 30-character name such as
+ * `smartphone-arrow-in-down-right` already fills the ~60 characters a result
+ * shows, and what gets cut there is the brand.
  */
-export const iconTitle = (name: string) => `${name} icon`
+export const iconTitle = (name: string) =>
+  titleSide(name) === "offer" ? `${name} icon${TITLE_OFFER}` : `${name} icon`
 
 /**
  * What the page says about itself under its heading, and the first half of what
@@ -644,6 +682,12 @@ export function iconFaq(icon: BrowserIcon, all: BrowserIcon[]): IconQuestion[] {
   }
 
   questions.push(
+    {
+      question: `Can I download the ${name} icon as a PNG?`,
+      answer:
+        `Yes. The download button saves a PNG, ${PNG_SIZE.toLocaleString("en-US")}px wide with a clear ` +
+        `background, or the SVG, in the style and corners you have picked.`,
+    },
     {
       question: `How do I import ${name} in React?`,
       answer:

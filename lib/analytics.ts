@@ -3,6 +3,7 @@ import { track as vercelTrack } from "@vercel/analytics"
 import type { CustomSource } from "@/lib/custom"
 import type { Format, PackageManager } from "@/lib/icon-code"
 import type { Style } from "@/lib/icons"
+import type { FileFormat } from "@/lib/save-icon"
 
 /**
  * One place that says what this site counts, and one function that sends it.
@@ -66,10 +67,12 @@ export type Events = {
         game on the 404 (`sky`). */
     surface: "dock" | "page" | "sky"
   }
-  /** An SVG file was saved. */
+  /** An icon was saved as a file. Every one before 20 Dec 2026 was an SVG and
+      carries no `format`. */
   icon_download: {
     icon: string
     style: Style
+    format: FileFormat
     surface: "dock" | "page"
   }
   /** An icon's name was copied, from the dock's title or the page's. */
