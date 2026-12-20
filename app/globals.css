@@ -270,6 +270,29 @@ html[data-settings-pending] [data-settings-island] {
 }
 
 @layer components {
+  /* A question opening. `::details-content` is the only handle on the part a
+     `details` hides, and no utility reaches both it and `interpolate-size`.
+     A browser without either opens the row at once, which is the same result
+     without the movement. */
+  .faq-row {
+    interpolate-size: allow-keywords;
+  }
+  .faq-row::details-content {
+    height: 0;
+    overflow: clip;
+    transition:
+      height 200ms ease-out,
+      content-visibility 200ms allow-discrete;
+  }
+  .faq-row[open]::details-content {
+    height: auto;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .faq-row::details-content {
+      transition: none;
+    }
+  }
+
   .edge-fade {
     --fade-size: 2.5rem;
     -webkit-mask-image: linear-gradient(

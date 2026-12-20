@@ -8,7 +8,7 @@ import { BrandMark } from "@/components/brand-mark"
 import type { Corners, Style } from "@/components/glyph"
 import { CopyName } from "@/components/copy-name"
 import { DesignFileLinks } from "@/components/design-file-links"
-import { Faq } from "@/components/faq"
+import { FaqSection } from "@/components/faq"
 import { IconDetail } from "@/components/icon-detail"
 import { ICON_LINK_GRID, IconLink } from "@/components/icon-link"
 import { SiteFooter } from "@/components/site-footer"
@@ -48,7 +48,7 @@ import { aliasesFor, categoryOf } from "@/lib/icon-taxonomy"
 import { paperFileForCategory } from "@/lib/paper-files"
 import { authorsOf, isNewSince, loadIcons, type Icon } from "@/lib/icons"
 import { iconJsonLd, pageMetadata } from "@/lib/seo"
-import { SET_LICENSE, SET_TITLE } from "@/lib/site-chrome"
+import { SET_TITLE } from "@/lib/site-chrome"
 import { styleHref, stylePageOf } from "@/lib/style-pages"
 import { cn } from "@/lib/utils"
 
@@ -591,36 +591,17 @@ export default async function Page({
             Answers are read straight out of `iconFaq` and rendered as text,
             because the `FAQPage` markup quotes the same array. Anything inline
             here — a link, a `<code>` — would make the markup a description of a
-            page that does not exist, so the section's one link sits under the
-            grid.
+            page that does not exist, so the section's links sit under the
+            list.
           */}
-          <Section
-            title="FAQ"
-            description={`Answered from ${icon.name}'s own facts: its shelf, the styles it was drawn in, its siblings and its dates.`}
-          >
-            <Faq items={faq} />
-
-            <p className="mt-8 text-base leading-relaxed text-muted-foreground">
-              Questions about the set rather than about this drawing are
-              answered where they belong.{" "}
-              <Link
-                href="/"
-                className="underline underline-offset-2 hover:text-foreground"
-              >
-                The home page
-              </Link>{" "}
-              covers what the set is, how the three styles differ, why some
-              icons come boxed and where the Figma file is;{" "}
-              <Link
-                href="/install"
-                className="underline underline-offset-2 hover:text-foreground"
-              >
-                installing the set in a shadcn/ui project
-              </Link>{" "}
-              covers the React package, the CLI and using an icon without React.
-              The {SET_LICENSE} licence is stated in the footer of every page.
-            </p>
-          </Section>
+          <FaqSection items={faq} className="border-t pt-12">
+            Questions about the whole set are answered on{" "}
+            <Link href="/">the home page</Link>, and the install guide covers{" "}
+            <Link href="/install">
+              installing the set in a shadcn/ui project
+            </Link>
+            .
+          </FaqSection>
         </div>
 
         {/*

@@ -662,7 +662,7 @@ export function iconFaq(icon: BrowserIcon, all: BrowserIcon[]): IconQuestion[] {
   ]
 
   /*
-    The drawings around it, named. The related grid below already links them,
+    The drawings around it, named. The related grid above already links them,
     and naming them in prose is what lets this answer differ from the next
     icon's: a shelf of sixty and a family of two do not read the same.
   */
@@ -676,7 +676,7 @@ export function iconFaq(icon: BrowserIcon, all: BrowserIcon[]): IconQuestion[] {
     questions.push({
       question: `What other icons go with ${name}?`,
       answer:
-        `${listOf(shown)}${rest > 0 ? `, and ${rest} more` : ``}, all shown below. ` +
+        `${listOf(shown)}${rest > 0 ? `, and ${rest} more` : ``}, all shown above. ` +
         relatedOrder(icon),
     })
   }

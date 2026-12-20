@@ -783,10 +783,6 @@ import IconBellSharpFill from "~icons/${ICONIFY_PREFIX}/bell-sharp-fill"
           </Section>
 
           <Section id="faq">
-            <p>
-              The short answers, for scanning. Each one is a section above in
-              longer form.
-            </p>
             {/*
               Not the homepage's list. The obvious way to add an FAQ to a second
               page is to render the first one again, and that puts a duplicate
@@ -794,13 +790,7 @@ import IconBellSharpFill from "~icons/${ICONIFY_PREFIX}/bell-sharp-fill"
               whether the set is worth taking; this one answers questions asked
               with an editor already open. Only the licence appears in both.
             */}
-            {/*
-              One column here, unlike the icon pages. This page's measure is
-              `max-w-3xl` because it is prose, and splitting that in two gives
-              answers a 340px column: eight questions of narrow, tall text
-              beneath a page of full-width paragraphs.
-            */}
-            <Faq items={faq} className="gap-y-12 md:grid-cols-1" />
+            <Faq items={faq} />
             {/* Under the list, like the homepage's install link: an answer
                 cannot carry a link, see `components/faq.tsx`. */}
             <p>

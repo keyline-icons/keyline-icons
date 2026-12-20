@@ -2,7 +2,7 @@ import Link from "next/link"
 
 import { ExpoLogo, ReactLogo } from "@/components/brand-logos"
 import { CodeTabs } from "@/components/code-tabs"
-import { Faq } from "@/components/faq"
+import { FaqSection } from "@/components/faq"
 import { IconPlayground } from "@/components/icon-playground"
 import { JsonLd } from "@/components/json-ld"
 import {
@@ -178,9 +178,7 @@ export default async function Page() {
           </div>
         </PackageSection>
 
-        <PackageSection title="FAQ">
-          <Faq items={faq} className="gap-y-8 md:grid-cols-1" />
-        </PackageSection>
+        <FaqSection items={faq} className="px-6 pt-16 lg:px-8 lg:pt-20" />
 
         <OtherWays current="/react-native-icons" />
       </main>

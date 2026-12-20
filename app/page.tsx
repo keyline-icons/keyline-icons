@@ -18,7 +18,7 @@ import { SiteNav } from "@/components/site-nav"
 import { Button } from "@/components/ui/button"
 import { SectionHead } from "@/components/section-head"
 import { DashboardShowcase } from "@/components/dashboard-showcase"
-import { Faq } from "@/components/faq"
+import { FaqSection } from "@/components/faq"
 import { FeaturedGallery } from "@/components/featured-gallery"
 import { FigmaShowcase } from "@/components/figma-showcase"
 import { FrameworkInstaller } from "@/components/framework-installer"
@@ -882,61 +882,23 @@ export default async function Page() {
           Before the sponsor card rather than after it. The ask closes the
           page's case, and a list of questions under it would bury it.
         */}
-        <section className={`${CONTAINER} py-16 lg:py-24`}>
-          <SectionHead
-            /*
-              "FAQ" is what `/install` and all 414 icon pages call this section,
-              and one name for one thing is worth more here than a warmer
-              heading: a reader scanning for it is looking for those three
-              letters, and so is anything reading the page's outline.
-            */
-            title="FAQ"
-            lead="The questions asked before taking a set: what it covers, what it costs, and what it works with."
-          />
-
+        <FaqSection items={faq} className={`${CONTAINER} py-16 lg:py-24`}>
           {/*
-            `max-w-5xl` rather than the full column. `Faq` is two columns from
-            `md` up, and at the page's own 1376px that gives each answer a 600px
-            measure, which is half again past where a line stops being readable.
-            The icon pages get the same component inside a narrower page and need
-            no cap; this is the one place it does.
+            The paid offer is one clause after the install link rather than a
+            section of its own. This page asks once, at the sponsor card, and a
+            second ask would be one too many; a line here is enough for a team
+            that came looking for a set drawn to order.
           */}
-          <Faq items={faq} className="mx-auto mt-10 max-w-5xl" />
-
-          {/*
-            The section's one link, under the list rather than inside an answer.
-            `components/faq.tsx` takes plain strings because the `FAQPage` node
-            quotes them, so a link in an answer would fork the markup from the
-            page; the install answer says "the install page covers how to get
-            it", and this is where that becomes clickable.
-          */}
-          <p className="mx-auto mt-10 max-w-5xl text-base text-muted-foreground">
-            More on installing, importing and switching from another set:{" "}
-            <Link
-              href="/install"
-              prefetch={false}
-              className="underline underline-offset-2 transition-colors hover:text-foreground"
-            >
-              How to install
-            </Link>
-            .{" "}
-            {/*
-              The paid offer, as one clause after the install link rather than a
-              section of its own. This page asks once, at the sponsor card, and a
-              second ask would be one too many; a line here is enough for a team
-              that came looking for a set drawn to order.
-            */}
-            Icons drawn for your own product:{" "}
-            <Link
-              href="/custom?ref=home"
-              prefetch={false}
-              className="underline underline-offset-2 transition-colors hover:text-foreground"
-            >
-              Custom icons
-            </Link>
-            .
-          </p>
-        </section>
+          More on installing, importing and switching from another set:{" "}
+          <Link href="/install" prefetch={false}>
+            How to install
+          </Link>
+          . Icons drawn for your own product:{" "}
+          <Link href="/custom?ref=home" prefetch={false}>
+            Custom icons
+          </Link>
+          .
+        </FaqSection>
 
         {/*
           The ask, and nothing else.

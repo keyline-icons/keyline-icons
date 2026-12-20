@@ -10,7 +10,7 @@ import {
 } from "@/components/brand-logos"
 import { BrowseAll } from "@/components/browse-all"
 import { CodeTabs } from "@/components/code-tabs"
-import { Faq } from "@/components/faq"
+import { FaqSection } from "@/components/faq"
 import { Plug } from "@/components/icons"
 import { JsonLd } from "@/components/json-ld"
 import {
@@ -132,9 +132,7 @@ export default async function Page() {
           </p>
         </PackageSection>
 
-        <PackageSection title="FAQ">
-          <Faq items={faq} className="gap-y-8 md:grid-cols-1" />
-        </PackageSection>
+        <FaqSection items={faq} className="px-6 pt-16 lg:px-8 lg:pt-20" />
 
         <OtherWays current="/mcp" />
       </main>

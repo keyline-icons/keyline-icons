@@ -4,7 +4,7 @@ import Image from "next/image"
 
 import { JsonLd } from "@/components/json-ld"
 import { CustomInquiry, CustomView } from "@/components/custom-inquiry"
-import { Faq } from "@/components/faq"
+import { FaqSection } from "@/components/faq"
 import { Glyph } from "@/components/glyph"
 import { Check, SquareDashed } from "@/components/icons"
 import { SectionHead } from "@/components/section-head"
@@ -95,8 +95,9 @@ export default async function Page() {
     : ": the app's own icons, credited here with its licence"
 
   // The address the footer's maker row already links, not a second copy of it.
-  const preline = MAKER_PROJECTS.find((project) => project.id === "preline")
-    ?.href
+  const preline = MAKER_PROJECTS.find(
+    (project) => project.id === "preline"
+  )?.href
   const [closeIcon] = CUSTOM_CLOSE_ICON_NAMES
   const closeArt = art(closeIcon)
 
@@ -393,26 +394,21 @@ export default async function Page() {
           </ol>
         </section>
 
-        <section className={`${CONTAINER} py-16 lg:py-24`}>
-          <SectionHead title="FAQ" />
-          <Faq items={CUSTOM_FAQ} className="mx-auto mt-10 max-w-5xl" />
-          {/* Under the list, as on `/`: an answer cannot carry a link. */}
+        <FaqSection
+          items={CUSTOM_FAQ}
+          className={`${CONTAINER} py-16 lg:py-24`}
+        >
           {CUSTOM_SEE_ALSO.live && (
-            <p className="mx-auto mt-10 max-w-5xl text-base text-muted-foreground">
+            <>
               Need custom work beyond icons? See also{" "}
-              <a
-                href={CUSTOM_SEE_ALSO.href}
-                target="_blank"
-                rel="noopener"
-                className="underline underline-offset-2 transition-colors hover:text-foreground"
-              >
+              <a href={CUSTOM_SEE_ALSO.href} target="_blank" rel="noopener">
                 {CUSTOM_SEE_ALSO.label}
                 <span className="sr-only">{" (opens in a new tab)"}</span>
               </a>
               .
-            </p>
+            </>
           )}
-        </section>
+        </FaqSection>
 
         {/*
           The sponsor card's shape and padding, for the same reason it has them
