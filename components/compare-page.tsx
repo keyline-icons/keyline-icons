@@ -71,14 +71,15 @@ function Drawings({
               >
                 {cell ? (
                   // Plain files for the reason `IconLink` gives; fixed ink, so
-                  // dark mode inverts them.
+                  // dark mode inverts them. Not lazy: they are the page's
+                  // subject and on its first screen, and lazy left the second
+                  // set blank for seconds.
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={cell.src}
                     alt={cell.alt}
                     width={28}
                     height={28}
-                    loading="lazy"
                     decoding="async"
                     className="size-7 object-contain dark:invert"
                   />
