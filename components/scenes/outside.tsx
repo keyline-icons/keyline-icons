@@ -392,7 +392,7 @@ const transport: Scene = {
             )}
           >
             {i(icon, 26, "shrink-0")}
-            <span className="flex gap-0.5 font-mono text-[15px] @max-xl:hidden">
+            <span className="flex w-26 gap-0.5 font-mono text-[15px] @max-xl:hidden">
               {when.split("").map((letter, n) => (
                 <span
                   key={n}

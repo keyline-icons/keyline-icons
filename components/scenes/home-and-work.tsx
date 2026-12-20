@@ -223,7 +223,9 @@ const git: Scene = {
   draw: (i) => (
     <Middle>
       <Panel className="w-full max-w-156">
-        <div className="flex items-center gap-3 p-4">
+        {/* One column for the drawings, its middle at 34, and one for the words
+            at 80: the tile, main's line and the check all sit on the first. */}
+        <div className="flex items-center gap-7 p-4">
           <Tile className="bg-sc-green/15 text-sc-green">
             {i("git-pull-request", 20)}
           </Tile>
@@ -248,26 +250,26 @@ const git: Scene = {
         </div>
         <div className="relative border-y">
           <svg
-            width="64"
+            width="80"
             height="240"
-            className="absolute top-0 left-3"
+            className="absolute top-0 left-0"
             fill="none"
             strokeWidth="2.5"
             aria-hidden="true"
           >
-            <path d="M16 0V240" className="stroke-sc-blue" />
+            <path d="M34 0V240" className="stroke-sc-blue" />
             <path
-              d="M16 20C16 40 40 40 40 60V140C40 160 16 160 16 180"
+              d="M34 20H48a10 10 0 0 1 10 10V170a10 10 0 0 1 -10 10H34"
               className="stroke-sc-violet"
             />
             {(
               [
-                [16, 20, 0],
-                [40, 60, 1],
-                [40, 100, 1],
-                [40, 140, 1],
-                [16, 180, 0],
-                [16, 220, 0],
+                [34, 20, 0],
+                [58, 60, 1],
+                [58, 100, 1],
+                [58, 140, 1],
+                [34, 180, 0],
+                [34, 220, 0],
               ] as const
             ).map(([x, y, side]) => (
               <circle
@@ -326,8 +328,11 @@ const git: Scene = {
           ))}
         </div>
         <div className="flex items-center gap-2.5 p-3 pl-4">
-          <span className="flex items-center gap-1.5 text-[13px] font-medium text-sc-green">
-            {i("git-check", 18)} 3 checks passed
+          <span className="flex items-center gap-7 text-[13px] font-medium text-sc-green">
+            <span className="flex w-9 justify-center">
+              {i("git-check", 20)}
+            </span>
+            3 checks passed
           </span>
           <Press className="ml-auto @max-xl:hidden">
             {i("git-compare", 16)} Compare
@@ -341,88 +346,202 @@ const git: Scene = {
   ),
 }
 
-/** Five beats, 92 units apart. */
-const PULSE = `M0 44${range(5)
-  .map((k) => `H${k * 92 + 26}l6-7 6 7h7l4 6 7-42 8 56 5-20h8l7-9 8 9`)
-  .join("")}H460`
+/** An arc of a watch's ring, from and to in turns from the top. */
+function arc(r: number, from: number, to: number) {
+  const at = (turn: number) => {
+    const a = (turn - 0.25) * 2 * Math.PI
+    return `${+(r * Math.cos(a)).toFixed(1)} ${+(r * Math.sin(a)).toFixed(1)}`
+  }
+  return `M${at(from)}A${r} ${r} 0 ${to - from > 0.5 ? 1 : 0} 1 ${at(to)}`
+}
 
-/* Built around a heartbeat. */
-const health: Scene = {
-  alt: "A health summary: the heart rate as a line, blood pressure, temperature and today's pills",
-  draw: (i) => (
-    <Middle>
-      <div className="grid w-full max-w-156 grid-cols-4 gap-2.5">
-        <Panel className="col-span-4 p-5">
-          <div className="flex items-center justify-between">
-            <span className="flex items-center gap-2 text-sm font-medium">
-              {i("heart-pulse", 20, "text-sc-red")} Heart
-            </span>
-            <span className="text-xs text-muted-foreground">Resting</span>
-          </div>
-          <div className="mt-2 flex items-center gap-6">
-            <span className="text-5xl font-semibold tracking-tighter tabular-nums">
-              62
-              <span className="ml-1 text-sm font-normal tracking-normal text-muted-foreground">
-                bpm
-              </span>
-            </span>
-            <svg
-              viewBox="0 0 460 76"
-              preserveAspectRatio="xMinYMid slice"
-              className="h-19 min-w-0 flex-1"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d={PULSE}
-                className="stroke-sc-red"
-                strokeWidth="2.5"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </div>
-        </Panel>
-        {(
-          [
-            ["blood-pressure", "118/76", "Pressure", "text-sc-blue"],
-            ["thermometer", "36.6°", "Temperature", "text-sc-amber"],
-            ["lungs", "14", "Breaths a min", "text-sc-green"],
-            ["brain", "7h 42m", "Slept", "text-sc-violet"],
-          ] as const
-        ).map(([icon, value, label, ink]) => (
-          <div
-            key={icon}
-            className="rounded-2xl bg-background p-4 @max-xl:col-span-2 @max-xl:p-3"
-          >
-            {i(icon, 24, ink)}
-            <span className="mt-4 block text-lg font-semibold tracking-tight tabular-nums @max-xl:mt-2">
-              {value}
-            </span>
-            <span className="text-xs text-muted-foreground">{label}</span>
-          </div>
-        ))}
-        <div className="col-span-4 flex items-center gap-3 rounded-2xl bg-background p-3">
-          <Tile>{i("pill-bottle", 20)}</Tile>
-          <Two title="Iron and D" sub="Next at 20:00" />
-          <div className="flex gap-1.5">
-            {["8", "13", "20"].map((hour, k) => (
-              <span
-                key={hour}
-                className={cn(
-                  "flex h-9 items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium tabular-nums",
-                  k < 2
-                    ? "bg-sc-green/15 text-sc-green"
-                    : "bg-muted text-muted-foreground",
-                  !k && "@max-xl:hidden"
-                )}
-              >
-                {i("pill", 16, undefined, k < 2)} {hour}
-              </span>
-            ))}
-          </div>
+/** The end of an arc, for the icon that rides on it. */
+function tip(r: number, turn: number): [number, number] {
+  const a = (turn - 0.25) * 2 * Math.PI
+  return [+(r * Math.cos(a)).toFixed(1), +(r * Math.sin(a)).toFixed(1)]
+}
+
+/** A watch on its strap, black in both themes as the glass is. */
+function Watch({
+  strap,
+  className,
+  children,
+}: {
+  strap: string
+  className?: string
+  children: ReactNode
+}) {
+  return (
+    <div className={cn("relative w-50 shrink-0", className)}>
+      <span
+        className={cn(
+          "absolute -top-32 bottom-[calc(50%+60px)] left-1/2 w-39 -translate-x-1/2 [clip-path:polygon(9%_0,91%_0,100%_100%,0_100%)]",
+          strap
+        )}
+      />
+      <span
+        className={cn(
+          "absolute top-[calc(50%+60px)] -bottom-32 left-1/2 w-39 -translate-x-1/2 [clip-path:polygon(0_0,100%_0,91%_100%,9%_100%)]",
+          strap
+        )}
+      />
+      <span className="absolute top-16 -right-1.5 h-10 w-3 rounded-r-md bg-[#3a3a40]" />
+      <div className="relative rounded-[52px] bg-[#3a3a40] p-1 shadow-[0_18px_40px_rgb(20_20_22/0.22)]">
+        <div className="flex h-60 flex-col rounded-[48px] bg-black px-5 py-5 text-white">
+          {children}
         </div>
       </div>
-    </Middle>
+    </div>
+  )
+}
+
+/** Figures along the foot of a watch, with a hairline between. */
+function Foot({ stats }: { stats: readonly (readonly [string, string])[] }) {
+  return (
+    <span className="mt-auto flex divide-x divide-white/20">
+      {stats.map(([label, value]) => (
+        <span key={label} className="flex-1 text-center">
+          <span className="block text-[9px] font-semibold tracking-wide text-white/60 uppercase">
+            {label}
+          </span>
+          <span className="block text-[15px] leading-tight font-semibold tabular-nums">
+            {value}
+          </span>
+        </span>
+      ))}
+    </span>
+  )
+}
+
+/* Built around the same wrist three times: pills, the day, the night. */
+const health: Scene = {
+  alt: "Three watch faces: pills taken, heart, breath and temperature, and a night's sleep as rings",
+  draw: (i) => (
+    <div className="absolute inset-0 flex items-center justify-center gap-8 overflow-hidden bg-[#c9d8ec] dark:bg-[#222c3a]">
+      <Watch strap="bg-[#4f7f68]" className="@max-xl:hidden">
+        <span className="flex items-center justify-between text-[15px] font-medium">
+          <span className="flex items-center gap-1.5 text-[#8fd6ab]">
+            {i("pill-bottle", 17)} Pills
+          </span>
+          16:38
+        </span>
+        <svg
+          viewBox="-64 -64 128 128"
+          className="mx-auto mt-2 size-31"
+          fill="none"
+          strokeWidth="17"
+          strokeLinecap="round"
+          aria-hidden="true"
+        >
+          <path d={arc(54, 0.06, 0.273)} stroke="#49b277" />
+          <path d={arc(54, 0.393, 0.607)} stroke="#49b277" />
+          <path d={arc(54, 0.727, 0.94)} stroke="#1f3a2b" />
+          <g transform="translate(-21 -21)">
+            {i("pill", 42, "text-[#8fd6ab]")}
+          </g>
+        </svg>
+        <Foot
+          stats={[
+            ["Taken", "2 of 3"],
+            ["Next", "20:00"],
+          ]}
+        />
+      </Watch>
+      <Watch strap="bg-[#31456b]" className="@max-xl:scale-125">
+        <span className="text-right text-[13px] leading-none font-semibold">
+          <span className="text-[#ff7a68]">SUN</span> 20
+        </span>
+        <span className="mt-1 text-right text-[50px] leading-none font-medium tracking-tight tabular-nums">
+          16:38
+        </span>
+        <span className="mt-3.5 flex items-center gap-2 text-[15px] font-semibold">
+          {i("stethoscope", 20, "text-[#7fb0e6]")} Dr Holm
+        </span>
+        <span className="mt-0.5 text-[13px] text-white/70">
+          Tomorrow at 9:20
+        </span>
+        <span className="mt-auto flex justify-between">
+          {(
+            [
+              ["heart-pulse", "62", 0.52, "#ff7a68"],
+              ["lungs", "14", 0.7, "#7cc79a"],
+              ["thermometer", "36.6", 0.6, "#f0b463"],
+            ] as const
+          ).map(([icon, value, full, ink]) => (
+            <span
+              key={icon}
+              style={{ color: ink }}
+              className="flex flex-col items-center gap-1"
+            >
+              <svg
+                viewBox="-24 -24 48 48"
+                className="size-11.5"
+                fill="none"
+                strokeWidth="5"
+                strokeLinecap="round"
+                aria-hidden="true"
+              >
+                <path
+                  d={arc(21, 0.12, 0.88)}
+                  transform="rotate(180)"
+                  stroke="currentColor"
+                  opacity="0.28"
+                />
+                <path
+                  d={arc(21, 0.12, 0.12 + 0.76 * full)}
+                  transform="rotate(180)"
+                  stroke="currentColor"
+                />
+                <g transform="translate(-10 -10)">{i(icon, 20)}</g>
+              </svg>
+              <span className="text-xs leading-none font-semibold text-white tabular-nums">
+                {value}
+              </span>
+            </span>
+          ))}
+        </span>
+      </Watch>
+      <Watch strap="bg-[#d9a27c]" className="@max-xl:hidden">
+        <span className="flex items-center justify-between text-[15px] font-medium">
+          <span className="text-[#b69be8]">Slept 7:42</span>
+          16:38
+        </span>
+        <svg
+          viewBox="-64 -64 128 128"
+          className="mx-auto mt-2 size-31"
+          fill="none"
+          strokeWidth="14"
+          strokeLinecap="round"
+          aria-hidden="true"
+        >
+          {(
+            [
+              [55, 0.9, "#b69be8", "brain-side"],
+              [39, 0.66, "#7fb0e6", "lungs"],
+              [23, 0.48, "#ff7a68", "heart-pulse"],
+            ] as const
+          ).map(([r, full, ink, icon]) => {
+            const [x, y] = tip(r, full)
+            return (
+              <g key={r}>
+                <circle r={r} stroke={ink} opacity="0.24" />
+                <path d={arc(r, 0, full)} stroke={ink} />
+                <g transform={`translate(${x - 6} ${y - 6})`}>
+                  {i(icon, 12, "text-black")}
+                </g>
+              </g>
+            )
+          })}
+        </svg>
+        <Foot
+          stats={[
+            ["Light", "4:20"],
+            ["Deep", "1:32"],
+            ["Dream", "1:50"],
+          ]}
+        />
+      </Watch>
+    </div>
   ),
 }
 
@@ -530,7 +649,7 @@ function Key({
   return (
     <span
       className={cn(
-        "flex h-16 w-16 shrink-0 items-center justify-center rounded-xl text-lg font-medium",
+        "flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl text-xl font-medium",
         down
           ? "translate-y-1 bg-sc-blue text-white dark:text-black"
           : "bg-background shadow-[0_4px_0_var(--border)]",
@@ -547,7 +666,7 @@ const keyboard: Scene = {
   alt: "The bottom rows of a keyboard with command and space held down, and the search box they open",
   draw: (i) => (
     <>
-      <Panel className="absolute top-9 left-1/2 w-120 max-w-[calc(100%-2rem)] -translate-x-1/2 p-2">
+      <Panel className="absolute top-7 left-1/2 z-10 w-124 max-w-[calc(100%-2rem)] -translate-x-1/2 p-2 @max-xl:top-20">
         <div className="flex h-11 items-center gap-3 px-3 text-[15px]">
           {i("search", 19, "text-muted-foreground")}
           <span className="flex-1 text-muted-foreground">
@@ -580,25 +699,33 @@ const keyboard: Scene = {
           </div>
         ))}
       </Panel>
-      <div className="absolute bottom-9 left-1/2 flex -translate-x-1/2 flex-col gap-2.5">
-        <div className="flex gap-2.5">
-          <Key>{i("escape", 24)}</Key>
-          {["Q", "W", "E", "R", "T", "Y"].map((letter) => (
+      {/* Wider than the stage, so it reads as the near end of a keyboard. */}
+      <div className="absolute bottom-5 left-1/2 flex w-205 origin-bottom -translate-x-1/2 flex-col gap-3 @max-xl:bottom-10 @max-xl:scale-[0.62]">
+        <div className="flex gap-3">
+          <Key className="w-28">{i("escape", 28)}</Key>
+          {[..."QWERTY"].map((letter) => (
             <Key key={letter}>{letter}</Key>
           ))}
-          <Key className="w-24">{i("delete-forward", 24)}</Key>
+          <Key className="flex-1">{i("delete-forward", 28)}</Key>
         </div>
-        <div className="flex gap-2.5">
-          <Key className="w-24">{i("alt", 24)}</Key>
-          <Key>{i("option", 24)}</Key>
-          <Key down className="w-20">
-            {i("command", 24)}
+        <div className="flex gap-3">
+          {[..."ASDFGHJKL"].map((letter) => (
+            <Key key={letter} className="flex-1">
+              {letter}
+            </Key>
+          ))}
+        </div>
+        <div className="flex gap-3">
+          <Key className="w-28">{i("alt", 28)}</Key>
+          <Key>{i("option", 28)}</Key>
+          <Key down className="w-26">
+            {i("command", 28)}
           </Key>
           <Key down className="flex-1">
-            {i("space", 24)}
+            {i("space", 30)}
           </Key>
-          <Key className="w-20">{i("command", 24)}</Key>
-          <Key>{i("option", 24)}</Key>
+          <Key className="w-26">{i("command", 28)}</Key>
+          <Key className="w-28">{i("option", 28)}</Key>
         </div>
       </div>
     </>

@@ -9,155 +9,80 @@ import {
   Ring,
   Tile,
   Two,
-  curve,
   range,
   type Scene,
 } from "@/components/scenes/kit"
 import { cn } from "@/lib/utils"
 
-/* Built around a photo somebody has just posted. */
+/* Built around a pile of alerts, the newest on top and in full. A warning, a
+   lock and a sign-in are what these icons are for (Zafar, 20 Dec 2026). */
 const actions: Scene = {
-  alt: "A photo post with likes, views and stars, and a warning that another photo failed",
-  draw: (i) => (
-    <Middle className="@max-xl:items-start @max-xl:pt-6">
-      <div className="relative">
-        <Panel className="w-80 p-2">
-          <div className="relative h-56 overflow-hidden rounded-xl">
-            <Photo name="loch" />
-            <span className="absolute top-2.5 left-2.5 flex h-7 items-center gap-1.5 rounded-lg bg-background/90 px-2 text-xs font-medium">
-              {i("lock", 14)} Friends
-            </span>
-            <span className="absolute top-2.5 right-2.5 flex size-7 items-center justify-center rounded-lg bg-background/90">
-              {i("more-horizontal", 16)}
-            </span>
-          </div>
-          <div className="flex items-center gap-2.5 px-1.5 pt-3">
-            <Face name="Ines" tone="amber" />
-            <Two
-              title={
-                <>Ines Duarte {i("badge-check", 16, "text-sc-blue", true)}</>
-              }
-              sub="Loch Bà, 16:10"
-            />
-            <Press>Follow</Press>
-          </div>
-          <div className="flex items-center gap-4 px-2 pt-3.5 pb-2 text-[13px] font-medium tabular-nums">
-            <span className="flex items-center gap-1.5">
-              {i("heart", 20, "text-sc-red", true)} 1,284
-            </span>
-            <span className="flex items-center gap-1.5">
-              {i("eye", 20)} 9.4k
-            </span>
-            <span className="flex items-center gap-1.5">
-              {i("star", 20)} 36
-            </span>
-            <span className="ml-auto">{i("download", 20)}</span>
-          </div>
-        </Panel>
-        <Panel className="absolute top-8 -left-19 flex flex-col gap-1 p-1.5 @max-xl:hidden">
-          {["zap", "lightbulb", "flame", "flag"].map((name, k) => (
-            <span
-              key={name}
-              className={cn(
-                "flex size-10 items-center justify-center rounded-xl text-muted-foreground",
-                !k && "bg-muted text-foreground"
-              )}
-            >
-              {i(name, 20, undefined, !k)}
-            </span>
-          ))}
-        </Panel>
-        <Panel className="absolute top-36 -right-44 flex w-68 items-center gap-2.5 p-2.5 @max-xl:top-auto @max-xl:right-auto @max-xl:-bottom-12 @max-xl:left-6">
-          <Tile className="bg-sc-amber/15 text-sc-amber">
-            {i("triangle-alert", 20)}
-          </Tile>
-          <Two title="One photo failed" sub="Too large to send" />
-          <span className="pr-1 text-muted-foreground">{i("x", 16)}</span>
-        </Panel>
-      </div>
-    </Middle>
-  ),
-}
-
-/* Built around an answer that is still being written. */
-const ai: Scene = {
-  alt: "An assistant planning three days in Porto, with the second day in progress",
+  alt: "A pile of alerts: photos that did not upload in front, a new sign-in, a lock and a like behind it",
   draw: (i) => (
     <Middle>
-      <div className="w-full max-w-136">
-        <p className="ml-auto w-fit rounded-2xl rounded-br-md bg-foreground px-4 py-2.5 text-sm text-background">
-          Three days in Porto, mostly on foot
-        </p>
-        <div className="mt-4 flex gap-3">
-          <Tile className="rounded-full bg-sc-violet/15 text-sc-violet">
-            {i("orb-wave", 20)}
-          </Tile>
-          <div className="min-w-0 flex-1">
-            <ul className="space-y-2 pt-2 text-[13px]">
-              {[
-                ["bookmark-sparkles", "Read your 14 saved places", "2s"],
-                ["cloud-sparkles", "Checked the weather", "1s"],
-                ["map-pin-sparkles", "Joining them into walks", "now"],
-              ].map(([icon, label, time], k) => (
-                <li
-                  key={icon}
-                  className={cn(
-                    "flex items-center gap-2",
-                    k < 2 && "text-muted-foreground"
-                  )}
-                >
-                  {i(icon!, 16, k === 2 ? "text-sc-violet" : undefined)}
-                  <span className="flex-1">{label}</span>
-                  <span className="font-mono text-[11px]">{time}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-4 grid grid-cols-3 gap-2">
-              {[
-                ["Day 1", "Ribeira", "6.2 km"],
-                ["Day 2", "Foz", "8.0 km"],
-                ["Day 3", "", ""],
-              ].map(([day, place, walk], k) => (
-                <div
-                  key={day}
-                  className={cn(
-                    "h-21 rounded-xl p-3 text-[13px]",
-                    k === 2
-                      ? "border border-dashed border-foreground/20 text-muted-foreground"
-                      : "bg-background"
-                  )}
-                >
-                  <span className="block font-mono text-[10.5px] text-muted-foreground">
-                    {day}
-                  </span>
-                  <span className="mt-1.5 block font-medium">{place}</span>
-                  <span className="block text-xs text-muted-foreground">
-                    {walk}
-                  </span>
-                  {k === 1 && (
-                    <span className="mt-1 block h-1 overflow-hidden rounded-full bg-muted">
-                      <span className="block h-full w-3/5 rounded-full bg-sc-violet" />
-                    </span>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-        <Panel className="mt-6 p-2.5">
-          <p className="px-1.5 pt-1 pb-5 text-sm">
-            Make day two slower, with a swim
-            <span className="ml-0.5 inline-block h-4 w-px translate-y-0.5 bg-foreground" />
-          </p>
-          <div className="flex items-center gap-1.5">
-            <Tile className="size-8 rounded-lg">{i("image-sparkles", 17)}</Tile>
-            <Tile className="size-8 rounded-lg">{i("pen-sparkles", 17)}</Tile>
-            <Tile className="size-8 rounded-lg">{i("mic-sparkles", 17)}</Tile>
-            <span className="ml-auto flex items-center gap-1.5 px-2 text-[13px] text-muted-foreground">
-              {i("bot", 17)} Quick
+      <div className="flex w-full max-w-108 flex-col items-center">
+        {(
+          [
+            ["heart", "Ines liked your photo", "2 h", "bg-sc-red", 70, 10],
+            ["key", "A door code changed", "1 h", "bg-sc-violet", 78, 35],
+            [
+              "lock-clock",
+              "The studio locked itself",
+              "26 min",
+              "bg-sc-blue",
+              86,
+              65,
+            ],
+            [
+              "shield-check",
+              "Sign-in from Turku approved",
+              "9 min",
+              "bg-sc-green",
+              94,
+              100,
+            ],
+          ] as const
+        ).map(([icon, title, ago, fill, width, near]) => (
+          <div
+            key={icon}
+            style={{
+              width: `${width}%`,
+              background: `color-mix(in oklab, var(--background) ${near}%, var(--muted))`,
+            }}
+            className="-mb-4 flex h-18 items-start gap-3 rounded-2xl px-3 pt-2.5 shadow-[0_0_0_1px_rgb(20_20_22/0.05)] dark:shadow-[0_0_0_1px_rgb(255_255_255/0.08)]"
+          >
+            <Tile className={cn("size-9 text-background", fill)}>
+              {i(icon, 20)}
+            </Tile>
+            <span className="min-w-0 flex-1 truncate pt-2 text-sm font-medium">
+              {title}
             </span>
-            <Press solid className="size-8 px-0">
-              {i("arrow-up", 17)}
+            <span className="pt-2.5 text-xs text-muted-foreground @max-xl:hidden">
+              {ago}
+            </span>
+          </div>
+        ))}
+        <Panel className="w-full p-4">
+          <div className="flex items-start gap-3.5">
+            <Tile className="size-13 rounded-2xl bg-sc-amber text-background">
+              {i("triangle-alert", 30)}
+            </Tile>
+            <div className="min-w-0 flex-1 pt-0.5">
+              <p className="text-lg leading-tight font-semibold tracking-tight">
+                3 photos did not upload
+              </p>
+              <p className="mt-1 text-[13px] text-muted-foreground">
+                Each one is over 48 MB
+              </p>
+            </div>
+            <span className="text-muted-foreground">{i("x", 18)}</span>
+          </div>
+          <div className="mt-4 flex gap-2">
+            <Press solid className="h-10 flex-1 rounded-xl">
+              {i("upload", 17)} Send smaller copies
+            </Press>
+            <Press className="h-10 rounded-xl">
+              {i("ban", 17)} <span className="@max-xl:hidden">Skip them</span>
             </Press>
           </div>
         </Panel>
@@ -166,81 +91,147 @@ const ai: Scene = {
   ),
 }
 
-/* Built around the water: five flat depths, and who lives in each. */
-const animals: Scene = {
-  alt: "A field log of the harbour, with each animal drawn at the depth it was seen",
+/* Built around one photo, half as it was taken and half as it was asked for. */
+const ai: Scene = {
+  alt: "A photo of a loch, grey on the left and relit at dusk on the right, over the prompt that did it",
   draw: (i) => (
     <>
-      <Backdrop>
-        <rect width="768" height="480" fill="#e4eef3" />
-        <rect y="104" width="768" height="376" fill="#9cc7df" />
-        <rect y="200" width="768" height="280" fill="#5e9ec8" />
-        <rect y="296" width="768" height="184" fill="#33709f" />
-        <rect y="392" width="768" height="88" fill="#1c456b" />
-        <path
-          d={`M0 104${range(16)
-            .map((k) => `q12 ${k % 2 ? 5 : -5} 24 0t24 0`)
-            .join("")}V112H0Z`}
-          fill="#9cc7df"
-        />
-      </Backdrop>
-      {(
-        [
-          ["0 m", 104],
-          ["20", 200],
-          ["80", 296],
-          ["200", 392],
-        ] as const
-      ).map(([depth, top]) => (
-        <span
-          key={depth}
-          style={{ top: top + 8 }}
-          className="absolute left-4 font-mono text-[11px] text-white/85"
-        >
-          {depth}
-        </span>
-      ))}
-      {(
-        [
-          ["bird", "Tern", 44, "left-[22%] top-6 text-[#1c456b]"],
-          [
-            "shark-fin",
-            "Porbeagle",
-            48,
-            "left-[62%] top-[70px] text-[#33709f]",
-          ],
-          ["fish", "Herring", 44, "left-[16%] top-[126px] text-white"],
-          ["jellyfish", "Moon jelly", 52, "left-[64%] top-[206px] text-white"],
-          ["octopus", "Octopus", 56, "left-[14%] top-[308px] text-white"],
-          ["whale", "Minke whale", 96, "left-[38%] top-[306px] text-white"],
-        ] as const
-      ).map(([icon, name, size, place]) => (
-        <span
-          key={icon}
-          className={cn("absolute flex flex-col items-center gap-1", place)}
-        >
-          {i(icon, size)}
-          <span className="text-xs font-medium whitespace-nowrap">{name}</span>
-        </span>
-      ))}
-      <Panel className="absolute right-5 bottom-5 w-56 p-3 @max-xl:hidden">
-        <div className="flex items-center gap-2.5">
-          <Tile>{i("paw-print", 20)}</Tile>
-          <Two title="Harbour log" sub="6 of 9 seen" />
+      <Photo name="loch" className="absolute inset-0" />
+      <div className="absolute inset-y-0 left-0 w-1/2 overflow-hidden">
+        <div className="h-full w-[200%] brightness-105 contrast-[0.82] hue-rotate-15 saturate-[0.22]">
+          <Photo name="loch" />
         </div>
-        <div className="mt-2.5 flex gap-1">
-          {range(9).map((k) => (
+      </div>
+      <span className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-white" />
+      <span className="absolute top-[34%] left-1/2 flex size-12 -translate-1/2 items-center justify-center rounded-full bg-white text-[#1b1b1d] shadow-[0_6px_20px_rgb(0_0_0/0.25)]">
+        {i("chevrons-left-right", 22, "", true)}
+      </span>
+      <span className="absolute top-5 left-5 flex h-8 items-center rounded-lg bg-black/55 px-3 text-[13px] font-medium text-white">
+        As taken
+      </span>
+      <span className="absolute top-5 right-5 flex h-8 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-medium text-[#1b1b1d]">
+        {i("sparkles", 16)} At dusk
+      </span>
+      <div className="absolute bottom-5 left-1/2 w-124 max-w-[calc(100%-2rem)] -translate-x-1/2">
+        <div className="mb-2.5 flex justify-center gap-2">
+          {(
+            [
+              ["cloud-sparkles", "Clear the sky", ""],
+              ["moon-sparkles", "Make it night", ""],
+              ["expand-sparkles", "Show more lake", "@max-xl:hidden"],
+            ] as const
+          ).map(([icon, label, hide]) => (
             <span
-              key={k}
+              key={icon}
               className={cn(
-                "h-1.5 flex-1 rounded-full",
-                k < 6 ? "bg-sc-blue" : "bg-muted"
+                "flex h-9 items-center gap-2 rounded-full bg-white px-3.5 text-[13px] font-medium whitespace-nowrap text-[#1b1b1d]",
+                hide
               )}
-            />
+            >
+              {i(icon, 17)} {label}
+            </span>
           ))}
         </div>
-      </Panel>
+        <Panel className="p-3">
+          <p className="px-1.5 pt-1.5 text-[17px] font-medium tracking-tight">
+            Same lake, an hour before dark
+            <span className="ml-0.5 inline-block h-5 w-px translate-y-1 bg-foreground" />
+          </p>
+          <div className="mt-5 flex items-center gap-1.5">
+            {[
+              "image-sparkles",
+              "palette-sparkles",
+              "eraser-sparkles",
+              "mic-sparkles",
+            ].map((name) => (
+              <Tile key={name}>{i(name, 19)}</Tile>
+            ))}
+            <span className="ml-auto flex items-center gap-1.5 px-2 text-[13px] text-muted-foreground @max-xl:hidden">
+              {i("bot", 18)} Quick
+            </span>
+            <Press solid className="size-9 rounded-xl px-0 @max-xl:ml-auto">
+              {i("arrow-up", 19)}
+            </Press>
+          </div>
+        </Panel>
+      </div>
     </>
+  ),
+}
+
+/* A pairs game, part way through. A name is a pair that has been found, "up" is
+   the card just turned and the rest lie face down. */
+const CARDS = [
+  ["whale", "bg-[#3f7fc6]"],
+  ["down", ""],
+  ["bee", "bg-[#e0a12c]"],
+  ["pig", "bg-[#e58aa0]"],
+  ["jellyfish", "bg-[#7d5cc6]"],
+  ["bee", "bg-[#e0a12c]"],
+  ["up", ""],
+  ["whale", "bg-[#3f7fc6]"],
+  ["pig", "bg-[#e58aa0]"],
+  ["down", ""],
+  ["jellyfish", "bg-[#7d5cc6]"],
+  ["down", ""],
+] as const
+
+/* Built around twelve cards on a table. */
+const animals: Scene = {
+  alt: "A pairs game: a whale, a bee, a pig and a jellyfish found, an octopus just turned over",
+  draw: (i) => (
+    <Middle className="flex-col gap-4">
+      <div className="flex w-full max-w-116 items-center justify-between">
+        <span>
+          <span className="block text-xl leading-tight font-semibold tracking-tight">
+            Find the octopus
+          </span>
+          <span className="block text-[13px] text-muted-foreground">
+            4 of 6 pairs found
+          </span>
+        </span>
+        <span className="flex gap-1.5">
+          {(
+            [
+              ["Sol", "green", 3],
+              ["Ines", "amber", 1],
+            ] as const
+          ).map(([name, tone, won], k) => (
+            <span
+              key={name}
+              className={cn(
+                "flex items-center gap-2 rounded-full p-1 pr-3 text-sm font-semibold tabular-nums",
+                k ? "pr-0" : "bg-background"
+              )}
+            >
+              <Face name={name} tone={tone} className="size-8 text-[13px]" />
+              {won}
+            </span>
+          ))}
+        </span>
+      </div>
+      <div className="grid w-full max-w-116 grid-cols-4 gap-2.5 @max-xl:grid-cols-3 @max-xl:gap-2">
+        {CARDS.map(([animal, fill], k) => (
+          <span
+            key={k}
+            className={cn(
+              "flex h-27 items-center justify-center rounded-2xl @max-xl:h-21",
+              animal === "up"
+                ? "-rotate-6 bg-background text-sc-red shadow-[0_14px_30px_rgb(20_20_22/0.18)] dark:ring-1 dark:ring-white/15"
+                : animal === "down"
+                  ? "bg-foreground text-background/30"
+                  : cn("text-white", fill)
+            )}
+          >
+            {animal === "up"
+              ? i("octopus", 64)
+              : animal === "down"
+                ? i("paw-print", 36)
+                : i(animal, 56)}
+          </span>
+        ))}
+      </div>
+    </Middle>
   ),
 }
 
@@ -252,7 +243,7 @@ const arrows: Scene = {
     <>
       <Backdrop className="bg-foreground/7">
         <path
-          d="M620 520C560 380 500 300 490 180S540 20 560 -40M60 520C150 380 470 420 486 190"
+          d="M620 520C560 380 500 300 490 180S540 20 560 -40M60 520C150 380 500 420 490 180S540 20 560 -40"
           className="stroke-background"
           strokeWidth="74"
           fill="none"
@@ -265,23 +256,32 @@ const arrows: Scene = {
           fill="none"
         />
         <path
-          d="M60 520C150 380 470 420 476 190C476 90 526 20 546 -40"
+          d="M60 520C150 380 490 420 480 180S530 20 550 -40"
           className="stroke-sc-blue"
           strokeWidth="11"
           fill="none"
         />
-        <circle
-          cx="262"
-          cy="394"
-          r="16"
-          className="fill-sc-blue stroke-background"
-          strokeWidth="5"
-        />
-        <path
-          d="M262 386l6 14-6-3.5-6 3.5z"
-          transform="rotate(66 262 394)"
-          className="fill-background"
-        />
+        {/* Two points worked out from the curve above, each with the angle the
+            line has there. On a phone the directions cover the first, so the
+            marker drives on to the second. The arrow turns about the middle
+            of its three points, 1.6 below the middle of its box. */}
+        {(
+          [
+            ["translate(307.5 387.5)", 68.5, "@max-xl:hidden"],
+            ["translate(473.1 244.1)", 16, "@xl:hidden"],
+          ] as const
+        ).map(([at, turn, when]) => (
+          <g key={at} transform={at} className={when}>
+            <circle
+              r="19"
+              className="fill-sc-blue stroke-background"
+              strokeWidth="5"
+            />
+            <g transform={`rotate(${turn}) scale(0.92) translate(-12 -13.6)`}>
+              {i("navigation", 24, "text-background", true)}
+            </g>
+          </g>
+        ))}
       </Backdrop>
       <div className="absolute top-5 left-1/2 w-104 max-w-[calc(100%-2rem)] -translate-x-1/2">
         <Panel className="bg-foreground p-3 text-background dark:bg-foreground">
@@ -375,10 +375,12 @@ const art: Scene = {
               strokeWidth="15"
               strokeLinecap="round"
             />
+            {/* In the painting's own units, so the bristles stay on the end of
+                the stroke at every width. */}
+            <g transform="translate(220 64) translate(-13.5 -41)">
+              {i("brush", 56, "text-[#1b1b1d]")}
+            </g>
           </svg>
-          <span className="absolute top-[26px] left-[54%] text-[#1b1b1d]">
-            {i("brush", 34)}
-          </span>
           {[
             "-top-1 -left-1",
             "-top-1 -right-1",
@@ -469,110 +471,109 @@ const art: Scene = {
   ),
 }
 
-const TAKINGS = [38, 46, 41, 58, 52, 70, 64, 82, 74, 96, 88, 112]
-const takings = TAKINGS.map(
-  (v, k) => [(k * 396) / 11, 150 - v * 1.2] as [number, number]
-)
+/* They add up to the figure over them. December is 20 days old. */
+const TAKINGS = [
+  ["J", 2140],
+  ["F", 2610],
+  ["M", 3020],
+  ["A", 2760],
+  ["M", 3480],
+  ["J", 4150],
+  ["J", 3690],
+  ["A", 4420],
+  ["S", 4960],
+  ["O", 5380],
+  ["N", 6740],
+  ["D", 4860],
+] as const
 
-/* Built around one line going up. */
+/* Built around the best month of the year. */
 const charts: Scene = {
-  alt: "A sales dashboard: a rising line, a funnel and a gauge",
+  alt: "Sales for the year as twelve bars, with November the tallest and December still filling up",
   draw: (i) => (
-    <Middle>
-      <Panel className="w-full max-w-156 p-5">
+    <Middle className="flex-col gap-2.5">
+      <Panel className="w-full max-w-140 p-5 pb-4">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <Caption className="justify-start">Sales this year</Caption>
-            <div className="mt-2 flex items-baseline gap-3">
-              <span className="text-4xl font-semibold tracking-tight tabular-nums">
-                €48,210
-              </span>
-              <span className="flex items-center gap-1 text-[13px] font-medium text-sc-green">
+            <span className="block text-[44px] leading-none font-semibold tracking-tighter tabular-nums">
+              €48,210
+            </span>
+            <span className="mt-2.5 flex items-center gap-1.5 text-[13px] text-muted-foreground">
+              <span className="flex items-center gap-1 font-medium text-sc-green">
                 {i("trending-up", 17)} 12%
               </span>
-            </div>
+              more than last year
+            </span>
           </div>
           <div className="flex gap-0.5 rounded-xl bg-muted p-1 @max-xl:hidden">
-            {["chart-line", "chart-column", "chart-pie", "chart-scatter"].map(
+            {["chart-column", "chart-line", "chart-area", "chart-scatter"].map(
               (name, k) => (
                 <span
                   key={name}
                   className={cn(
-                    "flex size-8 items-center justify-center rounded-lg",
+                    "flex size-9 items-center justify-center rounded-lg",
                     k ? "text-muted-foreground" : "bg-background"
                   )}
                 >
-                  {i(name, 18)}
+                  {i(name, 20)}
                 </span>
               )
             )}
           </div>
         </div>
-        <div className="mt-5 flex gap-5">
-          <div className="min-w-0 flex-1">
-            <svg
-              viewBox="0 0 396 160"
-              className="h-auto w-full overflow-visible"
-              aria-hidden="true"
-            >
-              {[30, 70, 110, 150].map((y) => (
-                <line
-                  key={y}
-                  x2="396"
-                  y1={y}
-                  y2={y}
-                  className="stroke-foreground/8"
-                />
-              ))}
-              <path
-                d={`${curve(takings)}V160H0Z`}
-                className="fill-sc-blue/12"
-              />
-              <path
-                d={curve(takings)}
-                className="stroke-sc-blue"
-                strokeWidth="2.5"
-                fill="none"
-                strokeLinecap="round"
-              />
-              <circle
-                cx="324"
-                cy={takings[9]![1]}
-                r="5"
-                className="fill-sc-blue stroke-background"
-                strokeWidth="2.5"
-              />
-            </svg>
-            <div className="mt-2 flex justify-between font-mono text-[10.5px] text-muted-foreground">
-              {["Jan", "Apr", "Jul", "Oct", "Dec"].map((m) => (
-                <span key={m}>{m}</span>
-              ))}
-            </div>
-          </div>
-          <div className="flex w-32 flex-col items-center justify-center rounded-xl bg-muted @max-xl:hidden">
-            <Ring value={0.72} size={84} width={8} className="text-sc-amber">
-              {i("gauge", 26)}
-            </Ring>
-            <span className="mt-2 text-sm font-semibold">72%</span>
-            <span className="text-xs text-muted-foreground">of target</span>
-          </div>
-        </div>
-        <div className="mt-5 grid grid-cols-3 gap-2">
-          {[
-            ["chart-funnel", "6.4%", "bought"],
-            ["activity", "312", "here now"],
-            ["signal", "99.9%", "online"],
-          ].map(([icon, value, label]) => (
-            <div
-              key={icon}
-              className="flex items-center gap-2.5 rounded-xl p-2.5 ring-1 ring-foreground/8"
-            >
-              <span className="@max-xl:hidden">{i(icon!, 20)}</span>
-              <Two title={value} sub={label} />
-            </div>
-          ))}
+        <div className="mt-4 flex h-46 items-end gap-2 @max-xl:gap-1">
+          {TAKINGS.map(([month, taken], k) => {
+            const best = k === 10
+            return (
+              <span key={k} className="flex flex-1 flex-col items-center">
+                <span
+                  style={{ height: Math.round(taken / 46) }}
+                  className={cn(
+                    "relative w-full rounded-lg @max-xl:rounded-md",
+                    best ? "bg-sc-blue" : "bg-sc-blue/25"
+                  )}
+                >
+                  {best && (
+                    <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 -translate-y-full rounded-lg bg-foreground px-2.5 py-1.5 text-[13px] font-semibold text-background tabular-nums">
+                      €6,740
+                      <span className="absolute -bottom-1 left-1/2 size-2.5 -translate-x-1/2 rotate-45 rounded-[2px] bg-foreground" />
+                    </span>
+                  )}
+                  {k === 11 && (
+                    <span className="absolute inset-x-0 -top-10 h-9 rounded-lg border border-dashed border-sc-blue/60 @max-xl:rounded-md" />
+                  )}
+                </span>
+                <span
+                  className={cn(
+                    "mt-2 font-mono text-[11px]",
+                    best ? "font-semibold" : "text-muted-foreground"
+                  )}
+                >
+                  {month}
+                </span>
+              </span>
+            )
+          })}
         </div>
       </Panel>
+      <div className="grid w-full max-w-140 grid-cols-2 gap-2.5 @max-xl:grid-cols-1">
+        <div className="flex items-center gap-3 rounded-2xl bg-background p-3">
+          <Tile className="size-10 bg-sc-amber text-background">
+            {i("chart-pie", 22)}
+          </Tile>
+          <Two title="Bags are 41%" sub="€19,766 of it" />
+          <Ring value={0.41} size={36} width={7} className="text-sc-amber" />
+        </div>
+        <div className="flex items-center gap-3 rounded-2xl bg-background p-3 @max-xl:hidden">
+          <Tile className="size-10 bg-sc-violet text-background">
+            {i("chart-funnel", 22)}
+          </Tile>
+          <Two title="6 in 100 buy" sub="5 in 100 last month" />
+          <span className="pr-1 text-sc-green">
+            {i("chart-line-increasing", 22)}
+          </span>
+        </div>
+      </div>
     </Middle>
   ),
 }

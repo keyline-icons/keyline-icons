@@ -77,8 +77,8 @@ const layout: Scene = {
             <span className="col-span-2 rounded-md bg-foreground/12" />
             <span className="col-span-4 rounded-md bg-sc-green" />
           </div>
-          <span className="absolute inset-y-[-8%] left-1/2 w-px translate-x-[3px] bg-sc-red" />
-          <span className="absolute inset-x-[-8%] top-[35.8%] h-px bg-sc-red" />
+          <span className="absolute inset-y-[-8%] left-1/2 w-px -translate-x-1/2 bg-sc-red" />
+          <span className="absolute inset-x-[-8%] top-[34.9%] h-px -translate-y-1/2 bg-sc-red" />
           <span className="absolute -bottom-9 left-1/2 -translate-x-1/2 rounded-md bg-sc-blue px-1.5 py-0.5 font-mono text-[10.5px] text-white dark:text-black">
             336 x 384
           </span>
@@ -993,7 +993,7 @@ const web: Scene = {
           </span>
           <span className="@max-xl:hidden">{i("settings", 19)}</span>
         </div>
-        <div className="relative h-84 overflow-hidden">
+        <div className="relative h-90 overflow-hidden">
           <Photo name="ferry" className="absolute inset-0" />
           <div className="absolute inset-0 bg-linear-to-r from-[#10243c]/75 to-transparent" />
           <div className="absolute top-12 left-8 max-w-64 text-white">
