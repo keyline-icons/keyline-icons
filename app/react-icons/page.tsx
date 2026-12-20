@@ -94,7 +94,11 @@ export default async function Page() {
         </PackageHero>
 
         <div className="px-6">
-          <IconPlayground icons={samples} platform="react" />
+          <IconPlayground
+            icons={samples}
+            total={icons.length}
+            platform="react"
+          />
         </div>
 
         <PackageSection title="Props" lead="The same four on every icon.">
@@ -155,7 +159,7 @@ export default async function Page() {
               render={<Link href="/icons" />}
               nativeButton={false}
             >
-              Browse the icons
+              Browse all {count} icons
             </Button>
           </div>
         </PackageSection>

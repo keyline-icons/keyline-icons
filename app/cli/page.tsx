@@ -1,3 +1,4 @@
+import { BrowseAll } from "@/components/browse-all"
 import { CodeTabs } from "@/components/code-tabs"
 import { Faq } from "@/components/faq"
 import { Terminal } from "@/components/icons"
@@ -100,7 +101,11 @@ export default async function Page() {
         />
 
         <div className="px-6">
-          <CodeTabs label="Command" tabs={[...COMMANDS]} />
+          <CodeTabs
+            label="Command"
+            tabs={[...COMMANDS]}
+            footer={<BrowseAll total={icons.length} />}
+          />
         </div>
 
         <PackageSection

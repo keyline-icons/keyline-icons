@@ -8,6 +8,7 @@ import {
   McpLogo,
   OpenAILogo,
 } from "@/components/brand-logos"
+import { BrowseAll } from "@/components/browse-all"
 import { CodeTabs } from "@/components/code-tabs"
 import { Faq } from "@/components/faq"
 import { Plug } from "@/components/icons"
@@ -87,6 +88,7 @@ export default async function Page() {
         <div className="px-6">
           <CodeTabs
             label="Client"
+            footer={<BrowseAll total={icons.length} />}
             tabs={AGENT_CLIENTS.map((client) => ({
               id: client.id,
               label: client.name,

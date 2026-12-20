@@ -2,6 +2,7 @@
 
 import * as React from "react"
 
+import { BrowseAll } from "@/components/browse-all"
 import {
   CORNERS,
   Glyph,
@@ -51,9 +52,12 @@ const COLORS = [
  */
 export function IconPlayground({
   icons,
+  total,
   platform,
 }: {
   icons: PlaygroundIcon[]
+  /** How many the set has, for the link out of the card. */
+  total: number
   platform: "react" | "react-native"
 }) {
   const native = platform === "react-native"
@@ -76,6 +80,13 @@ export function IconPlayground({
     (native
       ? `<${component} size={24} color="${color}" />`
       : `<${component} className="size-6" />`)
+
+  // The grid opens on what the card is showing. Nothing is added for rounded
+  // stroke, so the link a crawler reads is the plain address.
+  const query = new URLSearchParams()
+  if (style !== "stroke") query.set("style", style)
+  if (corners === "sharp") query.set("corners", corners)
+  const all = query.size ? `/icons?${query}` : "/icons"
 
   const copy = async () => {
     try {
@@ -188,6 +199,7 @@ export function IconPlayground({
           </Button>
         </div>
       </div>
+      <BrowseAll total={total} href={all} />
     </div>
   )
 }

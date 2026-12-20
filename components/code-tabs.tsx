@@ -30,7 +30,16 @@ export type CodeTab = {
  * `/cli` need. Every tab's code is in the page whichever one is open, hidden
  * rather than left out, so a search engine and an agent read all of them.
  */
-export function CodeTabs({ label, tabs }: { label: string; tabs: CodeTab[] }) {
+export function CodeTabs({
+  label,
+  tabs,
+  footer,
+}: {
+  label: string
+  tabs: CodeTab[]
+  /** A last row inside the card's frame. See `browse-all.tsx`. */
+  footer?: React.ReactNode
+}) {
   const [open, setOpen] = React.useState(tabs[0]!.id)
   const [copied, setCopied] = React.useState(false)
   const current = tabs.find((tab) => tab.id === open) ?? tabs[0]!
@@ -104,6 +113,7 @@ export function CodeTabs({ label, tabs }: { label: string; tabs: CodeTab[] }) {
           </div>
         ))}
       </div>
+      {footer}
     </div>
   )
 }

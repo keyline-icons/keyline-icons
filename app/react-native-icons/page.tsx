@@ -114,7 +114,11 @@ export default async function Page() {
           title="Colour is a prop"
           lead="A native view has no text colour to pass down, so an icon takes its own."
         >
-          <IconPlayground icons={samples} platform="react-native" />
+          <IconPlayground
+            icons={samples}
+            total={icons.length}
+            platform="react-native"
+          />
         </PackageSection>
 
         {/*
@@ -169,7 +173,7 @@ export default async function Page() {
               render={<Link href="/icons" />}
               nativeButton={false}
             >
-              Browse the icons
+              Browse all {count} icons
             </Button>
           </div>
         </PackageSection>
