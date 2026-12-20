@@ -39,6 +39,7 @@ function TickSlider({
   label,
   unit = "px",
   trackClassName,
+  fill = false,
   className,
 }: {
   value: number
@@ -54,6 +55,12 @@ function TickSlider({
   unit?: string
   /** Overrides the pitch-derived width — `flex-1` to fill a container. */
   trackClassName?: string
+  /**
+   * Takes a share of the free space in a flex row, and gives way only where
+   * the row is narrower than the slider alone. The share is the number of gaps between its ticks, so two of these
+   * in one row grow to the same pitch and length still means range.
+   */
+  fill?: boolean
   className?: string
 }) {
   const steps = React.useMemo(() => {
@@ -78,11 +85,13 @@ function TickSlider({
       className={cn(
         // rounded-lg to match the input and the buttons either side of it.
         "relative flex h-9 items-center gap-1 rounded-lg bg-muted px-2.5",
+        fill && "min-w-0",
         className
       )}
+      style={fill ? { flexGrow: steps.length - 1 } : undefined}
     >
       <div
-        className={cn("relative h-full", trackClassName)}
+        className={cn("relative h-full", fill && "grow", trackClassName)}
         style={trackClassName ? undefined : { width: trackWidth }}
       >
         <div

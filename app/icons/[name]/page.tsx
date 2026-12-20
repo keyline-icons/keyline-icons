@@ -579,6 +579,19 @@ export default async function Page({
                   <IconLink key={other.name} icon={other} />
                 ))}
               </div>
+              {/*
+                The way to the rest of the set, where the reader has run out of
+                neighbours and is still looking. It was the last thing on the
+                page until 20 Dec 2026, under the FAQ, which nobody looking for
+                another icon reads through.
+              */}
+              <Link
+                href="/icons"
+                className="mt-6 inline-flex items-center gap-2 text-base text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <ArrowLeft className="size-4" />
+                Browse all {icons.length.toLocaleString("en-US")} icons
+              </Link>
             </Section>
           )}
 
@@ -608,22 +621,6 @@ export default async function Page({
             </Link>
             .
           </FaqSection>
-        </div>
-
-        {/*
-          Back to the grid, at the bottom where the page runs out. The
-          breadcrumb at the top says the same thing; this one is for the visitor
-          who has read to the end and is now looking for the next icon rather
-          than for where they came from.
-        */}
-        <div className="mt-10">
-          <Link
-            href="/icons"
-            className="inline-flex items-center gap-2 text-base text-muted-foreground transition-colors hover:text-foreground"
-          >
-            <ArrowLeft className="size-4" />
-            Browse all {icons.length.toLocaleString("en-US")} icons
-          </Link>
         </div>
       </main>
 

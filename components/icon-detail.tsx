@@ -254,8 +254,18 @@ export function IconDetail({
           a fact about the drawing, and greying it out silently reads as a bug
           in the page.
         */}
+        {/*
+          Both rows end level with the code under them. At their own widths they
+          stopped at three different places, and the block read as a pile of
+          controls. The growth is two to one because there are four styles and
+          two corner treatments, which makes all six chips one width.
+
+          The browser's dock was considered here and left out (20 Dec 2026). It
+          follows a long grid; on this page the drawing is beside its controls,
+          and the four styles are worth more as chips than behind a menu.
+        */}
         <div className="flex flex-wrap items-center gap-2">
-          <Segmented aria-label="Style">
+          <Segmented aria-label="Style" className="grow-2">
             {STYLES.map((s) => {
               const item = (
                 <SegmentedItem
@@ -263,9 +273,11 @@ export function IconDetail({
                   active={style === s}
                   disabled={!artOf(icon, s, corners)}
                   onClick={() => setStyle(s)}
-                  className="capitalize"
+                  className="flex-1 justify-center whitespace-nowrap max-sm:px-2"
                 >
-                  {s}
+                  {/* Sentence case by hand, as in the browser: `capitalize`
+                      turns two-tone into Two-Tone. */}
+                  {s[0].toUpperCase() + s.slice(1)}
                 </SegmentedItem>
               )
 
@@ -275,7 +287,7 @@ export function IconDetail({
                 <Tooltip key={s}>
                   {/* A disabled button takes no pointer events, so the tooltip
                       hangs off a wrapper rather than off the chip. */}
-                  <TooltipTrigger render={<span className="flex" />}>
+                  <TooltipTrigger render={<span className="flex flex-1" />}>
                     {item}
                   </TooltipTrigger>
                   <TooltipContent className="max-w-64">
@@ -293,12 +305,13 @@ export function IconDetail({
             in both, which is also why it needs no disabled state beside the
             style chips that do.
           */}
-          <Segmented aria-label="Corner treatment">
+          <Segmented aria-label="Corner treatment" className="grow">
             {CORNERS.map((c) => (
               <SegmentedItem
                 key={c}
                 active={corners === c}
                 onClick={() => update({ corners: c })}
+                className="flex-1 justify-center whitespace-nowrap max-sm:px-2"
                 badge={c === "sharp" ? SHARP_BADGE : undefined}
               >
                 {c === "regular" ? "Rounded" : "Sharp"}
@@ -314,6 +327,7 @@ export function IconDetail({
             step={1}
             major={(v) => v % 8 === 0}
             label="Icon size in pixels"
+            fill
           />
 
           <TickSlider
@@ -324,6 +338,7 @@ export function IconDetail({
             step={0.25}
             major={Number.isInteger}
             label="Stroke width in pixels"
+            fill
           />
 
           {/*
