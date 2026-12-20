@@ -661,6 +661,13 @@ export const SITE_LINKS: readonly SiteLink[] = [
     bar: false,
     column: "Product",
   },
+  {
+    href: "/react-native-icons",
+    label: "React Native icons",
+    priority: 0.8,
+    bar: false,
+    column: "Product",
+  },
   // Above the demos at 0.9: the demos show the set working, this one is the
   // page that tells someone how to use it, which is what most visitors arriving
   // from a search for "shadcn icons" actually came for.
@@ -679,6 +686,13 @@ export const SITE_LINKS: readonly SiteLink[] = [
   {
     href: "/mcp",
     label: "MCP server",
+    priority: 0.8,
+    bar: false,
+    column: "Resources",
+  },
+  {
+    href: "/cli",
+    label: "Command line",
     priority: 0.8,
     bar: false,
     column: "Resources",

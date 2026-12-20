@@ -101,8 +101,13 @@ export const componentName = (name: string) =>
  * `ArrowDown` means the same drawing at whichever path it is imported from and
  * nothing that already compiles stops compiling.
  */
-export const importPath = (style: Style, corners: Corners = "regular") => {
-  const base = corners === "sharp" ? `${REACT_PACKAGE}/sharp` : REACT_PACKAGE
+export const importPath = (
+  style: Style,
+  corners: Corners = "regular",
+  /** React Native's entry points are spelled the same, so it passes its own. */
+  pkg: string = REACT_PACKAGE
+) => {
+  const base = corners === "sharp" ? `${pkg}/sharp` : pkg
   return style === "stroke" ? base : `${base}/${style}`
 }
 

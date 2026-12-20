@@ -351,3 +351,70 @@ export function reactFaq(icons: number): FaqEntry[] {
     },
   ]
 }
+
+/** `/react-native-icons`' questions, from the package's own README. */
+export function reactNativeFaq(icons: number): FaqEntry[] {
+  return [
+    {
+      question: `Do the icons work in Expo?`,
+      answer:
+        `Yes, web included. The package draws through react-native-svg, and npx expo install picks the ` +
+        `version of it that your SDK expects.`,
+    },
+    {
+      question: `Why is my icon black?`,
+      answer:
+        `A native view has no text colour to pass down, so an icon starts at black. Pass color, from your ` +
+        `theme for example, and the grey parts of two-tone and duotone follow it.`,
+    },
+    {
+      question: `Will one icon add all ${icons.toLocaleString("en-US")} to my app?`,
+      answer:
+        `Not if you import it from its own path, such as ${REACT_NATIVE_PACKAGE}/icons/check. That adds under ` +
+        `a kilobyte. An import from the package root keeps every stroke icon, about 1 MB, unless your Expo ` +
+        `build strips unused ones.`,
+    },
+    {
+      question: `What does VoiceOver or TalkBack read?`,
+      answer:
+        `Nothing by default, since an icon beside a label would be read twice. For an icon that stands ` +
+        `alone, pass aria-hidden={false} and an aria-label.`,
+    },
+    {
+      question: `Can I share code with a web app?`,
+      answer:
+        `Yes. The names and entry points match ${REACT_PACKAGE}, so a shared component changes the package ` +
+        `name and takes its colour from a prop instead of a class.`,
+    },
+  ]
+}
+
+/** `/cli`'s questions. Run against the CLI itself, not only its README. */
+export function cliFaq(icons: number): FaqEntry[] {
+  return [
+    {
+      question: `Do I have to install it?`,
+      answer:
+        `No. npx runs it without adding anything to your project. It needs Node 20.9 or newer, and all ` +
+        `${icons.toLocaleString("en-US")} icons are inside the package, so it makes no network requests of its own.`,
+    },
+    {
+      question: `Where do the files go?`,
+      answer:
+        `Into ./icons, or wherever --out points. Each icon is one plain SVG file that uses currentColor, so ` +
+        `it takes the colour of the text around it.`,
+    },
+    {
+      question: `What if I get a name wrong?`,
+      answer:
+        `Nothing is written. The CLI checks every name first and suggests the closest ones, so bel answers ` +
+        `with bell.`,
+    },
+    {
+      question: `How is it different from the shadcn command?`,
+      answer:
+        `This one writes SVG files, for any framework. The shadcn registry writes a React component into ` +
+        `your project instead.`,
+    },
+  ]
+}

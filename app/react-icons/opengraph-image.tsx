@@ -21,6 +21,6 @@ export default async function Image() {
     tone: KEYLINE,
     head: ["React", "icons"],
     tail: ["in four", "styles"],
-    cells: inFourStyles(named(icons, ["camera", "calendar", "folder"])),
+    cells: inFourStyles(named(icons, ["camera", "calendar", "house"])),
   })
 }

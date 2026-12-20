@@ -140,58 +140,33 @@ export const CORNER_SAMPLE_ICON_NAMES = [
 export const INSTALL_EXAMPLE_ICON_NAMES = ["bell"] as const
 
 /**
- * The grid at the top of `/react-icons`: the forty-four an app reaches for
- * first, which is four full rows on a desktop.
+ * The icons in the live card on `/react-icons` and `/react-native-icons`: two
+ * rows of nine that an app reaches for first.
  *
- * Picked by hand. One drawing from each shelf was the first version, and it
- * opened the page on `abacus`, `alien` and `easel`, which says the set is wide
- * and not that it has the icons somebody came for.
+ * Every one is a different drawing in all four styles, checked on disk 20 Dec
+ * 2026 in both corner treatments. `heart`, `star`, `user`, `folder`, `message`
+ * and `bookmark` are one plain shape each, so their duotone is their stroke,
+ * and in a card whose whole subject is the switch they read as it not working.
  */
-export const REACT_PAGE_ICON_NAMES = [
+export const PLAYGROUND_ICON_NAMES = [
+  "camera",
   "house",
-  "search",
-  "settings",
-  "user",
   "bell",
   "mail",
   "calendar",
-  "camera",
-  "heart",
-  "star",
+  "circle-user",
+  "settings",
+  "lock",
+  "image",
   "shopping-cart",
   "credit-card",
-  "lock",
-  "eye",
   "bin",
-  "copy",
-  "download",
-  "upload",
-  "share",
-  "link",
-  "check",
-  "x",
-  "plus",
-  "arrow-right",
-  "chevron-down",
-  "menu",
-  "image",
-  "file",
-  "folder",
+  "gift",
+  "globe",
   "clock",
   "map-pin",
-  "phone",
-  "message",
-  "globe",
-  "sun",
-  "moon",
-  "terminal",
-  "code",
-  "chart-bar",
-  "log-out",
-  "pen",
-  "bookmark",
-  "video",
-  "sparkles",
+  "package",
+  "trophy",
 ] as const
 
 /**

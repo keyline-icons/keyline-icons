@@ -705,16 +705,30 @@ export default async function Page() {
               href="/react-icons"
               className="underline underline-offset-2 hover:text-foreground"
             >
-              React icons
-            </Link>
-            , or give a coding agent the whole set with the{" "}
+              React
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/react-native-icons"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              React Native
+            </Link>{" "}
+            packages, the{" "}
+            <Link
+              href="/cli"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              command line tool
+            </Link>{" "}
+            and the{" "}
             <Link
               href="/mcp"
               className="underline underline-offset-2 hover:text-foreground"
             >
               MCP server
-            </Link>
-            .
+            </Link>{" "}
+            for coding agents.
           </p>
         </section>
 

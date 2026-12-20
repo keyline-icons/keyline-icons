@@ -56,7 +56,7 @@ export const AGENT_CLIENTS: readonly AgentClient[] = [
   },
   {
     id: "other",
-    name: "Any other client",
+    name: "Other",
     how: "Any client that starts local MCP servers takes the same command. Most read it in this shape.",
     code: MCP_JSON,
   },

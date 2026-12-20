@@ -13,6 +13,7 @@ import {
   SET_REPO_URL,
 } from "@/lib/site-chrome"
 import {
+  McpLogo,
   OtherSetLogo,
   ReactLogo,
   ShadcnLogo,
@@ -32,7 +33,6 @@ import { Button } from "@/components/ui/button"
 import {
   ArrowUpRight,
   Bell,
-  Bot,
   Check,
   ChevronDown,
   CircleQuestion,
@@ -105,7 +105,7 @@ const SECTIONS = {
   "react-native": { title: "Install in React Native", Mark: ReactLogo },
   frameworks: { title: "Vue, Svelte and everything else", Mark: VueSvelteLogo },
   "unplugin-icons": { title: "Bundle them at build time", Mark: ViteLogo },
-  agent: { title: "Set up a coding agent", Mark: Bot },
+  agent: { title: "Set up a coding agent", Mark: McpLogo },
   lucide: { title: "Coming from lucide", Mark: OtherSetLogo },
   weight: { title: "Stroke width at small sizes", Mark: PenLine },
   styles: { title: "Four styles, one name", Mark: Shapes },

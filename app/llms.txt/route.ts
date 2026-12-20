@@ -85,7 +85,9 @@ ${MCP_TOOLS.map((tool) => `- \`${tool.name}\`: ${tool.does}`).join("\n")}
 
 ${link("Install guide", "/install", "SVG, React, shadcn/ui, React Native, Vue, Svelte and moving from lucide")}
 ${link("React icons", "/react-icons", "the React package, its props and what reaches the browser")}
+${link("React Native icons", "/react-native-icons", "the React Native and Expo package")}
 ${link("MCP server", "/mcp", "setup for Claude Code, Codex, Cursor and other clients")}
+${link("Command line tool", "/cli", "search the set and write SVG files from a terminal")}
 ${link("Icons in Next.js", "/blog/nextjs-icons", "what an icon costs in Server and Client Components, measured")}
 ${link("Browse every icon", "/icons", "search and filter the whole set")}
 
