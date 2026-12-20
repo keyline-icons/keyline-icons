@@ -8177,7 +8177,7 @@ const REACT_NATIVE_ICONS: BlogPost = {
         [
           {
             text: "@keyline-icons/react-native",
-            href: "/install#react-native",
+            href: "/react-native-icons",
             logo: "/logo/logo.svg",
           },
           "SVG",
@@ -8442,7 +8442,7 @@ const NEXTJS_ICONS: BlogPost = {
         [
           {
             text: "@keyline-icons/react",
-            href: "/install",
+            href: "/react-icons",
             logo: "/logo/logo.svg",
           },
           "Markup only",
