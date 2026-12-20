@@ -18,10 +18,8 @@
  *   A row with no second name is a description, which `lib/icon-usage.json`
  *   already has.
  * - **Repeats.** No job and no pick twice on one page.
- * - **Panels.** `lib/icon-scenes.json` is the app panel on the same page. Its
- *   icons are on the shelf, none twice, and where a shelf has advice the two
- *   hold the same icons, since the table explains what the panel shows. Every
- *   shelf of more than five has a panel.
+ * - **App screens.** Every shelf of more than five icons has one in
+ *   `components/scenes/`, and every screen there is for a shelf that exists.
  * - **Voice and length.** A job has no full stop, a reason ends in one, neither
  *   has a spaced dash, and a reason stays short enough for a card.
  *
@@ -39,13 +37,9 @@ const ROOT = fileURLToPath(new URL("..", import.meta.url))
 const c = (n, s) => `\x1b[${n}m${s}\x1b[0m`
 /* Three lines or so in the table's middle column. */
 const WHY_LIMIT = 120
-/* A label and its value share one row of the panel, which is 300px wide on a
-   phone. */
-const ROW_LIMIT = 34
 
 const read = (path) => readFile(join(ROOT, path), "utf8")
 const CHOICES = JSON.parse(await read("lib/icon-choices.json")).choices
-const SCENES = JSON.parse(await read("lib/icon-scenes.json")).scenes
 
 /* In the order the site tries them: the first match wins. */
 const shelves = await categories(ROOT)
@@ -107,55 +101,33 @@ for (const [label, choices] of Object.entries(CHOICES)) {
   }
 }
 
-let panels = 0
-for (const [label, scene] of Object.entries(SCENES)) {
-  const say = (row, what) =>
-    problems.push(`${label} panel: ${row.label} (${row.icon}) ${what}`)
-  if (!shelves.some((s) => s.label === label)) {
-    problems.push(`${label} panel: not a category`)
-    continue
-  }
-  panels++
-  const seen = new Set()
-  for (const row of scene.rows) {
-    if (!names.has(row.icon)) say(row, "draws an icon that does not exist")
-    else if (shelfOf(baseOf(row.icon)) !== label)
-      say(row, `is filed under ${shelfOf(baseOf(row.icon))}`)
-    for (const key of [`"${row.label.toLowerCase()}"`, row.icon]) {
-      if (seen.has(key)) say(row, `repeats ${key}`)
-      seen.add(key)
-    }
-    if (row.value !== undefined && row.on !== undefined)
-      say(row, "has a value and a switch")
-    const length = row.label.length + (row.value?.length ?? 0)
-    if (length > ROW_LIMIT) say(row, `runs to ${length}/${ROW_LIMIT}`)
-    if (/\s[-–—]\s/.test(row.label)) say(row, "has a spaced dash")
-  }
-  const picks = (CHOICES[label] ?? []).map((choice) => choice.icon)
-  if (picks.length) {
-    const drawn = scene.rows.map((row) => row.icon)
-    const apart = [
-      ...picks.filter((icon) => !drawn.includes(icon)),
-      ...drawn.filter((icon) => !picks.includes(icon)),
-    ]
-    if (apart.length)
-      problems.push(`${label}: panel and advice differ on ${apart.join(", ")}`)
-  }
-}
+// The screens are code, so a name that is not an icon throws in `find` in
+// `components/scenes/index.tsx` and stops the build. What nothing there says is
+// that a category has no screen, which only looks like a shorter page.
+const screens = new Set()
+for (const file of await readdir(join(ROOT, "components", "scenes")))
+  for (const [, quoted, plain] of (
+    await read(`components/scenes/${file}`)
+  ).matchAll(/^  (?:"([^"]+)"|([A-Z]\w*)): \w+,$/gm))
+    screens.add(quoted ?? plain)
+for (const label of screens)
+  if (!shelves.some((s) => s.label === label))
+    problems.push(`${label} has an app screen and is not a category`)
+
 const sizes = new Map()
 for (const name of names) {
   const label = shelfOf(baseOf(name))
   sizes.set(label, (sizes.get(label) ?? 0) + 1)
 }
 for (const [label, size] of sizes)
-  if (size > 5 && label && label !== "New" && !SCENES[label])
-    problems.push(`${label} has ${size} icons and no panel`)
+  if (size > 5 && label && label !== "New" && !screens.has(label))
+    problems.push(`${label} has ${size} icons and no app screen`)
 
 if (problems.length) {
   for (const problem of problems)
     console.error(`  ${c(31, "ADVICE")}  ${problem}`)
   console.error(
-    `\n${problems.length} problem(s) in lib/icon-choices.json or lib/icon-scenes.json.`
+    `\n${problems.length} problem(s) in lib/icon-choices.json or components/scenes.`
   )
   process.exit(1)
 }
@@ -164,6 +136,6 @@ console.log(
   c(32, `${rows} icon choices all point at real drawings`) +
     c(
       90,
-      `  (${Object.keys(CHOICES).length} of ${shelves.length} categories, ${panels} panels)`
+      `  (${Object.keys(CHOICES).length} of ${shelves.length} categories, ${screens.size} app screens)`
     )
 )

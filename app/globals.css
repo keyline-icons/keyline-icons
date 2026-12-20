@@ -17,6 +17,11 @@
   --color-sidebar-primary: var(--sidebar-primary);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar: var(--sidebar);
+  --color-sc-amber: var(--sc-amber);
+  --color-sc-green: var(--sc-green);
+  --color-sc-blue: var(--sc-blue);
+  --color-sc-red: var(--sc-red);
+  --color-sc-violet: var(--sc-violet);
   --color-chart-5: var(--chart-5);
   --color-chart-4: var(--chart-4);
   --color-chart-3: var(--chart-3);
@@ -81,6 +86,14 @@
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
+  /* The five inks of the app mock-ups on the category pages, where colour comes
+     from what is on the screen: a red heart, an amber lamp. Nothing else on the
+     site uses them. */
+  --sc-amber: #d98a1f;
+  --sc-green: #3d9162;
+  --sc-blue: #3f7fc6;
+  --sc-red: #d4584a;
+  --sc-violet: #7d5cc6;
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
   /* One step off --muted, toward --foreground. `--accent` cannot serve as the
@@ -119,6 +132,11 @@
   --primary-foreground: oklch(0.22 0.04 246.4);
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
+  --sc-amber: #f0b463;
+  --sc-green: #7cc79a;
+  --sc-blue: #7fb0e6;
+  --sc-red: #ee8577;
+  --sc-violet: #b69be8;
   --muted: oklch(0.269 0 0);
   --muted-foreground: oklch(0.708 0 0);
   /* Lighter here, darker in light mode — the step is always away from the
@@ -270,6 +288,17 @@ html[data-settings-pending] [data-settings-island] {
 }
 
 @layer components {
+  /* An icon on one of the small app screens: the attributes every rounded
+     outline file opens with. Written out on each, they were a tenth of the
+     categories page. `components/scenes/index.tsx` is the one caller. */
+  .scene-icon {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
   /* A question opening. `::details-content` is the only handle on the part a
      `details` hides, and no utility reaches both it and `interpolate-size`.
      A browser without either opens the row at once, which is the same result

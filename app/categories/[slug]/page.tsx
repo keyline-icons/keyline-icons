@@ -3,14 +3,14 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { ExpoLogo, ReactLogo } from "@/components/brand-logos"
-import { CategoryChips } from "@/components/category-chips"
+import { CategoryLinks } from "@/components/category-links"
 import { CodeTabs } from "@/components/code-tabs"
 import { FaqSection } from "@/components/faq"
 import { Glyph } from "@/components/glyph"
 import { Terminal } from "@/components/icons"
 import { IconChoices } from "@/components/icon-choices"
 import { ICON_PAGE_CONTAINER, IconLink } from "@/components/icon-link"
-import { IconScene } from "@/components/icon-scene"
+import { LiveScene, hasScene, sceneIcons } from "@/components/scenes"
 import { IconShelf } from "@/components/icon-shelf"
 import { JsonLd } from "@/components/json-ld"
 import { PackageHero, PackageSection } from "@/components/package-page"
@@ -38,7 +38,7 @@ import {
   categoryLead,
   categorySamples,
 } from "@/lib/icon-categories"
-import { choicesFor, namesIn, sceneFor } from "@/lib/icon-choices"
+import { choicesFor, namesIn } from "@/lib/icon-choices"
 import {
   CLI_PACKAGE,
   REACT_NATIVE_PACKAGE,
@@ -78,9 +78,8 @@ export async function generateStaticParams() {
 
 const artFor = (icon: Icon) => icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!
 
-/** Three rows of the panel as code, for each way the set is installed. */
-function codeFor(rows: readonly { icon: string; label: string }[]) {
-  const names = rows.map((row) => row.icon)
+/** Three of the category's icons as code, for each way the set is installed. */
+function codeFor(names: readonly string[]) {
   const components = names.map(componentName)
   const first = components[0]!
 
@@ -93,12 +92,7 @@ function codeFor(rows: readonly { icon: string; label: string }[]) {
       code:
         `${installSet("npm")}\n\n` +
         `import { ${[...components].sort().join(", ")} } from "${REACT_PACKAGE}"\n\n` +
-        rows
-          .map(
-            (row) =>
-              `<button><${componentName(row.icon)} className="size-5" /> ${row.label}</button>`
-          )
-          .join("\n"),
+        components.map((name) => `<${name} className="size-5" />`).join("\n"),
       target: "category:react",
     },
     {
@@ -108,10 +102,10 @@ function codeFor(rows: readonly { icon: string; label: string }[]) {
       note: "Each icon comes from its own file, so the app carries only what it uses.",
       code:
         `npx expo install ${REACT_NATIVE_PACKAGE} react-native-svg\n\n` +
-        rows
+        names
           .map(
-            (row) =>
-              `import { ${componentName(row.icon)} } from "${REACT_NATIVE_PACKAGE}/icons/${row.icon}"`
+            (name) =>
+              `import { ${componentName(name)} } from "${REACT_NATIVE_PACKAGE}/icons/${name}"`
           )
           .join("\n") +
         `\n\n<${first} size={20} color="#2563eb" />`,
@@ -168,26 +162,22 @@ export default async function Page({ params }: Props) {
   })
 
   const choices = choicesFor(page)
-  const scene = sceneFor(page)
+  // What its app screen draws, the ones from this shelf only: a screen borrows
+  // a check or an arrow now and then.
+  const own = new Set(icons.map((icon) => icon.name))
+  const onScreen = sceneIcons(page).filter((name) => own.has(name))
   const choicesTitle = `Which ${page.phrase} icon to use`
   const faq = categoryFaq(page.phrase, icons.length)
   const count = icons.length.toLocaleString("en-US")
-  const byName = new Map(all.map((icon) => [icon.name, icon]))
 
   const shelf = categoryLead(icons, [
     ...choices.map((choice) => choice.icon),
-    ...(scene?.rows ?? []).map((row) => row.icon),
+    ...onScreen,
     ...choices.flatMap((choice) => namesIn(choice.why)),
   ])
-  const code = codeFor(
-    scene?.rows.slice(0, 3) ??
-      icons.map((icon) => ({
-        icon: icon.name,
-        label: componentName(icon.name),
-      }))
-  )
+  const code = codeFor(shelf.slice(0, 3).map((icon) => icon.name))
 
-  // The two styles with pages of their own, linked under the panel that has
+  // The two styles with pages of their own, linked under the screen that has
   // just shown them: one link from each shelf, in words that say where it goes.
   const twoTone = stylePageOf("two-tone")!
   const duotone = stylePageOf("duotone")!
@@ -268,18 +258,12 @@ export default async function Page({ params }: Props) {
           </IconShelf>
         </div>
 
-        {scene && (
+        {hasScene(page) && (
           <PackageSection
             title={`${page.heading} in an app`}
-            lead="At 20 pixels, beside real labels. Switch the style and the corners to find your look."
+            lead="Switch the style and the corners to find your look."
           >
-            <IconScene
-              title={scene.title}
-              rows={scene.rows.map((row) => {
-                const icon = byName.get(row.icon)!
-                return { ...row, art: icon.art, sharp: icon.sharp }
-              })}
-            />
+            <LiveScene page={page} all={all} />
             <p className="mt-4 text-center text-sm text-balance text-muted-foreground">
               More about the{" "}
               <Link
@@ -330,7 +314,7 @@ export default async function Page({ params }: Props) {
         <section className={`${ICON_PAGE_CONTAINER} pt-16 lg:pt-20`}>
           <SectionHead title="More categories" />
           <div className="mt-8">
-            <CategoryChips categories={others} />
+            <CategoryLinks categories={others} hub />
           </div>
         </section>
       </main>

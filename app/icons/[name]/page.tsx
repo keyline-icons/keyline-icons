@@ -613,7 +613,7 @@ export default async function Page({
             page that does not exist, so the section's links sit under the
             list.
           */}
-          <FaqSection items={faq} align="left" className="border-t pt-12">
+          <FaqSection items={faq} className="border-t pt-12">
             Questions about the whole set are answered on{" "}
             <Link href="/">the home page</Link>, and the install guide covers{" "}
             <Link href="/install">

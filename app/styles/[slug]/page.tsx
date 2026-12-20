@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 
-import { CategoryChips } from "@/components/category-chips"
+import { CategoryCard, CategoryLinks } from "@/components/category-links"
 import { CodeBlock } from "@/components/code-block"
-import { Glyph } from "@/components/glyph"
+import { LiveScene } from "@/components/scenes"
 import {
   ICON_LINK_GRID,
   ICON_PAGE_CONTAINER,
@@ -66,10 +66,23 @@ export function generateStaticParams() {
 }
 
 /**
- * How many drawings each shelf lends the grid: enough that every subject in
- * the set shows up in the style, few enough that the page stays a page.
+ * The screen the page opens on, per style. Two-tone's plates want furniture
+ * and duotone's grey bodies want food: both have large drawings with an inside.
  */
-const PER_SHELF = 4
+const OPENS_ON: Partial<Record<StylePage["style"], string>> = {
+  "two-tone": "Home",
+  duotone: "Food & Drink",
+}
+
+/** Six more screens drawn in the style, each leading to its category. */
+const AT_WORK = [
+  "Devices",
+  "Education",
+  "Transport",
+  "Maps",
+  "Tools",
+  "Weather",
+]
 
 /**
  * The one drawing shown in all four styles, and the one the React example
@@ -138,7 +151,7 @@ export default async function Page({ params }: Props) {
     /opacity=/.test(icon.art[page.style]!.body)
   )
   const picked = CATEGORY_PAGES.flatMap((shelf) =>
-    categorySamples(categoryIcons(shelf, showing), PER_SHELF)
+    categorySamples(categoryIcons(shelf, showing), 1)
   )
   // Whole rows at the desktop's eight to a row: the two left over sat alone at
   // the left edge, above a centred button.
@@ -154,6 +167,11 @@ export default async function Page({ params }: Props) {
       sample: sample ?? categorySamples(list, 1)[0]!,
     }
   })
+
+  const opening = shelves.find((shelf) => shelf.label === OPENS_ON[page.style])
+  const atWork = AT_WORK.flatMap((label) =>
+    shelves.filter((shelf) => shelf.label === label)
+  )
 
   const twoTone = stylePageOf("two-tone")!
   const duotone = stylePageOf("duotone")!
@@ -196,49 +214,38 @@ export default async function Page({ params }: Props) {
         </Breadcrumb>
 
         {/* The style's own sentence, the one its card on the landing page
-            prints under the same name, then what is here. */}
+            prints under the same name. */}
         <PackageHero
-          mark={
-            specimen && (
-              <Glyph art={specimen.art[page.style]!} size={32} stroke={2} />
-            )
-          }
-          title={page.heading}
-          tail="for React and Figma"
-          lead={
-            `${STYLE_BLURBS[page.style]} ` +
-            (drawn.length === all.length
-              ? `All ${count} icons come`
-              : `${count} of the ${all.length.toLocaleString("en-US")} icons come`) +
-            ` in ${page.phrase}, rounded or sharp, free under the ${SET_LICENSE} licence.`
-          }
+          title={`${count} free ${page.phrase} icons`}
+          lead={`${STYLE_BLURBS[page.style]} Rounded or sharp, for React, Figma and SVG, free under the ${SET_LICENSE} licence.`}
         >
           <Button
             size="lg"
             render={<Link href={browse} />}
             nativeButton={false}
           >
-            Browse all {count} in {page.phrase}
+            Browse all {page.phrase} icons
           </Button>
         </PackageHero>
 
         <div className={ICON_PAGE_CONTAINER}>
-          <div className={ICON_LINK_GRID}>
+          {opening && (
+            <div className="mx-auto max-w-3xl">
+              <LiveScene page={opening} all={all} initial={page.style} />
+            </div>
+          )}
+
+          {/* One from each category. All of them is the grid's job, and 160
+              of them here was a wall. */}
+          <div
+            className={cn(
+              ICON_LINK_GRID,
+              "mt-10 max-sm:[&>*:nth-child(n+13)]:hidden"
+            )}
+          >
             {samples.map((icon) => (
               <IconLink key={icon.name} icon={icon} style={page.style} />
             ))}
-          </div>
-          {/* The tiles are a few from each category, so the way to the rest
-              sits where they run out. */}
-          <div className="mt-6 flex justify-center">
-            <Button
-              size="lg"
-              variant="secondary"
-              render={<Link href={browse} />}
-              nativeButton={false}
-            >
-              Browse all {count} in {page.phrase}
-            </Button>
           </div>
         </div>
 
@@ -317,12 +324,23 @@ export default async function Page({ params }: Props) {
 
         {/*
           Every shelf, so the style page leads into the subjects as the
-          category pages lead into each other.
+          category pages lead into each other: six as their own app screens,
+          the rest as links.
         */}
         <section className={`${ICON_PAGE_CONTAINER} pt-16 lg:pt-20`}>
-          <SectionHead title="Every category" />
-          <div className="mt-8">
-            <CategoryChips categories={shelves} style={page.style} />
+          <SectionHead title={`${page.heading} by category`} />
+          <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-7 sm:gap-x-4 sm:gap-y-9 lg:grid-cols-3">
+            {atWork.map((shelf) => (
+              <li key={shelf.slug}>
+                <CategoryCard category={shelf} all={all} style={page.style} />
+              </li>
+            ))}
+          </ul>
+          <div className="mt-10">
+            <CategoryLinks
+              categories={shelves.filter((shelf) => !atWork.includes(shelf))}
+              style={page.style}
+            />
           </div>
         </section>
       </main>

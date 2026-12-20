@@ -1,8 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 
-import { Glyph } from "@/components/glyph"
-import { GridSquares } from "@/components/icons"
+import { CategoryCard } from "@/components/category-links"
 import { JsonLd } from "@/components/json-ld"
 import { PackageHero } from "@/components/package-page"
 import { SiteFooter } from "@/components/site-footer"
@@ -23,7 +22,6 @@ import {
   categoryIcons,
   categorySamples,
 } from "@/lib/icon-categories"
-import { stylesOf } from "@/lib/icon-pages"
 import { loadIcons } from "@/lib/icons"
 import { pageJsonLd, pageMetadata } from "@/lib/seo"
 
@@ -50,7 +48,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * The shelves, each as a card that links its page: the hub the category
+ * The shelves, each as its own app screen over its name: the hub the category
  * pages hang from, and the one place a reader can see them all side by side
  * outside the grid's rail.
  */
@@ -87,49 +85,23 @@ export default async function Page() {
         </Breadcrumb>
 
         <PackageHero
-          mark={<GridSquares />}
-          title={`${all.length.toLocaleString("en-US")} free icons`}
-          tail="by category"
-          lead={`Pick one of ${list.length} categories to see its icons in an app, which one fits which job, and the code to use them.`}
+          title={`${all.length.toLocaleString("en-US")} free icons by category`}
+          lead="Open one to see its icons at work, which one fits which job, and the code to use them."
         />
 
         <ul
-          className={`${ICON_PAGE_CONTAINER} grid gap-3 sm:grid-cols-2 lg:grid-cols-3`}
+          className={`${ICON_PAGE_CONTAINER} grid grid-cols-2 gap-x-3 gap-y-7 sm:gap-x-4 sm:gap-y-9 lg:grid-cols-3`}
         >
           {list.map(({ page, icons }) => (
             <li key={page.slug}>
-              <Link
-                href={categoryHref(page)}
-                className="flex h-full flex-col gap-4 rounded-lg bg-muted p-4 transition-colors hover:bg-muted-hover"
-              >
-                {/* A sample of the shelf rather than one emblem: the card
-                    should show what is on it, the way the rail's glyph does
-                    at a smaller size. */}
-                <span
-                  aria-hidden="true"
-                  className="flex items-center gap-3 text-foreground"
-                >
-                  {categorySamples(icons, 6).map((icon) => (
-                    <Glyph
-                      key={icon.name}
-                      art={icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!}
-                      size={24}
-                      stroke={2}
-                    />
-                  ))}
-                </span>
-                <span className="flex flex-col gap-1">
-                  <span className="flex items-baseline justify-between gap-3">
-                    <span className="font-medium">{page.heading}</span>
-                    <span className="text-sm text-muted-foreground tabular-nums">
-                      {icons.length.toLocaleString("en-US")}
-                    </span>
-                  </span>
-                  <span className="line-clamp-2 text-sm text-muted-foreground">
-                    {page.blurb}
-                  </span>
-                </span>
-              </Link>
+              <CategoryCard
+                category={{
+                  ...page,
+                  count: icons.length,
+                  sample: categorySamples(icons, 1)[0]!,
+                }}
+                all={all}
+              />
             </li>
           ))}
         </ul>

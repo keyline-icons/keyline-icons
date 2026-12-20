@@ -67,40 +67,29 @@ export function Faq({ items }: { items: readonly FaqEntry[] }) {
  * The whole section, heading included, for every page but `/install`, whose
  * sections carry a mark and an entry in its side list.
  *
- * 768px wide everywhere. Centred under a centred page; `align="left"` is for
- * the icon pages, whose headings all sit on the left. It was centred there too
- * until 20 Dec 2026, on the thought that the same block should look the same
- * everywhere, and one centred heading under three left ones is what Zafar
- * noticed instead.
+ * Centred at 768px on all of them, the icon pages too, where the headings above
+ * it sit on the left: it closes the page, and looking the same everywhere is
+ * the point of it.
  */
 export function FaqSection({
   items,
-  align = "center",
   className,
   children,
 }: {
   items: readonly FaqEntry[]
-  align?: "center" | "left"
   className?: string
   /** A line of links under the list, since an answer cannot carry one. */
   children?: ReactNode
 }) {
-  const left = align === "left"
-
   return (
     <section className={className}>
-      {left ? (
-        <h2 className="text-xl font-semibold tracking-tight">FAQ</h2>
-      ) : (
-        <SectionHead title="FAQ" />
-      )}
-      <div className={cn("max-w-3xl", left ? "mt-6" : "mx-auto mt-8")}>
+      <SectionHead title="FAQ" />
+      <div className="mx-auto mt-8 max-w-3xl">
         <Faq items={items} />
         {children && (
           <p
             className={cn(
-              "mt-6 text-sm text-balance text-muted-foreground",
-              !left && "text-center",
+              "mt-6 text-center text-sm text-balance text-muted-foreground",
               "[&_a]:underline [&_a]:underline-offset-2 [&_a]:transition-colors [&_a:hover]:text-foreground"
             )}
           >

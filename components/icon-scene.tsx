@@ -8,12 +8,10 @@ import {
   STYLES,
   artOf,
   type Corners,
+  type IconArt,
   type Style,
 } from "@/components/glyph"
-import { PhoneToggleFace } from "@/components/phone-toggle"
 import { Segmented, SegmentedItem } from "@/components/segmented"
-import type { IconSceneRow } from "@/lib/icon-choices"
-import type { Icon } from "@/lib/icons"
 
 const STYLE_LABELS: Record<Style, string> = {
   stroke: "Stroke",
@@ -22,90 +20,105 @@ const STYLE_LABELS: Record<Style, string> = {
   fill: "Fill",
 }
 
-export type SceneRow = IconSceneRow & Pick<Icon, "art" | "sharp">
+type Look = {
+  style: Style
+  corners: Corners
+  icons: Readonly<Record<string, IconArt>>
+}
+
+const LookContext = React.createContext<Look | null>(null)
+
+/** One icon on the stage, drawn in whatever the switches say. */
+export function SceneIcon({
+  name,
+  size,
+  className,
+  on,
+}: {
+  name: string
+  size: number
+  className?: string
+  on?: boolean
+}) {
+  const look = React.useContext(LookContext)!
+  const icon = look.icons[name]!
+  return (
+    <Glyph
+      art={
+        artOf(icon, on ? "fill" : look.style, look.corners) ?? icon.art.stroke!
+      }
+      size={size}
+      stroke={2}
+      className={className}
+    />
+  )
+}
 
 /**
- * A category's icons doing their job: one app panel, at the size and beside the
- * words they would have in a product, with the style and the corners on a
- * switch.
+ * A category's app mock-up under a style and a corner switch.
  *
- * A wall of tiles shows what is drawn and not how it looks in use. One panel
- * with a switch rather than a panel per style side by side: there are eight
- * looks, and the same rows changing under the eye compares them better than
- * eight copies would.
+ * The screen itself comes in drawn, as `children` from the server, so none of
+ * the 41 is in the page's script: only the icons on it are live, and each icon
+ * is sent once however often the screen uses it.
  *
- * The rows are a picture, so nothing in them can be pressed. The links are in
- * the table underneath.
+ * One screen with a switch rather than a screen per style: there are eight
+ * looks, and the same screen changing under the eye compares them better than
+ * eight copies would. It is a picture, so nothing in it can be pressed.
  */
 export function IconScene({
-  title,
-  rows,
+  alt,
+  icons,
+  initial = "stroke",
+  children,
 }: {
-  title: string
-  rows: readonly SceneRow[]
+  alt: string
+  icons: Look["icons"]
+  initial?: Style
+  children: React.ReactNode
 }) {
-  const [style, setStyle] = React.useState<Style>("stroke")
+  const [style, setStyle] = React.useState<Style>(initial)
   const [corners, setCorners] = React.useState<Corners>("regular")
+  const look = React.useMemo(
+    () => ({ style, corners, icons }),
+    [style, corners, icons]
+  )
 
   return (
-    <div className="rounded-lg bg-muted p-2">
-      <div className="rounded-md bg-background p-2">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <Segmented aria-label="Style">
-            {STYLES.map((value) => (
-              <SegmentedItem
-                key={value}
-                active={style === value}
-                onClick={() => setStyle(value)}
-                className="px-2.5 sm:px-3"
-              >
-                {STYLE_LABELS[value]}
-              </SegmentedItem>
-            ))}
-          </Segmented>
-          <Segmented aria-label="Corners">
-            {CORNERS.map((value) => (
-              <SegmentedItem
-                key={value}
-                active={corners === value}
-                onClick={() => setCorners(value)}
-                className="px-2.5 sm:px-3"
-              >
-                {value === "sharp" ? "Sharp" : "Rounded"}
-              </SegmentedItem>
-            ))}
-          </Segmented>
-        </div>
+    <div>
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Segmented aria-label="Style">
+          {STYLES.map((value) => (
+            <SegmentedItem
+              key={value}
+              active={style === value}
+              onClick={() => setStyle(value)}
+              className="px-2.5 sm:px-3"
+            >
+              {STYLE_LABELS[value]}
+            </SegmentedItem>
+          ))}
+        </Segmented>
+        <Segmented aria-label="Corners">
+          {CORNERS.map((value) => (
+            <SegmentedItem
+              key={value}
+              active={corners === value}
+              onClick={() => setCorners(value)}
+              className="px-2.5 sm:px-3"
+            >
+              {value === "sharp" ? "Sharp" : "Rounded"}
+            </SegmentedItem>
+          ))}
+        </Segmented>
+      </div>
+      <div
+        role="img"
+        data-nosnippet=""
 
-        <div className="mt-2 rounded-sm bg-muted px-3 py-6 sm:py-10">
-          <div className="mx-auto max-w-md rounded-lg bg-background p-2 shadow-sm">
-            <p className="px-3 pt-2 pb-2.5 text-sm font-semibold">{title}</p>
-            <ul>
-              {rows.map((row) => (
-                <li
-                  key={row.icon}
-                  className="flex h-11 items-center gap-3 border-t px-3"
-                >
-                  <Glyph
-                    art={artOf(row, style, corners) ?? row.art.stroke!}
-                    size={20}
-                    stroke={2}
-                    className="shrink-0"
-                  />
-                  <span className="min-w-0 flex-1 truncate text-sm">
-                    {row.label}
-                  </span>
-                  {row.value && (
-                    <span className="shrink-0 text-sm text-muted-foreground tabular-nums">
-                      {row.value}
-                    </span>
-                  )}
-                  {row.on !== undefined && <PhoneToggleFace on={row.on} />}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
+        aria-label={alt}
+        className="@container relative mt-4 h-120 overflow-hidden rounded-xl bg-muted"
+      >
+        <LookContext value={look}>{children}</LookContext>
       </div>
     </div>
   )
