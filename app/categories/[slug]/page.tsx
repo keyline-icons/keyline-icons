@@ -3,6 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { ExpoLogo, ReactLogo } from "@/components/brand-logos"
+import { CategoryChips } from "@/components/category-chips"
 import { CodeTabs } from "@/components/code-tabs"
 import { FaqSection } from "@/components/faq"
 import { Glyph } from "@/components/glyph"
@@ -328,23 +329,9 @@ export default async function Page({ params }: Props) {
         */}
         <section className={`${ICON_PAGE_CONTAINER} pt-16 lg:pt-20`}>
           <SectionHead title="More categories" />
-          <ul className="mt-8 flex flex-wrap justify-center gap-2">
-            {others.map((other) => (
-              <li key={other.slug}>
-                <Link
-                  href={categoryHref(other)}
-                  prefetch={false}
-                  className="flex h-9 items-center gap-2 rounded-lg bg-muted px-3 text-sm transition-colors hover:bg-muted-hover"
-                >
-                  <Glyph art={artFor(other.sample)} size={16} stroke={2} />
-                  {other.label}
-                  <span className="text-muted-foreground tabular-nums">
-                    {other.count.toLocaleString("en-US")}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-8">
+            <CategoryChips categories={others} />
+          </div>
         </section>
       </main>
 

@@ -78,9 +78,7 @@ export default async function Page() {
       */}
       <main className={RAIL_PAGE}>
         <header className={`${RAIL_COLUMN} pt-6 pb-16 sm:pb-24`}>
-          <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
-            Changelog
-          </h1>
+          <h1 className="text-4xl font-semibold tracking-tight">Changelog</h1>
           <p className="mt-4 max-w-xl text-lg text-balance text-muted-foreground">
             Releases, new drawings and announcements, newest first.
           </p>

@@ -117,20 +117,20 @@ export default async function Page() {
         <section className={`${CONTAINER} pt-8 lg:pt-14`}>
           {/*
             Wider than the landing hero's `max-w-3xl`, because this title is
-            longer: at 60px it is 1,690px of text, which 768 broke into three
+            longer: at 48px it is 1,350px of text, which 768 broke into three
             lines and the lead under it into three more. 1,024 takes it in two.
+            48 like every centred page but the homepage, which has 60 to itself.
           */}
           <div className="mx-auto max-w-5xl text-center">
             {/*
-              Word for word the `<title>`, as on every other page. Unbalanced
-              from `lg` up so the break falls on the comma, one clause and one
-              ink to a line; balanced, it split "product / teams" to even the
-              lengths. The first clause is 989px, so a narrower `lg` window
-              wraps it the same way balancing would have.
+              Word for word the `<title>`, as on every other page. The second
+              clause is its own line once there is room, as a `PackageHero`'s
+              tail is, so the break falls on the comma and the two inks never
+              share a line.
             */}
-            <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl lg:text-wrap">
+            <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
               Custom icon sets for product teams,{" "}
-              <span className="text-muted-foreground">
+              <span className="text-muted-foreground sm:block">
                 drawn on the Keyline grid
               </span>
             </h1>

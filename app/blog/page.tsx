@@ -344,12 +344,14 @@ export default async function Page({
           />
         )}
 
-        <header className="max-w-2xl pt-6 pb-10">
+        {/* Centred, unlike the posts it leads to: this is a wall of pictures,
+            and a post is a measure of text that reads from its left edge. */}
+        <header className="mx-auto max-w-2xl pt-6 pb-12 text-center">
           {/* The page's place is part of the heading, so the `h1` and the
               title still read the same on page 2 ("Latest updates, page 2
               of 2"): the comma is there for anything reading the text,
               the line break for the eye. */}
-          <h1 className="text-4xl font-semibold tracking-tight">
+          <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
             Latest updates
             {page > 1 && (
               <>

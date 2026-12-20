@@ -776,8 +776,8 @@ const defaultChips = (
  * Zafar, 18 Sep 2026: "titles in changelog should lead with Keyline Icons
  * v*:". Built here rather than typed into `lib/icon-release-topics.json`, so
  * every entry carries it and no title can carry a stale one. The unreleased
- * entry takes the version its work is heading for, which is the version the
- * history file keys its title by; a release without a title is the name and
+ * entry takes the version its work is heading for, once the packages name it,
+ * and is "Next update" before that; a release without a title is the name and
  * version alone.
  */
 export const headline = (version: string, title: string | null | undefined) =>
@@ -1110,7 +1110,13 @@ export function UnreleasedEntry({ data }: { data: ChangelogData }) {
       date={`Since v${unreleased.since}`}
       count={unreleased.count}
       current
-      title={headline(SET_VERSION, unreleased.title)}
+      /* Until the packages are bumped, the version in them is the one already
+         out, and heading new work with it announced 3.9.1 twice over. */
+      title={
+        SET_VERSION === unreleased.since
+          ? "Next update"
+          : headline(SET_VERSION, unreleased.title)
+      }
       summary={
         <p>
           {/*

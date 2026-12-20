@@ -2,14 +2,17 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 
+import { CategoryChips } from "@/components/category-chips"
 import { CodeBlock } from "@/components/code-block"
-import { ArrowRight } from "@/components/icons"
+import { Glyph } from "@/components/glyph"
 import {
   ICON_LINK_GRID,
   ICON_PAGE_CONTAINER,
   IconLink,
 } from "@/components/icon-link"
 import { JsonLd } from "@/components/json-ld"
+import { PackageHero, PackageSection } from "@/components/package-page"
+import { SectionHead } from "@/components/section-head"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import {
@@ -24,7 +27,6 @@ import { Button } from "@/components/ui/button"
 import { STYLE_BLURBS } from "@/lib/home"
 import {
   CATEGORY_PAGES,
-  categoryHref,
   categoryIcons,
   categorySamples,
 } from "@/lib/icon-categories"
@@ -107,11 +109,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 function StyleName({ page, current }: { page: StylePage; current: StylePage }) {
   const name = page.heading.replace(/ icons$/, "")
   return page.slug === current.slug ? (
-    <span className="text-foreground">{name}</span>
+    <span className="whitespace-nowrap text-foreground">{name}</span>
   ) : (
     <Link
       href={styleHref(page)}
-      className="text-foreground underline underline-offset-2"
+      className="whitespace-nowrap text-foreground underline underline-offset-2"
     >
       {name}
     </Link>
@@ -135,13 +137,23 @@ export default async function Page({ params }: Props) {
   const showing = drawn.filter((icon) =>
     /opacity=/.test(icon.art[page.style]!.body)
   )
-  const samples = CATEGORY_PAGES.flatMap((shelf) =>
+  const picked = CATEGORY_PAGES.flatMap((shelf) =>
     categorySamples(categoryIcons(shelf, showing), PER_SHELF)
   )
-  const shelves = CATEGORY_PAGES.map((shelf) => ({
-    ...shelf,
-    count: categoryIcons(shelf, drawn).length,
-  })).filter((shelf) => shelf.count > 0)
+  // Whole rows at the desktop's eight to a row: the two left over sat alone at
+  // the left edge, above a centred button.
+  const samples = picked.slice(0, picked.length - (picked.length % 8))
+  const shelves = CATEGORY_PAGES.flatMap((shelf) => {
+    const list = categoryIcons(shelf, drawn)
+    if (!list.length) return []
+    /* One that shows the style, where the shelf has one. */
+    const [sample] = categorySamples(categoryIcons(shelf, showing), 1)
+    return {
+      ...shelf,
+      count: list.length,
+      sample: sample ?? categorySamples(list, 1)[0]!,
+    }
+  })
 
   const twoTone = stylePageOf("two-tone")!
   const duotone = stylePageOf("duotone")!
@@ -168,10 +180,9 @@ export default async function Page({ params }: Props) {
       />
       <SiteNav />
 
-      {/* The icon page's container, exactly: same box as the bar and grid. */}
-      <main className={`${ICON_PAGE_CONTAINER} pb-16`}>
-        <Breadcrumb className="pt-6">
-          <BreadcrumbList>
+      <main className="pb-20">
+        <Breadcrumb className={`${ICON_PAGE_CONTAINER} pt-6`}>
+          <BreadcrumbList className="justify-center">
             <BreadcrumbItem>
               <BreadcrumbLink render={<Link href="/icons" />}>
                 Icons
@@ -184,34 +195,51 @@ export default async function Page({ params }: Props) {
           </BreadcrumbList>
         </Breadcrumb>
 
-        <header className="flex max-w-3xl flex-col gap-3 pt-5 pb-8">
-          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            {page.heading}
-          </h1>
-          {/* The style's own sentence, the one its card on the landing page
-              prints under the same name. */}
-          <p className="text-lg leading-relaxed text-muted-foreground">
-            {STYLE_BLURBS[page.style]}
-          </p>
-          <p className="text-base leading-relaxed text-muted-foreground">
-            {drawn.length === all.length
-              ? `All ${count} icons in the set come`
-              : `${count} of the ${all.length.toLocaleString("en-US")} icons come`}{" "}
-            in {page.phrase}, rounded or sharp, free under the {SET_LICENSE}{" "}
-            licence. A few from every category are below, each one a link to its
-            SVG, its JSX and the command that installs it.
-          </p>
-          <div className="pt-3">
-            <Button render={<Link href={browse} />} nativeButton={false}>
+        {/* The style's own sentence, the one its card on the landing page
+            prints under the same name, then what is here. */}
+        <PackageHero
+          mark={
+            specimen && (
+              <Glyph art={specimen.art[page.style]!} size={32} stroke={2} />
+            )
+          }
+          title={page.heading}
+          tail="for React and Figma"
+          lead={
+            `${STYLE_BLURBS[page.style]} ` +
+            (drawn.length === all.length
+              ? `All ${count} icons come`
+              : `${count} of the ${all.length.toLocaleString("en-US")} icons come`) +
+            ` in ${page.phrase}, rounded or sharp, free under the ${SET_LICENSE} licence.`
+          }
+        >
+          <Button
+            size="lg"
+            render={<Link href={browse} />}
+            nativeButton={false}
+          >
+            Browse all {count} in {page.phrase}
+          </Button>
+        </PackageHero>
+
+        <div className={ICON_PAGE_CONTAINER}>
+          <div className={ICON_LINK_GRID}>
+            {samples.map((icon) => (
+              <IconLink key={icon.name} icon={icon} style={page.style} />
+            ))}
+          </div>
+          {/* The tiles are a few from each category, so the way to the rest
+              sits where they run out. */}
+          <div className="mt-6 flex justify-center">
+            <Button
+              size="lg"
+              variant="secondary"
+              render={<Link href={browse} />}
+              nativeButton={false}
+            >
               Browse all {count} in {page.phrase}
             </Button>
           </div>
-        </header>
-
-        <div className={ICON_LINK_GRID}>
-          {samples.map((icon) => (
-            <IconLink key={icon.name} icon={icon} style={page.style} />
-          ))}
         </div>
 
         {/*
@@ -219,11 +247,8 @@ export default async function Page({ params }: Props) {
           same thing elsewhere, and in this set they are two drawings, so the
           page says which is which and shows one icon in every style.
         */}
-        <section className="mt-16 border-t pt-12">
-          <h2 className="text-xl font-semibold tracking-tight">
-            Two-tone or duotone
-          </h2>
-          <p className="mt-3 max-w-3xl text-base leading-relaxed text-muted-foreground">
+        <PackageSection title="Two-tone or duotone">
+          <p className="text-center text-base leading-relaxed text-balance text-muted-foreground">
             Both use two colours, and in this set they are two different
             drawings. <StyleName page={twoTone} current={page} /> keeps the 2px
             outline and lays a pale plate behind every closed shape.{" "}
@@ -267,15 +292,19 @@ export default async function Page({ params }: Props) {
               ))}
             </ul>
           )}
-        </section>
+        </PackageSection>
 
-        <section className="mt-16 border-t pt-12">
-          <h2 className="text-xl font-semibold tracking-tight">In React</h2>
-          <p className="mt-3 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            Each style is its own entry point in one package, so the{" "}
-            {page.phrase} drawing is the stroke drawing&apos;s import with one
-            word added. The same drawings come as SVG files, through the CLI, on
-            Iconify and in Figma: the{" "}
+        <PackageSection title="Use them in React">
+          <CodeBlock>
+            {`${installSet("npm")}\n\n` +
+              `import { ${example} } from "${importPath(page.style)}"\n` +
+              `// sharp corners: "${importPath(page.style, "sharp")}"\n\n` +
+              `<${example} />`}
+          </CodeBlock>
+          <p className="mt-6 text-center text-base leading-relaxed text-balance text-muted-foreground">
+            The {page.phrase} drawing is the stroke drawing&apos;s import with
+            one word added. The same drawings come as SVG files, through the
+            command line, on Iconify and in Figma: the{" "}
             <Link
               href="/install"
               className="underline underline-offset-2 hover:text-foreground"
@@ -284,51 +313,18 @@ export default async function Page({ params }: Props) {
             </Link>{" "}
             has each.
           </p>
-          <div className="mt-6">
-            <CodeBlock>
-              {`${installSet("npm")}\n\n` +
-                `import { ${example} } from "${importPath(page.style)}"\n` +
-                `// sharp corners: "${importPath(page.style, "sharp")}"\n\n` +
-                `<${example} />`}
-            </CodeBlock>
-          </div>
-        </section>
+        </PackageSection>
 
         {/*
           Every shelf, so the style page leads into the subjects as the
           category pages lead into each other.
         */}
-        <section className="mt-16 border-t pt-12">
-          <h2 className="text-xl font-semibold tracking-tight">
-            Every category
-          </h2>
-          <ul className="mt-6 flex flex-wrap gap-2">
-            {shelves.map((shelf) => (
-              <li key={shelf.slug}>
-                <Link
-                  href={categoryHref(shelf)}
-                  prefetch={false}
-                  className="flex items-center gap-2 rounded-md bg-muted px-2.5 py-1 text-sm transition-colors hover:bg-muted-hover"
-                >
-                  {shelf.label}
-                  <span className="text-muted-foreground tabular-nums">
-                    {shelf.count.toLocaleString("en-US")}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+        <section className={`${ICON_PAGE_CONTAINER} pt-16 lg:pt-20`}>
+          <SectionHead title="Every category" />
+          <div className="mt-8">
+            <CategoryChips categories={shelves} style={page.style} />
+          </div>
         </section>
-
-        <div className="mt-10">
-          <Link
-            href={browse}
-            className="inline-flex items-center gap-2 text-base text-muted-foreground transition-colors hover:text-foreground"
-          >
-            Browse all {count} in {page.phrase}
-            <ArrowRight className="size-4" />
-          </Link>
-        </div>
       </main>
 
       <SiteFooter />

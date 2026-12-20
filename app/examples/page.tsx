@@ -64,7 +64,7 @@ export default function Page() {
           pages keep their left margin because a measure of text reads from it.
         */}
         <header className="mx-auto max-w-2xl pt-6 pb-12 text-center">
-          <h1 className="text-4xl font-semibold tracking-tight text-balance">
+          <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
             Showcase
           </h1>
           <p className="mt-3 text-pretty text-muted-foreground">

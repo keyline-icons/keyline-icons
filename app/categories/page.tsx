@@ -2,7 +2,9 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 import { Glyph } from "@/components/glyph"
+import { GridSquares } from "@/components/icons"
 import { JsonLd } from "@/components/json-ld"
+import { PackageHero } from "@/components/package-page"
 import { SiteFooter } from "@/components/site-footer"
 import { ICON_PAGE_CONTAINER } from "@/components/icon-link"
 import { SiteNav } from "@/components/site-nav"
@@ -39,9 +41,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const { all, list } = await shelves()
   return pageMetadata({
     path: CATEGORIES_PATH,
-    title: "Free icons by category",
+    // Word for word the `h1`.
+    title: `${all.length.toLocaleString("en-US")} free icons by category`,
     description:
-      `Browse ${all.length.toLocaleString("en-US")} free icons on ${list.length} shelves, ` +
+      `Browse ${all.length.toLocaleString("en-US")} free icons in ${list.length} categories, ` +
       `from arrows and charts to weather and animals. Stroke, two-tone, duotone and fill, rounded or sharp.`,
   })
 }
@@ -68,9 +71,9 @@ export default async function Page() {
       />
       <SiteNav />
 
-      <main className={`${ICON_PAGE_CONTAINER} pb-16`}>
-        <Breadcrumb className="pt-6">
-          <BreadcrumbList>
+      <main className="pb-20">
+        <Breadcrumb className={`${ICON_PAGE_CONTAINER} pt-6`}>
+          <BreadcrumbList className="justify-center">
             <BreadcrumbItem>
               <BreadcrumbLink render={<Link href="/icons" />}>
                 Icons
@@ -83,18 +86,16 @@ export default async function Page() {
           </BreadcrumbList>
         </Breadcrumb>
 
-        <header className="flex max-w-3xl flex-col gap-3 pt-5 pb-8">
-          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Icons by category
-          </h1>
-          <p className="text-lg leading-relaxed text-muted-foreground">
-            {all.length.toLocaleString("en-US")} icons on {list.length} shelves.
-            Each shelf has a page with every drawing on it, and every drawing
-            comes in stroke, two-tone, duotone and fill, rounded or sharp.
-          </p>
-        </header>
+        <PackageHero
+          mark={<GridSquares />}
+          title={`${all.length.toLocaleString("en-US")} free icons`}
+          tail="by category"
+          lead={`Pick one of ${list.length} categories to see its icons in an app, which one fits which job, and the code to use them.`}
+        />
 
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul
+          className={`${ICON_PAGE_CONTAINER} grid gap-3 sm:grid-cols-2 lg:grid-cols-3`}
+        >
           {list.map(({ page, icons }) => (
             <li key={page.slug}>
               <Link

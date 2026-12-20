@@ -109,11 +109,11 @@ export function DashboardShowcase({
       */}
       <div className="mx-auto w-full max-w-[1400px] px-6 py-12">
         {heading && (
-          <header className="mx-auto max-w-2xl text-center">
-            <h1 className="text-4xl font-semibold tracking-tight text-balance">
+          <header className="mx-auto max-w-3xl text-center">
+            <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
               Icons in a shadcn/ui dashboard
             </h1>
-            <p className="mt-3 text-pretty text-muted-foreground">
+            <p className="mx-auto mt-3 max-w-2xl text-pretty text-muted-foreground">
               A sidebar, a data table and three cards, drawn at the 16px they
               actually ship at. Switch the style, the corners or the accent and
               watch the layout hold still.

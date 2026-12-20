@@ -468,7 +468,7 @@ export function MobileShowcase({
             rewriting the result into something worse. "The set, on a phone
             screen" said the same thing with a comma splice doing the work.
           */}
-            <h1 className="text-4xl font-semibold tracking-tight text-balance">
+            <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
               Icons on a phone screen
             </h1>
             {/*
@@ -538,9 +538,7 @@ export function MobileShowcase({
                     >
                       {/* The selected row goes solid, the same way the tab
                         bar inside the phone does. Only stroke needs the
-                        override — duotone and fill are already solid, and a
-                        glyph with no fill drawing falls back to stroke rather
-                        than vanishing. */}
+                        override: duotone and fill are already solid. */}
                       <PhoneIcon
                         name={candidate.tabIcon}
                         className="size-5"
@@ -563,10 +561,8 @@ export function MobileShowcase({
             </div>
 
             <p className="mt-6 border-t pt-4 text-xs leading-relaxed text-muted-foreground">
-              Not every glyph has a duotone or fill drawing. Those fall back to
-              stroke instead of disappearing, so a style switch can never
-              leave a hole in the UI. Corners are not like that: every drawing
-              is cut both ways, so nothing falls back when you square them.
+              Every icon here comes in all four styles, rounded and sharp, so a
+              switch can never leave a hole in the interface.
             </p>
           </aside>
 
