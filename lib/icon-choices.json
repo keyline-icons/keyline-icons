@@ -1,0 +1,773 @@
+{
+  "$comment": "Which icon to use, per category page: a job, the drawing for it, and why it beats the one it is mixed up with. Hand-written, read by lib/icon-choices.ts and checked by pipeline/check-choices.mjs. Names in backticks are drawn and linked.",
+  "choices": {
+    "Actions": [
+      {
+        "job": "A warning",
+        "icon": "triangle-alert",
+        "why": "A triangle says take care. `octagon-alert` is a stop sign, for an error that blocks the way."
+      },
+      {
+        "job": "A verified account",
+        "icon": "badge-check",
+        "why": "The badge belongs to a person or a brand. Keep `shield-check` for something that is safe."
+      },
+      {
+        "job": "Close a panel",
+        "icon": "x",
+        "why": "A cross closes. `ban` tells people they are not allowed."
+      },
+      {
+        "job": "More actions on a card",
+        "icon": "more-horizontal",
+        "why": "Dots in a row suit a card or a toolbar. `more-vertical` fits the end of a table row."
+      },
+      {
+        "job": "Like something",
+        "icon": "heart",
+        "why": "Liking is a feeling. `star` suits a rating, or a favourite to come back to."
+      },
+      {
+        "job": "Filter the results",
+        "icon": "filter",
+        "why": "A funnel lets less through. Pair it with `filter-off`, which clears the filters."
+      }
+    ],
+    "AI": [
+      {
+        "job": "Chat with an assistant",
+        "icon": "bot-message",
+        "why": "A face in a speech bubble invites a question. `sparkles` could be any AI feature."
+      },
+      {
+        "job": "Write or rewrite text",
+        "icon": "pen-sparkles",
+        "why": "The sparkles say AI does the writing. Plain `pen` is for editing by hand."
+      },
+      {
+        "job": "Make an image",
+        "icon": "image-sparkles",
+        "why": "It shows what comes out, which `sparkles` alone does not."
+      },
+      {
+        "job": "Try the answer again",
+        "icon": "refresh-cw-sparkles",
+        "why": "Without the sparkles it is `refresh-cw`, which people read as reload the page."
+      },
+      {
+        "job": "A voice assistant, listening",
+        "icon": "orb-wave",
+        "why": "The wave shows it is live. `mic-sparkles` suits the button that starts it."
+      },
+      {
+        "job": "Turn AI off",
+        "icon": "sparkle-off",
+        "why": "This one covers every AI feature. `bot-off` reads as one assistant on pause."
+      }
+    ],
+    "Arrows": [
+      {
+        "job": "Open in a new tab",
+        "icon": "square-arrow-out-up-right",
+        "why": "The arrow leaves a box. On its own, `arrow-up-right` can also mean growth."
+      },
+      {
+        "job": "Reload the data",
+        "icon": "refresh-cw",
+        "why": "Two arrows chase each other. `rotate-cw` has only one, for turning an image."
+      },
+      {
+        "job": "Sign out",
+        "icon": "log-out",
+        "why": "The arrow leaves the bracket. It goes into it in `log-in`, and the two are easy to swap by mistake."
+      },
+      {
+        "job": "Send to the bottom of a list",
+        "icon": "arrow-down-to-line",
+        "why": "The line is the end of the list. `arrow-down` moves one place."
+      },
+      {
+        "job": "Sort largest first",
+        "icon": "arrow-down-wide-narrow",
+        "why": "Its bars get shorter on the way down. `arrow-down-narrow-wide` starts with the smallest."
+      },
+      {
+        "job": "A reply under a comment",
+        "icon": "corner-down-right",
+        "why": "It hangs off the comment above. `corner-down-left` is the Enter key."
+      }
+    ],
+    "Charts": [
+      {
+        "job": "A change over time",
+        "icon": "chart-line",
+        "why": "One line joins the days. `chart-column` compares things that stand apart."
+      },
+      {
+        "job": "A ranking with long names",
+        "icon": "chart-bar",
+        "why": "Flat bars leave room for the names. `chart-column` stands them upright."
+      },
+      {
+        "job": "Shares of a total",
+        "icon": "chart-pie",
+        "why": "The circle is the whole. When the total changes too, use `chart-column-stacked`."
+      },
+      {
+        "job": "Drop-off at each step",
+        "icon": "chart-funnel",
+        "why": "Each bar is shorter than the last. `filter` is the funnel that narrows a list."
+      },
+      {
+        "job": "Loading",
+        "icon": "loader-circle",
+        "why": "An open ring turns smoothly. `loader` has spokes, which look right turning in steps."
+      },
+      {
+        "job": "Live status",
+        "icon": "activity",
+        "why": "A pulse means it is running now. `trending-up` means the number is growing."
+      }
+    ],
+    "Chevrons & Carets": [
+      {
+        "job": "Open a menu",
+        "icon": "chevron-down",
+        "why": "Two thin strokes stay quiet beside a label. `caret-down` is a closed triangle, so it stands out more."
+      },
+      {
+        "job": "A column you can sort",
+        "icon": "chevrons-up-down",
+        "why": "It points both ways. Once the column is sorted, show `chevron-up` or `chevron-down` alone."
+      },
+      {
+        "job": "Between breadcrumbs",
+        "icon": "chevron-right",
+        "why": "One angle is one level down. `chevrons-right` looks like skipping ahead."
+      },
+      {
+        "job": "Last page",
+        "icon": "chevron-right-to-line",
+        "why": "The bar is the end. Without it, `chevrons-right` could skip any number of pages."
+      },
+      {
+        "job": "Collapse everything",
+        "icon": "chevrons-down-up",
+        "why": "The two angles close in on each other. They open out in `chevrons-up-down`."
+      },
+      {
+        "job": "Highest priority",
+        "icon": "chevrons-up-3",
+        "why": "Three angles are the top level, with `chevrons-up-2` and `chevrons-up-1` below it."
+      }
+    ],
+    "Commerce": [
+      {
+        "job": "The cart in a header",
+        "icon": "shopping-cart",
+        "why": "A cart is still being filled. `shopping-bag` suits the shop itself or a finished order."
+      },
+      {
+        "job": "Add to cart",
+        "icon": "shopping-cart-plus",
+        "why": "The plus puts one more in. `shopping-cart` alone opens what is already there."
+      },
+      {
+        "job": "Out for delivery",
+        "icon": "truck",
+        "why": "The parcel is on the road. `package` is still packed and waiting."
+      },
+      {
+        "job": "Delivered",
+        "icon": "package-check",
+        "why": "The tick is on the parcel, which is what the buyer cares about. `truck-check` suits the driver."
+      },
+      {
+        "job": "A discount code",
+        "icon": "coupon",
+        "why": "A voucher is something to hand over. `badge-percent` marks an item that is already cheaper."
+      },
+      {
+        "job": "Proof of payment",
+        "icon": "receipt",
+        "why": "A till slip comes after paying. `coupon` is money off before it."
+      }
+    ],
+    "Controls": [
+      {
+        "job": "Open the filters",
+        "icon": "sliders-horizontal",
+        "why": "Several faders promise several choices. `slider-horizontal` sets one value."
+      },
+      {
+        "job": "A setting that is on",
+        "icon": "toggle-on",
+        "why": "Swap it for `toggle-off` when the setting is off, so the knob really moves."
+      },
+      {
+        "job": "Drag a row",
+        "icon": "grip-vertical",
+        "why": "Two slim columns of dots fit the edge of a row. `grip` is a square of nine, for a card."
+      },
+      {
+        "job": "A page of preferences",
+        "icon": "toggles",
+        "why": "One switch is on and one is off, so it reads as many settings. `toggle-on` is a single one."
+      },
+      {
+        "job": "Shut down a device",
+        "icon": "power",
+        "why": "The power mark belongs to hardware. `toggle-off` belongs to a setting."
+      },
+      {
+        "job": "Full brightness",
+        "icon": "light-max",
+        "why": "Its rays are long. Put it at the bright end of a slider, with `light-min` at the other."
+      }
+    ],
+    "Devices": [
+      {
+        "job": "Preview on a phone",
+        "icon": "smartphone",
+        "why": "This is the device. `phone` is a handset, for calls."
+      },
+      {
+        "job": "Works on every screen",
+        "icon": "devices",
+        "why": "A desktop, a tablet and a phone share one drawing. `laptop-smartphone` shows only two."
+      },
+      {
+        "job": "End a call",
+        "icon": "phone-off",
+        "why": "The slash hangs up. `phone-missed` is a call nobody answered."
+      },
+      {
+        "job": "Scan a code",
+        "icon": "scan-qr-code",
+        "why": "Its corners frame the code, like a camera. `qr-code` is the code itself, ready to show."
+      },
+      {
+        "job": "View the code",
+        "icon": "code",
+        "why": "Two brackets suit any language. The slash in `code-xml` makes it markup."
+      },
+      {
+        "job": "Connect an app",
+        "icon": "plug",
+        "why": "One plug is ready to go in. `unplug` pulls two ends apart, for disconnecting."
+      }
+    ],
+    "Diagrams": [
+      {
+        "job": "Start or end of a flowchart",
+        "icon": "flow-terminator",
+        "why": "The pill marks both ends. `flow-off-page` means the chart goes on elsewhere."
+      },
+      {
+        "job": "A step done by hand",
+        "icon": "flow-manual-operation",
+        "why": "A trapezoid is work by hand. `flow-manual-input` has a sloped top and means typing."
+      },
+      {
+        "job": "A wait",
+        "icon": "flow-delay",
+        "why": "One round end means a delay. `gate-and` has the same outline with wires on it, for circuits."
+      },
+      {
+        "job": "An automation",
+        "icon": "workflow",
+        "why": "One step leads to the next. `nodes-cycle` comes back round to the start."
+      },
+      {
+        "job": "A subtask",
+        "icon": "diagram-subtask",
+        "why": "The child hangs under its parent. `diagram-predecessor` is the work that has to come first."
+      },
+      {
+        "job": "Every condition must be true",
+        "icon": "gate-and",
+        "why": "All the inputs have to hold. With `gate-or`, one is enough."
+      }
+    ],
+    "Files": [
+      {
+        "job": "Delete",
+        "icon": "bin",
+        "why": "A plain body stays clear when small. `bin-2` has lines down it and needs more room."
+      },
+      {
+        "job": "Put away, not delete",
+        "icon": "archive",
+        "why": "A box can be opened again. `bin` means it is gone."
+      },
+      {
+        "job": "Copy to the clipboard",
+        "icon": "copy",
+        "why": "Two sheets are the mark people know. `clipboard-copy` spells it out where there is room."
+      },
+      {
+        "job": "Attach a file",
+        "icon": "paperclip",
+        "why": "A clip fastens a file to a message. `file-plus` makes a new file."
+      },
+      {
+        "job": "Edit",
+        "icon": "pen",
+        "why": "It edits anything. `pen-line` adds a line to sign or to fill in."
+      },
+      {
+        "job": "Upload a document",
+        "icon": "file-arrow-up",
+        "why": "The page says a document is wanted. `upload` takes any file."
+      }
+    ],
+    "Finance": [
+      {
+        "job": "Pay by card",
+        "icon": "credit-card",
+        "why": "It names the way to pay. `banknote` is cash."
+      },
+      {
+        "job": "Your balance",
+        "icon": "wallet",
+        "why": "A wallet holds money. `wallet-cards` is about the cards saved inside it."
+      },
+      {
+        "job": "Tips and donations",
+        "icon": "hand-coins",
+        "why": "The open hand makes it giving. `coins` alone is an amount."
+      },
+      {
+        "job": "Savings",
+        "icon": "piggy-bank",
+        "why": "A pig is filled a little at a time. `money-bag` is a sum you already have."
+      },
+      {
+        "job": "A frozen card",
+        "icon": "credit-card-off",
+        "why": "The slash blocks the whole card. `credit-card-x` suits one payment that failed."
+      },
+      {
+        "job": "A price",
+        "icon": "dollar-sign",
+        "why": "The bare sign sits well beside a number. `badge-dollar-sign` marks a paid plan."
+      }
+    ],
+    "Git": [
+      {
+        "job": "Waiting for review",
+        "icon": "git-pull-request",
+        "why": "The change is proposed. `git-merge` means it is already in."
+      },
+      {
+        "job": "Not ready for review",
+        "icon": "git-pull-request-draft",
+        "why": "Its dotted line is unfinished. Switch to `git-pull-request` when the work is ready."
+      },
+      {
+        "job": "Closed without merging",
+        "icon": "git-pull-request-closed",
+        "why": "The cross turns the change down. `git-merge` would say it went in."
+      },
+      {
+        "job": "A commit in a list",
+        "icon": "git-commit-vertical",
+        "why": "It joins up with the rows above and below. `git-commit-horizontal` fits a line that runs across."
+      },
+      {
+        "job": "What changed",
+        "icon": "diff",
+        "why": "Plus and minus are lines added and removed. `git-compare` sets two branches side by side."
+      },
+      {
+        "job": "Your own copy of a project",
+        "icon": "git-fork",
+        "why": "A fork lives on its own. `git-branch` stays inside the same project."
+      }
+    ],
+    "Layout": [
+      {
+        "job": "Open the menu",
+        "icon": "menu",
+        "why": "Three plain lines open a menu. `list` has bullets, so it looks like content."
+      },
+      {
+        "job": "A dashboard",
+        "icon": "layout-dashboard",
+        "why": "Its panels differ in size. `grid-squares` has equal tiles, for a gallery."
+      },
+      {
+        "job": "Hide the sidebar",
+        "icon": "panel-left-close",
+        "why": "The chevron shows which way it goes. `panel-left` suits one button that opens and closes it."
+      },
+      {
+        "job": "Filter a list",
+        "icon": "list-filter",
+        "why": "The lines get shorter, so there is less to see. `list-sort` only changes the order."
+      },
+      {
+        "job": "A checklist in progress",
+        "icon": "list-todo",
+        "why": "One box is open and one is ticked. Everything is done in `list-checks`."
+      },
+      {
+        "job": "A panel for details",
+        "icon": "panel-right",
+        "why": "Details usually open on the right. `panel-left` is where people expect the navigation."
+      }
+    ],
+    "Mail": [
+      {
+        "job": "Send, beside a text field",
+        "icon": "send-horizontal",
+        "why": "It points along the field. `send` flies upward, which suits a button of its own."
+      },
+      {
+        "job": "Something new",
+        "icon": "bell-dot",
+        "why": "The dot waits until it is seen. `bell-ring` is happening right now."
+      },
+      {
+        "job": "Snooze",
+        "icon": "bell-z",
+        "why": "The Z means back later. `bell-off` means not at all."
+      },
+      {
+        "job": "Mark as read",
+        "icon": "mail-open",
+        "why": "An opened envelope has been read. `mail` is still sealed."
+      },
+      {
+        "job": "A comment",
+        "icon": "message",
+        "why": "One bubble is one conversation. `messages` is the list of them."
+      },
+      {
+        "job": "The inbox",
+        "icon": "inbox",
+        "why": "A tray holds everything that came in. `mail` is one message."
+      }
+    ],
+    "Maps": [
+      {
+        "job": "An address",
+        "icon": "map-pin",
+        "why": "A pin is one place. `map` is the whole area."
+      },
+      {
+        "job": "Find my location",
+        "icon": "locate",
+        "why": "Switch to `locate-fixed`, with a dot in the middle, once the position is found."
+      },
+      {
+        "job": "Show the way",
+        "icon": "route",
+        "why": "A path leads somewhere. `compass` only tells you which way you face."
+      },
+      {
+        "job": "A company address",
+        "icon": "building",
+        "why": "One block is one office. `buildings` is a city, or a company with several sites."
+      },
+      {
+        "job": "A bank or a court",
+        "icon": "landmark",
+        "why": "Columns mean a public institution. `building` could be any office."
+      },
+      {
+        "job": "Not open yet",
+        "icon": "construction",
+        "why": "A barrier closes the page for now. `traffic-cone` asks people to take care."
+      }
+    ],
+    "Media": [
+      {
+        "job": "Sound off",
+        "icon": "volume-x",
+        "why": "The cross stands clear of the speaker. `volume-off` is struck through, so it matches `mic-off`."
+      },
+      {
+        "job": "Mute yourself",
+        "icon": "mic-off",
+        "why": "This is your voice going out. `volume-x` is the sound coming in."
+      },
+      {
+        "job": "Camera in a call",
+        "icon": "video-2",
+        "why": "A plain camcorder suits a call. The two reels on `video` make it film."
+      },
+      {
+        "job": "Take a photo",
+        "icon": "camera",
+        "why": "The camera takes it. `image` is the photo you already have."
+      },
+      {
+        "job": "Loop one song",
+        "icon": "repeat-1",
+        "why": "The 1 means this track only. `repeat` loops the whole list."
+      },
+      {
+        "job": "Play on a TV",
+        "icon": "cast",
+        "why": "Its waves go to another screen. `airplay` is the one for Apple devices."
+      }
+    ],
+    "Pointers": [
+      {
+        "job": "Click here",
+        "icon": "cursor-click",
+        "why": "The marks around it are the press. `cursor` is only pointing."
+      },
+      {
+        "job": "Select some text",
+        "icon": "cursor-text",
+        "why": "There are lines beside the pointer. `text-cursor` is the I-beam, for where typing goes."
+      },
+      {
+        "job": "Tap on a phone",
+        "icon": "hand-pointer",
+        "why": "A finger means touch. `mouse-pointer` means a mouse."
+      },
+      {
+        "job": "Move around a canvas",
+        "icon": "hand-open",
+        "why": "Swap it for `hand-closed` while the canvas is being dragged."
+      },
+      {
+        "job": "Somebody else's cursor",
+        "icon": "cursor-signal",
+        "why": "The signal makes it live. `cursor` is your own."
+      },
+      {
+        "job": "Select an area",
+        "icon": "cursor-dashed-panel",
+        "why": "The dashed frame is the area being picked. `cursor-window` is a click on a page."
+      }
+    ],
+    "Shapes": [
+      {
+        "job": "Plugins and add-ons",
+        "icon": "puzzle",
+        "why": "A piece fits into something bigger. `shapes` belongs to drawing tools."
+      },
+      {
+        "job": "A step not started",
+        "icon": "circle-dashed",
+        "why": "Nobody has begun it yet. `circle` is an empty choice, such as a radio button."
+      },
+      {
+        "job": "Part of the way",
+        "icon": "circle-progress-half",
+        "why": "Only the ring fills, like a loader. `circle-half` is filled inside, so it can pass for contrast."
+      },
+      {
+        "job": "Join two shapes",
+        "icon": "squares-unite",
+        "why": "One outline goes round both. `squares-intersect` keeps only the overlap."
+      },
+      {
+        "job": "Cut one shape out",
+        "icon": "squares-subtract",
+        "why": "One square takes a bite out of the other. `squares-exclude` removes only the overlap."
+      },
+      {
+        "job": "An empty slot",
+        "icon": "square-dashed",
+        "why": "Dashed edges ask for something to go in. `square` is a finished box."
+      }
+    ],
+    "Text": [
+      {
+        "job": "Add text",
+        "icon": "type",
+        "why": "One T is the text tool. `type-size` has two, for changing the size."
+      },
+      {
+        "job": "A quoted block",
+        "icon": "text-quote",
+        "why": "Lines beside a bar look like the block itself. `quote` is the marks, for a testimonial."
+      },
+      {
+        "job": "Change the language",
+        "icon": "language",
+        "why": "Two scripts mean translation. `globe` is also used for websites and regions."
+      },
+      {
+        "job": "Match upper and lower case",
+        "icon": "case-sensitive",
+        "why": "It shows a big and a small letter. `whole-word` matches the word, whatever its case."
+      },
+      {
+        "job": "Make text bigger",
+        "icon": "a-arrow-up",
+        "why": "The arrow is one step up. `type-size` suits a menu of sizes."
+      },
+      {
+        "job": "A text field",
+        "icon": "input",
+        "why": "A box with a caret is an empty field. `text-cursor` is the caret without the box."
+      }
+    ],
+    "Time": [
+      {
+        "job": "Pick a date",
+        "icon": "calendar-days",
+        "why": "The days are marked, so there is one to choose. `calendar` is the calendar as a whole."
+      },
+      {
+        "job": "Book a time",
+        "icon": "calendar-clock",
+        "why": "It has the day and the hour. `calendar-plus` adds an event."
+      },
+      {
+        "job": "Past activity",
+        "icon": "history",
+        "why": "The arrow turns back. `clock` is the time now, or one still to come."
+      },
+      {
+        "job": "A countdown",
+        "icon": "timer",
+        "why": "A stopwatch counts. `alarm-clock` goes off at a set hour."
+      },
+      {
+        "job": "Please wait",
+        "icon": "hourglass",
+        "why": "Sand promises no exact time. `timer` suggests the seconds will be shown."
+      },
+      {
+        "job": "About to expire",
+        "icon": "clock-fading",
+        "why": "The ring is breaking up, so time is short. `clock-alert` suits something already late."
+      }
+    ],
+    "Transport": [
+      {
+        "job": "Departures",
+        "icon": "plane-takeoff",
+        "why": "It climbs away from the ground. `plane-landing` is arrivals, and `plane` is flights in general."
+      },
+      {
+        "job": "Order a taxi",
+        "icon": "car-taxi",
+        "why": "The sign on the roof means it is for hire. `car` is your own."
+      },
+      {
+        "job": "Charge a car",
+        "icon": "ev-charger",
+        "why": "The post is the place to charge. `car-electric` is the car."
+      },
+      {
+        "job": "A bus stop on a map",
+        "icon": "bus-front",
+        "why": "Seen from the front it fills a small marker. `bus` is the side view, which needs more width."
+      },
+      {
+        "job": "A tram, not a train",
+        "icon": "tram-front",
+        "why": "The arm on its roof meets a wire. `train-front` has no arm."
+      },
+      {
+        "job": "A ferry",
+        "icon": "ship",
+        "why": "A hull with a cabin carries people and goods. `sailboat` is a day out."
+      }
+    ],
+    "Users": [
+      {
+        "job": "Your account",
+        "icon": "user",
+        "why": "One person is you. `users` is a team."
+      },
+      {
+        "job": "Invite somebody",
+        "icon": "user-plus",
+        "why": "It adds one person. `users-plus` adds a group."
+      },
+      {
+        "job": "Account settings",
+        "icon": "user-cog",
+        "why": "The cog is for how the account works. `user-pen` edits the name and the picture."
+      },
+      {
+        "job": "An address book",
+        "icon": "contacts",
+        "why": "A stack of cards is everybody you know. `id-card` is one person."
+      },
+      {
+        "job": "A staff pass",
+        "icon": "id-badge",
+        "why": "It stands upright, with a slot for a lanyard. `id-card` lies flat, like a licence."
+      },
+      {
+        "job": "Accessibility options",
+        "icon": "accessibility",
+        "why": "A figure in a ring covers every need. `wheelchair` is about step-free access."
+      }
+    ],
+    "Weather": [
+      {
+        "job": "Light rain",
+        "icon": "cloud-drizzle",
+        "why": "Its drops are short and fine. Keep `cloud-rain` for a proper shower."
+      },
+      {
+        "job": "Thunder with rain",
+        "icon": "cloud-lightning-rain",
+        "why": "It has the bolt and the drops. `cloud-lightning` is dry, so it suits a storm warning."
+      },
+      {
+        "job": "Sleet or freezing rain",
+        "icon": "cloud-sleet",
+        "why": "Rain and ice fall together here. `cloud-snow` shows a flake and no rain."
+      },
+      {
+        "job": "A hot day",
+        "icon": "thermometer-sun",
+        "why": "The sun stands for heat. `temperature-half` is a plain reading, right for any day."
+      },
+      {
+        "job": "Light and dark theme",
+        "icon": "sun-moon",
+        "why": "Both choices sit in one drawing. `sun` or `moon` alone shows only one of them."
+      },
+      {
+        "job": "Sunset time",
+        "icon": "sunset",
+        "why": "The arrow points down to the horizon. `sun-horizon` has none, so it could be dawn or dusk."
+      }
+    ],
+    "Web": [
+      {
+        "job": "A small home button",
+        "icon": "home-simple",
+        "why": "With no door, nothing closes up when small. `house` has one, for larger sizes."
+      },
+      {
+        "job": "Save for later",
+        "icon": "bookmark",
+        "why": "Fill it in once the page is saved, so the change shows. `bookmark-plus` only ever adds."
+      },
+      {
+        "job": "Share a page",
+        "icon": "share",
+        "why": "One point leads to two others. `share-2` is a single arrow, close to a reply or a forward."
+      },
+      {
+        "job": "Change the region",
+        "icon": "globe",
+        "why": "A wire globe is the web and every country. `earth` shows land, so it reads as the planet."
+      },
+      {
+        "job": "Files not syncing",
+        "icon": "cloud-off",
+        "why": "The files are offline. `wifi-x` means the connection is down."
+      },
+      {
+        "job": "A link in text",
+        "icon": "link-2",
+        "why": "Laid flat, it stays clear when small. `link` is the same chain on a slant."
+      }
+    ]
+  }
+}

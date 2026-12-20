@@ -3,6 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { ArrowLeft } from "@/components/icons"
+import { IconChoices } from "@/components/icon-choices"
 import {
   ICON_LINK_GRID,
   ICON_PAGE_CONTAINER,
@@ -27,6 +28,7 @@ import {
   categoryHref,
   categoryIcons,
 } from "@/lib/icon-categories"
+import { choicesFor } from "@/lib/icon-choices"
 import { iconHref } from "@/lib/icon-pages"
 import { loadIcons } from "@/lib/icons"
 import { pageJsonLd, pageMetadata } from "@/lib/seo"
@@ -84,6 +86,9 @@ export default async function Page({ params }: Props) {
     ...other,
     count: categoryIcons(other, all).length,
   })).filter((other) => other.slug !== page.slug && other.count > 0)
+
+  const choices = choicesFor(page)
+  const choicesTitle = `Which ${page.phrase} icon to use`
 
   // The two styles with pages of their own, linked where the sentence below
   // names them: one link from each shelf, in words that say where it goes.
@@ -163,6 +168,20 @@ export default async function Page({ params }: Props) {
             </Link>
             .
           </p>
+          {/* The advice sits under the wall of icons, which runs to thirty rows
+              on the longest shelf, so nobody would meet it by scrolling. */}
+          {choices.length > 0 && (
+            <p className="text-base leading-relaxed text-muted-foreground">
+              Not sure which one fits?{" "}
+              <a
+                href="#which-to-use"
+                className="underline underline-offset-2 hover:text-foreground"
+              >
+                {choicesTitle}
+              </a>
+              .
+            </p>
+          )}
         </header>
 
         <div className={ICON_LINK_GRID}>
@@ -170,6 +189,15 @@ export default async function Page({ params }: Props) {
             <IconLink key={icon.name} icon={icon} />
           ))}
         </div>
+
+        {choices.length > 0 && (
+          <IconChoices
+            id="which-to-use"
+            title={choicesTitle}
+            choices={choices}
+            all={all}
+          />
+        )}
 
         {/*
           Every other shelf, so each category page links the rest and the hub
