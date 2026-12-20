@@ -1,4 +1,4 @@
-import { Fragment, type CSSProperties, type ReactNode } from "react"
+import type { CSSProperties, ReactNode } from "react"
 
 import { PhoneShell } from "@/components/phone-shell"
 import { cn } from "@/lib/utils"
@@ -227,13 +227,6 @@ export function Face({
   )
 }
 
-/** How far each colour is bent, and what keeps that colour alone. */
-const FRINGE = [
-  [64, "1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"],
-  [54, "0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0"],
-  [44, "0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0"],
-] as const
-
 /**
  * Liquid glass, for a screen whose ground is a photo.
  *
@@ -244,7 +237,6 @@ const FRINGE = [
  */
 export function Glass({
   bend,
-  fringe,
   className,
   children,
 }: {
@@ -254,11 +246,6 @@ export function Glass({
    * where the map runs out. A narrower stage goes without.
    */
   bend?: readonly [map: string, width: number, height: number]
-  /**
-   * Splits the light at the rim into colours, for glass over thin pale lines.
-   * The middle goes dark, so that no line runs through the words.
-   */
-  fringe?: boolean
   className?: string
   children?: ReactNode
 }) {
@@ -287,32 +274,13 @@ export function Glass({
                 preserveAspectRatio="none"
                 result="bend"
               />
-              {fringe ? (
-                <>
-                  {FRINGE.map(([scale, only], k) => (
-                    <Fragment key={scale}>
-                      <feDisplacementMap
-                        in="SourceGraphic"
-                        in2="bend"
-                        scale={scale}
-                        xChannelSelector="R"
-                        yChannelSelector="G"
-                      />
-                      <feColorMatrix values={only} result={`c${k}`} />
-                    </Fragment>
-                  ))}
-                  <feBlend in="c0" in2="c1" mode="screen" result="c3" />
-                  <feBlend in="c3" in2="c2" mode="screen" />
-                </>
-              ) : (
-                <feDisplacementMap
-                  in="SourceGraphic"
-                  in2="bend"
-                  scale="90"
-                  xChannelSelector="R"
-                  yChannelSelector="G"
-                />
-              )}
+              <feDisplacementMap
+                in="SourceGraphic"
+                in2="bend"
+                scale="90"
+                xChannelSelector="R"
+                yChannelSelector="G"
+              />
             </filter>
           </svg>
           <span
@@ -327,11 +295,8 @@ export function Glass({
       <span
         data-glass="body"
         className={cn(
-          "absolute -z-10 rounded-[inherit]",
-          fringe
-            ? "inset-x-5 inset-y-4 bg-[#161618]/90 blur-[9px]"
-            : "bg-[#0b1020]/30 backdrop-blur-[7px] backdrop-saturate-150",
-          !fringe && (bend ? "inset-2.5 blur-[3px]" : "inset-0")
+          "absolute -z-10 rounded-[inherit] bg-[#0b1020]/30 backdrop-blur-[7px] backdrop-saturate-150",
+          bend ? "inset-2.5 blur-[3px]" : "inset-0"
         )}
       />
       <span className="glass-rim" />
