@@ -236,21 +236,23 @@ export function tagsCard({ cells, ...words }: Words & { cells: Cell[] }) {
 }
 
 /**
- * The bottom of a phone: app tiles over a tab bar, the open tab filled and
- * the rest in outline. It runs off the top so the tab bar is large enough to
- * read in a feed.
+ * A phone with one app open and its tab bar brought forward. The phone runs
+ * off the bottom and the bar is drawn past its edges, because at the phone's
+ * own scale the tabs are too small to read in a feed.
  */
 export function phoneCard({
-  tiles,
+  title,
+  rows,
   tabs,
   ...words
-}: Words & { tiles: Cell[]; tabs: Cell[] }) {
+}: Words & {
+  title: string
+  rows: { cell: Cell; label: string; on: boolean }[]
+  tabs: Cell[]
+}) {
   const { ink } = words.tone
-  const width = 424
-  const edge = 12
-  const gap = 20
-  const inner = width - 2 * edge
-  const tile = (inner - 3 * gap) / 2
+  const width = 452
+  const bar = 136
 
   return new ImageResponse(
     <Frame>
@@ -258,62 +260,126 @@ export function phoneCard({
       <div
         style={{
           position: "absolute",
-          top: -80,
+          top: PAD - 16,
           right: PAD + (ART - width) / 2,
           display: "flex",
           flexDirection: "column",
-          justifyContent: "flex-end",
+          alignItems: "center",
           width,
-          height: H - PAD + 80,
-          border: `${edge}px solid ${ink}`,
-          borderRadius: 72,
-          overflow: "hidden",
+          // Past the edge by more than the corner, so only the sides run off.
+          height: H + 100,
+          padding: "20px 26px",
+          border: `14px solid ${ink}`,
+          borderRadius: 80,
+        }}
+      >
+        <div
+          style={{ width: 116, height: 32, borderRadius: 16, background: ink }}
+        />
+        <div
+          style={{
+            alignSelf: "flex-start",
+            margin: "16px 0 16px 8px",
+            color: ink,
+            fontSize: 48,
+            letterSpacing: -1.5,
+          }}
+        >
+          {title}
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 12,
+            width: "100%",
+          }}
+        >
+          {rows.map(({ cell, label, on }) => (
+            <div
+              key={label}
+              style={{
+                display: "flex",
+                alignItems: "center",
+                height: 92,
+                padding: "0 22px 0 18px",
+                borderRadius: 32,
+                background: tint(ink, 0.1),
+                color: ink,
+                fontSize: 34,
+                letterSpacing: -0.5,
+              }}
+            >
+              <img src={drawing(cell, ink, 60)} width={60} height={60} alt="" />
+              <div style={{ flexGrow: 1, marginLeft: 16 }}>{label}</div>
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: on ? "flex-end" : "flex-start",
+                  width: 76,
+                  height: 44,
+                  padding: 5,
+                  borderRadius: 22,
+                  background: on ? ink : tint(ink, 0.35),
+                }}
+              >
+                <div
+                  style={{
+                    width: 34,
+                    height: 34,
+                    borderRadius: 17,
+                    background: "#ffffff",
+                  }}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          right: PAD - 12,
+          bottom: PAD - 12,
+          display: "flex",
+          // A white ring, so the phone's edge stops short of the bar.
+          padding: 12,
+          borderRadius: bar,
+          background: "#ffffff",
         }}
       >
         <div
           style={{
             display: "flex",
-            flexWrap: "wrap",
-            gap,
-            padding: `0 ${gap}px ${gap}px`,
+            alignItems: "center",
+            justifyContent: "space-between",
+            width: ART,
+            height: bar,
+            padding: "0 16px",
+            borderRadius: bar,
+            background: ink,
           }}
         >
-          {tiles.map((cell) => (
+          {tabs.map((cell, i) => (
             <div
               key={cell.icon.name}
               style={{
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                width: tile,
-                height: tile,
-                borderRadius: 40,
-                background: tint(ink, 0.12),
+                width: i ? 124 : 156,
+                height: bar - 32,
+                borderRadius: bar,
+                background: i ? ink : "#ffffff",
               }}
             >
-              <img src={drawing(cell, ink, 96)} width={96} height={96} alt="" />
+              <img
+                src={drawing(cell, i ? "#ffffff" : ink, 72)}
+                width={72}
+                height={72}
+                alt=""
+              />
             </div>
-          ))}
-        </div>
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-around",
-            width: inner,
-            height: 116,
-            padding: "0 16px 8px",
-            borderTop: `4px solid ${tint(ink, 0.12)}`,
-          }}
-        >
-          {tabs.map((cell) => (
-            <img
-              key={cell.icon.name}
-              src={drawing(cell, ink, 60)}
-              width={60}
-              height={60}
-              alt=""
-            />
           ))}
         </div>
       </div>
