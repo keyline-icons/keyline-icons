@@ -108,7 +108,15 @@ export default function Page() {
           >
             the browser
           </Link>
-          .
+          , and{" "}
+          <Link
+            href="/everyday-apps"
+            prefetch={false}
+            className="underline underline-offset-2 transition-colors hover:text-foreground"
+          >
+            your everyday apps
+          </Link>{" "}
+          are drawn with it too.
         </p>
       </main>
       <SiteFooter />

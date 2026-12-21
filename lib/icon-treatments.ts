@@ -2,6 +2,7 @@ import "server-only"
 
 import { createHash } from "node:crypto"
 
+import { appIconNames } from "@/components/apps"
 import { artOf, type Corners, type Style } from "@/components/glyph"
 import { loadIcons } from "@/lib/icons"
 
@@ -98,4 +99,32 @@ export async function treatmentHref(corners: Corners) {
 export async function styleHref(corners: Corners, style: Style) {
   const { version } = await styleFile(corners, style)
   return `${TREATMENT_SEGMENT}/${corners}.${style}.json?v=${version}`
+}
+
+/**
+ * The icons on the everyday apps page in all eight looks, `{ [name]: IconArt }`,
+ * for its switches and the homepage's. Their own file, since the page uses a
+ * tenth of the set.
+ */
+let apps: Promise<{ body: string; version: string }> | undefined
+
+export function appsFile() {
+  apps ??= loadIcons().then((icons) => {
+    const names = new Set(appIconNames())
+    const body = JSON.stringify(
+      Object.fromEntries(
+        icons.flatMap(({ name, art, sharp }) =>
+          names.has(name) ? [[name, { art, sharp }]] : []
+        )
+      )
+    )
+    return { body, version: hashOf(body) }
+  })
+  return apps
+}
+
+/** Where the browser fetches them, on the same terms as a treatment. */
+export async function appsHref() {
+  const { version } = await appsFile()
+  return `${TREATMENT_SEGMENT}/apps.json?v=${version}`
 }

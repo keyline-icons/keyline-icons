@@ -1,9 +1,10 @@
 import { CORNERS, STYLES } from "@/components/glyph"
-import { styleFile, treatmentFile } from "@/lib/icon-treatments"
+import { appsFile, styleFile, treatmentFile } from "@/lib/icon-treatments"
 
 /**
  * The browser's copy of one corner treatment, `regular.json` or `sharp.json`,
- * or of one style in it, `regular.stroke.json`. See `lib/icon-treatments.ts`
+ * or of one style in it, `regular.stroke.json`. `apps.json` is the everyday
+ * apps page's icons in all eight looks. See `lib/icon-treatments.ts`
  * for why they exist.
  *
  * All are built at deploy and nothing else is served here, so a made-up name
@@ -12,10 +13,13 @@ import { styleFile, treatmentFile } from "@/lib/icon-treatments"
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  return CORNERS.flatMap((corners) => [
-    { file: `${corners}.json` },
-    ...STYLES.map((style) => ({ file: `${corners}.${style}.json` })),
-  ])
+  return [
+    { file: "apps.json" },
+    ...CORNERS.flatMap((corners) => [
+      { file: `${corners}.json` },
+      ...STYLES.map((style) => ({ file: `${corners}.${style}.json` })),
+    ]),
+  ]
 }
 
 export async function GET(
@@ -26,13 +30,16 @@ export async function GET(
   const [first, second, ...rest] = file.replace(/\.json$/, "").split(".")
   const corners = CORNERS.find((known) => known === first)
   const style = STYLES.find((known) => known === second)
-  if (!corners || rest.length > 0 || (second && !style)) {
+  const isApps = file === "apps.json"
+  if (!isApps && (!corners || rest.length > 0 || (second && !style))) {
     return new Response(null, { status: 404 })
   }
 
-  const { body } = await (style
-    ? styleFile(corners, style)
-    : treatmentFile(corners))
+  const { body } = await (isApps
+    ? appsFile()
+    : style
+      ? styleFile(corners!, style)
+      : treatmentFile(corners!))
   return new Response(body, {
     headers: {
       "Content-Type": "application/json",

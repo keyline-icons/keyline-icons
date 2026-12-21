@@ -743,8 +743,18 @@ export const SITE_LINKS: readonly SiteLink[] = [
     description: "A full shadcn admin drawn with the set",
     column: "Examples",
   },
-  // The community gallery, third in the menu the demos already share: all
-  // three answer "what does it look like in use", the demos with pages this
+  // Real apps with the set's icons in place of their own, where the two demos
+  // are apps made up for the purpose.
+  {
+    href: "/everyday-apps",
+    label: "Everyday apps",
+    priority: 0.8,
+    group: "Examples",
+    description: "YouTube, ChatGPT, Figma and more with the set's icons",
+    column: "Examples",
+  },
+  // The community gallery, last in the menu the demos already share: all of
+  // them answer "what does it look like in use", the demos with pages this
   // repo builds and this one with screenshots other people send in. Below the
   // demos at 0.7 because its content is theirs rather than ours, and the page
   // is only as good as what has been submitted.

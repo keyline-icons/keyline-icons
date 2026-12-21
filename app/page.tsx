@@ -14,6 +14,7 @@ import { ArrowRight, ArrowUpRight } from "@/components/icons"
 import { Glyph } from "@/components/glyph"
 import { HomeSearch } from "@/components/home-search"
 import { IconWall } from "@/components/icon-wall"
+import { APP_COUNT, AppTeaser, EverydayAppsPreview } from "@/components/apps"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { Button } from "@/components/ui/button"
@@ -39,6 +40,7 @@ import {
   pickFrameworkHintIcons,
   pickStyleSampleIcons,
 } from "@/lib/home"
+import { appsHref } from "@/lib/icon-treatments"
 import { pickMobileIcons } from "@/lib/mobile-demo"
 import { npmDownloads } from "@/lib/npm"
 import { artOf } from "@/components/glyph"
@@ -156,7 +158,11 @@ function find(icons: Icon[], name: string) {
 */
 
 export default async function Page() {
-  const [icons, npm] = await Promise.all([loadIcons(), npmDownloads()])
+  const [icons, npm, appLooks] = await Promise.all([
+    loadIcons(),
+    npmDownloads(),
+    appsHref(),
+  ])
 
   const total = icons.length
   /*
@@ -826,7 +832,37 @@ export default async function Page() {
         </section>
 
         {/*
-          Other people's interfaces, straight after the set's own two: the
+          Apps a visitor already knows by heart, after the two made up for the
+          purpose: here the icons are the only thing that changed. Two screens
+          live, then one app icon folding into the next, because all of them is
+          a page of its own and this one already carries two demos.
+        */}
+        <section className={`${CONTAINER} py-16 lg:py-24`}>
+          <SectionHead
+            title="Your everyday apps"
+            lead={`${APP_COUNT} apps you know by heart, with the set's icons in place of their own.`}
+          />
+
+          <div className="mt-8">
+            <EverydayAppsPreview all={icons} rest={appLooks} />
+          </div>
+
+          <AppTeaser className="mt-12" />
+
+          <div className="mt-4 flex justify-center">
+            <Button
+              variant="ghost"
+              render={<Link href="/everyday-apps" prefetch={false} />}
+              nativeButton={false}
+            >
+              See all {APP_COUNT} apps
+              <ArrowRight data-icon="inline-end" />
+            </Button>
+          </div>
+        </section>
+
+        {/*
+          Other people's interfaces, straight after the set's own: the
           demos say what the set can do, these say someone shipped it, and the
           second claim is the one a set cannot make about itself. Before the
           FAQ for the same reason the demos are: it is still the page making

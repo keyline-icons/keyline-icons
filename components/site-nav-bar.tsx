@@ -10,6 +10,7 @@ import {
   ChevronDown,
   Menu,
   PanelLeft,
+  GridCircles,
   Smartphone,
 } from "@/components/icons"
 
@@ -73,6 +74,7 @@ const MENU_ICONS: Record<
 > = {
   "/demo": PanelLeft,
   "/demo/mobile": Smartphone,
+  "/everyday-apps": GridCircles,
   "/examples": Camera,
 }
 
