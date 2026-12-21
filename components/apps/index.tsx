@@ -16,8 +16,8 @@ import {
   YouTubeLogo,
 } from "@/components/brand-logos"
 import { AppFold } from "@/components/apps/app-fold"
-import { AppRing } from "@/components/apps/app-ring"
-import { AppTile, tileEdge } from "@/components/apps/app-tile"
+import { AppGlass } from "@/components/apps/app-glass"
+import { AppTile } from "@/components/apps/app-tile"
 import { CODEX } from "@/components/apps/codex"
 import type { AppScene } from "@/components/apps/kit"
 import { DESKTOP } from "@/components/apps/desktop"
@@ -137,16 +137,15 @@ function drawer(all: readonly Icon[]) {
   return { icons, screen }
 }
 
-/** Every app's icon on a turning wheel, each a link to its screen on the page. */
+/** Every app's icon behind ribbed glass, each a link to its screen on the page. */
 export function AppLinks({ className }: { className?: string }) {
   return (
-    <AppRing
+    <AppGlass
       className={className}
       links={APPS.map(({ slug, name, Logo }) => ({
         slug,
         name,
         tile: <AppTile slug={slug} Logo={Logo} />,
-        edge: tileEdge(slug),
       }))}
     />
   )

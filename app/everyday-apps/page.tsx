@@ -50,7 +50,7 @@ export default async function Page() {
           are desktop apps, and they need a desktop's room.
         */}
         <div className="mx-auto w-full max-w-360 px-6 lg:px-8">
-          <AppLinks className="mt-9 mb-10" />
+          <AppLinks className="mt-6 mb-10" />
           <EverydayApps all={all} rest={rest} />
 
           <div className="mx-auto mt-20 max-w-3xl">

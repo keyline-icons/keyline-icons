@@ -8,41 +8,28 @@ const PALE = "bg-linear-to-b from-white to-[#e8e8ea]"
 const WHOLE = ["", "size-full"] as const
 
 /**
- * What stands behind each logo on the app's own icon, how much of it the logo
- * takes, and the colour of its edge on the wheel. Read off the App Store on
- * 21 Dec 2026, and the same in either theme because an app's icon is.
+ * What stands behind each logo on the app's own icon, and how much of it the
+ * logo takes. Read off the App Store on 21 Dec 2026, and the same in either
+ * theme because an app's icon is.
  */
-const TILES: Record<
-  string,
-  readonly [tile: string, logo: string, edge: string]
-> = {
-  youtube: [WHITE, "w-[74%]", "#c9c9cf"],
+const TILES: Record<string, readonly [tile: string, logo: string]> = {
+  youtube: [WHITE, "w-[74%]"],
   whatsapp: [
     "bg-linear-to-b from-[#6deb80] to-[#5bd653]",
     "w-[68%] [&_path]:fill-white",
-    "#3f9e3f",
   ],
-  instagram: [...WHOLE, "#a3245f"],
-  "google-maps": [WHITE, "h-[74%]", "#c9c9cf"],
-  booking: [...WHOLE, "#00245c"],
-  photoshop: [...WHOLE, "#1d5b87"],
-  spotify: ["bg-black", "w-[78%]", "#3b3b3e"],
-  telegram: [PALE, "w-[78%]", "#bfbfc5"],
-  camera: [...WHOLE, "#8d8d94"],
-  flighty: [...WHOLE, "#46464d"],
-  figma: [PALE, "h-[62%]", "#bfbfc5"],
-  codex: [...WHOLE, "#46464d"],
-  gmail: [WHITE, "w-[72%]", "#c9c9cf"],
+  instagram: WHOLE,
+  "google-maps": [WHITE, "h-[74%]"],
+  booking: WHOLE,
+  photoshop: WHOLE,
+  spotify: ["bg-black", "w-[78%]"],
+  telegram: [PALE, "w-[78%]"],
+  camera: WHOLE,
+  flighty: WHOLE,
+  figma: [PALE, "h-[62%]"],
+  codex: WHOLE,
+  gmail: [WHITE, "w-[72%]"],
 }
-
-function tileOf(slug: string) {
-  const tile = TILES[slug]
-  if (!tile) throw new Error(`"${slug}" has no tile in app-tile.tsx.`)
-  return tile
-}
-
-/** The colour of the slab the icon is on, seen from the side. */
-export const tileEdge = (slug: string) => tileOf(slug)[2]
 
 /** An app's icon as it stands on a phone. */
 export function AppTile({
@@ -52,7 +39,8 @@ export function AppTile({
   slug: string
   Logo: ComponentType<{ className?: string }>
 }) {
-  const tile = tileOf(slug)
+  const tile = TILES[slug]
+  if (!tile) throw new Error(`"${slug}" has no tile in app-tile.tsx.`)
   return (
     <span className={cn("flex size-full items-center justify-center", tile[0])}>
       <Logo className={tile[1]} />
