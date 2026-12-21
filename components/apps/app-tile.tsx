@@ -24,7 +24,6 @@ const TILES: Record<
   ],
   instagram: [...WHOLE, "#a3245f"],
   "google-maps": [WHITE, "h-[74%]", "#c9c9cf"],
-  chatgpt: [PALE, "w-[74%] text-[#0d0d0d]", "#bfbfc5"],
   booking: [...WHOLE, "#00245c"],
   photoshop: [...WHOLE, "#1d5b87"],
   spotify: ["bg-black", "w-[78%]", "#3b3b3e"],

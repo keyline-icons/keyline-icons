@@ -750,7 +750,7 @@ export const SITE_LINKS: readonly SiteLink[] = [
     label: "Everyday apps",
     priority: 0.8,
     group: "Examples",
-    description: "YouTube, ChatGPT, Figma and more with the set's icons",
+    description: "YouTube, Spotify, Figma and more with the set's icons",
     column: "Examples",
   },
   // The community gallery, last in the menu the demos already share: all of

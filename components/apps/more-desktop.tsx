@@ -1,4 +1,4 @@
-import { FigmaLogo, GmailLogo, OpenAILogo } from "@/components/brand-logos"
+import { FigmaLogo, GmailLogo } from "@/components/brand-logos"
 import {
   type AppScene,
   AppWindow,
@@ -9,161 +9,6 @@ import {
 } from "@/components/apps/kit"
 import type { DrawIcon } from "@/components/scenes/kit"
 import { cn } from "@/lib/utils"
-
-/* ------------------------------------------------------------------ ChatGPT */
-
-const GPT_SIDE = [
-  ["square-pen", "New chat"],
-  ["search", "Search chats"],
-  ["images", "Images"],
-  ["grid-circles", "Apps"],
-  ["square-terminal", "Codex"],
-  ["folder-plus", "Projects"],
-] as const
-
-const GPT_CHATS = [
-  "Two hours in Copenhagen",
-  "Bread that will not rise",
-  "Name ideas for a ferry blog",
-  "Explain tides to a six year old",
-  "Fix my running plan",
-  "Armchair fabric, how much",
-  "Letter to the landlord",
-  "Weeknight soups",
-  "What is a bothy",
-]
-
-const GPT_STOPS = [
-  [
-    "Rosenborg Garden, 25 minutes.",
-    "Five minutes on foot from the station. Walk the lime avenue to the castle and out by the east gate.",
-  ],
-  [
-    "Torvehallerne, 30 minutes.",
-    "Two glass market halls. Get a coffee and an open sandwich, and eat outside.",
-  ],
-  [
-    "The Lakes, 35 minutes.",
-    "Follow the water south. It brings you most of the way back to your platform.",
-  ],
-] as const
-
-function chatgpt(i: DrawIcon) {
-  const quiet = "text-[#5d5d5d] dark:text-[#afafaf]"
-  return (
-    <BrowserWindow bar={browserBar(i, "chatgpt.com")}>
-      <div className="flex h-full bg-white text-sm text-[#0d0d0d] dark:bg-[#212121] dark:text-[#ececec]">
-        <div className="flex w-60 shrink-0 flex-col border-r border-black/5 bg-[#f9f9f9] p-2 min-[90rem]:w-66 dark:border-white/5 dark:bg-[#171717]">
-          <div className="flex h-11 items-center justify-between px-2.5">
-            <OpenAILogo className="size-6" />
-            {i("panel-left", 20, quiet)}
-          </div>
-          <div className="mt-1.5">
-            {GPT_SIDE.map(([icon, label]) => (
-              <span
-                key={label}
-                className="flex h-9 items-center gap-2.5 px-2.5"
-              >
-                {i(icon, 19)}
-                {label}
-              </span>
-            ))}
-          </div>
-          <span
-            className={cn("mt-4 flex h-8 items-center gap-1 px-2.5", quiet)}
-          >
-            Your chats{" "}
-          </span>
-          <div className="min-h-0 flex-1 overflow-hidden">
-            {GPT_CHATS.map((chat, k) => (
-              <span
-                key={chat}
-                className={cn(
-                  "flex h-9 items-center justify-between rounded-lg px-2.5",
-                  !k && "bg-black/6 dark:bg-white/10"
-                )}
-              >
-                <span className="truncate">{chat}</span>
-                {!k && i("more-horizontal", 17, quiet)}
-              </span>
-            ))}
-          </div>
-          <span className="flex h-12 shrink-0 items-center gap-2.5 px-2">
-            <Person name="mara" className="size-7" />
-            <span className="leading-tight">
-              <span className="block">Mara Lind</span>
-              <span className={cn("block text-xs", quiet)}>Plus</span>
-            </span>
-          </span>
-        </div>
-
-        <div className="relative min-w-0 flex-1">
-          <div className="flex h-14 items-center px-4">
-            <span className="mr-auto flex items-center gap-1 text-lg">
-              ChatGPT
-              {i("chevron-down", 17, quiet)}
-            </span>
-            <span className="mr-4 flex items-center gap-1.5">
-              {i("upload", 18)} Share
-            </span>
-            {i("more-horizontal", 20)}
-          </div>
-          <div className="mx-auto w-160 max-w-full px-4 text-[15px] leading-6.5 min-[90rem]:w-184 min-[90rem]:text-base min-[90rem]:leading-7">
-            <span className="ml-auto block w-fit max-w-110 rounded-3xl bg-[#f4f4f4] px-4.5 py-2.5 dark:bg-[#303030]">
-              I have two hours in Copenhagen before my train from Nørreport.
-              What can I see on foot, with a bag?
-            </span>
-            <p className="mt-7">
-              Stay north of the station, where everything is flat and close
-              together:
-            </p>
-            <ol className="mt-3 space-y-2.5">
-              {GPT_STOPS.map(([name, text], k) => (
-                <li key={name} className="flex gap-3">
-                  <span className={quiet}>{k + 1}.</span>
-                  <span>
-                    <strong className="font-semibold">{name}</strong> {text}
-                  </span>
-                </li>
-              ))}
-            </ol>
-            <p className="mt-3 max-[90rem]:hidden">
-              That leaves you half an hour in hand. Lockers are downstairs at
-              the station if the bag gets heavy.
-            </p>
-            <span className={cn("mt-4 flex items-center gap-4", quiet)}>
-              {[
-                "copy",
-                "thumbs-up",
-                "thumbs-down",
-                "upload",
-                "rotate-cw",
-                "more-horizontal",
-              ].map((name) => (
-                <span key={name}>{i(name, 18)}</span>
-              ))}
-            </span>
-          </div>
-          <div className="absolute inset-x-0 bottom-0 pb-2.5 text-center">
-            <span className="mx-auto flex h-14 w-152 max-w-[94%] items-center gap-3 rounded-full border border-black/10 bg-white pr-2.5 pl-4 text-base shadow-[0_4px_12px_rgb(0_0_0/0.06)] min-[90rem]:w-176 dark:border-transparent dark:bg-[#303030]">
-              {i("plus", 21)}
-              <span className={cn("flex-1 text-left", quiet)}>
-                Ask anything
-              </span>
-              {i("mic", 20)}
-              <span className="flex size-9 items-center justify-center rounded-full bg-[#0d0d0d] text-white dark:bg-white dark:text-[#0d0d0d]">
-                {i("audio-lines", 19)}
-              </span>
-            </span>
-            <span className={cn("mt-2 block text-xs", quiet)}>
-              ChatGPT can make mistakes. Check important info.
-            </span>
-          </div>
-        </div>
-      </div>
-    </BrowserWindow>
-  )
-}
 
 /* -------------------------------------------------------------------- Figma */
 
@@ -934,11 +779,6 @@ function gmail(i: DrawIcon) {
 }
 
 export const MORE_DESKTOP = {
-  chatgpt: {
-    alt: "A ChatGPT conversation about two hours in Copenhagen",
-    draw: chatgpt,
-    frame: (i) => browserBar(i, ""),
-  },
   figma: {
     alt: "A Figma file with two screens of a ferry ticket app",
     draw: figma,

@@ -955,8 +955,7 @@ export function TelegramLogo(props: LogoProps) {
 }
 
 /**
- * Codex wears OpenAI's own mark, as ChatGPT does. The two stand in one row on
- * the everyday apps page, so this one is the mark in white on black.
+ * Codex wears OpenAI's own mark, in white on black, as its app's icon does.
  */
 export function CodexLogo(props: LogoProps) {
   return (

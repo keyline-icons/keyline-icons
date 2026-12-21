@@ -21,7 +21,7 @@ export const metadata: Metadata = pageMetadata({
   // The `h1`, less the set's name, which the title template adds.
   title: "Your everyday apps",
   description:
-    `YouTube, WhatsApp, ChatGPT, Figma and ${APP_COUNT - 4} more apps, rebuilt with every ` +
+    `YouTube, WhatsApp, Spotify, Figma and ${APP_COUNT - 4} more apps, rebuilt with every ` +
     `icon swapped for one from ${SET_TITLE}. Switch the style and compare.`,
 })
 
