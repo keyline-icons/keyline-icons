@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises"
+import path from "node:path"
+
 import { ImageResponse } from "next/og"
 
 import { BrandMarkFlat } from "@/components/brand-mark"
@@ -271,6 +274,33 @@ export function linkCard({ cells, ...words }: Words & { cells: Cell[] }) {
           </div>
         ))}
       </div>
+    </Frame>,
+    LINK_CARD_SIZE
+  )
+}
+
+/**
+ * The same card with one picture where the drawings go, for a page that is
+ * about whole apps. It runs off the top, right and bottom, on white, behind
+ * the words. The file under `public/` is cut at the size it is shown, since
+ * Satori's own shrinking leaves small text ragged.
+ */
+export async function pictureCard({
+  picture,
+  ...words
+}: Words & { picture: { src: string; width: number } }) {
+  const file = await readFile(path.join(process.cwd(), "public", picture.src))
+
+  return new ImageResponse(
+    <Frame>
+      <img
+        src={`data:image/png;base64,${file.toString("base64")}`}
+        width={picture.width}
+        height={H}
+        style={{ position: "absolute", top: 0, right: 0 }}
+        alt=""
+      />
+      <Words {...words} />
     </Frame>,
     LINK_CARD_SIZE
   )
