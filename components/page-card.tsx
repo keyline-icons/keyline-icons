@@ -19,8 +19,8 @@ import {
 /**
  * Link cards for the package and comparison pages.
  *
- * All nine first went out on `linkCard` with the same camera, calendar and
- * house, so a link to one looked like a link to any other. The house look
+ * All eleven first went out on `linkCard`, nine with the same camera, calendar
+ * and house, so a link to one looked like a link to any other. The house look
  * stays (white, the mark, the words on the left, see `link-card.tsx`); what
  * stands on the right is the page's own subject.
  */
@@ -314,6 +314,175 @@ export function phoneCard({
               height={60}
               alt=""
             />
+          ))}
+        </div>
+      </div>
+    </Frame>,
+    LINK_CARD_SIZE
+  )
+}
+
+/** A question and the agent's answer, the drawing it picked in full colour. */
+export function chatCard({
+  ask,
+  answer,
+  agent,
+  found,
+  ...words
+}: Words & { ask: string; answer: string; agent: Cell; found: Cell[] }) {
+  const { ink } = words.tone
+  const pad = 40
+  const gap = 16
+  const tile = (ART - 2 * pad - gap * (found.length - 1)) / found.length
+
+  return new ImageResponse(
+    <Frame>
+      <Words {...words} />
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          width: ART,
+          height: TALL,
+        }}
+      >
+        <div
+          style={{
+            alignSelf: "flex-end",
+            padding: "26px 44px 30px",
+            borderRadius: "48px 48px 12px 48px",
+            background: ink,
+            color: "#ffffff",
+            fontSize: 52,
+            letterSpacing: -1,
+          }}
+        >
+          {ask}
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 40,
+            padding: pad,
+            borderRadius: "48px 48px 48px 12px",
+            background: tint(ink, 0.1),
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 20,
+              color: ink,
+              fontSize: 52,
+              letterSpacing: -1,
+            }}
+          >
+            <img src={drawing(agent, ink, 84)} width={84} height={84} alt="" />
+            {answer}
+          </div>
+          <div style={{ display: "flex", gap }}>
+            {found.map((cell, i) => (
+              <div
+                key={cell.icon.name}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  width: tile,
+                  height: tile,
+                  borderRadius: 30,
+                  background: i ? "#ffffff" : ink,
+                }}
+              >
+                <img
+                  src={drawing(cell, i ? ink : "#ffffff", 80)}
+                  width={80}
+                  height={80}
+                  alt=""
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </Frame>,
+    LINK_CARD_SIZE
+  )
+}
+
+/** A terminal: the command, a row to an entry, and the files it wrote. */
+export function terminalCard({
+  command,
+  files,
+  ...words
+}: Words & { command: string[]; files: Cell[] }) {
+  return new ImageResponse(
+    <Frame>
+      <Words {...words} />
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          width: ART,
+          height: TALL,
+          padding: 44,
+          borderRadius: 48,
+          background: words.tone.ink,
+          color: "#ffffff",
+        }}
+      >
+        <div style={{ display: "flex", gap: 14 }}>
+          {[0, 1, 2].map((dot) => (
+            <div
+              key={dot}
+              style={{
+                width: 22,
+                height: 22,
+                borderRadius: 11,
+                background: "#ffffff",
+                opacity: 0.4,
+              }}
+            />
+          ))}
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            fontSize: 46,
+            letterSpacing: -1,
+            lineHeight: 1.3,
+          }}
+        >
+          {command.map((line) => (
+            <div key={line}>{line}</div>
+          ))}
+        </div>
+        <div style={{ display: "flex", justifyContent: "space-between" }}>
+          {files.map((cell) => (
+            <div
+              key={cell.icon.name}
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                gap: 18,
+              }}
+            >
+              <img
+                src={drawing(cell, "#ffffff", 120)}
+                width={120}
+                height={120}
+                alt=""
+              />
+              <div style={{ fontSize: 30, opacity: 0.7 }}>
+                {`${cell.icon.name}.svg`}
+              </div>
+            </div>
           ))}
         </div>
       </div>
