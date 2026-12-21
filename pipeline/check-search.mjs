@@ -322,6 +322,9 @@ const FINDS = [
   ["cc", "captions-sparkles", "missed until 22 Sep 2026: only the plain one carried the letters"],
   ["cc", "subtitles-sparkles", "and its sibling, same"],
   ["revert", "rotate-ccw", "reached none of the four rotate drawings until 3.9.0; undo and redo reached one each"],
+  ["about", "user", "an About page is about someone, and only the info signs answered"],
+  ["about", "circle-user", "and the boxed copies, which read their words off `user`"],
+  ["about", "id-card", "same page, the card with the face on it"],
 
   // The plural, which is what the category rail is written in and what every
   // other set answers. `arrows` matched `git-compare-arrows` and nothing else:
