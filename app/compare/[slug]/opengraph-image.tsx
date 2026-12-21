@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation"
+
 import {
   KEYLINE,
   LINK_CARD_SIZE,
@@ -132,7 +134,10 @@ export default async function Image({
 }: {
   params: Promise<{ slug: string }>
 }) {
-  const rival = findRival((await params).slug)!
+  const rival = findRival((await params).slug)
+
+  if (!rival) notFound()
+
   const { tail, rows } = CARDS[rival.slug]!
 
   return versusCard({
