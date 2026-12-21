@@ -1,5 +1,9 @@
+import { readFile } from "node:fs/promises"
+import path from "node:path"
+
 import { ImageResponse } from "next/og"
 
+import { BrandMarkFlat } from "@/components/brand-mark"
 import {
   ART,
   drawing,
@@ -87,6 +91,94 @@ export function rowsCard({
             </div>
           </div>
         ))}
+      </div>
+    </Frame>,
+    LINK_CARD_SIZE
+  )
+}
+
+/**
+ * This set's mark and another's, tile to tile, over rows of our drawings. The
+ * other logo is the file the comparison page shows, in its own colours: the
+ * two marks are what a reader of a feed recognises before any word.
+ */
+export async function versusCard({
+  logo,
+  rows,
+  ...words
+}: Words & { logo: string; rows: Cell[][] }) {
+  const file = await readFile(path.join(process.cwd(), "public", logo))
+  const tile = 216
+  const mark = 116
+  const px = 100
+  const box = {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    width: tile,
+    height: tile,
+    borderRadius: 52,
+    background: "#f4f4f5",
+  }
+
+  return new ImageResponse(
+    <Frame>
+      <Words {...words} />
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          width: ART,
+          height: TALL,
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            // In line with the outer edges of the drawings underneath.
+            padding: `0 ${(ART / 4 - px) / 2}px`,
+          }}
+        >
+          <div style={box}>
+            <BrandMarkFlat size={mark} color={words.tone.ink} />
+          </div>
+          <div style={{ fontSize: 44, color: MUTED }}>vs</div>
+          <div style={box}>
+            <img
+              src={`data:image/svg+xml;base64,${file.toString("base64")}`}
+              width={mark}
+              height={mark}
+              style={{ objectFit: "contain" }}
+              alt=""
+            />
+          </div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
+          {rows.map((row, r) => (
+            <div key={r} style={{ display: "flex" }}>
+              {row.map((cell, c) => (
+                <div
+                  key={c}
+                  style={{
+                    display: "flex",
+                    justifyContent: "center",
+                    width: ART / row.length,
+                  }}
+                >
+                  <img
+                    src={drawing(cell, words.tone.ink, px)}
+                    width={px}
+                    height={px}
+                    alt=""
+                  />
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
     </Frame>,
     LINK_CARD_SIZE
