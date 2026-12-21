@@ -169,6 +169,9 @@ export const phoneStatus = (i: DrawIcon) => (
  * page has room for it whole. `zoom` rather than a transform, so the page lays
  * out around the size it is drawn at. With no `status` the bar and the home line
  * both go, as they do in the iPhone's own Camera.
+ *
+ * `isolate` keeps the layers inside the phone. Without it the island and the
+ * status bar stack against the page, and slide over the sticky switches.
  */
 export function Handset({
   status,
@@ -180,7 +183,7 @@ export function Handset({
   children: ReactNode
 }) {
   return (
-    <div className="shrink-0 [zoom:0.8] rounded-[3.3rem] shadow-[0_24px_60px_rgb(20_20_22/0.22)] min-[90rem]:[zoom:1]">
+    <div className="isolate shrink-0 [zoom:0.8] rounded-[3.3rem] shadow-[0_24px_60px_rgb(20_20_22/0.22)] min-[90rem]:[zoom:1]">
       <PhoneShell>
         <div
           className={cn(
