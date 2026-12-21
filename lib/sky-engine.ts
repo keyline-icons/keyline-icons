@@ -224,6 +224,7 @@ export function createSky({
   let [styleFrom, styleTo, styleByHand] = [0, 0, false]
   let [light, lightTo, lightAt, lightX, lightY] = [0, 0, 1e9, 0, 0]
   let [last, byHand, gone] = [-1, 0, false]
+  let glowLeft = 0
   let [filling, replay] = [false, false]
   let retry = 0
   let pictures: HTMLCanvasElement[] = []
@@ -325,8 +326,17 @@ export function createSky({
     }
   }
 
+  /** The dust shines as it lands. A style change moves the landing, so what is
+      left of the last one fades from there, or it goes out in a single frame. */
+  const glowAt = (t: number) =>
+    Math.max(
+      Math.exp(-Math.abs(t - Math.max(styledAt + 0.95, drawnAt + 1)) * 3.2),
+      glowLeft * Math.exp((styledAt - t) * 3.2)
+    )
+
   const changeStyle = (style: number, t: number) => {
     if (style === styleTo) return
+    glowLeft = glowAt(t)
     // Caught mid-change, the dust leaves from whichever style it is nearer.
     if (t - styledAt >= STYLE_CHANGE / 2) styleFrom = styleTo
     styleTo = style
@@ -752,9 +762,7 @@ export function createSky({
       styleFrom,
       styleTo,
       styled: clamp((t - styledAt) / STYLE_CHANGE),
-      flash: Math.exp(
-        -Math.abs(t - Math.max(styledAt + 0.95, drawnAt + 1)) * 3.2
-      ),
+      flash: glowAt(t),
       paper,
       quiet,
       light: (paper ? INKS : LIGHTS)[light],
