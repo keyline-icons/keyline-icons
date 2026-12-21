@@ -1,26 +1,29 @@
 import {
-  inFourStyles,
   KEYLINE,
   LINK_CARD_SIZE,
   LINK_CARD_TYPE,
-  linkCard,
   named,
   SITE_CARD_ALT,
 } from "@/components/link-card"
-import { loadIcons } from "@/lib/icons"
+import { rowsCard } from "@/components/page-card"
+import { loadIcons, STYLES } from "@/lib/icons"
 
-/** The comparisons' card: three of the compared drawings, in all four styles. */
+/** The comparisons' card: one icon every way it is drawn, rounded over sharp. */
 export const alt = SITE_CARD_ALT
 export const size = LINK_CARD_SIZE
 export const contentType = LINK_CARD_TYPE
 
 export default async function Image() {
-  const icons = await loadIcons()
+  const [icon] = named(await loadIcons(), ["image"])
 
-  return linkCard({
+  return rowsCard({
     tone: KEYLINE,
     head: ["Icon sets", "compared"],
     tail: ["four free", "styles"],
-    cells: inFourStyles(named(icons, ["camera", "calendar", "house"])),
+    rows: [false, true].map((sharp) =>
+      STYLES.map((style) => ({ icon: icon!, style, sharp }))
+    ),
+    labels: ["Rounded", "Sharp"],
+    px: 128,
   })
 }

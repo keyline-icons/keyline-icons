@@ -82,7 +82,8 @@ export function releaseTone(version: string): Tone {
 export const styleTone = (style: Style): Tone =>
   TONES[Math.max(0, STYLES.indexOf(style) - 1) % TONES.length]!
 
-export type Cell = { icon: Icon; style: Style }
+/** `sharp` asks for the square-cornered drawing; left out, it is the rounded one. */
+export type Cell = { icon: Icon; style: Style; sharp?: boolean }
 
 /** The drawings with these names, in this order; a name the set has lost drops out. */
 export function named(icons: readonly Icon[], names: readonly string[]) {
@@ -128,8 +129,13 @@ export function inFourStyles(icons: readonly Icon[]): Cell[] {
  * not hand out. Satori has no inline paths, and a data URI has no cascade, so
  * `currentColor` is resolved on the way in.
  */
-function drawing({ icon, style }: Cell, color: string, px: number) {
-  const art = icon.art[style] ?? icon.art.stroke!
+export function drawing(
+  { icon, style, sharp }: Cell,
+  color: string,
+  px: number
+) {
+  const art =
+    (sharp ? icon.sharp?.[style] : icon.art[style]) ?? icon.art.stroke!
   const markup = snippet("svg", icon.name, style, art, {
     size: px,
     stroke: 2,
@@ -139,12 +145,12 @@ function drawing({ icon, style }: Cell, color: string, px: number) {
 }
 
 const W = LINK_CARD_SIZE.width
-const H = LINK_CARD_SIZE.height
-const PAD = 64
+export const H = LINK_CARD_SIZE.height
+export const PAD = 64
 /** The words' column. The drawings get the rest, less a 40px gutter. */
 const TEXT = 440
-const ART = W - 2 * PAD - TEXT - 40
-const MUTED = "#737373"
+export const ART = W - 2 * PAD - TEXT - 40
+export const MUTED = "#737373"
 
 /**
  * The largest size at which the longest line still fits the column. Lines are
@@ -160,7 +166,7 @@ const fit = (lines: readonly string[]) =>
     )
   )
 
-type Words = {
+export type Words = {
   tone: Tone
   /** The headline, a row to an entry, in the page's colour. */
   head: readonly string[]
@@ -170,7 +176,7 @@ type Words = {
   sub?: string
 }
 
-function Words({ tone, head, tail = [], sub }: Words) {
+export function Words({ tone, head, tail = [], sub }: Words) {
   const size = fit([...head, ...tail])
   const row = { fontSize: size, letterSpacing: -2.5, lineHeight: 1.04 }
 
@@ -219,7 +225,7 @@ function Words({ tone, head, tail = [], sub }: Words) {
   )
 }
 
-function Frame({ children }: { children: React.ReactNode }) {
+export function Frame({ children }: { children: React.ReactNode }) {
   return (
     <div
       style={{

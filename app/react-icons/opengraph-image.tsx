@@ -1,15 +1,14 @@
 import {
-  inFourStyles,
   KEYLINE,
   LINK_CARD_SIZE,
   LINK_CARD_TYPE,
-  linkCard,
   named,
   SITE_CARD_ALT,
 } from "@/components/link-card"
-import { loadIcons } from "@/lib/icons"
+import { tagsCard } from "@/components/page-card"
+import { loadIcons, STYLES } from "@/lib/icons"
 
-/** The React page's card: three drawings, each in all four styles. */
+/** The React page's card: four icons beside their tags, one in each style. */
 export const alt = SITE_CARD_ALT
 export const size = LINK_CARD_SIZE
 export const contentType = LINK_CARD_TYPE
@@ -17,10 +16,12 @@ export const contentType = LINK_CARD_TYPE
 export default async function Image() {
   const icons = await loadIcons()
 
-  return linkCard({
+  return tagsCard({
     tone: KEYLINE,
     head: ["React", "icons"],
     tail: ["in four", "styles"],
-    cells: inFourStyles(named(icons, ["camera", "calendar", "house"])),
+    cells: named(icons, ["atom", "blocks", "code", "layers"]).map(
+      (icon, i) => ({ icon, style: STYLES[i]! })
+    ),
   })
 }
