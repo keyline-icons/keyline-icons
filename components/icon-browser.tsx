@@ -59,7 +59,6 @@ import {
   iconHref,
 } from "@/lib/icon-pages"
 import {
-  aliasesFor,
   CATEGORIES,
   categoryOf,
   OTHER_CATEGORY,
@@ -86,7 +85,13 @@ import {
 } from "@/lib/browser-settings"
 import { SEARCH_MIN_LENGTH, SEARCH_SETTLE_MS, track } from "@/lib/analytics"
 import { nearestWord } from "@/lib/did-you-mean"
-import { answers, answersQuery, gridOrder, terms } from "@/lib/icon-search"
+import {
+  answers,
+  answersQuery,
+  gridOrder,
+  haystackOf,
+  terms,
+} from "@/lib/icon-search"
 import {
   NAV_HEIGHT,
   NAV_HEIGHT_NARROW,
@@ -514,10 +519,10 @@ export function IconBrowser({
     const vocabulary = new Map<string, number>()
     for (const icon of icons) {
       if (!artOf(icon, style, corners)) continue
-      const haystack = [icon.name, ...aliasesFor(icon.base)].join(" ")
+      const haystack = haystackOf(icon)
       haystacks.push(haystack)
-      for (const token of haystack.split(/[^a-z0-9]+/)) {
-        if (token) vocabulary.set(token, (vocabulary.get(token) ?? 0) + 1)
+      for (const token of haystack.split(" ")) {
+        vocabulary.set(token, (vocabulary.get(token) ?? 0) + 1)
       }
     }
     return { haystacks, vocabulary }
@@ -565,11 +570,11 @@ export function IconBrowser({
   const matchesElsewhere = React.useMemo(() => {
     if (matches.length > 0) return 0
     const words = terms(query)
-    if (words.length === 0 && category === "all") return 0
+    if (!query.trim() && category === "all") return 0
     return icons.filter((i) => {
       if (artOf(i, style, corners)) return false
       if (category !== "all" && categoryOf(i.base) !== category) return false
-      return answers([i.name, ...aliasesFor(i.base)].join(" "), words)
+      return answersQuery(i, query, words)
     }).length
   }, [icons, query, style, category, corners, matches.length])
 
@@ -630,8 +635,8 @@ export function IconBrowser({
   const hiddenByFilter = React.useMemo(() => {
     if (shown.length > 0) return 0
     if (shape === "all" && category === "all") return 0
+    if (!query.trim()) return 0
     const words = terms(query)
-    if (words.length === 0) return 0
     return icons.filter((i) => {
       if (!artOf(i, style, corners)) return false
       return answersQuery(i, query, words)
@@ -711,8 +716,8 @@ export function IconBrowser({
    * typed this is the chosen order; a search lets the drawing it names lead.
    */
   const ordered = React.useMemo(
-    () => [...shown].sort(gridOrder(query, sort)),
-    [shown, query, sort]
+    () => [...shown].sort(gridOrder(icons, query, sort)),
+    [icons, shown, query, sort]
   )
 
   const pageCount = Math.max(1, Math.ceil(ordered.length / GRID_PAGE_SIZE))

@@ -183,9 +183,9 @@ first and `loader-2` puts `loader-circle` first, read from the `names` map the
 bundle carries, so a designer typing the names they already know gets the
 drawing, and Enter inserts it. Only the exact name ranks above it.
 
-**A style with no matches says so.** Duotone and fill need a fillable region and
-some glyphs have none, so an empty grid is usually coverage rather than a failure.
-The count of names matching in another style is shown instead of nothing.
+**A style with no matches says so.** Every icon has had every style since 1.0.0,
+so this is a guard: were one missing, the count of names matching in another
+style is shown instead of nothing.
 
 **In FigJam an insert is a group, and recolouring means double-clicking into
 it.** `createNodeFromSvg` returns a frame, and a frame is the wrong thing to

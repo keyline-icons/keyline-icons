@@ -143,6 +143,29 @@ function wordsOf(query) {
  * back ordered exactly as it did before.
  */
 /**
+ * Text as the plain words in it, lower case with one space between.
+ *
+ * Both sides of a search go through this. The descriptions did not, and 64 of
+ * the words in them could be typed and never answer here: `OTP` for its
+ * capitals, `3:00` and `three o'clock` for the marks a query is split on.
+ *
+ * This and the four below are the same code as lib/icon-search.ts, which
+ * carries the reasoning, compared by pipeline/check-search.mjs.
+ */
+const plain = (s) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+
+/** A name with only its letters and digits left: `grid2x2` for `grid-2x2`. */
+const squash = (s) => plain(s).replaceAll(" ", "")
+
+/** What was typed, ready to hold against a squashed name. */
+const typedAs = (query) =>
+  squash(query.trim().replace(/([a-z0-9])Icon$/, "$1"))
+
+/**
  * The words a name can be found by: the name itself, plus whatever is written
  * about it.
  *
@@ -157,11 +180,14 @@ function wordsOf(query) {
  * against one keyword, which is what this used to do, could never do that.
  */
 function keywordsFor(name) {
+  // Its own words first: `square-password` and six more are drawings in their
+  // own right, and reading `password`'s words for it lost "otp" and "passcode".
+  if (keywords[name]) return keywords[name]
   const m = /^(square|circle)-(.+)$/.exec(name)
-  return keywords[m && icons[m[2]] ? m[2] : name] || []
+  return (m && icons[m[2]] && keywords[m[2]]) || []
 }
 
-const haystackFor = (name) => `${name} ${keywordsFor(name).join(" ")}`
+const haystackFor = (name) => plain([name, ...keywordsFor(name)].join(" "))
 
 /**
  * A word reduced to its singular, so a plural finds the family.
@@ -222,7 +248,15 @@ const stemmed = (hay) => hay.replace(/[a-z0-9]+/g, singular)
  * measured on the site's own grid, where the first row of a `square` search
  * came back holding no squares at all.
  */
-const foreign = data.names ?? {}
+const foreign = {
+  // Under its letters alone as well, for a name pasted out of code.
+  ...Object.fromEntries(
+    Object.entries(data.names ?? {})
+      .filter(([name]) => squash(name))
+      .map(([name, icon]) => [squash(name), icon])
+  ),
+  ...data.names,
+}
 
 /**
  * Whether `hay` carries `needle` as a whole word, hyphen or space delimited.
@@ -256,37 +290,89 @@ const answers = (hay, words) =>
     (w) => wholeWord(hay, w) || wholeWord(stemmed(hay), singular(w))
   )
 
-function search(query, style, limit) {
-  const q = query.toLowerCase().trim()
-  const words = wordsOf(query)
-  if (!words.length) return []
-  const named = foreign[q] ?? foreign[words.join("-")]
-
-  const hits = []
-  for (const name of NAMES) {
-    if (style && !icons[name][style]) continue
-
-    let rank
-    if (name === q) rank = 0
-    else if (named === name) rank = 1
-    else if (name.startsWith(q + "-")) rank = 2
-    else if (wholeWord(name, q)) rank = 3
-    else if (answers(name, words)) rank = 4
-    else if (answers(haystackFor(name), words)) rank = 5
-    else continue
-
-    hits.push({ name, rank })
-  }
-  hits.sort(
-    (a, b) =>
-      a.rank - b.rank ||
-      a.name.length - b.name.length ||
-      a.name.localeCompare(b.name)
+/** How near the front of a search's answers a drawing goes, lowest first. */
+const rankOf = (
+  name,
+  said,
+  kin,
+  words,
+  typed,
+  named
+) => {
+  const own = name.split("-")
+  const text = ` ${own.join(" ")} `
+  const stem = stemmed(text)
+  const every = words.every(
+    (w) => text.includes(` ${w} `) || stem.includes(` ${singular(w)} `)
   )
-  return hits.slice(0, limit).map((h) => ({
-    name: h.name,
-    styles: Object.keys(icons[h.name]),
-  }))
+  if (own.join("") === typed) return 0
+  if (name === named) return 1
+  if (every && own.length === words.length) return 2
+
+  const q = words.join(" ")
+  const whole = said.indexOf(q)
+  const plural = said.findIndex((s) => stemmed(s) === stemmed(q))
+  const at = whole !== -1 ? whole : plural === -1 ? -1 : plural + 10
+  const near = (at + 6 - Math.log2(1 + kin)) / 100
+  const long = own.length / 100
+  const simple = own.length === 1 && at !== -1
+
+  if (simple && at === 0) return 3 + near
+  if (text.startsWith(` ${q} `)) return 4 + long
+  if (simple) return 5 + near
+  if (text.includes(` ${q} `)) return 6 + long
+  if (every) return 7 + long
+  if (name.startsWith(words.join("-"))) return 8 + long
+  if (at !== -1) return 9 + long + near / 100
+  if (name.includes(words.join("-"))) return 10 + long
+  return 11 + long
+}
+
+/** How many drawings are built on each name: `user` has 26, `boy` none. */
+const kinOf = (names) => {
+  const kin = new Map()
+  for (const name of names)
+    for (let i = name.indexOf("-"); i !== -1; i = name.indexOf("-", i + 1))
+      kin.set(name.slice(0, i), (kin.get(name.slice(0, i)) ?? 0) + 1)
+  return kin
+}
+
+const KIN = kinOf(NAMES)
+
+/** Every drawing that answers a query, the best one first. */
+function search(query, style) {
+  const words = wordsOf(query)
+  const typed = typedAs(query)
+  const named =
+    foreign[query.toLowerCase().trim()] ??
+    foreign[typed] ??
+    foreign[words.join("-")]
+
+  return NAMES.filter(
+    (name) =>
+      (!style || icons[name][style]) &&
+      (name === named ||
+        squash(name) === typed ||
+        (words.length > 0 && answers(haystackFor(name), words)))
+  )
+    .map((name) => ({
+      name,
+      rank: rankOf(
+        name,
+        keywordsFor(name).map(plain),
+        KIN.get(name) ?? 0,
+        words,
+        typed,
+        named
+      ),
+    }))
+    .sort(
+      (a, b) =>
+        a.rank - b.rank ||
+        a.name.length - b.name.length ||
+        a.name.localeCompare(b.name)
+    )
+    .map((hit) => hit.name)
 }
 
 /* ------------------------------------------------------------------ tools */
@@ -313,8 +399,8 @@ const TOOLS = [
   {
     name: "search_icons",
     description:
-      "Find icons by name. Returns matching names and which of the four styles " +
-      "each one has. Names are kebab-case and compounds read base-first, so a " +
+      "Find icons by name or by what they are for. Returns matching names, the " +
+      "best one first. Names are kebab-case and compounds read base-first, so a " +
       "mail icon with a tick is `mail-check`, not `check-mail`. Search the base " +
       "word to find a family. Word order does not matter and a component name " +
       "from another set is accepted as written, so `CheckCircle2` finds " +
@@ -324,7 +410,9 @@ const TOOLS = [
       properties: {
         query: {
           type: "string",
-          description: "Substring to match, e.g. `arrow` or `mail`.",
+          description:
+            "A name or the word for it, e.g. `arrow-up`, `mail` or `close`. " +
+            "Whole words, in English.",
         },
         style: {
           ...STYLE_ENUM,
@@ -354,7 +442,7 @@ const TOOLS = [
         },
         style: {
           ...STYLE_ENUM,
-          description: "Defaults to `stroke`, the only style every icon has.",
+          description: "Defaults to `stroke`. Every icon has all four.",
         },
         corners: CORNERS_ENUM,
       },
@@ -365,7 +453,7 @@ const TOOLS = [
     name: "get_react_usage",
     description:
       "The import line and JSX for one icon from `@keyline-icons/react`. Each " +
-      "style is its own entry point because they do not cover the same icons, " +
+      "style is its own entry point, so an app bundles only the styles it uses, " +
       "and sharp is one segment further along: `@keyline-icons/react/sharp` " +
       "and `/sharp/duotone`. The export is called the same thing either way.",
     inputSchema: {
@@ -384,9 +472,9 @@ const TOOLS = [
   {
     name: "describe_set",
     description:
-      "What this set is: how many icons, which styles, and the rule that decides " +
-      "which icons have which style. Call this first when deciding whether the set " +
-      "covers what you need.",
+      "What this set is: how many icons, which styles, and what each style does " +
+      "with a drawing. Call this first when deciding whether the set covers what " +
+      "you need.",
     inputSchema: { type: "object", properties: {} },
   },
 ]
@@ -410,7 +498,7 @@ const fail = (s) => ({ content: [{ type: "text", text: s }], isError: true })
  */
 const MAX_QUERY = 200
 
-/** Levenshtein, iterative with one row. 503 names is nothing to walk. */
+/** Levenshtein, iterative with one row. */
 function distance(a, b) {
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i)
   for (let i = 1; i <= a.length; i++) {
@@ -442,27 +530,24 @@ function nearest(name) {
   if (name.length > MAX_QUERY) return ""
 
   const q = name.toLowerCase()
-  const sub = search(q, null, 5).map((h) => h.name)
+  const sub = search(name).slice(0, 5)
   if (sub.length) return ` Did you mean: ${sub.join(", ")}?`
 
-  const near = NAMES.map((n) => ({ n, d: distance(q, n) }))
-    .filter(({ n, d }) => d <= Math.max(2, Math.floor(n.length * 0.34)))
-    .sort((a, b) => a.d - b.d || a.n.length - b.n.length)
-    .slice(0, 5)
-    .map((h) => h.n)
-  if (near.length) return ` Did you mean: ${near.join(", ")}?`
-
-  // Last tier: the query may be a misspelled *family* rather than an icon.
-  // `arow` is one edit from `arrow`, but there is no bare `arrow` in the set,
-  // so whole-name distance finds nothing: the real answers, `arrow-up` and its
-  // siblings, are four edits away. Comparing leading segments finds them.
+  // The query may be a misspelled *family* rather than an icon. `arow` is one
+  // edit from `arrow`, but there is no bare `arrow` in the set, and by whole
+  // names `atom`, `crop` and `crown` are nearer than `arrow-up` is. So the
+  // first word of a name counts as well, half an edit behind a whole one, and
+  // both are ranked together: asked one after the other, the wrong three won.
   const head = q.split("-")[0]
-  const family = NAMES.map((n) => ({ n, d: distance(head, n.split("-")[0]) }))
+  const near = NAMES.map((n) => ({
+    n,
+    d: Math.min(distance(q, n), distance(head, n.split("-")[0]) + 0.5),
+  }))
     .filter(({ d }) => d <= 2)
     .sort((a, b) => a.d - b.d || a.n.length - b.n.length)
     .slice(0, 5)
     .map((h) => h.n)
-  return family.length ? ` Did you mean: ${family.join(", ")}?` : ""
+  return near.length ? ` Did you mean: ${near.join(", ")}?` : ""
 }
 
 /**
@@ -486,12 +571,11 @@ function callTool(name, args) {
             (s) => `  ${s}: ${NAMES.filter((n) => icons[n][s]).length} icons`
           ),
           ``,
-          `Every icon has a stroke drawing. Duotone and fill additionally require a`,
-          `fillable region, which comes from the glyph's own enclosed area or from a`,
-          `square/circle container. An open glyph like bar-chart has none, so it is`,
-          `stroke-only; square-bar-chart puts the same glyph in a container and has`,
-          `all three. That is measured off the outline, not decided by hand, which is`,
-          `why the per-style counts differ.`,
+          `Every icon has all four styles, rounded and sharp, so asking for a style`,
+          `never misses. What a filled style can fill is the drawing's own enclosed`,
+          `area or its square or circle container. A drawing made of open lines, like`,
+          `bar-chart, has neither: its fill is the same as its stroke, and its two-tone`,
+          `and duotone grey a part of the lines instead.`,
           ``,
           `Names are kebab-case. Compounds read base-first: mail-check, not check-mail.`,
           `Container variants are prefixed: square-arrow-down, circle-arrow-down.`,
@@ -499,7 +583,11 @@ function callTool(name, args) {
       )
 
     case "search_icons": {
-      const { query, style, limit = 25 } = args
+      const { query, style } = args
+      // A limit that is not a number cut the list to nothing and answered
+      // "no icon matches" about words that do.
+      const asked = Number.parseInt(args.limit ?? 25, 10)
+      const limit = Math.min(Math.max(Number.isNaN(asked) ? 25 : asked, 1), 200)
       if (typeof query !== "string" || !query.trim())
         return fail("`query` is required.")
       if (query.length > MAX_QUERY)
@@ -509,11 +597,8 @@ function callTool(name, args) {
         )
       if (style && !styles.includes(style))
         return fail(`Unknown style \`${style}\`. One of: ${styles.join(", ")}.`)
-      const hits = search(
-        query,
-        style ?? null,
-        Math.min(Math.max(limit, 1), 200)
-      )
+      const all = search(query, style)
+      const hits = all.slice(0, limit)
       // A bare "no match" is the one answer an agent cannot act on: it reads as
       // "this set has no such icon" when it usually means the word was spelled
       // or ordered differently here. `nearest` is what `get_icon` already says
@@ -522,9 +607,13 @@ function callTool(name, args) {
         return text(
           `No icon matches "${query}"${style ? ` in ${style}` : ""}.${nearest(query)}`
         )
+      // The count is of what matched, not of what fits under `limit`: "25
+      // matches" for `arrow` told an agent it had seen all 231 of them.
+      const more = all.length > hits.length
       return text(
-        `${hits.length} match${hits.length === 1 ? "" : "es"} for "${query}"${style ? ` in ${style}` : ""}:\n\n` +
-          hits.map((h) => `  ${h.name}  [${h.styles.join(", ")}]`).join("\n")
+        `${all.length} match${all.length === 1 ? "" : "es"} for "${query}"${style ? ` in ${style}` : ""}` +
+          `${more ? `, the best ${hits.length} first. Raise \`limit\` for more` : ""}:\n\n` +
+          hits.map((name) => `  ${name}  [${styles.filter((s) => icons[name][s]).join(", ")}]`).join("\n")
       )
     }
 
@@ -543,8 +632,7 @@ function callTool(name, args) {
         // `Object.keys` would offer `sharp` here as though it were a style.
         const has = styles.filter((t) => svgFor(icon, t, k))
         return fail(
-          `\`${icon}\` has no ${style} style. It has: ${has.join(", ")}. ` +
-            `Duotone and fill need a fillable region and this glyph has none.`
+          `\`${icon}\` has no ${style} style. It has: ${has.join(", ")}.`
         )
       }
       return text(svg)

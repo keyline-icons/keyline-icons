@@ -24,8 +24,9 @@
  *
  *  1. AGREEMENT. The shared expressions are lifted out of all four files and
  *     compared with indentation flattened. They have to be the same code. This
- *     catches a fix that lands in three files. Two of them are shared: the word
- *     split, and the singular rule that lets a plural find the family.
+ *     catches a fix that lands in three files. Three of them are shared: the
+ *     word split, the singular rule that lets a plural find the family, and
+ *     since 4.0.1 the ranking, with the helpers it reads a query through.
  *  2. BEHAVIOUR. That expression is run against the table below. This catches a
  *     fix that lands in all four and is wrong in all four.
  *  3. VOCABULARY. The words each icon answers to are computed the site's way
@@ -144,22 +145,37 @@ const CONCEPT_FILES = [
 const CONCEPTS = /const CONCEPTS = (\/[^\n]+\/g)/
 
 /**
+ * The ranking, and what it reads a query through: the same code in all four.
+ *
+ * It was the one part they did not share, because the packages match whole
+ * words and the other two match inside them. That is a rule about what gets
+ * in, not about what goes first, and four ladders drifted apart as four copies
+ * do: "arrow up" led with `arrow-up` in the packages and had it 14th on the
+ * site. The steps now cover both ways of matching, so they can be compared.
+ */
+const RANKING = ["plain", "squash", "typedAs", "rankOf", "kinOf"]
+
+/**
  * Each surface's own search, for LEADS: the file, its bundle, the names the
  * search calls, and how a caller asks it.
  *
- * Lifted and run rather than compared, because ranking is the one part the
- * four do not share. The packages match whole words and the plugin matches
- * inside them, so their tiers differ below the second, and what has to agree
- * is the outcome: the exact name first, then the drawing another set's name
- * points at. Every name a search calls is listed, so a rename fails here by
- * name instead of passing on a stale copy.
+ * Run as well as compared, because the same steps over the wrong words still
+ * answer wrongly. Every name a search calls is listed, so a rename fails here
+ * by name instead of passing on a stale copy.
  */
-const SHARED_HELPERS = ["wordsOf", "keywordsFor", "haystackFor", "singular", "stemmed"]
+const SHARED_HELPERS = [
+  "wordsOf",
+  "keywordsFor",
+  "haystackFor",
+  "singular",
+  "stemmed",
+  ...RANKING,
+]
 /* What the two packages read off their bundle at the top of the file. */
 const packageScope = (data) => ({
+  data,
   icons: data.icons,
   keywords: data.keywords ?? {},
-  foreign: data.names ?? {},
   NAMES: Object.keys(data.icons),
 })
 const RANKED = [
@@ -167,29 +183,31 @@ const RANKED = [
     file: "packages/mcp/src/index.mjs",
     label: "mcp",
     bundle: "packages/mcp/icons.json",
-    lift: [...SHARED_HELPERS, "wholeWord", "answers", "search"],
+    lift: [...SHARED_HELPERS, "wholeWord", "answers", "foreign", "KIN", "search"],
     scope: (data) => packageScope(data),
-    ask: (search, query) => search(query, null, 5).map((h) => h.name),
+    ask: (search, query) => search(query),
   },
   {
     file: "packages/cli/src/index.mjs",
     label: "cli",
     bundle: "packages/cli/icons.json",
-    lift: [...SHARED_HELPERS, "wholeWord", "answers", "search"],
+    // The CLI asks its own `svgFor` only when a style is given.
+    lift: [...SHARED_HELPERS, "wholeWord", "answers", "foreign", "KIN", "search"],
     scope: (data) => packageScope(data),
-    ask: (search, query) => search(query, undefined, 5),
+    ask: (search, query) => search(query),
   },
   {
     file: "packages/figma-plugin/ui.html",
     label: "plugin",
     bundle: "packages/figma-plugin/icons.json",
-    lift: [...SHARED_HELPERS, "CONCEPTS", "answers", "artOf", "search"],
+    lift: [...SHARED_HELPERS, "CONCEPTS", "answers", "artOf", "asked", "hits", "search"],
     // What `load()` sets, and the panel's opening style and treatment.
     scope: (data) => ({
       ICONS: data.icons,
       KEYWORDS: data.keywords || {},
-      FOREIGN: data.names || {},
+      FOREIGN: lettersToo(data.names),
       NAMES: Object.keys(data.icons),
+      KIN: kinOf(Object.keys(data.icons)),
       style: "stroke",
       corners: "regular",
     }),
@@ -201,10 +219,47 @@ const RANKED = [
 ]
 
 /**
+ * What `load()` in the plugin does to the bundle before a search runs: the
+ * names another set uses, under their letters alone as well, and how many
+ * drawings each name has built on it. `load()` waits on Figma, so it cannot be
+ * lifted and run; everything it feeds can.
+ */
+const letters = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "")
+const lettersToo = (names = {}) => ({
+  ...Object.fromEntries(
+    Object.entries(names)
+      .filter(([name]) => letters(name))
+      .map(([name, icon]) => [letters(name), icon])
+  ),
+  ...names,
+})
+const kinOf = (names) => {
+  const kin = new Map()
+  for (const name of names)
+    for (let i = name.indexOf("-"); i !== -1; i = name.indexOf("-", i + 1))
+      kin.set(name.slice(0, i), (kin.get(name.slice(0, i)) ?? 0) + 1)
+  return kin
+}
+
+/**
  * The site's half: the helpers its grid filters and sorts a search with.
  * `matches` and `ordered` in the component are one call each into these.
  */
-const SITE_RANK = ["byName", "terms", "namedElsewhere", "namedBy", "leadOf", "bySearch"]
+const SITE_RANK = [
+  "byName",
+  "terms",
+  "singular",
+  "stemmed",
+  "CONCEPTS",
+  "answers",
+  ...RANKING,
+  "namedElsewhere",
+  "namedBy",
+  "haystackOf",
+  "answersQuery",
+  "keysFor",
+  "bySearch",
+]
 
 /**
  * One declaration out of a source file, by name: from its first line to the
@@ -244,13 +299,24 @@ function lift(src, file, name) {
 }
 
 /** The site's parameter types, the only TypeScript in what SITE_RANK lifts. */
-const untype = (s) => s.replace(/\b(\w+): (?:BrowserIcon|string)\b/g, "$1")
+const untype = (s) =>
+  s.replace(
+    /\b(\w+): (?:BrowserIcon|Pick<BrowserIcon, [^>]+>|string(?:\[\])?|number)(?: \| undefined)?(?=[,)\n])/g,
+    "$1"
+  )
 
 /* Indentation differs by nesting depth and the plugin folds two `.replace`
    calls onto one line. Neither is a difference in the code, so whitespace is
    collapsed and then dropped entirely before a `.`, which is what turns
    `query .replace(` and `query.replace(` into the same string. */
 const flatten = (s) => s.replace(/\s+/g, " ").replace(/\s+\./g, ".").trim()
+
+/* The same for a whole function, where a formatter also moves a bracket onto
+   its own line and adds the comma that goes with it. */
+const loose = (s) =>
+  flatten(s)
+    .replace(/,? ?([)\]}])/g, "$1")
+    .replace(/([([{]) /g, "$1")
 
 /**
  * The cases worth failing over.
@@ -487,6 +553,35 @@ const FIRST = [
  ["BluetoothConnected", "bluetooth-connected", "another set's name pasted from code; its own drawing since 3.2.0"],
  ["bluetooth connected", "bluetooth-connected", "the same name typed as words"],
  ["shadcn down chevron", "chevron-down", "`shadcn` names the library, not the drawing"],
+
+  // A plain word whose drawing is called something else, which until 4.0.1 the
+  // site laid out by name among everything else described by it.
+  ["close", "x", "55th of 57 on the site and 9th in the packages"],
+  ["add", "plus", "91st of 120 on the site"],
+  ["people", "users", "40th of 43 on the site"],
+  ["photo", "image", "25th of 50 on the site"],
+  ["profile", "user", "9th of 46 on the site"],
+  ["remove", "bin", "21st on the site"],
+  ["money", "banknote", "10th in the packages"],
+  ["loading", "loader", "7th on the site"],
+  ["security", "shield", "14th on the site"],
+  ["checkmark", "check", "the word half the room uses"],
+  ["arrow up", "arrow-up", "14th on the site: the raw words were held against the dashed name"],
+  ["up arrow", "arrow-up", "the same words the other way round"],
+
+  // Our own names pasted out of code, with a number or a lone letter inside.
+  // The word split loses it, and 71 names found nothing on any surface.
+  ["Grid2x2", "grid-2x2", "no case boundary, and not a number at the end"],
+  ["Monitor2Check", "monitor-2-check", "a number between two words"],
+  ["Search2Plus", "search-2-plus", "same"],
+  ["Link2OffIcon", "link-2-off", "same, under the suffixed export"],
+  ["Rotate3d", "rotate-3d", "a letter after the number"],
+  ["grid 2x2", "grid-2x2", "and typed with a space"],
+  ["MoveDiagonal2", "move-diagonal-flip", "another set's name: without its number it is a different drawing"],
+
+  // Words the packages could not hear until descriptions were read as words.
+  ["otp", "square-password", "written OTP, on a drawing read under `password`'s words"],
+  ["3:00", "clock-3", "split by the query, whole in the description"],
 ]
 
 /**
@@ -507,6 +602,9 @@ const MISSES = [
   ["arrows", "file-arrow-up", "same, one arrow on a document"],
 ]
 
+/** Queries with no word in them, which find nothing rather than everything. */
+const EMPTY = ["поиск", "بحث", "搜索", "🔍", "%%", "?!"]
+
 /**
  * Names in `names` that the set also draws, kept on purpose.
  *
@@ -523,37 +621,31 @@ const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i])
 /**
  * The words an icon answers to, computed the way each side computes them.
  *
- * `site` follows lib/icon-taxonomy.ts: patterns are applied to the
- * container-stripped base, and the descriptions are read under that base.
- * `packages` follows what pipeline/build-data.mjs baked into the bundle and how
- * `keywordsFor` reads it back out.
+ * This is lib/icon-taxonomy.ts's half: patterns are applied to the
+ * container-stripped base, and the descriptions are read under that base. The
+ * packages' half is not computed here at all. It is whatever their own
+ * `haystackFor` returns, because the copy that used to stand in for it knew
+ * about the seven names in lib/icon-not-containers.json and theirs did not, so
+ * this passed for as long as "otp" found nothing in any of the three.
  *
  * Two spellings of one idea, which is why they are compared by result rather
  * than as text. If they ever disagree, one of the two files changed and the
  * other did not.
  */
-function vocabularies(bundle, described, aliases) {
+function vocabulary(bundle, described, aliases) {
   const patterns = aliases.map((a) => ({ match: new RegExp(a.match), terms: a.terms }))
   const baseOf = (name) => {
     if (NOT_CONTAINERS.has(name)) return name
     const m = /^(square|circle)-(.+)$/.exec(name)
     return m && bundle.icons[m[2]] ? m[2] : name
   }
-
-  const site = {}
-  const packages = {}
-  for (const name of Object.keys(bundle.icons)) {
-    const base = baseOf(name)
-    site[name] = [
-      name,
-      ...new Set([
-        ...(described[base] ?? []),
-        ...patterns.filter((a) => a.match.test(base)).flatMap((a) => a.terms),
-      ]),
-    ].join(" ")
-    packages[name] = `${name} ${(bundle.keywords?.[base] ?? []).join(" ")}`
-  }
-  return { site, packages }
+  const aliasesFor = (base) => [
+    ...new Set([
+      ...(described[base] ?? []),
+      ...patterns.filter((a) => a.match.test(base)).flatMap((a) => a.terms),
+    ]),
+  ]
+  return { baseOf, aliasesFor }
 }
 
 async function main() {
@@ -595,6 +687,27 @@ async function main() {
     found.push({ file, label, code: m[0], flat: flatten(m[0]) })
   }
 
+  /* 1b. The ranking and its helpers, one at a time so a failure names the one. */
+  const ranking = []
+  for (const name of RANKING) {
+    const copies = []
+    for (const [file, label] of SOURCES) {
+      const src = await readFile(join(ROOT, file), "utf8")
+      copies.push({ file, label, flat: loose(untype(lift(src, file, name))) })
+    }
+    for (const copy of copies.slice(1))
+      if (copy.flat !== copies[0].flat) ranking.push({ name, copy, first: copies[0] })
+  }
+  if (ranking.length) {
+    for (const { name, copy, first } of ranking) {
+      console.error(
+        `  ${c(31, "DRIFTED")}  \`${name}\` is not the same code in ${copy.file}\n` +
+          `    ${first.label}: ${first.flat}\n    ${copy.label}: ${copy.flat}\n`
+      )
+    }
+    process.exit(1)
+  }
+
   /* 1. Agreement. */
   const [first, ...rest] = found
   const drifted = rest.filter((f) => f.flat !== first.flat)
@@ -603,17 +716,6 @@ async function main() {
 
   /* 2. Behaviour, run on the one they all agree on. */
   const wordsOf = new Function("query", found[0].code)
-  /* Wrapped in parentheses on purpose. The lifted body starts on the line after
-     the arrow, so `return ${body}` is `return` followed by a newline, which is
-     `return undefined` and nothing else. That shipped for one commit: `singular`
-     handed back undefined, `stemmed` painted the word "undefined" over every
-     haystack, and section 5 below matched all 585 icons for every query it was
-     given, which is a table of 23 rows that cannot fail. */
-  const singular = new Function("w", `return (${stems[0].singular})`)
-  const stemmed = new Function(
-    "singular",
-    `return (hay) => (${stems[0].stemmed})`
-  )(singular)
   const failures = []
   for (const [query, want, why] of CASES) {
     let got
@@ -725,18 +827,6 @@ async function main() {
     process.exit(1)
   }
 
-  /* The rule the two substring surfaces actually run, rebuilt from their own
-     source: concept words cut out unless the query asked for one whole, then
-     the raw word, then the singular. */
-  const conceptsRe = new RegExp(concepts[0].source.slice(1, -2), "g")
-  const answers = (haystack, words) => {
-    const hay = haystack.replace(conceptsRe, (m, lead, word) =>
-      words.includes(word) ? m : lead
-    )
-    const stem = stemmed(hay)
-    return words.every((w) => hay.includes(w) || stem.includes(singular(w)))
-  }
-
   /* 4. The vocabulary itself, which the check above cannot see.
 
      `haystackFor` being identical in three files says nothing about whether the
@@ -751,67 +841,20 @@ async function main() {
   const { aliases, names } = JSON.parse(
     await readFile(join(ROOT, "lib/icon-aliases.json"), "utf8")
   )
-  const vocab = vocabularies(bundle, described, aliases)
+  const { baseOf, aliasesFor } = vocabulary(bundle, described, aliases)
 
-  const vocabDrift = []
-  for (const name of Object.keys(bundle.icons)) {
-    const a = new Set(vocab.site[name].split(" ").filter(Boolean))
-    const b = new Set(vocab.packages[name].split(" ").filter(Boolean))
-    const onlySite = [...a].filter((w) => !b.has(w))
-    const onlyPackages = [...b].filter((w) => !a.has(w))
-    if (onlySite.length || onlyPackages.length)
-      vocabDrift.push({ name, onlySite, onlyPackages })
-  }
-
-  /* 5. Outcomes. The only section that answers "does typing this find it".
-
-     Matched with the shared rule rather than with any one surface's copy of it,
-     so a row failing here means the words are missing, not that one file drifted
-     — sections 1 and 3 have already ruled that out by this point. Another set's
-     name for a drawing is part of that rule: all four answer it whole, before
-     any word is read. */
-  const foreign = bundle.names ?? {}
-  const found2 = (query) => {
-    const words = wordsOf(query)
-    const q = query.toLowerCase().trim()
-    return Object.keys(bundle.icons).filter(
-      (n) =>
-        (foreign[q] ?? foreign[words.join("-")]) === n ||
-        n.includes(q) ||
-        (words.length && answers(vocab.packages[n], words))
-    )
-  }
-
-  const missed = []
-  for (const [query, want, why] of [...FINDS, ...FIRST]) {
-    const hits = found2(query)
-    if (!hits.includes(want)) missed.push({ query, want, why, hits: hits.slice(0, 5) })
-  }
-
-  /* 6. The rows that must not match, which is the only section that can fail
-     by a search getting wider. */
-  const overreach = []
-  for (const [query, avoid, why] of MISSES) {
-    if (found2(query).includes(avoid)) overreach.push({ query, avoid, why })
-  }
-
-  /* 7. Leads. The first result, asked of each surface's own code.
-
-     The packages and the plugin are plain JavaScript, so their search is
-     lifted out with everything it calls and run on that surface's own bundle.
-     The site's ranking lives in four module-level helpers; its matching is the
-     shared rule sections 1 to 4 have already pinned to the component, run on
-     the site's vocabulary. */
+  /* Every surface's own code, lifted once and used by the sections below. */
   const ranked = []
   for (const r of RANKED) {
     const src = await readFile(join(ROOT, r.file), "utf8")
     const data = JSON.parse(await readFile(join(ROOT, r.bundle), "utf8"))
     const code = r.lift.map((name) => lift(src, r.file, name)).join("\n")
     const scope = r.scope(data)
-    const search = new Function(...Object.keys(scope), `${code}\nreturn search`)(
-      ...Object.values(scope)
-    )
-    ranked.push({ label: r.label, first: (query) => r.ask(search, query)[0] })
+    const { search, haystackFor } = new Function(
+      ...Object.keys(scope),
+      `${code}\nreturn { search, haystackFor }`
+    )(...Object.values(scope))
+    ranked.push({ label: r.label, haystackFor, all: (query) => r.ask(search, query) })
   }
 
   const siteFile = "lib/icon-search.ts"
@@ -822,35 +865,103 @@ async function main() {
     )[1]
   )
   /* lib/icon-taxonomy.ts's lookup, over the table it reads. */
-  const named = Object.fromEntries(
-    Object.entries(names ?? {}).flatMap(([icon, list]) => list.map((n) => [n, icon]))
+  const named = lettersToo(
+    Object.fromEntries(
+      Object.entries(names ?? {}).flatMap(([icon, list]) => list.map((n) => [n, icon]))
+    )
   )
-  const iconNamedElsewhere = (query) => named[query.trim().toLowerCase()]
   const site = new Function(
     "CONTAINERS",
     "iconNamedElsewhere",
+    "aliasesFor",
+    "keyCache",
+    "hayCache",
     `${SITE_RANK.map((name) => untype(lift(siteSrc, siteFile, name))).join("\n")}\n` +
-      `return { namedBy, bySearch }`
-  )(CONTAINERS, iconNamedElsewhere)
+      `return { answersQuery, bySearch, haystackOf, terms }`
+  )(
+    CONTAINERS,
+    (query) => named[query.trim().toLowerCase()],
+    aliasesFor,
+    new Map(),
+    new Map()
+  )
   const gridIcons = Object.keys(bundle.icons).map((name) => {
-    const m = NOT_CONTAINERS.has(name) ? null : /^(square|circle)-(.+)$/.exec(name)
-    const boxed = m && bundle.icons[m[2]]
-    return { name, base: boxed ? m[2] : name, container: boxed ? m[1] : "regular" }
+    const base = baseOf(name)
+    return { name, base, container: base === name ? "regular" : name.split("-")[0] }
   })
+  const gridNames = gridIcons.map((icon) => icon.name)
   ranked.unshift({
     label: "site",
-    first: (query) => {
-      const words = wordsOf(query)
+    all: (query) => {
+      const words = site.terms(query)
       return gridIcons
-        .filter((i) => site.namedBy(i, query) || answers(vocab.site[i.name], words))
-        .sort(site.bySearch(query))[0]?.name
+        .filter((icon) => site.answersQuery(icon, query, words))
+        .sort(site.bySearch(query, gridNames))
+        .map((icon) => icon.name)
     },
   })
 
+  const vocabDrift = []
+  const vocab = {}
+  for (const icon of gridIcons) {
+    vocab[icon.name] = site.haystackOf(icon)
+    const a = new Set(vocab[icon.name].split(" "))
+    for (const r of ranked.slice(1)) {
+      const b = new Set(r.haystackFor(icon.name).split(" "))
+      const onlySite = [...a].filter((w) => !b.has(w))
+      const onlyPackages = [...b].filter((w) => !a.has(w))
+      if (onlySite.length || onlyPackages.length)
+        vocabDrift.push({ name: `${r.label} ${icon.name}`, onlySite, onlyPackages })
+    }
+  }
+
+  /* 4b. A query with no words in it. "Every word lands" is true of no words,
+     so Arabic, an emoji or a lone % opened all 2,731 drawings on the site. */
+  const flooded = []
+  for (const query of EMPTY)
+    for (const r of ranked) {
+      const got = r.all(query).length
+      if (got) flooded.push({ query, label: r.label, got })
+    }
+
+  /* 5. Outcomes. The only section that answers "does typing this find it".
+
+     Asked of each surface's own code, whole words and all, because a row that
+     one of them misses is somebody's empty result. It used to be asked of the
+     shared rule alone, which matches inside words, so a word only the site and
+     the plugin could reach passed for the two that an agent calls. */
+  const missed = []
+  for (const [query, want, why] of [...FINDS, ...FIRST]) {
+    const deaf = ranked
+      .map((r) => ({ label: r.label, hits: r.all(query) }))
+      .filter((r) => !r.hits.includes(want))
+    if (deaf.length)
+      missed.push({
+        query,
+        want,
+        why,
+        on: deaf.map((r) => r.label).join(", "),
+        hits: deaf[0].hits.slice(0, 5),
+      })
+  }
+
+  /* 6. The rows that must not match, which is the only section that can fail
+     by a search getting wider. */
+  const overreach = []
+  for (const [query, avoid, why] of MISSES) {
+    const on = ranked.filter((r) => r.all(query).includes(avoid)).map((r) => r.label)
+    if (on.length) overreach.push({ query, avoid, why, on: on.join(", ") })
+  }
+
+  /* 7. Leads. The first result, asked of each surface's own code.
+
+     Every surface answers with what was lifted out of it above: the packages'
+     and the plugin's search on their own bundles, and the site's filter and
+     order on the site's vocabulary. */
   const misled = []
   for (const [query, want, why] of FIRST) {
     const wrong = ranked
-      .map((r) => ({ label: r.label, got: r.first(query) }))
+      .map((r) => ({ label: r.label, got: r.all(query)[0] }))
       .filter((r) => r.got !== want)
     if (wrong.length) misled.push({ query, want, why, wrong })
   }
@@ -898,16 +1009,22 @@ async function main() {
 
   for (const m of missed) {
     console.error(
-      `  ${c(31, "LOST")}     ${JSON.stringify(m.query)} does not find \`${m.want}\`\n` +
+      `  ${c(31, "LOST")}     ${JSON.stringify(m.query)} does not find \`${m.want}\` on ${m.on}\n` +
         `           ${m.why}\n` +
         `           found instead: ${m.hits.length ? m.hits.join(", ") : "nothing"}\n` +
         `           Add the word to lib/icon-aliases.json, then run build-data.mjs.`
     )
   }
 
+  for (const f of flooded) {
+    console.error(
+      `  ${c(31, "FLOOD")}    ${JSON.stringify(f.query)} has no word in it and finds ${f.got} on ${f.label}`
+    )
+  }
+
   for (const o of overreach) {
     console.error(
-      `  ${c(31, "WIDE")}     ${JSON.stringify(o.query)} should not find \`${o.avoid}\`\n` +
+      `  ${c(31, "WIDE")}     ${JSON.stringify(o.query)} should not find \`${o.avoid}\` on ${o.on}\n` +
         `           ${o.why}`
     )
   }
@@ -928,10 +1045,18 @@ async function main() {
       `           Fix the row in \`names\` in lib/icon-aliases.json, then run build-data.mjs.`
     )
 
-  if (vocabDrift.length || missed.length || overreach.length || misled.length || rows.length) {
+  if (
+    vocabDrift.length ||
+    missed.length ||
+    flooded.length ||
+    overreach.length ||
+    misled.length ||
+    rows.length
+  ) {
     console.error(
       `\n${vocabDrift.length ? `${vocabDrift.length} icon(s) with a split vocabulary. ` : ""}` +
         `${missed.length ? `${missed.length} quer${missed.length === 1 ? "y" : "ies"} found nothing. ` : ""}` +
+        `${flooded.length ? `${flooded.length} answered with the whole set. ` : ""}` +
         `${overreach.length ? `${overreach.length} reached too far. ` : ""}` +
         `${misled.length ? `${misled.length} name(s) led with another drawing. ` : ""}` +
         `${rows.length ? `${rows.length} row(s) in \`names\` wrong. ` : ""}`

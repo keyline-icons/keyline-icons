@@ -318,6 +318,7 @@
   let KEYWORDS = {}
   let FOREIGN = {}
   let NAMES = []
+  let KIN = new Map()
   let STYLES = ["stroke"]
   let CORNERS = []
   let SHELVES = []
@@ -434,7 +435,13 @@
         and `log-out` put `truck-sparkles` under the Enter key.
       */
       FOREIGN = data.names || {}
+      // Under its letters alone as well, for a name pasted out of code.
+      for (const name of Object.keys(FOREIGN)) {
+        const letters = squash(name)
+        if (letters && !FOREIGN[letters]) FOREIGN[letters] = FOREIGN[name]
+      }
       NAMES = Object.keys(ICONS)
+      KIN = kinOf(NAMES)
       STYLES = data.styles
       CORNERS = data.corners && data.corners.length > 1 ? data.corners : []
       /*
@@ -470,6 +477,29 @@
   /* ---------------------------------------------------------------- search */
 
   /**
+   * Text as the plain words in it, lower case with one space between.
+   *
+   * Both sides of a search go through this. The descriptions did not, and 64 of
+   * the words in them could be typed and never answer here: `OTP` for its
+   * capitals, `3:00` and `three o'clock` for the marks a query is split on.
+   *
+   * This and the four below are the same code as lib/icon-search.ts, which
+   * carries the reasoning, compared by pipeline/check-search.mjs.
+   */
+  const plain = (s) =>
+    s
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim()
+
+  /** A name with only its letters and digits left: `grid2x2` for `grid-2x2`. */
+  const squash = (s) => plain(s).replaceAll(" ", "")
+
+  /** What was typed, ready to hold against a squashed name. */
+  const typedAs = (query) =>
+    squash(query.trim().replace(/([a-z0-9])Icon$/, "$1"))
+
+  /**
    * Keywords are keyed by base name: one component set in Figma covers all three
    * containers, so `square-arrow-down` is described by `arrow-down` or by
    * nothing. The prefix only counts when that base actually exists, because
@@ -477,11 +507,14 @@
    * no `half` for them to be a container around.
    */
   function keywordsFor(name) {
+    // Its own words first: `square-password` and six more are drawings in their
+    // own right, and reading `password`'s words for it lost "otp" and "passcode".
+    if (KEYWORDS[name]) return KEYWORDS[name]
     const m = /^(square|circle)-(.+)$/.exec(name)
-    return KEYWORDS[m && ICONS[m[2]] ? m[2] : name] || []
+    return (m && ICONS[m[2]] && KEYWORDS[m[2]]) || []
   }
 
-  const haystackFor = (name) => `${name} ${keywordsFor(name).join(" ")}`
+  const haystackFor = (name) => plain([name, ...keywordsFor(name)].join(" "))
 
   /**
    * A word reduced to its singular, so a plural finds the family.
@@ -585,23 +618,71 @@
     return meant.length ? meant : words
   }
 
+  /** How near the front of a search's answers a drawing goes, lowest first. */
+  const rankOf = (
+    name,
+    said,
+    kin,
+    words,
+    typed,
+    named
+  ) => {
+    const own = name.split("-")
+    const text = ` ${own.join(" ")} `
+    const stem = stemmed(text)
+    const every = words.every(
+      (w) => text.includes(` ${w} `) || stem.includes(` ${singular(w)} `)
+    )
+    if (own.join("") === typed) return 0
+    if (name === named) return 1
+    if (every && own.length === words.length) return 2
+
+    const q = words.join(" ")
+    const whole = said.indexOf(q)
+    const plural = said.findIndex((s) => stemmed(s) === stemmed(q))
+    const at = whole !== -1 ? whole : plural === -1 ? -1 : plural + 10
+    const near = (at + 6 - Math.log2(1 + kin)) / 100
+    const long = own.length / 100
+    const simple = own.length === 1 && at !== -1
+
+    if (simple && at === 0) return 3 + near
+    if (text.startsWith(` ${q} `)) return 4 + long
+    if (simple) return 5 + near
+    if (text.includes(` ${q} `)) return 6 + long
+    if (every) return 7 + long
+    if (name.startsWith(words.join("-"))) return 8 + long
+    if (at !== -1) return 9 + long + near / 100
+    if (name.includes(words.join("-"))) return 10 + long
+    return 11 + long
+  }
+
+  /** How many drawings are built on each name: `user` has 26, `boy` none. */
+  const kinOf = (names) => {
+    const kin = new Map()
+    for (const name of names)
+      for (let i = name.indexOf("-"); i !== -1; i = name.indexOf("-", i + 1))
+        kin.set(name.slice(0, i), (kin.get(name.slice(0, i)) ?? 0) + 1)
+    return kin
+  }
+
+  /** What a query asks for, worked out once for the whole set. */
+  function asked(raw) {
+    const words = wordsOf(raw)
+    const typed = typedAs(raw)
+    const named = FOREIGN[raw.toLowerCase()] || FOREIGN[typed] || FOREIGN[words.join("-")]
+    return { words, typed, named }
+  }
+
+  const hits = (name, { words, typed, named }) =>
+    name === named ||
+    squash(name) === typed ||
+    (words.length > 0 && answers(haystackFor(name), words))
+
   /**
-   * Same tiers as the MCP server and the CLI, with keyword hits last: an exact
-   * name beats another set's name for a drawing, which beats a prefix, a word
-   * start and a substring, then every word landing somewhere, then a word
-   * someone curated in Figma. Ties break on the shorter name, which is what
-   * keeps `arrow-down` above `arrow-down-narrow-wide`.
-   *
-   * The word tier is why this is not just `indexOf`. Compounds here read
-   * base-first, so a designer carrying another set's `CheckCircle2` types
-   * "check-circle", and matching the whole string finds nothing even though
-   * `circle-check` is right there. This plugin shipped with that bug after the
-   * MCP server and the CLI were fixed for it, because nothing checks that the
-   * four searches agree.
-   *
-   * The second tier arrived the same way, last. Without it `loader-2` found
-   * nothing, `corner-up-left` led with `corner-left-up` and `settings-2` with
-   * `sliders-2-vertical`, and Enter inserts whatever leads.
+   * Same steps as the site, the MCP server and the CLI, in `rankOf`. Enter
+   * inserts whatever leads, so the first answer is the one that counts: until
+   * 4.0.1 a word in a description came last, and "delete" led with the drawings
+   * that carry it in their names.
    */
   function search(q, raw) {
     // Browsing, not searching. The ranked order below breaks ties on length,
@@ -609,28 +690,15 @@
     // opens on `x`, `at`, `bin`. Alphabetical is the only useful browse order.
     if (!q) return NAMES.filter((n) => artOf(n)).map((name) => ({ name }))
 
-    const words = wordsOf(raw ?? q)
-    const named = FOREIGN[q] || FOREIGN[words.join("-")]
-    const hits = []
-    for (const name of NAMES) {
-      if (!artOf(name)) continue
-      const i = name.indexOf(q)
-      if (name === q) {
-        hits.push({ name, rank: 0 })
-      } else if (named === name) {
-        hits.push({ name, rank: 1 })
-      } else if (i !== -1) {
-        const boundary = /(^|-)/.test(name[i - 1] ?? "-")
-        hits.push({ name, rank: i === 0 ? 2 : boundary ? 3 : 4 })
-      } else if (words.length && answers(name, words)) {
-        hits.push({ name, rank: 5 })
-      } else if (words.length && answers(haystackFor(name), words)) {
-        hits.push({ name, rank: 6 })
-      }
-    }
-    return hits.sort(
-      (a, b) => a.rank - b.rank || a.name.length - b.name.length || a.name.localeCompare(b.name)
-    )
+    const ask = asked(raw ?? q)
+    return NAMES.filter((name) => artOf(name) && hits(name, ask))
+      .map((name) => ({
+        name,
+        rank: rankOf(name, keywordsFor(name).map(plain), KIN.get(name) ?? 0, ask.words, ask.typed, ask.named),
+      }))
+      .sort(
+        (a, b) => a.rank - b.rank || a.name.length - b.name.length || a.name.localeCompare(b.name)
+      )
   }
 
   /**
@@ -639,16 +707,8 @@
    * the grid it is explaining.
    */
   const elsewhere = (q, raw) => {
-    const words = wordsOf(raw ?? q)
-    const named = FOREIGN[q] || FOREIGN[words.join("-")]
-    return NAMES.filter(
-      (n) =>
-        !artOf(n) &&
-        (named === n ||
-          n.includes(q) ||
-          (words.length &&
-            (answers(n, words) || answers(haystackFor(n), words))))
-    ).length
+    const ask = asked(raw ?? q)
+    return NAMES.filter((name) => !artOf(name) && hits(name, ask)).length
   }
 
 

@@ -33,8 +33,8 @@ No API key, no network. The whole set ships inside the package.
 
 | Tool | What it does |
 | --- | --- |
-| `describe_set` | Counts, styles, and the rule deciding which icons have which style. Worth calling first. |
-| `search_icons` | Find icons by name. Returns which styles each has. |
+| `describe_set` | Counts, styles, and what each style does with a drawing. Worth calling first. |
+| `search_icons` | Find icons by name or by what they are for, the best one first. |
 | `get_icon` | Full SVG source for one name, style and corner treatment, `regular` or `sharp`. |
 | `get_react_usage` | The import line and JSX from `@keyline-icons/react`, sharp entry points included. |
 
@@ -42,18 +42,19 @@ No API key, no network. The whole set ships inside the package.
 
 **Names are guessable but not obvious.** Compounds read base-first, so a mail
 icon with a tick is `mail-check` and not `check-mail`, and containers are
-prefixes: `square-arrow-down`. `search_icons` ranks exact over prefix over
-word-boundary over substring, so searching `check` returns `check` before the
-twelve compounds containing it.
+prefixes: `square-arrow-down`. `search_icons` puts the icon that was named
+first, then a plain icon the word means, then the longer names around it, so
+`check` returns `check` before everything built on it and `close` returns `x`.
+When more match than fit, the answer says how many there are.
 
-**A missing style is a real answer, not an error.** `bar-chart` is three open
-strokes with no interior, so it has no fill, and the tool says exactly that
-rather than returning nothing. Duotone and fill need a fillable region, which
-comes from the glyph's own enclosed area or from a square/circle container.
+**Every icon has all four styles, rounded and sharp.** Asking for a style never
+misses. A filled style fills the drawing's own enclosed area or its square or
+circle container. `bar-chart` is three open strokes with neither, so its fill
+is the same as its stroke.
 
-**Typos resolve in one turn.** A name that misses is matched by substring, then
-by edit distance, then by leading segment, so `chekc` suggests `check` and
-`arow` suggests the `arrow-*` family even though there is no bare `arrow` icon.
+**Typos resolve in one turn.** A name that misses is held against every name and
+against the first word of every name, so `chekc` suggests `check` and `arow`
+suggests the `arrow-*` family even though there is no bare `arrow` icon.
 
 ## Custom icons
 

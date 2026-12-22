@@ -46,10 +46,12 @@ Colour is switched off automatically when stdout is not a terminal.
 **`add` resolves every name before writing any of them.** A typo in the third of
 five leaves nothing on disk, rather than two files and an error.
 
-**A missing style is explained, not silently skipped.** `bar-chart` has no fill,
-because it is three open strokes with no interior to fill. Duotone and fill need
-a fillable region, from the glyph's own enclosed area or from a square/circle
-container.
+**Every icon has all four styles, rounded and sharp.** A filled style fills the
+drawing's own enclosed area or its square or circle container. `bar-chart` is
+three open strokes with neither, so its fill is the same as its stroke.
+
+**`search` puts the best answer first.** The icon that was named, then a plain
+icon the word means, then the longer names around it: `close` starts with `x`.
 
 **Typos resolve.** `chekc` suggests `check`; `arow` suggests the `arrow-*`
 family, even though there is no bare `arrow` icon.

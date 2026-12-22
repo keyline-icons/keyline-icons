@@ -782,11 +782,19 @@ const ALIASES: { match: RegExp; terms: string[] }[] = (
  * "square" into the message icon's vocabulary, and a search for `square` comes
  * back with every message in the set ahead of the squares.
  */
-const FOREIGN: Record<string, string> = Object.fromEntries(
-  Object.entries(
-    (aliases as { names?: Record<string, string[]> }).names ?? {}
-  ).flatMap(([icon, list]) => list.map((name) => [name, icon]))
-)
+const NAMED: [string, string][] = Object.entries(
+  (aliases as { names?: Record<string, string[]> }).names ?? {}
+).flatMap(([icon, list]) => list.map((name): [string, string] => [name, icon]))
+
+const FOREIGN: Record<string, string> = Object.fromEntries([
+  // Under its letters alone as well, for a name pasted out of code:
+  // `MoveDiagonal2` for `move-diagonal-2`. The names proper come last and win.
+  ...NAMED.map(([name, icon]) => [
+    name.replace(/[^a-z0-9]+/g, ""),
+    icon,
+  ]).filter(([letters]) => letters),
+  ...NAMED,
+])
 
 /** The drawing another set's name asks for, or nothing. */
 export function iconNamedElsewhere(query: string): string | undefined {

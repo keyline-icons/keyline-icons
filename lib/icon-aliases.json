@@ -239,7 +239,9 @@
         "success",
         "approve",
         "correct",
-        "right answer"
+        "right answer",
+        "ok",
+        "okay"
       ]
     },
     {
@@ -1326,7 +1328,8 @@
         "contact",
         "participate",
         "participant",
-        "gather"
+        "gather",
+        "friends"
       ]
     },
     {
@@ -2597,6 +2600,32 @@
         "cloud agent"
       ],
       "note": "An agent drawn as a terminal in the cloud, the way a code host's own icon set draws its own, swept 25 Nov 2026. bot and cursor still lead for agent."
+    },
+    {
+      "match": "^eye$",
+      "terms": [
+        "visibility",
+        "visible"
+      ]
+    },
+    {
+      "match": "^landmark$",
+      "terms": [
+        "finance"
+      ]
+    },
+    {
+      "match": "^plane$",
+      "terms": [
+        "airplane",
+        "aeroplane"
+      ]
+    },
+    {
+      "match": "^utensils$",
+      "terms": [
+        "food"
+      ]
     }
   ],
   "names": {
@@ -2619,7 +2648,11 @@
       "building-2"
     ],
     "check": [
-      "check-line"
+      "check-line",
+      "✓",
+      "✔",
+      "✔️",
+      "✅"
     ],
     "chevron-up": [
       "control"
@@ -2637,7 +2670,9 @@
     "minus": [
       "dash",
       "hyphen",
-      "horizontal-rule"
+      "horizontal-rule",
+      "-",
+      "−"
     ],
     "navigation": [
       "navigation-2",
@@ -2680,15 +2715,18 @@
       "arrow-down-a-z",
       "arrow-down-from-line",
       "arrow-down-to-dot",
-      "arrow-down-z-a"
+      "arrow-down-z-a",
+      "↓"
     ],
     "arrow-left": [
-      "arrow-left-from-line"
+      "arrow-left-from-line",
+      "←"
     ],
     "arrow-right": [
       "arrow-right-from-line",
       "square-arrow-right-enter",
-      "square-arrow-right-exit"
+      "square-arrow-right-exit",
+      "→"
     ],
     "arrow-up": [
       "arrow-up-0-1",
@@ -2697,7 +2735,8 @@
       "arrow-up-from-dot",
       "arrow-up-from-line",
       "arrow-up-z-a",
-      "arrows-up-from-line"
+      "arrows-up-from-line",
+      "↑"
     ],
     "bar-chart": [
       "chart-bar-decreasing",
@@ -2815,7 +2854,11 @@
     ],
     "heart": [
       "heart-minus",
-      "heart-x"
+      "heart-x",
+      "♥",
+      "♡",
+      "❤",
+      "❤️"
     ],
     "image": [
       "image-upscale",
@@ -2935,7 +2978,11 @@
       "star-check",
       "star-minus",
       "star-plus",
-      "star-x"
+      "star-x",
+      "★",
+      "☆",
+      "⭐",
+      "⭐️"
     ],
     "sun": [
       "sun-snow"
@@ -2980,7 +3027,8 @@
       "wifi-zero"
     ],
     "at": [
-      "at-sign"
+      "at-sign",
+      "@"
     ],
     "globe": [
       "globe-lock"
@@ -3146,7 +3194,9 @@
       "file-chart-column-increasing"
     ],
     "more-horizontal": [
-      "ellipsis"
+      "ellipsis",
+      "…",
+      "..."
     ],
     "double-check": [
       "check-check"
@@ -3464,7 +3514,8 @@
       "code-square"
     ],
     "alert": [
-      "exclamation-mark"
+      "exclamation-mark",
+      "!"
     ],
     "american-football": [
       "rugby-ball"
@@ -3644,7 +3695,8 @@
       "bug-play"
     ],
     "question": [
-      "question-mark"
+      "question-mark",
+      "?"
     ],
     "radio": [
       "radio-receiver"
@@ -3718,7 +3770,91 @@
     ],
     "wifi-medium": [
       "wifi-high"
+    ],
+    "percent": [
+      "%"
+    ],
+    "hash": [
+      "#"
+    ],
+    "dollar-sign": [
+      "$"
+    ],
+    "euro": [
+      "€"
+    ],
+    "pound-sterling": [
+      "£"
+    ],
+    "japanese-yen": [
+      "¥"
+    ],
+    "bitcoin": [
+      "₿"
+    ],
+    "plus": [
+      "+"
+    ],
+    "asterisk": [
+      "*"
+    ],
+    "equal": [
+      "="
+    ],
+    "equal-not": [
+      "≠"
+    ],
+    "equal-approximately": [
+      "≈"
+    ],
+    "less-than": [
+      "<"
+    ],
+    "greater-than": [
+      ">"
+    ],
+    "less-than-equal": [
+      "≤"
+    ],
+    "greater-than-equal": [
+      "≥"
+    ],
+    "divide": [
+      "÷"
+    ],
+    "infinity": [
+      "∞"
+    ],
+    "pi": [
+      "π"
+    ],
+    "sigma": [
+      "σ"
+    ],
+    "omega": [
+      "ω"
+    ],
+    "tilde": [
+      "~"
+    ],
+    "slash": [
+      "/"
+    ],
+    "copyright": [
+      "©"
+    ],
+    "x": [
+      "×",
+      "✕",
+      "✖",
+      "❌"
+    ],
+    "command": [
+      "⌘"
+    ],
+    "option": [
+      "⌥"
     ]
   },
-  "$names": "Names other sets use for a drawing here, keyed by the drawing. Matched against the whole query, never split into words: these are names, not keywords, and folding `message-square` into a keyword list makes a search for `square` return every message icon. All four searches rank one second only to the exact name, so it leads wherever the set does not draw that name itself; once the set does, the row is stale, and pipeline/check-search.mjs fails until it is deleted."
+  "$names": "Names other sets use for a drawing here, keyed by the drawing. Matched against the whole query, never split into words: these are names, not keywords, and folding `message-square` into a keyword list makes a search for `square` return every message icon. All four searches rank one second only to the exact name, so it leads wherever the set does not draw that name itself; once the set does, the row is stale, and pipeline/check-search.mjs fails until it is deleted. A lone symbol is one of these too: `%` for `percent` and `→` for `arrow-right`, which have no letters in them for the word search to read."
 }

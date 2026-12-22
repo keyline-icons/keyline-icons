@@ -39,6 +39,16 @@ const green = (s) => c(32, s)
 const out = (s) => process.stdout.write(s + "\n")
 const note = (s) => process.stderr.write(s + "\n")
 
+/*
+  `list | head -3` closes the pipe while there are 2,700 names still to write.
+  Every other command line tool stops there without a word; Node reports it as
+  an unhandled `EPIPE`, with a stack trace over the three names asked for.
+*/
+process.stdout.on("error", (e) => {
+  if (e.code !== "EPIPE") throw e
+  process.exit(0)
+})
+
 function die(msg) {
   note(`${red("error")} ${msg}`)
   process.exit(1)
@@ -144,6 +154,29 @@ function wordsOf(query) {
  * copy in `@keyline-icons/mcp`, which carries the full reasoning.
  */
 /**
+ * Text as the plain words in it, lower case with one space between.
+ *
+ * Both sides of a search go through this. The descriptions did not, and 64 of
+ * the words in them could be typed and never answer here: `OTP` for its
+ * capitals, `3:00` and `three o'clock` for the marks a query is split on.
+ *
+ * This and the four below are the same code as lib/icon-search.ts, which
+ * carries the reasoning, compared by pipeline/check-search.mjs.
+ */
+const plain = (s) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+
+/** A name with only its letters and digits left: `grid2x2` for `grid-2x2`. */
+const squash = (s) => plain(s).replaceAll(" ", "")
+
+/** What was typed, ready to hold against a squashed name. */
+const typedAs = (query) =>
+  squash(query.trim().replace(/([a-z0-9])Icon$/, "$1"))
+
+/**
  * The words a name can be found by: the name itself, plus whatever is written
  * about it.
  *
@@ -158,11 +191,14 @@ function wordsOf(query) {
  * against one keyword, which is what this used to do, could never do that.
  */
 function keywordsFor(name) {
+  // Its own words first: `square-password` and six more are drawings in their
+  // own right, and reading `password`'s words for it lost "otp" and "passcode".
+  if (keywords[name]) return keywords[name]
   const m = /^(square|circle)-(.+)$/.exec(name)
-  return keywords[m && icons[m[2]] ? m[2] : name] || []
+  return (m && icons[m[2]] && keywords[m[2]]) || []
 }
 
-const haystackFor = (name) => `${name} ${keywordsFor(name).join(" ")}`
+const haystackFor = (name) => plain([name, ...keywordsFor(name)].join(" "))
 
 /**
  * A word reduced to its singular, so a plural finds the family.
@@ -223,7 +259,15 @@ const stemmed = (hay) => hay.replace(/[a-z0-9]+/g, singular)
  * measured on the site's own grid, where the first row of a `square` search
  * came back holding no squares at all.
  */
-const foreign = data.names ?? {}
+const foreign = {
+  // Under its letters alone as well, for a name pasted out of code.
+  ...Object.fromEntries(
+    Object.entries(data.names ?? {})
+      .filter(([name]) => squash(name))
+      .map(([name, icon]) => [squash(name), icon])
+  ),
+  ...data.names,
+}
 
 /**
  * A renamed icon's old name, followed to the drawing it names now.
@@ -273,41 +317,89 @@ const answers = (hay, words) =>
     (w) => wholeWord(hay, w) || wholeWord(stemmed(hay), singular(w))
   )
 
-function search(query, style, limit, corners = "regular") {
-  const q = query.toLowerCase().trim()
+/** How near the front of a search's answers a drawing goes, lowest first. */
+const rankOf = (
+  name,
+  said,
+  kin,
+  words,
+  typed,
+  named
+) => {
+  const own = name.split("-")
+  const text = ` ${own.join(" ")} `
+  const stem = stemmed(text)
+  const every = words.every(
+    (w) => text.includes(` ${w} `) || stem.includes(` ${singular(w)} `)
+  )
+  if (own.join("") === typed) return 0
+  if (name === named) return 1
+  if (every && own.length === words.length) return 2
+
+  const q = words.join(" ")
+  const whole = said.indexOf(q)
+  const plural = said.findIndex((s) => stemmed(s) === stemmed(q))
+  const at = whole !== -1 ? whole : plural === -1 ? -1 : plural + 10
+  const near = (at + 6 - Math.log2(1 + kin)) / 100
+  const long = own.length / 100
+  const simple = own.length === 1 && at !== -1
+
+  if (simple && at === 0) return 3 + near
+  if (text.startsWith(` ${q} `)) return 4 + long
+  if (simple) return 5 + near
+  if (text.includes(` ${q} `)) return 6 + long
+  if (every) return 7 + long
+  if (name.startsWith(words.join("-"))) return 8 + long
+  if (at !== -1) return 9 + long + near / 100
+  if (name.includes(words.join("-"))) return 10 + long
+  return 11 + long
+}
+
+/** How many drawings are built on each name: `user` has 26, `boy` none. */
+const kinOf = (names) => {
+  const kin = new Map()
+  for (const name of names)
+    for (let i = name.indexOf("-"); i !== -1; i = name.indexOf("-", i + 1))
+      kin.set(name.slice(0, i), (kin.get(name.slice(0, i)) ?? 0) + 1)
+  return kin
+}
+
+const KIN = kinOf(NAMES)
+
+/** Every drawing that answers a query, the best one first. */
+function search(query, style, corners = "regular") {
   const words = wordsOf(query)
-  if (!words.length) return []
-  const named = foreign[q] ?? foreign[words.join("-")]
+  const typed = typedAs(query)
+  const named =
+    foreign[query.toLowerCase().trim()] ??
+    foreign[typed] ??
+    foreign[words.join("-")]
 
   return NAMES.filter(
-    (n) =>
-      (!style || svgFor(n, style, corners)) &&
-      (named === n ||
-        wholeWord(n, q) ||
-        answers(n, words) ||
-        answers(haystackFor(n), words))
+    (name) =>
+      (!style || svgFor(name, style, corners)) &&
+      (name === named ||
+        squash(name) === typed ||
+        (words.length > 0 && answers(haystackFor(name), words)))
   )
-    .map((n) => {
-      const rank =
-        n === q
-          ? 0
-          : named === n
-            ? 1
-            : n.startsWith(q + "-")
-              ? 2
-              : wholeWord(n, q)
-                ? 3
-                : answers(n, words)
-                  ? 4
-                  : 5
-      return { n, rank }
-    })
+    .map((name) => ({
+      name,
+      rank: rankOf(
+        name,
+        keywordsFor(name).map(plain),
+        KIN.get(name) ?? 0,
+        words,
+        typed,
+        named
+      ),
+    }))
     .sort(
       (a, b) =>
-        a.rank - b.rank || a.n.length - b.n.length || a.n.localeCompare(b.n)
+        a.rank - b.rank ||
+        a.name.length - b.name.length ||
+        a.name.localeCompare(b.name)
     )
-    .slice(0, limit)
-    .map((h) => h.n)
+    .map((hit) => hit.name)
 }
 
 /**
@@ -321,7 +413,7 @@ const MAX_QUERY = 200
 function nearest(name) {
   if (name.length > MAX_QUERY) return []
   const q = name.toLowerCase()
-  const hit = search(q, null, 5)
+  const hit = search(name).slice(0, 5)
   if (hit.length) return hit
   const d = (a, b) => {
     let prev = Array.from({ length: b.length + 1 }, (_, i) => i)
@@ -361,11 +453,24 @@ function resolveOrDie(name, style, corners = "regular") {
     // which is the axis leaking into a sentence about coverage.
     const has = styles.filter((s) => svgFor(name, s, corners))
     die(
-      `\`${name}\` has no ${style} style. It has: ${has.join(", ")}.\n` +
-        `      Duotone and fill need a fillable region, and this glyph has none.`
+      `\`${name}\` has no ${style} style. It has: ${has.join(", ")}.`
     )
   }
   return svg
+}
+
+/** Why a folder or a file was not written, in words rather than a trace. */
+function cannotWrite(path, e) {
+  const why = {
+    EEXIST: "there is a file with that name, and it has to be a folder",
+    ENOTDIR: "part of that path is a file, not a folder",
+    EISDIR: "there is a folder with that name",
+    EACCES: "you do not have permission to write there",
+    EPERM: "you do not have permission to write there",
+    EROFS: "that disk is read-only",
+    ENOSPC: "the disk is full",
+  }[e.code]
+  return `cannot write to ${path}: ${why ?? e.message}.`
 }
 
 /* --------------------------------------------------------------- commands */
@@ -427,7 +532,8 @@ const commands = {
        is not a number at all earns the default. */
     const raw = parseInt(flags.limit ?? "25", 10)
     const limit = Math.min(Math.max(Number.isNaN(raw) ? 25 : raw, 1), 200)
-    const hits = search(query, style, limit, cornersOf(flags))
+    const all = search(query, style, cornersOf(flags))
+    const hits = all.slice(0, limit)
     if (!hits.length) {
       const near = nearest(query)
       die(
@@ -438,7 +544,14 @@ const commands = {
       const has = styles.filter((s) => svgFor(n, s, cornersOf(flags)))
       out(`${n}${tty ? "  " + dim(`[${has.join(", ")}]`) : ""}`)
     }
-    note(dim(`\n${hits.length} shown${style ? ` in ${style}` : ""}`))
+    const more = all.length > hits.length
+    note(
+      dim(
+        `\n${more ? `${hits.length} of ${all.length}` : hits.length} shown` +
+          `${style ? ` in ${style}` : ""}` +
+          `${more ? `. Add --limit ${Math.min(all.length, 200)} for more` : ""}`
+      )
+    )
   },
 
   show({ flags, positional }) {
@@ -466,11 +579,19 @@ const commands = {
       resolveOrDie(current(name), style, treatment),
     ])
 
-    await mkdir(dir, { recursive: true })
+    try {
+      await mkdir(dir, { recursive: true })
+    } catch (e) {
+      die(cannotWrite(dir, e))
+    }
     for (const [name, svg] of files) {
       const path = join(dir, `${name}.svg`)
       const existed = existsSync(path)
-      await writeFile(path, svg, "utf8")
+      try {
+        await writeFile(path, svg, "utf8")
+      } catch (e) {
+        die(cannotWrite(path, e))
+      }
       note(
         `  ${existed ? c(33, "overwrote") : green("wrote")}  ${join(dirname(path), `${name}.svg`)}`
       )

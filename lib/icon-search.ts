@@ -40,6 +40,58 @@ const byName = (a: BrowserIcon, b: BrowserIcon) =>
     : a.base.localeCompare(b.base)
 
 /**
+ * Text as the plain words in it, lower case with one space between.
+ *
+ * Both sides of a search go through this. The descriptions did not, and 64 of
+ * the words in them could be typed and never answer in the CLI and the MCP
+ * server: `OTP` for its capitals, `3:00` and `three o'clock` for the marks a
+ * query is split on and a description was not.
+ *
+ * Same rule as the MCP server, the CLI and the Figma plugin.
+ */
+const plain = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+
+/** A name with only its letters and digits left: `grid2x2` for `grid-2x2`. */
+const squash = (s: string) => plain(s).replaceAll(" ", "")
+
+/**
+ * What was typed, ready to hold against a squashed name.
+ *
+ * `terms` splits a pasted component name on its capitals and drops the digits
+ * another set adds, which is right for `Share2` and loses 71 of our own names:
+ * `Grid2x2`, `Monitor2Check`, `Link2Off`, `Rotate3d`. No two names here squash
+ * to the same letters, so the whole name is asked for first.
+ */
+const typedAs = (query: string) =>
+  squash(query.trim().replace(/([a-z0-9])Icon$/, "$1"))
+
+const keyCache = new Map<string, string[]>()
+
+/** What is written about a drawing, each entry as plain words. */
+const keysFor = (base: string) => {
+  const hit = keyCache.get(base)
+  if (hit) return hit
+  const out = aliasesFor(base).map(plain)
+  keyCache.set(base, out)
+  return out
+}
+
+const hayCache = new Map<string, string>()
+
+/** Everything a drawing can be found by, as one line of plain words. */
+const haystackOf = (icon: Pick<BrowserIcon, "name" | "base">) => {
+  const hit = hayCache.get(icon.name)
+  if (hit !== undefined) return hit
+  const out = plain([icon.name, ...aliasesFor(icon.base)].join(" "))
+  hayCache.set(icon.name, out)
+  return out
+}
+
+/**
  * Another set's name for a drawing, typed whole or as words.
  *
  * The table is keyed by hyphenated names and a query arrives as someone typed
@@ -47,9 +99,15 @@ const byName = (a: BrowserIcon, b: BrowserIcon) =>
  * Both came in as empty searches between August and November 2026 while
  * `bookmark-check` and `package-open` redirected fine, so the words are
  * joined back into a name and asked a second time.
+ *
+ * Between the two it is asked with nothing but its letters and digits, which
+ * is what keeps `MoveDiagonal2` apart from `move-diagonal`: the words drop the
+ * `2`, and the two are different drawings.
  */
 const namedElsewhere = (query: string) =>
-  iconNamedElsewhere(query) ?? iconNamedElsewhere(terms(query).join("-"))
+  iconNamedElsewhere(query) ??
+  iconNamedElsewhere(typedAs(query)) ??
+  iconNamedElsewhere(terms(query).join("-"))
 
 /**
  * Whether the query is another set's name for this drawing.
@@ -63,40 +121,6 @@ const namedElsewhere = (query: string) =>
 const namedBy = (icon: BrowserIcon, query: string) => {
   const named = namedElsewhere(query)
   return named === icon.name || named === icon.base
-}
-
-/**
- * How far ahead of grid order a search puts a drawing: the one the query
- * names, then the one another set's name for it points at, then the rest.
- *
- * Grid order alone is right for browsing and was wrong for a name. `x` opened
- * on `airpods-open`, `user` on `at` and `trash-2` behind every alphabetically
- * earlier drawing carrying the word, because the grid never ranked a result,
- * it only filtered one. The MCP server, the CLI and the Figma plugin rank the
- * same two tiers first, so a name typed into any of the four leads with the
- * same drawing; pipeline/check-search.mjs runs the names shadcn/create uses
- * through all four to keep it that way.
- *
- * Below those two, the drawings whose name carries the query come next, as
- * the Figma plugin orders them, the other surface that matches inside words:
- * the name starting with it, then the query at a word boundary, then inside a
- * word, and only then the drawings that answer through a keyword alone. Until
- * 6 Oct 2026 the site lifted the first two tiles and sorted everything else by
- * name, and the twelve long arrows of 1.8.0 went missing under `move`: 184
- * drawings answer it through `remove` and the arrows' own keyword, and
- * `move-right` sat in the middle of them, behind `alarm-clock-minus`. The base
- * is read as well as the name, so `circle-arrow-down` stays beside
- * `arrow-down` under a search for it, as it does in grid order.
- */
-const leadOf = (icon: BrowserIcon, query: string) => {
-  const q = query.trim().toLowerCase()
-  if (icon.name === q) return 0
-  if (icon.name === namedElsewhere(query)) return 1
-  const tier = (name: string) => {
-    const i = q ? name.indexOf(q) : -1
-    return i === -1 ? 5 : i === 0 ? 2 : name[i - 1] === "-" ? 3 : 4
-  }
-  return Math.min(tier(icon.name), tier(icon.base))
 }
 
 /**
@@ -122,23 +146,6 @@ const SORT_ORDER: Record<Sort, (a: BrowserIcon, b: BrowserIcon) => number> = {
   name: byName,
   newest: byNewest,
 }
-
-/**
- * Grid order under a search: tier by tier, then the chosen order within each.
- *
- * The tiers still lead under newest. A search for `x` is asking for `x`, and
- * the drawing it names belongs first whatever order the rest is in; below it,
- * the newest arrow among the arrows is the answer the order was picked for.
- *
- * It takes the comparator rather than the `Sort` key, with name order as the
- * default, because pipeline/check-search.mjs lifts this out as text and runs
- * it untyped: a parameter it can call without `SORT_ORDER` keeps the check
- * asking the same question it did, which is what a search leads with.
- */
-const bySearch =
-  (query: string, order = byName) =>
-  (a: BrowserIcon, b: BrowserIcon) =>
-    leadOf(a, query) - leadOf(b, query) || order(a, b)
 
 /**
  * A word reduced to its singular, so a plural finds the family.
@@ -221,6 +228,123 @@ const answers = (haystack: string, words: string[]) => {
 }
 
 /**
+ * How near the front of a search's answers a drawing goes, lowest first.
+ *
+ * Twelve steps, each one a reason a reader would give for it:
+ *
+ *   0  it is the name typed, however it was typed: `arrow-up`, `arrow up`,
+ *      `ArrowUp`, `Grid2x2`
+ *   1  it is what another set calls that
+ *   2  its name is those words and no others, in any order
+ *   3  a one-word drawing whose description opens with the word: `plus` for
+ *      "add", `user` for "person"
+ *   4  its name starts with the word
+ *   5  a one-word drawing described by the word at all: `x` for "close"
+ *   6  its name has the words together
+ *   7  its name has every word
+ *   8  its name starts with the letters so far
+ *   9  a longer name described by the word
+ *  10  the letters are somewhere inside its name
+ *  11  its description has the words, in pieces
+ *
+ * Until 4.0.1 a description was the last resort, and the site laid those
+ * answers out by name: `x` was 55th of 57 under "close", `plus` 91st of 120
+ * under "add" and `users` 40th of 43 under "people". Measured on 200 everyday
+ * words, each with the drawing a person means by it: that drawing led for 75
+ * on the site and 107 in the packages, and leads for 147 and 149 now.
+ *
+ * Inside a step the shorter name goes first, then the drawing whose
+ * description says the word earliest, then the one with the most drawings
+ * built on it, which is what puts `users` before `boy` under "people".
+ *
+ * Same code as the MCP server, the CLI and the Figma plugin, compared by
+ * pipeline/check-search.mjs.
+ */
+const rankOf = (
+  name: string,
+  said: string[],
+  kin: number,
+  words: string[],
+  typed: string,
+  named: string | undefined
+) => {
+  const own = name.split("-")
+  const text = ` ${own.join(" ")} `
+  const stem = stemmed(text)
+  const every = words.every(
+    (w) => text.includes(` ${w} `) || stem.includes(` ${singular(w)} `)
+  )
+  if (own.join("") === typed) return 0
+  if (name === named) return 1
+  if (every && own.length === words.length) return 2
+
+  const q = words.join(" ")
+  const whole = said.indexOf(q)
+  const plural = said.findIndex((s) => stemmed(s) === stemmed(q))
+  const at = whole !== -1 ? whole : plural === -1 ? -1 : plural + 10
+  const near = (at + 6 - Math.log2(1 + kin)) / 100
+  const long = own.length / 100
+  const simple = own.length === 1 && at !== -1
+
+  if (simple && at === 0) return 3 + near
+  if (text.startsWith(` ${q} `)) return 4 + long
+  if (simple) return 5 + near
+  if (text.includes(` ${q} `)) return 6 + long
+  if (every) return 7 + long
+  if (name.startsWith(words.join("-"))) return 8 + long
+  if (at !== -1) return 9 + long + near / 100
+  if (name.includes(words.join("-"))) return 10 + long
+  return 11 + long
+}
+
+/** How many drawings are built on each name: `user` has 26, `boy` none. */
+const kinOf = (names: string[]) => {
+  const kin = new Map()
+  for (const name of names)
+    for (let i = name.indexOf("-"); i !== -1; i = name.indexOf("-", i + 1))
+      kin.set(name.slice(0, i), (kin.get(name.slice(0, i)) ?? 0) + 1)
+  return kin
+}
+
+/**
+ * Grid order under a search: step by step, then the chosen order within each.
+ *
+ * The base is read as well as the name, so `circle-arrow-down` stays beside
+ * `arrow-down` under a search for it, as it does in grid order.
+ *
+ * The steps still lead under newest. A search for `x` is asking for `x`, and
+ * the drawing it names belongs first whatever order the rest is in. Below it,
+ * the newest arrow among the arrows is the answer the order was picked for, so
+ * the parts of a step are left out there and the date decides.
+ *
+ * It takes the comparator rather than the `Sort` key, with name order as the
+ * default, because pipeline/check-search.mjs lifts this out as text and runs
+ * it untyped: a parameter it can call without `SORT_ORDER` keeps the check
+ * asking the same question it did, which is what a search leads with.
+ */
+const bySearch = (query: string, names: string[], order = byName) => {
+  if (!query.trim()) return order
+  const words = terms(query)
+  const typed = typedAs(query)
+  const named = namedElsewhere(query)
+  const kin = kinOf(names)
+  const ranks = new Map()
+  const rank = (icon: BrowserIcon) => {
+    const known = ranks.get(icon.name)
+    if (known !== undefined) return known
+    const said = keysFor(icon.base)
+    const lead = Math.min(
+      ...[icon.name, icon.base].map((name) =>
+        rankOf(name, said, kin.get(name) ?? 0, words, typed, named)
+      )
+    )
+    ranks.set(icon.name, order === byName ? lead : Math.floor(lead))
+    return ranks.get(icon.name)
+  }
+  return (a: BrowserIcon, b: BrowserIcon) => rank(a) - rank(b) || order(a, b)
+}
+
+/**
  * Split a query into the words it is actually asking for.
  *
  * Names on disk are kebab-case, so a raw substring test made "arrow up right"
@@ -278,13 +402,28 @@ const terms = (query: string) => {
 /**
  * Whether one drawing answers a search: named by it outright, or every word
  * landing somewhere in its name and aliases.
+ *
+ * A query can have letters in it and no words: the descriptions are English,
+ * so Arabic, Russian, Chinese and an emoji all come apart into nothing. "Every
+ * word lands" is true of no words at all, and each of them used to open the
+ * whole set, 2,731 drawings, as if they had matched.
  */
-const answersQuery = (i: BrowserIcon, query: string, words: string[]) =>
-  namedBy(i, query) || answers([i.name, ...aliasesFor(i.base)].join(" "), words)
+const answersQuery = (i: BrowserIcon, query: string, words: string[]) => {
+  if (!query.trim()) return true
+  return (
+    squash(i.name) === typedAs(query) ||
+    namedBy(i, query) ||
+    (words.length > 0 && answers(haystackOf(i), words))
+  )
+}
 
 /** The order a grid of results is laid out in. */
-const gridOrder = (query: string, sort: Sort) =>
-  bySearch(query, SORT_ORDER[sort])
+const gridOrder = (icons: BrowserIcon[], query: string, sort: Sort) =>
+  bySearch(
+    query,
+    icons.map((icon) => icon.name),
+    SORT_ORDER[sort]
+  )
 
 /**
  * The drawings an address opens on, worked out on the server so the page can
@@ -316,7 +455,7 @@ export function iconsOnScreen(
         answersQuery(icon, query, words) &&
         (shape === "all" || icon.container === shape)
     )
-    .sort(gridOrder(query, sort))
+    .sort(gridOrder(icons, query, sort))
   const last = Math.max(1, Math.ceil(ordered.length / GRID_PAGE_SIZE))
   const current = Math.min(page, last)
   return ordered.slice((current - 1) * GRID_PAGE_SIZE, current * GRID_PAGE_SIZE)
@@ -328,10 +467,10 @@ const FILLER = new Set(["and", "the", "for", "with", "from", "into", "that"])
 /** Each icon's searchable text and the words in it, built once per page. */
 const searchIndex = (icons: readonly Pick<BrowserIcon, "name" | "base">[]) =>
   icons.map((icon) => {
-    const text = [icon.name, ...aliasesFor(icon.base)].join(" ")
+    const text = haystackOf(icon)
     return {
       text,
-      words: [...new Set(text.split(/[^a-z0-9]+/))],
+      words: [...new Set(text.split(" "))],
       named: new Set(icon.name.split("-")),
     }
   })
@@ -394,4 +533,12 @@ const completionFor = (
   return most >= whole ? best.slice(partial.length) : ""
 }
 
-export { answers, answersQuery, completionFor, gridOrder, searchIndex, terms }
+export {
+  answers,
+  answersQuery,
+  completionFor,
+  gridOrder,
+  haystackOf,
+  searchIndex,
+  terms,
+}
