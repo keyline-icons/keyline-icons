@@ -1,6 +1,6 @@
 {
   "name": "@keyline-icons/cli",
-  "version": "3.9.2",
+  "version": "3.10.0",
   "description": "Search Keyline Icons and copy them into your project from the terminal.",
   "license": "MIT",
   "publishConfig": {
