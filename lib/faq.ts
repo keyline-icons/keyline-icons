@@ -40,6 +40,7 @@
 import {
   ICONIFY_PREFIX,
   MCP_PACKAGE,
+  metroRootSize,
   REACT_NATIVE_PACKAGE,
   REACT_PACKAGE,
   SVELTE_PACKAGE,
@@ -371,8 +372,8 @@ export function reactNativeFaq(icons: number): FaqEntry[] {
       question: `Will one icon add all ${icons.toLocaleString("en-US")} to my app?`,
       answer:
         `Not if you import it from its own path, such as ${REACT_NATIVE_PACKAGE}/icons/check. That adds under ` +
-        `a kilobyte. An import from the package root keeps every stroke icon, about 1 MB, unless your Expo ` +
-        `build strips unused ones.`,
+        `a kilobyte. An import from the package root keeps every stroke icon, about ${metroRootSize(icons)}, ` +
+        `unless your Expo build strips unused ones.`,
     },
     {
       question: `What does VoiceOver or TalkBack read?`,

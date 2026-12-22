@@ -17,7 +17,11 @@ import { SiteNav } from "@/components/site-nav"
 import { Button } from "@/components/ui/button"
 import { reactNativeFaq } from "@/lib/faq"
 import { PLAYGROUND_ICON_NAMES } from "@/lib/home"
-import { installSet, REACT_NATIVE_PACKAGE } from "@/lib/icon-code"
+import {
+  installSet,
+  metroRootSize,
+  REACT_NATIVE_PACKAGE,
+} from "@/lib/icon-code"
 import { loadIcons } from "@/lib/icons"
 import { faqJsonLd, pageJsonLd, pageMetadata } from "@/lib/seo"
 import { SET_LICENSE } from "@/lib/site-chrome"
@@ -123,8 +127,8 @@ export default async function Page() {
         </PackageSection>
 
         {/*
-          Both figures are from the package's README: a production Metro bundle
-          measured 15 Nov 2026.
+          Both figures are the package README's, measured in a production Metro
+          bundle. The second grows with the set, so it is worked out from it.
         */}
         <PackageSection
           title="Import each icon from its own path"
@@ -133,7 +137,10 @@ export default async function Page() {
           <dl className="grid grid-cols-2 gap-2 text-center">
             {[
               { figure: "Under 1 KB", where: "from its own path" },
-              { figure: "1,004 KB", where: "from the package root" },
+              {
+                figure: metroRootSize(icons.length),
+                where: "from the package root",
+              },
             ].map((entry) => (
               <div
                 key={entry.where}

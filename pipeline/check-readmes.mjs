@@ -93,8 +93,17 @@ function counts() {
     ? Object.keys(JSON.parse(readFileSync(bundle, 'utf8')).keywords ?? {}).length
     : 0;
 
+  /*
+    What the root import of the React Native package costs an app: the same sum
+    the site prints, off the same number. See `metroRootSize`.
+  */
+  const perIcon = readFileSync(join(ROOT, 'lib', 'icon-code.ts'), 'utf8').match(
+    /METRO_BYTES_PER_ICON = (\d+)/
+  )[1];
+
   return {
     keywords,
+    metroMb: Number(((byStyle.stroke * perIcon) / 1e6).toFixed(1)),
     icons: names.size,
     /* Component sets rather than names: a contained form lives inside its base
        set as a variant, so it is a name the site counts and not a set the Figma
@@ -153,6 +162,7 @@ const CLAIMS = [
   ['packages/react-native/README.md', /\/\/ two-tone, ([\d,]+) icons/, 'two-tone'],
   ['packages/react-native/README.md', /\/\/ duotone, ([\d,]+) icons/, 'duotone'],
   ['packages/react-native/README.md', /\/\/ fill, +([\d,]+) icons/, 'fill'],
+  ['packages/react-native/README.md', /drawing, about ([\d.]+) MB minified/, 'metroMb'],
   /* This one was not here, and it went stale exactly as predicted: the plugin
      README said 484 names against an actual 503, and nothing caught it because
      nothing was looking. Every README that states a count belongs in this list,

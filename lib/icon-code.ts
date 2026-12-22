@@ -24,6 +24,22 @@ export const CLI_PACKAGE = "@keyline-icons/cli"
 export const MCP_PACKAGE = "@keyline-icons/mcp"
 
 /**
+ * What one stroke drawing adds to a production Metro bundle, in bytes.
+ *
+ * Kept per drawing because Metro keeps the whole module, so the total is the
+ * size of the set and moves with every release. Typed as a total it said
+ * 1,004 KB, true on 15 Nov 2026, and by 4.0.0 the root import weighed 1.6 MB.
+ * That is 1,622,744 bytes for 2,731 drawings (23 Dec 2026, Metro 0.88, React
+ * Native 0.87, minified). The package's README states the same sum, and
+ * `pipeline/check-readmes.mjs` holds it to this number and the count on disk.
+ */
+const METRO_BYTES_PER_ICON = 594
+
+/** What importing one icon from the React Native package's root costs an app. */
+export const metroRootSize = (icons: number) =>
+  `${((icons * METRO_BYTES_PER_ICON) / 1e6).toFixed(1)} MB`
+
+/**
  * The set on Iconify, and the two entry points that read it.
  *
  * Vue and Svelte have no package of this project's own and are not getting one.

@@ -70,8 +70,8 @@ nothing else. That includes the `Icon`-suffixed twin every icon carries,
 **One path per icon, because Metro keeps everything.** Metro does not leave
 out the icons a module exports and nobody imports, so
 `import { Check } from "@keyline-icons/react-native"` bundles every stroke
-drawing, about 1 MB minified, to show one. Each drawing also has a module of its
-own, under the style it belongs to:
+drawing, about 1.6 MB minified, to show one. Each drawing also has a module of
+its own, under the style it belongs to:
 
 ```tsx
 import { Check } from "@keyline-icons/react-native/icons/check"
@@ -81,10 +81,9 @@ import { Bell } from "@keyline-icons/react-native/sharp/fill/icons/bell"
 
 The file is the icon's name as the site spells it, `circle-check` for
 `CircleCheck`, and exports the drawing, its `Icon` twin and a default. Measured
-in a production Metro bundle, `icons/check` adds under a kilobyte where the root
-import adds 1,004 KB. Expo strips unused icons from production builds from SDK
-54, where its docs still call that experimental; development builds and plain
-React Native keep them all. `@keyline-icons/react` has the same paths, for web
+in a production Metro bundle, `icons/check` adds under a kilobyte. Expo strips
+unused icons from production builds from SDK 54, where its docs still call that
+experimental; development builds and plain React Native keep them all. `@keyline-icons/react` has the same paths, for web
 dev servers, which keep every icon too. Names renamed since 1.0 keep working
 from the style imports, not from a path of their own.
 
