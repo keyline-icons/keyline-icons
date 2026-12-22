@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/square-navigation.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function SquareNavigation(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M19 21L21 21L21 3L3 3L3 21L5 21" />
       <Path d="M8.5 19.5L12 12.5L15.5 19.5L12 18.6945L8.5 19.5Z" />
     </Icon>

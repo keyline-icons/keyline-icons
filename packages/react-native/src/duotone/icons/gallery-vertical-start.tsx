@@ -2,13 +2,13 @@
 // Source: icons/duotone/gallery-vertical-start.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function GalleryVerticalStart(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M5 2L19 2C20.65685 2 22 3.34315 22 5L22 11C22 12.65685 20.65685 14 19 14L5 14C3.34315 14 2 12.65685 2 11L2 5C2 3.34315 3.34315 2 5 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M5 17L19 17M7 21L17 21" />
     </Icon>

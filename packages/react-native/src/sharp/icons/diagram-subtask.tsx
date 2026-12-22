@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/diagram-subtask.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function DiagramSubtask(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 3L14 3L14 8L3 8L3 3ZM10 16L21 16L21 21L10 21L10 16ZM6 8L6 18.5L10 18.5" />
     </Icon>
   )

@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/plug.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function Plug(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M9 1L9 7M15 1L15 7M12 18L12 23" strokeOpacity={0.4} />
       <Path d="M5 6L19 6C19.5523 6 20 6.4477 20 7L20 11C20 15.2802 16.2802 19 12 19C7.7198 19 4 15.2802 4 11L4 7C4 6.4477 4.4477 6 5 6Z" fill="currentColor" stroke="none" />
     </Icon>

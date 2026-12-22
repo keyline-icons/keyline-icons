@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/cooker-hood.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function CookerHood(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 15L8 10L8 4L16 4L16 10L20 15M2 15L22 15L22 20L2 20L2 15Z" />
     </Icon>
   )

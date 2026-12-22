@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/arrow-right-left-4.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ArrowRightLeft4(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 8L21 8L16.7071 3.7071M22 16L3 16L7.2929 20.2929" />
     </Icon>
   )

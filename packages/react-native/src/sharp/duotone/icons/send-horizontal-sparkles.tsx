@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/send-horizontal-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function SendHorizontalSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M22 12L2 2L3.8856 12Z" fill="currentColor" stroke="none" />
       <Path d="M4.8881 20.556L2 22L3.8856 12L2 2L22 12L15.8393 15.0804M3.8856 12L22 12" />
       <Path d="M12.0492 15.3739L12.9196 17.5804L15.1261 18.4508C15.3518 18.5397 15.5 18.7576 15.5 19C15.5 19.2424 15.3518 19.4603 15.1261 19.5492L12.9196 20.4196L12.0492 22.6261C11.9603 22.8518 11.7424 23 11.5 23C11.2576 23 11.0397 22.8518 10.9508 22.6261L10.0804 20.4196L7.8739 19.5492C7.6482 19.4603 7.5 19.2424 7.5 19C7.5 18.7576 7.6482 18.5397 7.8739 18.4508L10.0804 17.5804L10.9508 15.3739C11.0397 15.1482 11.2576 15 11.5 15C11.7424 15 11.9603 15.1482 12.0492 15.3739Z" fill="currentColor" stroke="none" />

@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/flag-swallowtail.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function FlagSwallowtail(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 1L4 23M4 4L20 4L16.8668 10L20 16L4 16" />
     </Icon>
   )

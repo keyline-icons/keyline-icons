@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/move-diagonal-flip.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function MoveDiagonalFlip(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4.1757 4.1757L19.8243 19.8243M20 13L20 20L13 20M4 11L4 4L11 4" />
     </Icon>
   )

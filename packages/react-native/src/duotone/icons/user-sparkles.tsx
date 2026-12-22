@@ -2,13 +2,13 @@
 // Source: icons/duotone/user-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function UserSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M9 4C10.6569 4 12 5.343 12 7C12 8.657 10.6569 10 9 10C7.3431 10 6 8.657 6 7C6 5.343 7.3431 4 9 4Z" fill="currentColor" stroke="none" />
       <Path d="M16 21C16 21.552 15.5523 22 15 22H3C2.4477 22 2 21.552 2 21V20C2 16.686 4.6863 14 8 14H10C10.7013 14 11.3744 14.12 12 14.341M9 4C10.6569 4 12 5.343 12 7C12 8.657 10.6569 10 9 10C7.3431 10 6 8.657 6 7C6 5.343 7.3431 4 9 4Z" />
       <Path d="M19.5492 11.374L20.1373 12.865C20.3173 13.321 20.6787 13.683 21.1352 13.863L22.6261 14.451C22.8518 14.54 23 14.758 23 15C23 15.242 22.8518 15.46 22.6261 15.549L21.1352 16.137C20.6787 16.317 20.3173 16.679 20.1373 17.135L19.5492 18.626C19.4603 18.852 19.2424 19 19 19C18.7576 19 18.5397 18.852 18.4508 18.626L17.8627 17.135C17.6827 16.679 17.3213 16.317 16.8648 16.137L15.3739 15.549C15.1482 15.46 15 15.242 15 15C15 14.758 15.1482 14.54 15.3739 14.451L16.8648 13.863C17.3213 13.683 17.6827 13.321 17.8627 12.865L18.4508 11.374C18.5397 11.148 18.7576 11 19 11C19.2424 11 19.4603 11.148 19.5492 11.374Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />

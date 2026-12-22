@@ -2,13 +2,13 @@
 // Source: icons/duotone/smartphone-lock.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function SmartphoneLock(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M19 10L19 6C19 3.7909 17.2091 2 15 2L9 2C6.7909 2 5 3.7909 5 6L5 18C5 19.8234 6.2332 21.416 7.9985 21.8726M10.5 6L13.5 6" strokeOpacity={0.4} />
       <Path d="M11 18C11 16.8954 11.8954 16 13 16L18 16C19.1046 16 20 16.8954 20 18L20 21C20 22.1046 19.1046 23 18 23L13 23C11.8954 23 11 22.1046 11 21L11 18Z" fill="currentColor" stroke="none" />
       <Path d="M13.5 17L13.5 15C13.5 13.8954 14.3954 13 15.5 13C16.6046 13 17.5 13.8954 17.5 15L17.5 17" />

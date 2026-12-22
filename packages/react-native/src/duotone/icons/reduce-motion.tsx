@@ -2,13 +2,13 @@
 // Source: icons/duotone/reduce-motion.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ReduceMotion(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M18 2C20.7614 2 23 4.2386 23 7C23 9.7614 20.7614 12 18 12C15.2386 12 13 9.7614 13 7C13 4.2386 15.2386 2 18 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M2 19L22 19" strokeOpacity={0.4} />
       <Path d="M2 7L10 7M6 3L11 3M6 11L11 11" />

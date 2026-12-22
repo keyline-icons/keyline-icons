@@ -2,13 +2,13 @@
 // Source: icons/fill/record.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function Record(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M21 12C21 16.9706 16.9706 21 12 21C7.0294 21 3 16.9706 3 12C3 7.0294 7.0294 3 12 3C16.9706 3 21 7.0294 21 12Z" fill="currentColor" />
     </Icon>
   )

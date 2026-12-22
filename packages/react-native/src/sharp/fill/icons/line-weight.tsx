@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/line-weight.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function LineWeight(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 4L22 4" />
       <Path d="M2 8L22 8L22 12L2 12L2 8ZM2 15L22 15L22 21L2 21L2 15Z" fill="currentColor" stroke="none" />
     </Icon>

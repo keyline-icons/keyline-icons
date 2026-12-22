@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/baseline-shift.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function BaselineShift(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M1.928 14.6273L7 2L12.072 14.6273M4.188 9L9.812 9M19 19L19 2M15.7071 5.2929L19 2L22.2929 5.2929M1 22L23 22" />
     </Icon>
   )

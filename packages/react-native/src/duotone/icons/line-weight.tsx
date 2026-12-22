@@ -2,13 +2,13 @@
 // Source: icons/duotone/line-weight.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function LineWeight(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 4L21 4" strokeOpacity={0.4} />
       <Path d="M2 10C2 8.8954 2.8954 8 4 8L20 8C21.1046 8 22 8.8954 22 10C22 11.1046 21.1046 12 20 12L4 12C2.8954 12 2 11.1046 2 10Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M2 18C2 16.3431 3.3431 15 5 15L19 15C20.6569 15 22 16.3431 22 18C22 19.6569 20.6569 21 19 21L5 21C3.3431 21 2 19.6569 2 18Z" fill="currentColor" stroke="none" />

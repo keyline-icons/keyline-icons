@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/circle-arrow-up-left.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function CircleArrowUpLeft(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM8 9L8 16L10 16L10 11.4141L14.5859 15.9998L15.9999 14.5858L11.4141 10L16 10L16 8L9 8C8.4477 8 8 8.4477 8 9Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )

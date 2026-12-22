@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/align-horizontal-justify-end.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function AlignHorizontalJustifyEnd(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 8L8 8L8 16L3 16ZM12 4L17 4L17 20L12 20ZM21 1L21 23" />
     </Icon>
   )

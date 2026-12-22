@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/triangle-dashed.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function TriangleDashed(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M16.3929 10.9073L12 3L7.6071 10.9073M6.3929 13.0927L2 21L10.75 21M13.25 21L22 21L17.6071 13.0927" />
     </Icon>
   )

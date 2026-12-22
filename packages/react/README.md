@@ -33,7 +33,9 @@ Every icon takes the standard `SVGProps<SVGSVGElement>` plus `size`:
 | --- | --- | --- |
 | `size` | `24` | Sets both `width` and `height`. Takes a number or a CSS length. |
 | `strokeWidth` | `2` | The set is drawn at 2 on a 24 grid. |
+| `fill` | `none` | `fill="currentColor"` fills a closed drawing, `Star` or `Heart`. |
 | `className` | | Tailwind's `size-*` overrides `size`, since it wins on specificity. |
+| `ref` | | Reaches the `<svg>`, on React 18 as on 19. |
 
 Colour comes from `currentColor`, so the icons inherit whatever `text-*` is in
 scope. There is no provider, no context and no theme object.
@@ -81,7 +83,8 @@ import { ChevronDownIcon, Loader2Icon } from "@keyline-icons/react/sharp/shadcn"
 ```
 
 The names are the same bindings as the drawings, so the entry point adds
-nothing to a bundle.
+nothing to a bundle. The `LucideIcon` and `LucideProps` types its blocks import
+come from there too.
 
 **Each icon carries its own root attributes** rather than inheriting a shared
 preset. Some drawings are solid by definition, `square-half` and the other

@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/clock-12.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function Clock12(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1ZM13 5L13 13L11 13L11 5L13 5Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )

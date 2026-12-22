@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/reframe.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function Reframe(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 3L16 3L16 21L8 21L8 3ZM5 6L2 6L2 8.5M2 10.5L2 13.5M2 15.5L2 18L5 18M19 6L22 6L22 8.5M22 10.5L22 13.5M22 15.5L22 18L19 18" />
     </Icon>
   )

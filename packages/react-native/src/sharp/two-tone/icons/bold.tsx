@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/bold.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function Bold(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M13 11C15.2091 11 17 9.2091 17 7C17 4.7909 15.2091 3 13 3L5 3L5 21L14 21C16.7614 21 19 18.7614 19 16C19 13.2386 16.7614 11 14 11L5 11" />
     </Icon>
   )

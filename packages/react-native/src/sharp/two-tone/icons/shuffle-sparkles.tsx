@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/shuffle-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ShuffleSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 6L8.3077 6L10.5316 9.6138M13.4684 14.3862L15.6923 18L21 18M17.7071 14.7071L21 18L17.7071 21.2929" strokeOpacity={0.4} />
       <Path d="M10.7071 14.1009L15.6923 6L21 6M17.7071 2.7071L21 6L17.7071 9.2929" />
       <Path d="M5.4119 16.2804L6.0647 17.9353L7.7196 18.5881C7.8888 18.6548 8 18.8182 8 19C8 19.1818 7.8888 19.3452 7.7196 19.4119L6.0647 20.0647L5.4119 21.7196C5.3452 21.8888 5.1818 22 5 22C4.8182 22 4.6548 21.8888 4.5881 21.7196L3.9353 20.0647L2.2804 19.4119C2.1112 19.3452 2 19.1818 2 19C2 18.8182 2.1112 18.6548 2.2804 18.5881L3.9353 17.9353L4.5881 16.2804C4.6548 16.1112 4.8182 16 5 16C5.1818 16 5.3452 16.1112 5.4119 16.2804Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />

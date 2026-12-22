@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/file-pen.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function FilePen(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M8.2 22L4 22L4 2L14 2L20 8L14 8L14 2" strokeOpacity={0.4} />
       <Path d="M13.757 15.219L15.879 13.097C16.441 12.535 17.204 12.219 18 12.219C19.657 12.219 21 13.562 21 15.219C21 16.014 20.684 16.777 20.121 17.34L15.879 21.583C15.758 21.703 15.609 21.791 15.445 21.837L11.492 22.962C11.403 22.987 11.311 23 11.219 23C10.667 23 10.219 22.552 10.219 22C10.219 21.907 10.232 21.815 10.257 21.726L11.381 17.773C11.428 17.61 11.515 17.46 11.636 17.34L13.757 15.219Z" fill="currentColor" stroke="none" />
     </Icon>

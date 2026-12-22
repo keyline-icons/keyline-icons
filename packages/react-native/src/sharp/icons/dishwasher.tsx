@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/dishwasher.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function Dishwasher(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 2L20 2L20 22L4 22L4 2ZM4 6H20M9.6 13.2L12 10L14.4 13.2C14.7895 13.7193 15 14.3509 15 15C15 16.6569 13.6569 18 12 18C10.3431 18 9 16.6569 9 15C9 14.3509 9.2105 13.7193 9.6 13.2Z" />
     </Icon>
   )

@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/list-filter-plus.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ListFilterPlus(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M1 7L15 7" strokeOpacity={0.4} />
       <Path d="M5 13L19 13M9 19L15 19M20 4L20 10M17 7L23 7" />
     </Icon>

@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/donut.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function Donut(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M12 1C18.075 1 23 5.92 23 12C23 12.62 22.948 13.23 22.845 13.84C22.682 14.8 21.848 15.51 20.873 15.51C20.833 15.51 20.791 15.51 20.748 15.5C20.719 15.5 20.69 15.5 20.66 15.5C19.832 15.5 19.16 16.17 19.16 17C19.16 17.06 19.165 17.13 19.173 17.19L19.209 17.38C19.241 17.5 19.258 17.63 19.258 17.76C19.258 18.59 18.586 19.26 17.758 19.26C17.629 19.26 17.502 19.24 17.38 19.21C17.256 19.18 17.128 19.16 17 19.16C16.172 19.16 15.5 19.83 15.5 20.66C15.5 20.69 15.501 20.72 15.503 20.75L15.507 20.87C15.507 21.85 14.803 22.68 13.841 22.84C13.233 22.95 12.617 23 12 23C5.925 23 1 18.08 1 12C1 5.92 5.925 1 12 1ZM12 11C11.448 11 11 11.45 11 12C11 12.55 11.448 13 12 13C12.552 13 13 12.55 13 12C13 11.45 12.552 11 12 11Z" fill="currentColor" fillOpacity={0.4} fillRule="evenodd" clipRule="evenodd" />
       <Path d="M10.951 17.01L10.085 18.81L7.911 17.77L8.778 15.97L10.951 17.01Z" fill="currentColor" />
       <Path d="M12.001 9C13.658 9 15.001 10.34 15.001 12C15.001 13.66 13.658 15 12.001 15C10.344 15 9.001 13.66 9.001 12C9.001 10.34 10.344 9 12.001 9ZM12.001 11C11.449 11 11.001 11.45 11.001 12C11.001 12.55 11.449 13 12.001 13C12.553 13 13.001 12.55 13.001 12C13.001 11.45 12.553 11 12.001 11Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />

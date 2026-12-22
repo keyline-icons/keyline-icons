@@ -2,13 +2,13 @@
 // Source: icons/two-tone/history-check.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function HistoryCheck(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M2.2352 9.8437C2.0789 10.5518 2 11.2748 2 12C2 17.5228 6.4772 22 12 22M22 12C22 6.4772 17.5228 2 12 2C9.241 2 6.6046 3.1399 4.7147 5.1499M3.5572 2.315L4.0008 5.42C4.0398 5.6934 4.2931 5.8833 4.5665 5.8443L7.6715 5.4007" strokeOpacity={0.4} />
       <Path d="M12 6V12H17M16 19L18 21L22 17" />
     </Icon>

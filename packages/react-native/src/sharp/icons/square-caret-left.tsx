@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/square-caret-left.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function SquareCaretLeft(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 3L21 3L21 21L3 21L3 3Z" />
       <Path d="M7.5 12L16.5 17L16.5 7L7.5 12Z" />
     </Icon>

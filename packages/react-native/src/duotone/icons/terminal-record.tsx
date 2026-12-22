@@ -2,13 +2,13 @@
 // Source: icons/duotone/terminal-record.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function TerminalRecord(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 5L8.5571 10.6204C8.7899 10.8199 8.7899 11.1801 8.5571 11.3796L2 17M18 19L11 19" strokeOpacity={0.4} />
       <Path d="M18 5C20.2091 5 22 6.7909 22 9C22 11.2091 20.2091 13 18 13C15.7909 13 14 11.2091 14 9C14 6.7909 15.7909 5 18 5Z" />
       <Path d="M18 8C18.5523 8 19 8.4477 19 9C19 9.5523 18.5523 10 18 10C17.4477 10 17 9.5523 17 9C17 8.4477 17.4477 8 18 8Z" fill="currentColor" stroke="none" />

@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/square-arrow-in-down-right.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function SquareArrowInDownRight(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M14 7L21 7L21 21L7 21L7 14" strokeOpacity={0.4} />
       <Path d="M2.7071 2.7071L10.8536 10.8536M2 11L11 11L11 2" />
     </Icon>

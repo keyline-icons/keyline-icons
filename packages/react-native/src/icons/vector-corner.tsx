@@ -2,13 +2,13 @@
 // Source: icons/stroke/vector-corner.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function VectorCorner(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M10 5L14 5C14.5523 5 15 5.4477 15 6L15 10C15 10.5523 14.5523 11 14 11L10 11C9.4477 11 9 10.5523 9 10L9 6C9 5.4477 9.4477 5 10 5ZM9 10L2 19M15 10L22 19" />
     </Icon>
   )

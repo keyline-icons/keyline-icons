@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/laptop-off.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function LaptopOff(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 16L4 4M20 20L2 20L2 16L16 16M8.6569 4L20 4L20 15.3431M1.7071 1.7071L22.2929 22.2929" />
     </Icon>
   )

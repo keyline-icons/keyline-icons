@@ -2,13 +2,13 @@
 // Source: icons/stroke/file-chart-column.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function FileChartColumn(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M14 2L8 2C5.7909 2 4 3.7909 4 6L4 18C4 20.2091 5.7909 22 8 22L16 22C18.2091 22 20 20.2091 20 18L20 8L14 2ZM14 2L14 5C14 6.6569 15.3431 8 17 8L20 8M8 18L8 14M12 18L12 15M16 18L16 12" />
     </Icon>
   )

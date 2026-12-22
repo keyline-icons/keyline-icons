@@ -2,13 +2,13 @@
 // Source: icons/stroke/search-activity.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function SearchActivity(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10ZM15 15L21 21M3 10H7.5L9 7.5L11 12.5L12.5 10H17" />
     </Icon>
   )

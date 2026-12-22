@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/type-plus.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function TypePlus(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 7L2 3L18 3L18 7M10 3L10 21M5 21L15 21" strokeOpacity={0.4} />
       <Path d="M19 13L19 21M15 17L23 17" />
     </Icon>

@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/vector-point-x.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function VectorPointX(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 5L14 5C14.5523 5 15 5.4477 15 6L15 12C15 12.5523 14.5523 13 14 13L8 13C7.4477 13 7 12.5523 7 12L7 6C7 5.4477 7.4477 5 8 5Z" fill="currentColor" stroke="none" />
       <Path d="M2 18L2 17C2 13 4.5 9 8 9M14 9C18 9 22 7 22 3L22 2M15.7071 14.7071L22.2929 21.2929M22.2929 14.7071L15.7071 21.2929" />
     </Icon>

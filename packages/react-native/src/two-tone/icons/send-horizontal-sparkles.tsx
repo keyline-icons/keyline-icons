@@ -2,13 +2,13 @@
 // Source: icons/two-tone/send-horizontal-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function SendHorizontalSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M22 12L3.4714 2.12C2.7309 1.7251 1.8627 2.363 2.0182 3.1877L3.575 11.4441C3.6097 11.6278 3.627 11.8139 3.627 12Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M16 15.1994L22 12L3.4714 2.12C2.7309 1.7251 1.8627 2.363 2.0182 3.1877L3.575 11.4441C3.6443 11.8115 3.6443 12.1885 3.575 12.5559L2.0182 20.8123C1.8627 21.637 2.7309 22.2749 3.4714 21.88L5 21.0649M22 12H3.6799" />
       <Path d="M10.9508 15.3738L10.3626 16.8648C10.1826 17.3214 9.8214 17.6826 9.3648 17.8626L7.8738 18.4508C7.6482 18.5396 7.5 18.7576 7.5 19C7.5 19.2424 7.6482 19.4604 7.8738 19.5492L9.3648 20.1374C9.8214 20.3174 10.1826 20.6786 10.3626 21.1352L10.9508 22.6262C11.0396 22.8518 11.2576 23 11.5 23C11.7424 23 11.9604 22.8518 12.0492 22.6262L12.6374 21.1352C12.8174 20.6786 13.1786 20.3174 13.6352 20.1374L15.1262 19.5492C15.3518 19.4604 15.5 19.2424 15.5 19C15.5 18.7576 15.3518 18.5396 15.1262 18.4508L13.6352 17.8626C13.1786 17.6826 12.8174 17.3214 12.6374 16.8648L12.0492 15.3738C11.9604 15.1482 11.7424 15 11.5 15C11.2576 15 11.0396 15.1482 10.9508 15.3738Z" fill="currentColor" stroke="none" />

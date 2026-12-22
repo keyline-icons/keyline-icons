@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/refresh-cw-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function RefreshCwSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3.4273 14.9172L3.2117 13.9407C3.071 13.3034 3 12.6527 3 12C3 11.5936 3.0269 11.1936 3.0791 10.8015M10.8015 3.0791C11.1936 3.0269 11.5936 3 12 3C14.4831 3 16.8559 4.0259 18.5568 5.8349L19.0133 6.3204M19.8369 2.1414L19.2001 6.5999L14.7414 5.9631" strokeOpacity={0.4} />
       <Path d="M20.5727 9.0828L20.7883 10.0593C20.929 10.6966 21 11.3473 21 12C21 16.9706 16.9706 21 12 21C9.5169 21 7.1441 19.9741 5.4432 18.1651L4.9867 17.6796M4.1631 21.8586L4.7999 17.4001L9.2586 18.0369" />
       <Path d="M11.4508 8.3739L10.5804 10.5804L8.3739 11.4508C8.1482 11.5397 8 11.7576 8 12C8 12.2424 8.1482 12.4603 8.3739 12.5492L10.5804 13.4196L11.4508 15.6261C11.5397 15.8518 11.7576 16 12 16C12.2424 16 12.4603 15.8518 12.5492 15.6261L13.4196 13.4196L15.6261 12.5492C15.8518 12.4603 16 12.2424 16 12C16 11.7576 15.8518 11.5397 15.6261 11.4508L13.4196 10.5804L12.5492 8.3739C12.4603 8.1482 12.2424 8 12 8C11.7576 8 11.5397 8.1482 11.4508 8.3739Z" fill="currentColor" stroke="none" />

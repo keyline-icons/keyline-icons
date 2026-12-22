@@ -2,13 +2,13 @@
 // Source: icons/duotone/door-open.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function DoorOpen(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M18 21L18 4C18 3.4477 17.5523 3 17 3L14 3" strokeOpacity={0.4} />
       <Path d="M2 21L10.5517 21M14 21L22 21" />
       <Path d="M12 11C12 10.4477 11.5523 10 11 10C10.4477 10 10 10.4477 10 11L10 13C10 13.5523 10.4477 14 11 14C11.5523 14 12 13.5523 12 13L12 11Z" fill="currentColor" fillOpacity={0.4} stroke="none" />

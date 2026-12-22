@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/shelving-unit.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ShelvingUnit(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 7L8 11C8 11.5523 8.4477 12 9 12L14 12C14.5523 12 15 11.5523 15 11L15 7C15 6.4477 14.5523 6 14 6L9 6C8.4477 6 8 6.4477 8 7ZM16 17C16 18.6569 14.6569 20 13 20C11.3431 20 10 18.6569 10 17C10 15.3431 11.3431 14 13 14C14.6569 14 16 15.3431 16 17Z" fill="currentColor" stroke="none" />
       <Path d="M1 3L23 3M1 11L23 11M1 19L23 19M5 3L5 22M19 3L19 22" />
     </Icon>

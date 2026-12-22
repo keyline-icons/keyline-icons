@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/cloud-package.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function CloudPackage(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3.2986 15.9844L3 15.6458C2.3556 14.915 2 13.9743 2 13C2 10.7909 3.7909 9 6 9C6 5.6863 8.6863 3 12 3C15.3137 3 18 5.6863 18 9C20.2091 9 22 10.7909 22 13C22 13.9743 21.6444 14.915 21 15.6458L20.7014 15.9844" strokeOpacity={0.4} />
       <Path d="M12 11.738L17 14.118L17 18.618L12 20.998L7 18.618L7 14.118ZM11 17.2381L6.5578 15.0331L7.447 13.2417L12 15.5016L16.553 13.2417L17.4422 15.0331L13 17.2381L13 21L11 21L11 17.2381Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
       <Path d="M12 11.738L17 14.118L17 18.618L12 20.998L7 18.618L7 14.118Z" />

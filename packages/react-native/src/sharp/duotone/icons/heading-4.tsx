@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/heading-4.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function Heading4(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 3L2 21M11 3L11 21M2 12L11 12" strokeOpacity={0.4} />
       <Path d="M17 12L17 17.5L23 17.5M21 12L21 21" />
     </Icon>

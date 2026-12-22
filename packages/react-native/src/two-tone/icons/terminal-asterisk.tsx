@@ -2,13 +2,13 @@
 // Source: icons/two-tone/terminal-asterisk.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function TerminalAsterisk(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 5L8 15M4 13L12 7M4 7L12 13" strokeLinejoin="miter" />
       <Path d="M20 19L13 19" strokeLinejoin="miter" strokeOpacity={0.4} />
     </Icon>

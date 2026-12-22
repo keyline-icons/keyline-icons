@@ -2,13 +2,13 @@
 // Source: icons/stroke/mic-alert.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function MicAlert(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M7 5C7 3.3431 8.3431 2 10 2L10 2C11.6569 2 13 3.3431 13 5L13 11C13 12.6569 11.6569 14 10 14L10 14C8.3431 14 7 12.6569 7 11L7 5ZM17 11C17 14.866 13.866 18 10 18C6.134 18 3 14.866 3 11M10 18L10 22M6 22L14 22M21 2V4" />
       <Path d="M21 7C21.5523 7 22 7.4477 22 8C22 8.5523 21.5523 9 21 9C20.4477 9 20 8.5523 20 8C20 7.4477 20.4477 7 21 7Z" fill="currentColor" stroke="none" />
     </Icon>

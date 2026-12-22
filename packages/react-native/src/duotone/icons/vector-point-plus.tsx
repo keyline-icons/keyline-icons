@@ -2,13 +2,13 @@
 // Source: icons/duotone/vector-point-plus.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function VectorPointPlus(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 18C2 14 4.5 10 8 10M14 10C18 10 22 8 22 4" strokeOpacity={0.4} />
       <Path d="M9 6L13 6C14.1046 6 15 6.8954 15 8L15 12C15 13.1046 14.1046 14 13 14L9 14C7.8954 14 7 13.1046 7 12L7 8C7 6.8954 7.8954 6 9 6Z" fill="currentColor" stroke="none" />
       <Path d="M19 14L19 20M16 17L22 17" />

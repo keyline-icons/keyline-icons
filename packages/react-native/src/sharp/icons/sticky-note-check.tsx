@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/sticky-note-check.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function StickyNoteCheck(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M12 21L3 21L3 3L15 3L21 9L21 12M15 3L15 9L21 9M14.7071 18.7071L17 21L21.2929 16.7071" />
     </Icon>
   )

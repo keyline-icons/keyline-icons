@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/square-play.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function SquarePlay(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2ZM8.771 6.4533L16.289 11.152C16.9157 11.5437 16.9157 12.4563 16.289 12.848L8.771 17.5467C8.1049 17.963 7.241 17.4841 7.241 16.6987L7.241 7.3013C7.241 6.5159 8.1049 6.037 8.771 6.4533Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>
   )

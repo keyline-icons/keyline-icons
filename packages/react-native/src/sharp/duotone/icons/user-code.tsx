@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/user-code.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function UserCode(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M10 22H2C1.44772 22 1 21.5523 1 21V19C1 15.134 4.13402 12 8 12H10V22ZM9 2C11.2092 2 13 3.79082 13 6C13 8.20918 11.2092 10 9 10C6.79094 10 5 8.20921 5 6C5 3.79079 6.79094 2 9 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M15.7929 14.2071L15.5 14.5L13 17L15.5 19.5L15.7929 19.7929M19.2071 14.2071L19.5 14.5L22 17L19.5 19.5L19.2071 19.7929" />
     </Icon>

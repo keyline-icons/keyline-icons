@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/arrow-up-down.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ArrowUpDown(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M17 2L17 21M21.2929 16.7071L17 21L12.7071 16.7071" strokeOpacity={0.4} />
       <Path d="M7 22L7 3M2.7071 7.2929L7 3L11.2929 7.2929" />
     </Icon>

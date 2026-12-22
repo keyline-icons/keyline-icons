@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/list-indent-increase.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ListIndentIncrease(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M1 12L8 12M4.7071 8.7071L8 12L4.7071 15.2929" strokeOpacity={0.4} />
       <Path d="M11 6L23 6M11 12L23 12M11 18L23 18" />
     </Icon>

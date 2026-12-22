@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/file-spreadsheet.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function FileSpreadsheet(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M7 12L11 12M13 12L17 12M7 16L11 16M13 16L17 16" />
     </Icon>
   )

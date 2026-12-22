@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/audio-lines-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function AudioLinesSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 8.8444L8 19M16 6L16 11.03" strokeOpacity={0.4} />
       <Path d="M4 9.6141L4 15M12 2L12 13.0097M20 9L20 12.2225" />
       <Path d="M16.5492 14.3739L17.4196 16.5804L19.6261 17.4508C19.8518 17.5397 20 17.7576 20 18C20 18.2424 19.8518 18.4603 19.6261 18.5492L17.4196 19.4196L16.5492 21.6261C16.4603 21.8518 16.2424 22 16 22C15.7576 22 15.5397 21.8518 15.4508 21.6261L14.5804 19.4196L12.3739 18.5492C12.1482 18.4603 12 18.2424 12 18C12 17.7576 12.1482 17.5397 12.3739 17.4508L14.5804 16.5804L15.4508 14.3739C15.5397 14.1482 15.7576 14 16 14C16.2424 14 16.4603 14.1482 16.5492 14.3739Z" fill="currentColor" stroke="none" />

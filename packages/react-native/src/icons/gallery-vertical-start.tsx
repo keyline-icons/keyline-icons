@@ -2,13 +2,13 @@
 // Source: icons/stroke/gallery-vertical-start.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function GalleryVerticalStart(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M5 3L19 3C20.10457 3 21 3.89543 21 5L21 11C21 12.10457 20.10457 13 19 13L5 13C3.89543 13 3 12.10457 3 11L3 5C3 3.89543 3.89543 3 5 3ZM5 17H19M7 21H17" />
     </Icon>
   )

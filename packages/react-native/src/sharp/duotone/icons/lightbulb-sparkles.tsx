@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/lightbulb-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function LightbulbSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 18L16 18M10 22L14 22" strokeOpacity={0.4} />
       <Path d="M5.1721 14.1737L5.0718 14C4.3697 12.7838 4 11.4043 4 10C4 5.5817 7.5817 2 12 2C12.0669 2 12.1335 2.0008 12.2 2.0025M19.9975 9.8C19.9992 9.8665 20 9.9331 20 10C20 11.4043 19.6303 12.7838 18.9282 14L18.8279 14.1737" />
       <Path d="M12.5492 6.3739L13.4196 8.5804L15.6261 9.4508C15.8518 9.5397 16 9.7576 16 10C16 10.2424 15.8518 10.4603 15.6261 10.5492L13.4196 11.4196L12.5492 13.6261C12.4603 13.8518 12.2424 14 12 14C11.7576 14 11.5397 13.8518 11.4508 13.6261L10.5804 11.4196L8.3739 10.5492C8.1482 10.4603 8 10.2424 8 10C8 9.7576 8.1482 9.5397 8.3739 9.4508L10.5804 8.5804L11.4508 6.3739C11.5397 6.1482 11.7576 6 12 6C12.2424 6 12.4603 6.1482 12.5492 6.3739Z" fill="currentColor" stroke="none" />

@@ -2,13 +2,13 @@
 // Source: icons/duotone/bar-chart-2-horizontal-start.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function BarChart2HorizontalStart(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M2 4L22 4M2 12L15 12" strokeOpacity={0.4} />
       <Path d="M2 20L8 20" />
     </Icon>

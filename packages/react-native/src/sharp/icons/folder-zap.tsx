@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/folder-zap.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function FolderZap(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M11 20L3 20L3 4L9.5 4L12 6.5L21 6.5L21 11M19.2929 13.7071L16 17L20 17L16.7071 20.2929" />
     </Icon>
   )

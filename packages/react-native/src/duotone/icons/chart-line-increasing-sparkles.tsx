@@ -2,13 +2,13 @@
 // Source: icons/duotone/chart-line-increasing-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ChartLineIncreasingSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 3L3 19C3 20.1046 3.8954 21 5 21L21 21" strokeOpacity={0.4} />
       <Path d="M17.3188 10C15.3614 12.7069 11.9477 15.6811 7 16" />
       <Path d="M10.5492 3.3739L11.1373 4.8648C11.3173 5.3213 11.6787 5.6827 12.1352 5.8627L13.6261 6.4508C13.8518 6.5397 14 6.7576 14 7C14 7.2424 13.8518 7.4603 13.6261 7.5492L12.1352 8.1373C11.6787 8.3173 11.3173 8.6787 11.1373 9.1352L10.5492 10.6261C10.4603 10.8518 10.2424 11 10 11C9.7576 11 9.5397 10.8518 9.4508 10.6261L8.8627 9.1352C8.6827 8.6787 8.3213 8.3173 7.8648 8.1373L6.3739 7.5492C6.1482 7.4603 6 7.2424 6 7C6 6.7576 6.1482 6.5397 6.3739 6.4508L7.8648 5.8627C8.3213 5.6827 8.6827 5.3213 8.8627 4.8648L9.4508 3.3739C9.5397 3.1482 9.7576 3 10 3C10.2424 3 10.4603 3.1482 10.5492 3.3739Z" fill="currentColor" stroke="none" />

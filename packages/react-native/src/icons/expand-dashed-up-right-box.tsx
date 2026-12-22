@@ -2,13 +2,13 @@
 // Source: icons/stroke/expand-dashed-up-right-box.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function ExpandDashedUpRightBox(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M6 13L6 3M9 6L6 3L3 6M11 18L21 18M18 21L21 18L18 15M16 3L18 3M21 6L21 8M18 11L16 11M13 6L13 8" />
     </Icon>
   )

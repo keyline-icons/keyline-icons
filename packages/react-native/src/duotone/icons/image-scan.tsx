@@ -2,13 +2,13 @@
 // Source: icons/duotone/image-scan.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ImageScan(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M14 12L14 21C14 21.5523 13.5523 22 13 22L6 22C3.7908 22 2 20.2092 2 18L2 6C2 3.7908 3.7908 2 6 2L13 2C13.5523 2 14 2.4477 14 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M2 17.5858L2.2929 17.2929L7.2322 12.3536C7.5565 12.0293 7.9503 11.8114 8.3667 11.7026C8.7816 11.5943 9.2184 11.5943 9.6333 11.7026C10.0497 11.8114 10.4435 12.0293 10.7678 12.3536L12.7872 14.373C12.8305 14.4163 12.8788 14.4493 12.9299 14.473C12.9815 14.4969 13.037 14.5119 13.0938 14.5172L14 14.6026L14 16.6115L12.9062 16.5084C12.6256 16.4819 12.3488 16.4081 12.0885 16.2874C11.8279 16.1665 11.5849 15.9991 11.373 15.7872L9.3536 13.7678C9.2873 13.7016 9.2098 13.6591 9.1278 13.6377C9.0443 13.6159 8.9557 13.6159 8.8722 13.6377C8.7902 13.6591 8.7127 13.7016 8.6464 13.7678L3.7071 18.7071L2.4915 19.9227C2.1782 19.3521 2 18.6969 2 18Z" fill="currentColor" stroke="none" />
       <Path d="M13 3V2M13 3V15.5128M13 15.5128V21M13 22V21" />

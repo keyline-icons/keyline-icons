@@ -2,13 +2,13 @@
 // Source: icons/duotone/id-card-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function IdCardSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M22 12V19C22 20.657 20.6569 22 19 22H13M13 22H5M5 22C3.3431 22 2 20.657 2 19V9C2 7.343 3.3431 6 5 6H12" strokeOpacity={0.4} />
       <Path d="M11 12C11 13.105 10.1046 14 9 14C7.8954 14 7 13.105 7 12C7 10.895 7.8954 10 9 10C10.1046 10 11 10.895 11 12ZM4.101 21L13.899 21C13.4238 18.672 11.376 17 9 17C6.624 17 4.5762 18.672 4.101 21Z" fill="currentColor" stroke="none" />
       <Path d="M11 12C11 13.105 10.1046 14 9 14C7.8954 14 7 13.105 7 12C7 10.895 7.8954 10 9 10C10.1046 10 11 10.895 11 12Z" />

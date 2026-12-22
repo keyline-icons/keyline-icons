@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/chevrons-left.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ChevronsLeft(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M11.2929 17.2929L6 12L11.2929 6.7071" strokeOpacity={0.4} />
       <Path d="M18.2929 17.2929L13 12L18.2929 6.7071" />
     </Icon>

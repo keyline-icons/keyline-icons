@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/light-max.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function LightMax(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M17 15V17H7V15H17Z" fill="currentColor" fillOpacity={0.4} />
       <Path d="M7.414 11L6 12.41L4 10.41L5.414 9L7.414 11ZM20.071 10.41L18.071 12.41L16.657 11L18.657 9L20.071 10.41ZM5 15V17H1V15H5ZM23 15V17H19V15H23ZM13 7V11H11V7H13Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>

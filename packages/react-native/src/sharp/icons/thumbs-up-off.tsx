@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/thumbs-up-off.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ThumbsUpOff(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M18.7273 18.7273L17.5 22L2 22L2 10L8 10L8.4 8.4M9.2769 4.8924L10 2L15 2L16 10L22 10L19.8842 15.6421M8 10L8 22M1.7071 1.7071L22.2929 22.2929" />
     </Icon>
   )

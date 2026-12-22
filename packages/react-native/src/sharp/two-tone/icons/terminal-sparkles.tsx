@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/terminal-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function TerminalSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M19 19L10 19" strokeOpacity={0.4} />
       <Path d="M1.7191 4.7593L9.0001 11L1.6508 17.2993" />
       <Path d="M19.5492 4.3739L20.4196 6.5804L22.6261 7.4508C22.8518 7.5397 23 7.7576 23 8C23 8.2424 22.8518 8.4603 22.6261 8.5492L20.4196 9.4196L19.5492 11.6261C19.4603 11.8518 19.2424 12 19 12C18.7576 12 18.5397 11.8518 18.4508 11.6261L17.5804 9.4196L15.3739 8.5492C15.1482 8.4603 15 8.2424 15 8C15 7.7576 15.1482 7.5397 15.3739 7.4508L17.5804 6.5804L18.4508 4.3739C18.5397 4.1482 18.7576 4 19 4C19.2424 4 19.4603 4.1482 19.5492 4.3739Z" fill="currentColor" stroke="none" />

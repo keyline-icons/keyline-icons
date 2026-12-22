@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/square-arrow-out-down-right.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function SquareArrowOutDownRight(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M10 17L3 17L3 3L17 3L17 10" strokeOpacity={0.4} />
       <Path d="M12.7071 12.7071L20.8536 20.8536M12 21L21 21L21 12" />
     </Icon>

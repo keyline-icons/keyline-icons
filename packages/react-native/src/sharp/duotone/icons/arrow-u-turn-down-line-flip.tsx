@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/arrow-u-turn-down-line-flip.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ArrowUTurnDownLineFlip(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M19 15L19 12C19 9.2386 16.7614 7 14 7C11.2386 7 9 9.2386 9 12L9 20.6247M4.7809 15.7261L9 21L13.3002 15.6247M3 3L21 3" />
     </Icon>
   )

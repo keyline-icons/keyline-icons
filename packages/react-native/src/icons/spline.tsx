@@ -2,13 +2,13 @@
 // Source: icons/stroke/spline.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../icon-base.js"
+import { Icon, given, type IconProps } from "../icon-base.js"
 
 export type { IconProps }
 
 export function Spline(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 14L6 14C6.5523 14 7 14.4477 7 15L7 18C7 18.5523 6.5523 19 6 19L3 19C2.4477 19 2 18.5523 2 18L2 15C2 14.4477 2.4477 14 3 14ZM18 5L21 5C21.5523 5 22 5.4477 22 6L22 9C22 9.5523 21.5523 10 21 10L18 10C17.4477 10 17 9.5523 17 9L17 6C17 5.4477 17.4477 5 18 5ZM7 16.5C15.5 16.5 8.5 7.5 17 7.5" />
       <Path d="M16 15.5C16.8284 15.5 17.5 16.1716 17.5 17C17.5 17.8284 16.8284 18.5 16 18.5C15.1716 18.5 14.5 17.8284 14.5 17C14.5 16.1716 15.1716 15.5 16 15.5ZM8 5.5C8.8284 5.5 9.5 6.1716 9.5 7C9.5 7.8284 8.8284 8.5 8 8.5C7.1716 8.5 6.5 7.8284 6.5 7C6.5 6.1716 7.1716 5.5 8 5.5Z" fill="currentColor" stroke="none" />
     </Icon>

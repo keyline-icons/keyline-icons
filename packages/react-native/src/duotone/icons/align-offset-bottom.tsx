@@ -2,13 +2,13 @@
 // Source: icons/duotone/align-offset-bottom.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function AlignOffsetBottom(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 12L22 12M2 20L14 20" strokeLinejoin="miter" strokeOpacity={0.4} />
       <Path d="M16 4L22 4" strokeLinejoin="miter" />
     </Icon>

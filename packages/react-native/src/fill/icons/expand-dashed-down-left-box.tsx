@@ -2,13 +2,13 @@
 // Source: icons/fill/expand-dashed-down-left-box.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ExpandDashedDownLeftBox(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M18 11L18 21M15 18L18 21L21 18M13 6L3 6M6 3L3 6L6 9M8 21L6 21M3 18L3 16M6 13L8 13M11 18L11 16" />
     </Icon>
   )

@@ -2,13 +2,13 @@
 // Source: icons/duotone/moon-off.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function MoonOff(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M13.1794 10.8206C15.1262 12.7674 18.2254 12.939 20.3753 11.2191C20.6755 10.979 21.0867 10.9322 21.4332 11.0987C21.7797 11.2652 22 11.6156 22 12C22 17.5228 17.5228 22 12 22C9.2386 22 6.7386 20.8807 4.929 19.0711L13.1794 10.8206ZM2 12C2 6.4772 6.4772 2 12 2C12.3844 2 12.7348 2.2203 12.9013 2.5668C13.0678 2.9133 13.021 3.3245 12.7809 3.6247C11.8544 4.7828 11.4768 6.2164 11.6299 7.5969C11.6634 7.8988 11.5579 8.1995 11.3431 8.4143L4.1759 15.5815C3.9312 15.8262 3.5774 15.927 3.2405 15.848C2.9036 15.769 2.6315 15.5215 2.5208 15.1936C2.1831 14.1908 2 13.1168 2 12Z" fill="currentColor" fillOpacity={0.4} fillRule="evenodd" clipRule="evenodd" stroke="none" />
       <Path d="M22 2L2 22" />
     </Icon>

@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/upload.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function Upload(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 17L4 21L20 21L20 17" strokeOpacity={0.4} />
       <Path d="M12 15L12 3M7.7071 7.2929L12 3L16.2929 7.2929" />
     </Icon>

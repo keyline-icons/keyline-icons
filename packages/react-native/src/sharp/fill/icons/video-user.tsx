@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/video-user.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function VideoUser(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M6.033 7.5C6.36 7.33 6.757 7.35 7.062 7.56L12.376 11.17C12.649 11.36 12.813 11.67 12.813 12C12.813 12.33 12.649 12.64 12.376 12.83L7.062 16.44C6.757 16.65 6.36 16.67 6.033 16.5C5.748 16.35 5.545 16 5.5 15.69L5.5 8.38C5.5 8.01 5.706 7.67 6.033 7.5ZM18 9C19.6569 9 21 10.3431 21 12C21 13.6569 19.6569 15 18 15C16.3431 15 15 13.6569 15 12C15 10.3431 16.3431 9 18 9ZM13 21L13 20C13 18.3431 14.3431 17 16 17L20 17C21.6569 17 23 18.3431 23 20L23 21L13 21Z" fill="currentColor" stroke="none" />
       <Path d="M11 20L2 20L2 4L22 4L22 8" />
     </Icon>

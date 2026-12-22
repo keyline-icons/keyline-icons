@@ -2,13 +2,13 @@
 // Source: icons/fill/list-sort-horizontal.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ListSortHorizontal(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M10 6H3M6 3L3 6L6 9M14 6H21M18 3L21 6L18 9M6 13V21M12 13V21M18 13V21" />
     </Icon>
   )

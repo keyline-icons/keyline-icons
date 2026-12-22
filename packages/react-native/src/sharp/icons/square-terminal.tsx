@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/square-terminal.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function SquareTerminal(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 3L21 3L21 21L3 21L3 3Z" />
       <Path d="M6.7071 6.7071L11 11L6.7071 15.2929M12 17L18 17" />
     </Icon>

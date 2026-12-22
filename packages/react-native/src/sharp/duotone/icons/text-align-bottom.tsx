@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/text-align-bottom.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function TextAlignBottom(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M12 2H21C21.552 2 22 2.448 22 3V21C22 21.552 21.552 22 21 22H3C2.448 22 2 21.552 2 21V3C2 2.448 2.448 2 3 2H12Z" fill="currentColor" fillOpacity={0.4} />
       <Path d="M6 12H18V14H6V12ZM6 16H14V18H6V16Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>

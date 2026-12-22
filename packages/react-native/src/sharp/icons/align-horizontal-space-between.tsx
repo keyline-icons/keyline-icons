@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/align-horizontal-space-between.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function AlignHorizontalSpaceBetween(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M20 1V23M4 1V23M4 7V17H9V7H4ZM15 7V17H20V7H15Z" />
     </Icon>
   )

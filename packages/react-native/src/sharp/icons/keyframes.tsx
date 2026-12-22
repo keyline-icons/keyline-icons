@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/keyframes.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function Keyframes(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M9.4343 3L15.8685 12L9.4343 21L3 12L9.4343 3ZM14.8048 2.5482L21 12L14.8048 21.4518" />
     </Icon>
   )

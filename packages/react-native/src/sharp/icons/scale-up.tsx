@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/scale-up.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ScaleUp(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 11L13 11L13 21L3 21L3 11ZM15.7071 8.2929L20.8243 3.1757M16 3L21 3L21 8M3 7L3 3L7 3M9 3L14 3M21 10L21 15M21 17L21 21L17 21" />
     </Icon>
   )

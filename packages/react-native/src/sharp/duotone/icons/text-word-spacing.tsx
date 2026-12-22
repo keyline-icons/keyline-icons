@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/text-word-spacing.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function TextWordSpacing(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M13 20V22H2V20H13ZM9 14V16H2V14H9Z" fill="currentColor" fillOpacity={0.4} />
       <Path d="M22 14V16H11V14H22ZM6 8V10H2V8H6Z" fill="currentColor" fillOpacity={0.4} />
       <Path d="M13 8V10H8V8H13ZM22 8V10H15V8H22ZM13 2V4H2V2H13Z" fill="currentColor" fillOpacity={0.4} />

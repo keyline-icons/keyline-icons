@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/shredder.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function Shredder(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M4 12L4 2L14 2L20 8L20 12M14 2L14 8L20 8M1 12L23 12M6 15L6 23M10 15L10 21M14 15L14 23M18 15L18 21" />
     </Icon>
   )

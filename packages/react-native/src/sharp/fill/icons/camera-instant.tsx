@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/camera-instant.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function CameraInstant(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M20.4979 1C21.0502 1 21.4979 1.4477 21.4979 2L21.4979 10.8767L22.9701 16.7571C23.0449 17.0559 22.9778 17.3725 22.7883 17.6153C22.5988 17.8581 22.308 18 22 18L2 18C1.692 18 1.4012 17.8581 1.2117 17.6153C1.0222 17.3725 0.9551 17.0559 1.0299 16.7571L2.5021 10.8767L2.5021 2C2.5021 1.4477 2.9498 1 3.5021 1ZM15.5371 12.9749C16.1694 12.3426 16.5622 11.4605 16.5622 10.5C16.5622 9.5395 16.1694 8.6574 15.5371 8.0251C14.9049 7.3929 14.0228 7 13.0622 7C12.1016 7 11.2196 7.3929 10.5873 8.0251C9.9551 8.6574 9.5622 9.5394 9.5622 10.5C9.5622 11.4606 9.9551 12.3426 10.5873 12.9749C11.2196 13.6071 12.1016 14 13.0622 14C14.0228 14 14.9049 13.6071 15.5371 12.9749ZM14.5622 10.5C14.5622 10.9202 14.3954 11.2881 14.1229 11.5607C13.8503 11.8332 13.4824 12 13.0622 12C12.6421 12 12.2741 11.8332 12.0015 11.5607C11.729 11.2881 11.5622 10.9201 11.5622 10.5C11.5622 10.0799 11.729 9.7119 12.0015 9.4393C12.2741 9.1668 12.6421 9 13.0622 9C13.4824 9 13.8503 9.1668 14.1229 9.4393C14.3954 9.7119 14.5622 10.0798 14.5622 10.5ZM8.751 6C8.751 5.4477 8.3033 5 7.751 5C7.1987 5 6.751 5.4477 6.751 6C6.751 6.5523 7.1987 7 7.751 7C8.3033 7 8.751 6.5523 8.751 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
       <Path d="M4.5643 17L4.5643 22L19.4357 22L19.4357 17" />
     </Icon>

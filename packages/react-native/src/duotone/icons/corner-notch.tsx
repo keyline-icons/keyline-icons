@@ -2,13 +2,13 @@
 // Source: icons/duotone/corner-notch.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function CornerNotch(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M3 3L14 3C14.5523 3 15 3.4477 15 4L15 8C15 8.5523 15.4477 9 16 9L20 9C20.5523 9 21 9.4477 21 10L21 21" />
     </Icon>
   )

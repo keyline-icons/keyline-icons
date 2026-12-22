@@ -2,13 +2,13 @@
 // Source: icons/duotone/list-sort-horizontal.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ListSortHorizontal(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M10 6L3 6M6 3L3 6L6 9M14 6L21 6M18 3L21 6L18 9" strokeOpacity={0.4} />
       <Path d="M6 13L6 21M12 13L12 21M18 13L18 21" />
     </Icon>

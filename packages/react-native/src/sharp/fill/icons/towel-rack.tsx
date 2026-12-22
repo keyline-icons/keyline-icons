@@ -2,13 +2,13 @@
 // Source: icons/sharp/fill/towel-rack.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function TowelRack(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M21 18V21C21 21.55 20.552 22 20 22H9C8.448 22 8 21.55 8 21V18H21ZM6 16H4C3.448 16 3 15.55 3 15V8H1V6H3V5.5C3 3.79 4.374 2.34 6 2.04V16Z" fill="currentColor" />
       <Path d="M20 2C20.552 2 21 2.45 21 3V6H23V8H21V16H8V2H20Z" fill="currentColor" />
     </Icon>

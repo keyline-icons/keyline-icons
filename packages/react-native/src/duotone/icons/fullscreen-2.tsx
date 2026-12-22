@@ -2,13 +2,13 @@
 // Source: icons/duotone/fullscreen-2.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function Fullscreen2(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M14 3L20.5 3C20.7761 3 21 3.2239 21 3.5L21 10" strokeOpacity={0.4} />
       <Path d="M10 21L3.5 21C3.2239 21 3 20.7761 3 20.5L3 14" />
     </Icon>

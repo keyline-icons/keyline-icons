@@ -2,13 +2,13 @@
 // Source: icons/duotone/list-sort.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function ListSort(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M6 10L6 3M3 6L6 3L9 6M6 14L6 21M3 18L6 21L9 18" strokeOpacity={0.4} />
       <Path d="M13 6L21 6M13 12L21 12M13 18L21 18" />
     </Icon>

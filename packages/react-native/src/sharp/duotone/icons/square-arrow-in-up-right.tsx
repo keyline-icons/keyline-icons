@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/square-arrow-in-up-right.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function SquareArrowInUpRight(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M14 17L21 17L21 3L7 3L7 10" strokeOpacity={0.4} />
       <Path d="M2.7071 21.2929L10.8536 13.1464M2 13L11 13L11 22" />
     </Icon>

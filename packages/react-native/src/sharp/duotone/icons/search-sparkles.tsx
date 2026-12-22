@@ -2,13 +2,13 @@
 // Source: icons/sharp/duotone/search-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function SearchSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M14.9497 14.9497L21.2929 21.2929" strokeOpacity={0.4} />
       <Path d="M9 3L10 3C13.866 3 17 6.134 17 10C17 13.866 13.866 17 10 17C6.134 17 3 13.866 3 10L3 9" />
       <Path d="M10.5492 6.3739L11.4196 8.5804L13.6261 9.4508C13.8518 9.5397 14 9.7576 14 10C14 10.2424 13.8518 10.4603 13.6261 10.5492L11.4196 11.4196L10.5492 13.6261C10.4603 13.8518 10.2424 14 10 14C9.7576 14 9.5397 13.8518 9.4508 13.6261L8.5804 11.4196L6.3739 10.5492C6.1482 10.4603 6 10.2424 6 10C6 9.7576 6.1482 9.5397 6.3739 9.4508L8.5804 8.5804L9.4508 6.3739C9.5397 6.1482 9.7576 6 10 6C10.2424 6 10.4603 6.1482 10.5492 6.3739Z" fill="currentColor" stroke="none" />

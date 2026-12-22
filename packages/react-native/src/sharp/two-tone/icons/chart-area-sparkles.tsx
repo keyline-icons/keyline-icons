@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/chart-area-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function ChartAreaSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M6.2929 15.2929L12.2929 9.2929C12.4804 9.1054 12.7348 9 13 9C13.2652 9 13.5196 9.1054 13.7071 9.2929L16 11.5858L20.2929 7.2929C20.4804 7.1054 20.7348 7 21 7C21.5523 7 22 7.4477 22 8L22 18C22 18.5523 21.5523 19 21 19L7 19C6.4477 19 6 18.5523 6 18L6 16C6 15.7348 6.1054 15.4804 6.2929 15.2929Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M3 8L3 22L22 22" strokeOpacity={0.4} />
       <Path d="M7 16L13 10L16 13L21 8L21 18L7 18L7 16Z" />

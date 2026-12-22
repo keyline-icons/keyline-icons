@@ -31,3 +31,9 @@ export function Icon({
     />
   )
 }
+
+/** The props that were given. One set to `undefined` was not. */
+export const given = <Props extends object>(props: Props) =>
+  Object.fromEntries(
+    Object.entries(props).filter(([, value]) => value !== undefined)
+  ) as Props

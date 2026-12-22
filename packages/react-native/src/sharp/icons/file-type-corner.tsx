@@ -2,13 +2,13 @@
 // Source: icons/sharp/stroke/file-type-corner.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function FileTypeCorner(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
       <Path d="M11 22L4 22L4 2L14 2L20 8L20 13M14 2L14 8L20 8M14 18L14 16L20 16L20 18M17 16L17 22M15 22L19 22" />
     </Icon>
   )

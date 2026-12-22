@@ -2,13 +2,13 @@
 // Source: icons/two-tone/book-open-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function BookOpenSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M12 8C12 5.7909 10.2091 4 8 4L4 4C2.8954 4 2 4.8954 2 6L2 15C2 16.1046 2.8954 17 4 17L9 17C10.6569 17 12 18.3431 12 20Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M14 17.1707C12.8348 17.5825 12 18.6937 12 20C12 18.3431 10.6569 17 9 17L4 17C2.8954 17 2 16.1046 2 15L2 6C2 4.8954 2.8954 4 4 4L8 4C10.2091 4 12 5.7909 12 8C12 5.7909 13.7909 4 16 4L20 4C21.1046 4 22 4.8954 22 6L22 12M12 8L12 20" />
       <Path d="M20.4119 15.2804L20.853 16.3986C20.988 16.741 21.259 17.012 21.6014 17.147L22.7196 17.5881C22.8888 17.6548 23 17.8182 23 18C23 18.1818 22.8888 18.3452 22.7196 18.4119L21.6014 18.853C21.259 18.988 20.988 19.259 20.853 19.6014L20.4119 20.7196C20.3452 20.8888 20.1818 21 20 21C19.8182 21 19.6548 20.8888 19.5881 20.7196L19.147 19.6014C19.012 19.259 18.741 18.988 18.3986 18.853L17.2804 18.4119C17.1112 18.3452 17 18.1818 17 18C17 17.8182 17.1112 17.6548 17.2804 17.5881L18.3986 17.147C18.741 17.012 19.012 16.741 19.147 16.3986L19.5881 15.2804C19.6548 15.1112 19.8182 15 20 15C20.1818 15 20.3452 15.1112 20.4119 15.2804Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />

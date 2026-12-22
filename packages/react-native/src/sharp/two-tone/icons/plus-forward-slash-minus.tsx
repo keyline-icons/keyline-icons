@@ -2,13 +2,13 @@
 // Source: icons/sharp/two-tone/plus-forward-slash-minus.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../../icon-base.js"
+import { Icon, given, type IconProps } from "../../../icon-base.js"
 
 export type { IconProps }
 
 export function PlusForwardSlashMinus(props: IconProps) {
   return (
-    <Icon fill="none" {...props}>
+    <Icon fill="none" {...given(props)}>
       <Path d="M20.118 2.15L5.521 23L3.883 21.85L18.48 1L20.118 2.15Z" fill="currentColor" fillOpacity={0.4} />
       <Path d="M6.999 5H11V7H6.999L6.997 11L4.997 11L4.999 7H1V5H4.999L5 1H7L6.999 5ZM23 19H13V17H23V19Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
     </Icon>

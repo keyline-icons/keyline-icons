@@ -2,13 +2,13 @@
 // Source: icons/duotone/audio-lines-sparkles.svg. Regenerate with `npm run icons:react`.
 
 import { Path } from "react-native-svg"
-import { Icon, type IconProps } from "../../icon-base.js"
+import { Icon, given, type IconProps } from "../../icon-base.js"
 
 export type { IconProps }
 
 export function AudioLinesSparkles(props: IconProps) {
   return (
-    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...given(props)}>
       <Path d="M8 9L8 18M16 7L16 11" strokeOpacity={0.4} />
       <Path d="M4 10L4 14M12 3L12 12.8097M20 10L20 12.0225" />
       <Path d="M16.5492 14.3739L17.1373 15.8648C17.3173 16.3213 17.6787 16.6827 18.1352 16.8627L19.6261 17.4508C19.8518 17.5397 20 17.7576 20 18C20 18.2424 19.8518 18.4603 19.6261 18.5492L18.1352 19.1373C17.6787 19.3173 17.3173 19.6787 17.1373 20.1352L16.5492 21.6261C16.4603 21.8518 16.2424 22 16 22C15.7576 22 15.5397 21.8518 15.4508 21.6261L14.8627 20.1352C14.6827 19.6787 14.3213 19.3173 13.8648 19.1373L12.3739 18.5492C12.1482 18.4603 12 18.2424 12 18C12 17.7576 12.1482 17.5397 12.3739 17.4508L13.8648 16.8627C14.3213 16.6827 14.6827 16.3213 14.8627 15.8648L15.4508 14.3739C15.5397 14.1482 15.7576 14 16 14C16.2424 14 16.4603 14.1482 16.5492 14.3739Z" fill="currentColor" stroke="none" />
