@@ -55,6 +55,7 @@ export default async function Page({ params }: Params) {
       <JsonLd
         data={pageJsonLd(await generateMetadata({ params }), {
           trail: [{ name: "Compare", path: "/compare" }],
+          crumb: `Keyline vs ${rival.name}`,
         })}
       />
       <JsonLd data={faqJsonLd({ faq, path })} />

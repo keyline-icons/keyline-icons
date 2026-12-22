@@ -190,6 +190,7 @@ export default async function Page({ params }: Props) {
         data={pageJsonLd(await generateMetadata({ params }), {
           type: "CollectionPage",
           trail: [{ name: "Icons", path: "/icons" }],
+          crumb: page.heading,
           items: samples.map((icon) => ({
             name: icon.name,
             path: iconHref(icon.name),

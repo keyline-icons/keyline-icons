@@ -43,7 +43,7 @@ export default async function Page() {
 
   return (
     <>
-      <JsonLd data={pageJsonLd(metadata)} />
+      <JsonLd data={pageJsonLd(metadata, { crumb: "Demo" })} />
       <SiteNav />
       <DashboardShowcase
         icons={pickDashboardIcons(icons)}

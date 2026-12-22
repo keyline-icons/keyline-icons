@@ -94,6 +94,7 @@ export default async function Page({ params }: Props) {
         data={pageJsonLd(await generateMetadata({ params }), {
           type: "CollectionPage",
           trail: [{ name: "Changelog", path: "/changelog" }],
+          crumb: `v${entry.version}`,
         })}
       />
       <SiteNav />

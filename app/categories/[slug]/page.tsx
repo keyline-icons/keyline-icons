@@ -191,6 +191,7 @@ export default async function Page({ params }: Props) {
             { name: "Icons", path: "/icons" },
             { name: "Categories", path: CATEGORIES_PATH },
           ],
+          crumb: page.label,
           items: shelf.map((icon) => ({
             name: icon.name,
             path: iconHref(icon.name),

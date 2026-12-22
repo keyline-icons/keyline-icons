@@ -8,6 +8,7 @@ import {
   SET_LICENSE_URL,
   SET_NAME,
   SET_TITLE,
+  SITE_LINKS,
 } from "@/lib/site-chrome"
 
 /**
@@ -581,6 +582,15 @@ export function blogPostJsonLd({
 }
 
 /**
+ * The site as the first step of a trail, for a page nothing sits above.
+ *
+ * Google shows a breadcrumb only when it has two steps or more. Until 22 Dec
+ * 2026 every page without a parent (the packages, the demos, `/custom`, the
+ * legal pages) declared a trail of one, itself, which counts as none.
+ */
+const SITE_CRUMB = { name: SET_TITLE, path: "/" }
+
+/**
  * The blog index's JSON-LD.
  *
  * A `Blog` node whose `blogPost` array names each post by the `@id` its own
@@ -619,7 +629,15 @@ export function blogJsonLd({
       {
         "@type": "BreadcrumbList",
         "@id": `${url}#breadcrumb`,
-        itemListElement: [{ "@type": "ListItem", position: 1, name: "Blog" }],
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: SITE_CRUMB.name,
+            item: absoluteUrl(SITE_CRUMB.path),
+          },
+          { "@type": "ListItem", position: 2, name: "Blog" },
+        ],
       },
     ],
   }
@@ -641,13 +659,21 @@ export function pageJsonLd(
   metadata: Metadata,
   {
     type = "WebPage",
-    trail = [],
+    trail = [SITE_CRUMB],
+    crumb,
     items,
     datePublished,
   }: {
     type?: "WebPage" | "CollectionPage"
     /** The breadcrumb above this page, nearest last; this page is appended. */
     trail?: { name: string; path: string }[]
+    /**
+     * This page's own step, in the words its breadcrumb draws. Left out, it is
+     * what the menu calls the page. Never the title: Google prints the steps in
+     * place of the address, and `Icons › Categories › 116 free action icons ·
+     * Keyline Icons` is a second title, not a place.
+     */
+    crumb?: string
     /** What a list page lists, in the order it shows them. */
     items?: { name: string; path: string }[]
     datePublished?: string
@@ -661,6 +687,10 @@ export function pageJsonLd(
       : title && "absolute" in title
         ? title.absolute
         : SET_TITLE
+  const step =
+    crumb ??
+    SITE_LINKS.find((link) => absoluteUrl(link.href) === url)?.label ??
+    (typeof title === "string" ? title : name)
 
   return {
     "@context": "https://schema.org",
@@ -699,7 +729,7 @@ export function pageJsonLd(
             name: step.name,
             item: absoluteUrl(step.path),
           })),
-          { "@type": "ListItem", position: trail.length + 1, name },
+          { "@type": "ListItem", position: trail.length + 1, name: step },
         ],
       },
     ],
