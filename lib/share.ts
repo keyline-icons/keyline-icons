@@ -116,7 +116,7 @@ export function shareCopy({ icons, files }: ShareCounts): ShareCopy {
   return {
     text:
       `${SET_TITLE}: ${format(icons)} free icons for shadcn/ui, in stroke, ` +
-      `duotone and fill, rounded or sharp, on one 24×24 grid. ` +
+      `two-tone, duotone and fill, rounded or sharp, on one 24×24 grid. ` +
       `${format(files)} SVGs in all, ${SET_LICENSE} licensed.`,
     /*
       Reddit submits a link with a headline rather than a post with a link in
