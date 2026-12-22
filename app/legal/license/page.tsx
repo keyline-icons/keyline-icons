@@ -144,9 +144,9 @@ export default async function Page() {
         <p>
           Worth saying plainly, because MIT was written about software and an
           icon set is mostly artwork. The licence here covers both: all{" "}
-          {icons.length} drawings, the React components, the build pipeline and
-          this site are one work under one grant. There is no separate asset
-          licence, no free tier and no paid tier.
+          {icons.length.toLocaleString("en-US")} drawings, the React components,
+          the build pipeline and this site are one work under one grant. There
+          is no separate asset licence, no free tier and no paid tier.
         </p>
         <p>
           The same drawings are published in several places, and the licence

@@ -73,7 +73,13 @@ function TabsContent({ className, ...props }: TabsPrimitive.Panel.Props) {
   return (
     <TabsPrimitive.Panel
       data-slot="tabs-content"
-      className={cn("flex-1 text-sm outline-none", className)}
+      // A panel is a stop for the keyboard as well as its tab, so it says when
+      // the focus is on it. Inside its own edge, since a panel can scroll and
+      // clips whatever is drawn past it.
+      className={cn(
+        "flex-1 text-sm outline-none focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring focus-visible:outline-solid",
+        className
+      )}
       {...props}
     />
   )

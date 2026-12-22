@@ -8282,7 +8282,8 @@ const REACT_NATIVE_ICONS: BlogPost = {
       kind: "p",
       text:
         "The root import is every stroke icon in the set, for one check mark, " +
-        "measured in a minified production bundle from Metro 0.87. Keyline's " +
+        "measured on 15 November 2026 in a minified production bundle from " +
+        "Metro 0.87. It grows with the set. Keyline's " +
         "package only had that kind of import until this measurement. Lucide, " +
         "Phosphor and Tabler each publish a path per icon for the same reason.",
     },

@@ -251,7 +251,7 @@ const answers = (haystack: string, words: string[]) => {
  * answers out by name: `x` was 55th of 57 under "close", `plus` 91st of 120
  * under "add" and `users` 40th of 43 under "people". Measured on 200 everyday
  * words, each with the drawing a person means by it: that drawing led for 75
- * on the site and 107 in the packages, and leads for 147 and 149 now.
+ * on the site and 107 in the packages, and leads for 153 and 154 now.
  *
  * Inside a step the shorter name goes first, then the drawing whose
  * description says the word earliest, then the one with the most drawings

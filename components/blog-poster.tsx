@@ -50,32 +50,32 @@ const TONES = [
   {
     ink: "text-violet-600 dark:text-violet-400",
     head: "text-violet-700 dark:text-violet-300",
-    note: "text-violet-600/80 dark:text-violet-300/70",
+    note: "text-violet-700 dark:text-violet-300/70",
   },
   {
     ink: "text-emerald-600 dark:text-emerald-400",
     head: "text-emerald-700 dark:text-emerald-300",
-    note: "text-emerald-600/80 dark:text-emerald-300/70",
+    note: "text-emerald-700 dark:text-emerald-300/70",
   },
   {
     ink: "text-indigo-600 dark:text-indigo-400",
     head: "text-indigo-700 dark:text-indigo-300",
-    note: "text-indigo-600/80 dark:text-indigo-300/70",
+    note: "text-indigo-700 dark:text-indigo-300/70",
   },
   {
     ink: "text-amber-600 dark:text-amber-400",
     head: "text-amber-700 dark:text-amber-300",
-    note: "text-amber-800/80 dark:text-amber-300/70",
+    note: "text-amber-700 dark:text-amber-300/70",
   },
   {
     ink: "text-sky-600 dark:text-sky-400",
     head: "text-sky-700 dark:text-sky-300",
-    note: "text-sky-600/80 dark:text-sky-300/70",
+    note: "text-sky-700 dark:text-sky-300/70",
   },
   {
     ink: "text-rose-600 dark:text-rose-400",
     head: "text-rose-700 dark:text-rose-300",
-    note: "text-rose-600/80 dark:text-rose-300/70",
+    note: "text-rose-700 dark:text-rose-300/70",
   },
 ] as const
 

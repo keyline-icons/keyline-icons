@@ -290,8 +290,10 @@ export function DashboardShowcase({
                 <p className="text-xs font-medium">Accent</p>
                 <AccentSwatches value={accent} onChange={setAccent} />
                 <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground">
-                  {accentLabel} writes `--primary`, which the badges, the active
-                  sidebar row and the primary buttons all read.
+                  {accentLabel} writes{" "}
+                  <code className="font-mono text-foreground">--primary</code>,
+                  which the badges, the active sidebar row and the primary
+                  buttons all read.
                 </p>
               </div>
 

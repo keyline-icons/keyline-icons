@@ -219,7 +219,8 @@ function Card({
       className="group block"
     >
       <div className="flex items-baseline justify-between gap-3">
-        <h3 className="font-medium capitalize">{style}</h3>
+        {/* First letter only: `capitalize` turns two-tone into Two-Tone. */}
+        <h3 className="font-medium first-letter:uppercase">{style}</h3>
         <span className="text-sm text-muted-foreground tabular-nums">
           {count.toLocaleString("en-US")} icons
         </span>

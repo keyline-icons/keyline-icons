@@ -194,7 +194,8 @@ export default async function Page() {
               Loading speed.
             </strong>{" "}
             How long pages take to render and respond, which is what tells us a
-            page of {drawings} drawings has become slow on a phone.
+            page of {drawings.toLocaleString("en-US")} drawings has become slow
+            on a phone.
           </li>
         </LegalList>
         <p>

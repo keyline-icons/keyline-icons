@@ -21,17 +21,20 @@ function ThemeProvider({
   )
 }
 
+/**
+ * Where a letter is already spoken for. Not only the fields: a list and a menu
+ * both jump to the row a letter begins, a closed list included, so "d" on the
+ * dashboard demo's category list picked an option and turned the page dark.
+ */
+const TAKES_LETTERS =
+  "input, textarea, select, [role=combobox], [role=listbox], [role=menu]"
+
 function isTypingTarget(target: EventTarget | null) {
   if (!(target instanceof HTMLElement)) {
     return false
   }
 
-  return (
-    target.isContentEditable ||
-    target.tagName === "INPUT" ||
-    target.tagName === "TEXTAREA" ||
-    target.tagName === "SELECT"
-  )
+  return target.isContentEditable || target.closest(TAKES_LETTERS) !== null
 }
 
 function ThemeHotkey() {
