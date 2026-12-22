@@ -131,7 +131,7 @@ export default async function Page() {
   const googleAnalytics = Boolean(process.env.NEXT_PUBLIC_GA_ID)
 
   return (
-    <LegalPage path={LEGAL.privacy} title="Privacy" updated="2026-12-20">
+    <LegalPage path={LEGAL.privacy} title="Privacy" updated="2026-12-23">
       <JsonLd data={pageJsonLd(metadata)} />
       <LegalSection id="scope" title="What this covers">
         <p>
@@ -331,10 +331,11 @@ export default async function Page() {
           profile of you and are not sold.
         </p>
         <p>
-          The site makes one outbound call of its own, and it makes it from the
-          server: the star count in the header comes from GitHub&apos;s API,
-          cached for an hour and shared by everyone. Your visit never reaches
-          GitHub for it.
+          The server asks two other services for things of its own: GitHub, for
+          the star count in the header and the avatars above, and npm, for the
+          download count on the homepage. The two counts are asked for about
+          once a day and shared by everyone. Your visit never reaches either
+          service for them.
         </p>
       </LegalSection>
 

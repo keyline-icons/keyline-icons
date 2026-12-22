@@ -1088,8 +1088,8 @@ const countedBefore = (entry: Entry) =>
         : entry.icons.length === 0
           ? `No new drawings. ${plural(entry.redrawn.length, "redrawn", "redrawn")} since ${entry.previous}, so the set still holds ${entry.count.toLocaleString("en-US")}.`
           : entry.redrawn.length === 0
-            ? `${plural(entry.icons.length, "drawing")} added since ${entry.previous}, bringing the set to ${entry.count.toLocaleString("en-US")}.`
-            : `${plural(entry.icons.length, "drawing")} added since ${entry.previous}, bringing the set to ${entry.count.toLocaleString("en-US")}, and ${plural(entry.redrawn.length, "redrawn", "redrawn")}.`
+            ? `${plural(entry.added ?? entry.icons.length, "drawing")} added since ${entry.previous}, bringing the set to ${entry.count.toLocaleString("en-US")}.`
+            : `${plural(entry.added ?? entry.icons.length, "drawing")} added since ${entry.previous}, bringing the set to ${entry.count.toLocaleString("en-US")}, and ${plural(entry.redrawn.length, "redrawn", "redrawn")}.`
 
 /* The removals close the sentence rather than joining its list: the count
    before them is already "bringing the set to", which a removal moves the

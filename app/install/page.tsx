@@ -296,7 +296,7 @@ export default async function Page() {
         <div className={`${RAIL_COLUMN} flex flex-col gap-10`}>
           <Section id="copy">
             <p>
-              The fastest path, and it needs no install. Click any icon on the{" "}
+              The fastest path, and it needs no install. Click an icon in the{" "}
               {/*
                 `Link`, not an anchor. An `<a>` to a route in this app
                 is a full page load rather than a client navigation, and the
@@ -308,8 +308,9 @@ export default async function Page() {
               >
                 browser
               </Link>{" "}
-              and its SVG goes to your clipboard, at whatever size and stroke
-              width you have set there. Paste it straight into a component.
+              and press Copy in the panel that opens. Its SVG goes to your
+              clipboard, at whatever size and stroke width you have set there.
+              Paste it straight into a component.
             </p>
             <p>
               Every drawing takes its colour from <code>currentColor</code>, so

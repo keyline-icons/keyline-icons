@@ -100,7 +100,7 @@ export const RIVALS: readonly Rival[] = [
     faq: (count) => [
       {
         question: "Does Lucide have filled icons?",
-        answer: `Not as a style. Lucide's guide says fills are not officially supported, though colouring one in works for some icons. Keyline draws a separate fill for all ${count}.`,
+        answer: `Not as a style. Lucide's guide says fills are not officially supported, though colouring one in works for some icons. Keyline has a fill for all ${count}: a bell or a folder is drawn solid, and an icon with nothing to fill, like a plus, stays a line.`,
       },
       {
         question: "Can I use Keyline and Lucide together?",

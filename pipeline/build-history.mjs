@@ -107,18 +107,23 @@ const MOVED = new Set(
  * `{names}` is drawings and `{files}` is SVGs on disk across both corner
  * treatments, which are different questions and the reason a note wants both:
  * the set gained no names at all when sharp landed and doubled its files.
+ *
+ * Counted at the release's own tag, and off the disk only for work that has
+ * none yet. It was off the disk for every note until 4.0.1, so 0.3.0's grew
+ * with the set, and said it had shipped 21,848 SVGs where it shipped 2,994.
  */
-function fill(note) {
+function fill(note, release) {
   if (!note) return null
-  const names = Object.keys(icons).length
-  let files = 0
-  for (const corners of ["", "sharp/"])
-    for (const style of STYLES) {
-      const dir = join(ROOT, "icons", corners, style)
-      if (!existsSync(dir)) continue
-      files += readdirSync(dir).filter((f) => f.endsWith(".svg")).length
-    }
-  const values = { names, files }
+  const values = release
+    ? { names: inventory.get(release.version).size, files: drawings(release.tag) }
+    : { names: Object.keys(icons).length, files: 0 }
+  if (!release)
+    for (const corners of ["", "sharp/"])
+      for (const style of STYLES) {
+        const dir = join(ROOT, "icons", corners, style)
+        if (!existsSync(dir)) continue
+        values.files += readdirSync(dir).filter((f) => f.endsWith(".svg")).length
+      }
   return note.replace(/\{(\w+)\}/g, (whole, key) =>
     key in values ? values[key].toLocaleString("en-US") : whole
   )
@@ -762,7 +767,7 @@ const topicsFor = (version, names, updatedNames, removedNames = []) => {
       icon: topic.icon ?? null,
       ...(topic.logo && { logo: topic.logo }),
       anchor,
-      text: fill(topic.text ?? null),
+      text: fill(topic.text ?? null, releases.find((r) => r.version === version)),
       names: own(topic.names, added),
       updatedNames: own(topic.redraws, redrawn),
       /* Written only where a section names a removal, for the reason under
@@ -1099,11 +1104,12 @@ const out =
           /* Named only where the drawing still exists, since the surfaces draw
              it; `count` below is the whole tree, retired drawings included,
              because that is what the release actually shipped. */
+          const arrived = [...known.get(r.version)].filter(
+            (name) => !(before ? known.get(before.version) : new Set()).has(name)
+          )
           const names = inFigmaOrder(
             r.version,
-            [...known.get(r.version)]
-              .filter((name) => !(before ? known.get(before.version) : new Set()).has(name) && live.has(name))
-              .sort(byFiling)
+            arrived.filter((name) => live.has(name)).sort(byFiling)
           )
           return {
             version: r.version,
@@ -1111,7 +1117,7 @@ const out =
             label: show(r.date),
             /* Absent unless someone wrote one; every surface treats it as
                optional prose above the tiles rather than instead of them. */
-            note: fill(NOTES[r.version]),
+            note: fill(NOTES[r.version], r),
             /* The oldest tag, and only ever the oldest. The surfaces print
                "Initial release" off this instead of assuming the second entry
                on the board is the first one that happened. */
@@ -1124,6 +1130,10 @@ const out =
             files: drawings(r.tag),
             previousFiles: before ? drawings(before.tag) : 0,
             names,
+            /* How many it added at the time, where a later release has taken
+               some of them back out and `names` can no longer show them all:
+               3.1.0 added 156, and 3.2.0 retired two of its brushes. */
+            ...(before && arrived.length !== names.length && { added: arrived.length }),
             /* The headline the page heads the entry by. See `titleFor`. */
             title: titleFor(r.version),
             /* The entry read topic by topic, or null. See `topicsFor`. */

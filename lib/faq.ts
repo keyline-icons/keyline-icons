@@ -30,12 +30,10 @@
  * set as React components, and send anyone who wants the specifics to
  * `/install`, which owns them. That was written to survive the publish and did.
  *
- * The set's own Figma file went the same way. `/`'s Figma answer was written to
- * survive it too: it says the set is drawn in one Figma file and that the
- * repository is what is public, which was true before publishing and is true
- * after. `iconFaq` was the one stating the negative outright, so when
- * `SET_FIGMA_URL` was filled in with the Community file, that answer moved and
- * this one did not need to.
+ * The set's own Figma file did not go the same way. `/`'s Figma answer said the
+ * repository was what is public, and it stayed after `SET_FIGMA_URL` was filled
+ * in with the Community file, telling readers of the page with a Figma section
+ * that there was no file to open. It names the file now.
  */
 import {
   ICONIFY_PREFIX,
@@ -169,10 +167,10 @@ export function homeFaq({
     {
       question: `Is there a Figma file?`,
       answer:
-        `The set is drawn in one Figma file, as a component set per icon with three variant properties on ` +
-        `it: Container, Style and Corners. What is public today is the repository at ${repo}: raw/ holds the export of ` +
-        `every variant straight out of Figma, under the name Figma gives it, and icons/ holds the normalised ` +
-        `SVGs the site, the React components and the packages are all built from.`,
+        `Yes, and it is free on Figma Community: one component set per icon, with three variant properties on ` +
+        `it, Container, Style and Corners. The repository at ${repo} holds the same drawings as files. raw/ is ` +
+        `the export of every variant straight out of Figma, under the name Figma gives it, and icons/ is the ` +
+        `normalised SVGs the site, the React components and the packages are all built from.`,
     },
   ]
 }
@@ -222,8 +220,8 @@ export function installFaq(): FaqEntry[] {
       answer:
         `Button sizes nested SVGs itself, with [&_svg:not([class*='size-'])]:size-4, which reads: make any ` +
         `nested icon 16px unless it already carries a size- class. So a bare icon is 16px, a size prop is ` +
-        `overridden by that class, and className="size-6" is what actually changes it. Sidebar and ` +
-        `DropdownMenu use the same rule without the exception clause, so there your own class will not win.`,
+        `overridden by that class, and className="size-6" is what actually changes it. DropdownMenu does the ` +
+        `same. Sidebar's menu buttons have the rule without the exception, so there your own class will not win.`,
     },
     {
       question: `What stroke width should I use?`,

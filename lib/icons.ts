@@ -190,7 +190,10 @@ export type Release = {
    */
   files: number
   previousFiles: number
+  /** The drawings it added, without the ones a later release took back out. */
   names: string[]
+  /** How many it added at the time. Absent where `names` still holds them all. */
+  added?: number
   /** The release's headline, from `lib/icon-release-topics.json`. */
   title?: string | null
   /** The entry read topic by topic, or null where it has no topics. */

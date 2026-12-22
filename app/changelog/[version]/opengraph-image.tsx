@@ -38,7 +38,7 @@ export default async function Image({
   const filler = named(icons, ["bell", "calendar", "map-pin"]).filter(
     (icon) => !drawn.includes(icon)
   )
-  const added = release.names.length
+  const added = release.added ?? release.names.length
 
   return linkCard({
     tone: releaseTone(release.version),

@@ -2,7 +2,7 @@ import Image from "next/image"
 
 import { BLOG_POSTS, type BlogCover, type BlogPost } from "@/lib/blog"
 import history from "@/lib/icon-history.json"
-import { STYLES, type Icon } from "@/lib/icons"
+import { STYLES, type Icon, type Release } from "@/lib/icons"
 import { cn } from "@/lib/utils"
 import { Glyph } from "@/components/glyph"
 
@@ -278,10 +278,11 @@ export function GuidePoster({
 }
 
 /** A release's new names and the set's total after it, off the git-built history. */
+type Added = Pick<Release, "version" | "names" | "added" | "count">
 const HISTORY = history as {
   version: string
-  releases: { version: string; names: string[]; count: number }[]
-  unreleased: { names: string[]; count: number } | null
+  releases: Added[]
+  unreleased: Omit<Added, "version"> | null
 }
 export const RELEASES = new Map(HISTORY.releases.map((r) => [r.version, r]))
 
@@ -362,7 +363,9 @@ export function PostPoster({
       tone={posterTone(post)}
       eyebrow={release ? `Keyline Icons v${release.version}` : "Keyline Icons"}
       headline={
-        release ? `${release.names.length} new free icons` : "New free icons"
+        release
+          ? `${release.added ?? release.names.length} new free icons`
+          : "New free icons"
       }
       footnote={
         release
