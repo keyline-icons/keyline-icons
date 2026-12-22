@@ -117,6 +117,11 @@ const nextConfig: NextConfig = {
     enough to mean a search. The CLI always sends `limit` and `offset`, so
     `limit` alone would catch it; the rest are for a hand-written `?q=arrow`.
 
+    `value` matches anything, and is there so that nothing is captured. Without
+    one the parameter is copied into the new address, and Vercel copies it
+    decoded: `?q=%23` lost its `#` and returned the whole set, and `?q=%00`
+    answered 500.
+
     `beforeFiles`, not the array form. The catalog is a static file, and a plain
     rewrite is only consulted after files have been checked, so it would never
     fire. Nothing here costs the bare request anything: the rule is matched at
@@ -127,7 +132,7 @@ const nextConfig: NextConfig = {
       beforeFiles: ["/r/registry.json", "/r/registry"].flatMap((source) =>
         ["q", "type", "limit", "offset"].map((key) => ({
           source,
-          has: [{ type: "query" as const, key }],
+          has: [{ type: "query" as const, key, value: "[\\s\\S]*" }],
           destination: "/r/registry/search",
         }))
       ),
