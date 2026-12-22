@@ -26,6 +26,7 @@ import { Glyph } from "@/components/glyph"
 import { HoverLink } from "@/components/hover-link"
 import { ArrowRight } from "@/components/icons"
 import { prose } from "@/components/prose"
+import { cn } from "@/lib/utils"
 
 /**
  * One post's body, rendered from the blocks `lib/blog.ts` declares.
@@ -715,10 +716,17 @@ export async function BlogBody({ post }: { post: BlogPost }) {
               /*
                 Scrolls inside its own box on a phone rather than squeezing
                 five columns into 343px, where a package name wraps into two
-                lines and stops being something you can copy.
+                lines and stops being something you can copy. Two or three
+                columns fit, and held to that width a table of labels and
+                figures showed a phone its labels alone.
               */
               <div key={key} className="my-3 overflow-x-auto">
-                <table className="w-full min-w-xl border-collapse text-left text-sm leading-snug">
+                <table
+                  className={cn(
+                    "w-full border-collapse text-left text-sm leading-snug",
+                    block.head.length > 3 && "min-w-xl"
+                  )}
+                >
                   <thead>
                     <tr className="border-b">
                       {block.head.map((cell) => (
