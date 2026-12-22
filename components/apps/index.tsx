@@ -209,7 +209,9 @@ export function EverydayApps({
   const { icons, screen } = drawer(all)
 
   const block = (one: App, phone?: boolean) => (
-    <section key={one.slug} id={one.slug} className="scroll-mt-32">
+    // `min-w-0`: in the phones' grid the drawn phone's fixed width otherwise
+    // sets the column, and the page came out 350 wide on a 320 phone.
+    <section key={one.slug} id={one.slug} className="min-w-0 scroll-mt-32">
       <h2
         className={cn(
           "flex items-center justify-center font-semibold tracking-tight",
@@ -228,8 +230,14 @@ export function EverydayApps({
           phone ? "mt-4 px-3 py-6" : "mt-5 p-4 sm:p-8"
         )}
       >
+        {/* A drawn phone is wider than its card on screens under 375, and again
+            just past `lg`, where three first stand in a row. */}
         <div
-          className={phone ? "mx-auto w-fit" : "min-w-240 max-sm:[zoom:0.72]"}
+          className={
+            phone
+              ? "mx-auto w-fit max-[375px]:[zoom:0.95] max-[360px]:[zoom:0.81] lg:max-[68rem]:[zoom:0.94]"
+              : "min-w-240 max-sm:[zoom:0.72]"
+          }
         >
           {screen(one)}
         </div>
