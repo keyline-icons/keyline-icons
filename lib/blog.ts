@@ -9867,9 +9867,9 @@ const RELEASE_3_3_0: BlogPost = {
   version: "3.3.0",
   title: "49 free music and video icons for React, shadcn/ui and Figma",
   description:
-    "2,429 free, MIT-licensed SVG icons for React, shadcn/ui and Figma. New: " +
-    "a single note and a playlist add, video and speaker off, line ends, a " +
-    "scale tool and tangent handles.",
+    "2,429 free SVG icons for React, shadcn/ui and Figma, MIT licensed. New: " +
+    "a music note, a playlist add, video and speaker off, a scale tool and " +
+    "tangent handles.",
   standfirst:
     "A beamed pair of notes means music. A player lists tracks, and a " +
     "track is one note.",

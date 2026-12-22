@@ -175,7 +175,7 @@ export default async function Page() {
       <LegalSection id="measured" title="What is measured">
         <p>
           Two things, both through{" "}
-          <LegalLink href="https://vercel.com/legal/privacy-policy">
+          <LegalLink href="https://vercel.com/legal/privacy-notice">
             Vercel
           </LegalLink>
           , which hosts this site and processes the measurements on our behalf.

@@ -195,15 +195,17 @@ export const CUSTOM_FAQ: FaqEntry[] = [
  *
  * `live` switches the line off without deleting it. It was off at launch,
  * while Overflow's page still answered 404, and came on the same day once it
- * answered 200 and linked back here. Turn it off again if that page ever goes:
- * a link from a sales page to a missing page is worse than no link. A check at
- * build would not do, because overflow.design challenges datacenter traffic
- * and Vercel's builders are datacenter traffic.
+ * answered 200 and linked back here. Off again since 22 Dec 2026: the address
+ * now lands on Overflow's free isometric drawings, which say nothing of custom
+ * work, and a link from a sales page to the wrong page is worse than no link.
+ * Turn it on once that offer has a page again. A check at build would not do,
+ * because overflow.design challenges datacenter traffic and Vercel's builders
+ * are datacenter traffic.
  */
 export const CUSTOM_SEE_ALSO = {
   href: "https://www.overflow.design/custom/",
   label: "custom isometric scenes on Overflow",
-  live: true,
+  live: false,
 }
 
 /**
