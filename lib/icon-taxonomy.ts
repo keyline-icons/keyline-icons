@@ -232,7 +232,7 @@ export const CATEGORIES = [
     // `briefcase` carries a lookahead since 25 Oct 2026 (2.2.0): `briefcase-medical` is the first-aid
     // kit, filed in Health.
     // `sneaker-fast` joined on 9 Dec 2026 (3.4.0): the sneaker with the set's speed lines stays with the sneaker.
-    // `stocking` joined on 22 Dec 2026 (3.10.0), beside the socks and the gift it holds. `truck` carries a
+    // `stocking` joined on 22 Dec 2026 (4.0.0), beside the socks and the gift it holds. `truck` carries a
     // lookahead since then: `truck-tow` fetches a car that broke down, not an order, so it is a vehicle.
     match:
       /^(?:bikini|bow-tie|bra|cap|clothes-button|dress|gem|hanger|hat|jacket|lipstick|necktie|pants|perfume-bottle|ring-diamond|shorts|skirt|sneaker|sneaker-fast|socks|stocking|underwear)$|^(shopping-|handbag|briefcase(?!-medical)|receipt|tag|package|box$|truck(?!-tow)|gift|coupon|(badge-)?percent|store|shirt$|paper-bag$|container$|glasses$|sunglasses$|weight(-tilde)?$|luggage$|concierge-bell$)/,
@@ -257,7 +257,7 @@ export const CATEGORIES = [
     // factory beside the buildings; the crosshair beside the locate marks it is drawn like; the footprints,
     // a trail someone walked. `route` carries a lookahead so `router` falls through to Devices.
     // `flag-hill` joined on 9 Dec 2026 (3.4.0): a flag planted on a summit, beside the flags.
-    // `fire-hydrant`, `lamp-street` and `tent-circus` joined on 22 Dec 2026 (3.10.0): two things that stand
+    // `fire-hydrant`, `lamp-street` and `tent-circus` joined on 22 Dec 2026 (4.0.0): two things that stand
     // at the side of a street, beside its lights and its signpost, and the big top beside the tent.
     match: /^(?:bridge|cabin|crosshair-x|signpost|church|ferris-wheel|fire-hydrant|fountain|guesthouse|hotel|lamp-street|mosque|parking|school|shepherds-hut|temple|tent-circus|tower|warehouse|windmill)$|^(map|compass|locate(-fixed|-off)?$|building|landmark$|route(?!r)|radar|flag(-swallowtail|-triangle-right|-off|-hill)?$|traffic-light|traffic-cone$|construction$|milestone$|anchor(-|$)|directions$|factory$|crosshair$|footprints$|barn$|castle$|lighthouse$|tent$)/,
     blurb: "Pins, maps, compasses, the locate marks and the crosshair, routes, a signpost, footprints, the radar, the buildings, a factory, a barn, a castle and a landmark, a lighthouse, a tent and a circus tent, flags, a milestone, the lights at the junction, a street lamp and a fire hydrant, the cone and the barrier of road works and two anchors.",
@@ -280,7 +280,7 @@ export const CATEGORIES = [
     // the fence round the garden, beside the brick wall.
     // `cooker-hood`, `dishwasher` and `multicooker` joined on 17 Dec 2026 (3.9.0): kitchen machines,
     // beside the oven, the microwave and the kettle.
-    // `chest-drawers`, `shelving-unit` and `vacuum` joined on 22 Dec 2026 (3.10.0): two more pieces of
+    // `chest-drawers`, `shelving-unit` and `vacuum` joined on 22 Dec 2026 (4.0.0): two more pieces of
     // furniture beside the wardrobe, and the vacuum cleaner beside the washing machine.
     match: /^(?:alarm-smoke|armchair|wardrobe|bubbles|lamp-ceiling|bubbles-sparkles|chest-drawers|cooker-hood|dishwasher|electric-kettle|multicooker|elevator|escalator|hair-dryer|fence|laundry-basket|rocking-chair|shelving-unit|stairs|toaster|towel-rack|vacuum|vault-2)$|^(bed|sofa|couch$|door|brick-wall|blinds$|desk(-office)?$|heater$|mirror-round$|bath$|hot-tub$|shower-head$|soap-dispenser|bottle-pump$|spray-can$|washing-machine(-off)?$|refrigerator(-mini)?$|microwave$|oven(-off)?$|air-vent$|vault$|sun-lounger$|outdoor-seating$|window(-horizontal|-awning)?(-open)?$|curtains(-open)?$|lamp(-desk|-floor)?$|sink$|garage(-open)?$)/,
     blurb: "Beds and a bunk bed, a sofa, a couch, an armchair and a rocking chair, doors and the wall behind them, stairs, an elevator and an escalator, windows, curtains and blinds, lamps, a desk, a wardrobe, a chest of drawers, a shelving unit, a mirror, the bath, a hot tub, a sink, the shower and the soap, a pump bottle and a spray can, the fridge and the minibar, the oven, the microwave, the toaster, the washing machine and the laundry basket, a vacuum cleaner, a hair dryer, a heater, an air vent, a safe, a smoke alarm, the garage, a fence, a sun lounger and a table outside.",
@@ -316,7 +316,7 @@ export const CATEGORIES = [
     // beside the clapperboard, not to the living room, and the path sits with the easing curves and keyframes.
     // 13 Dec 2026 (3.7.0): `audio-to-*` by the sound it starts from, where `text-to-*` is Text by its T; the
     // person in a tall and a wide frame as the two ways a picture is held; `reframe` beside the ratios.
-    // `guitar-electric` and `turntable` joined on 22 Dec 2026 (3.10.0), beside the guitar and the disc. The
+    // `guitar-electric` and `turntable` joined on 22 Dec 2026 (4.0.0), beside the guitar and the disc. The
     // instant camera, the movie camera and the microphone on its stand came in on their prefixes.
     blurb:
       "Playback, volume, capture, casting and AirPlay, eject, video, broadcast, the dish and the radio, the speaker, the boom box, the cassette, the disc and the turntable, a guitar and an electric guitar, a piano, a clarinet and a drum, an instant camera and a movie camera, a film reel, the clapperboard, the director's chair and the theatre mask, the sound and image marks, sound turned into a picture, a song or a video, the portrait and landscape frames, a video cut to another shape, a stage light, the aperture, the easing curves and a motion path, the resolution badges and the GIF, and what you listen through.",
@@ -364,7 +364,7 @@ export const CATEGORIES = [
     // which Shapes would take by its first word if it were not anchored here first.
     // `devices` and `set-top-box` joined on 17 Dec 2026 (3.9.0): a phone before a laptop, and the box
     // under the television, beside `tv`.
-    // `walkie-talkie` joined on 22 Dec 2026 (3.10.0): a handset you talk into, beside the phones. `radio`
+    // `walkie-talkie` joined on 22 Dec 2026 (4.0.0): a handset you talk into, beside the phones. `radio`
     // is what you listen to and stays in Media.
     match: /^(?:binary|card-sim-off|circuit-board|computer-classic|devices|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|network|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|set-top-box|serial-port-off|square-dashed-terminal|touchpad-mouse|touchpad-mouse-off|walkie-talkie)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|vision-pro$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
     blurb: "Phones, tablets, laptops, handsets, a walkie-talkie, printers, keyboards, servers, a router and a network, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a headset visor and goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
@@ -540,7 +540,7 @@ export const CATEGORIES = [
   // joined it the same day.
   {
     label: "Law",
-    // `handcuffs` joined on 22 Dec 2026 (3.10.0): an arrest, beside the gavel.
+    // `handcuffs` joined on 22 Dec 2026 (4.0.0): an arrest, beside the gavel.
     match: /^(copyright|gavel|handcuffs|scale|scale-unbalanced|scale-unbalanced-flip|signature)$/,
     blurb: "The gavel, the handcuffs, the balance level and tipped, the line you sign on and the copyright mark.",
   },
@@ -576,7 +576,7 @@ export const CATEGORIES = [
     // `volleyball` joined on 9 Dec 2026 (3.4.0), on the shipped balls' construction.
     // `person-hiking`, `person-treadmill` and `seesaw` joined on 15 Dec 2026 (3.8.0): a hike and a
     // treadmill run beside the sprinter, and the seesaw as play, which this shelf already holds.
-    // `axe-battle`, `bowling-pins` and `cannon` joined on 22 Dec 2026 (3.10.0): a game's weapons beside the
+    // `axe-battle`, `bowling-pins` and `cannon` joined on 22 Dec 2026 (4.0.0): a game's weapons beside the
     // swords and the pistol, and the pins beside their ball.
     match: /^(?:axe-battle|bowling-ball|bowling-pins|cannon|club|sports-court|gun|ice-skate|person-hiking|person-treadmill|ping-pong|seesaw|snorkel|spade|sprint|sword|swords|volleyball|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
     blurb: "Trophies, awards, crowns and the places on the podium, the balls of seven games, two bowling pins, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords, a battle axe, a cannon and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, a hiker, a run on a treadmill, a seesaw, the whistle, the pool's ladder and a court.",
@@ -591,7 +591,7 @@ export const CATEGORIES = [
     // `cooking-pot` and `grill` joined with the 2.3.0 stays batch: what the food is cooked in, beside the bowl it
     // is served in. The coffee maker and its pot came in on the `coffee` prefix.
     // 2.5.0 brought breakfast, a soda can, a spoon and fork, and the cooking pot's -off state.
-    // `cup-togo`, `eggplant`, `pepper-hot`, `pie` and `pineapple` joined on 22 Dec 2026 (3.10.0), each its own
+    // `cup-togo`, `eggplant`, `pepper-hot`, `pie` and `pineapple` joined on 22 Dec 2026 (4.0.0), each its own
     // name only, so `pie` leaves `pie-chart` to Charts. The slice of cake came in on the `cake` prefix.
     match: /^(?:apple|avocado|banana|beef|beer|chef-hat|burger-box-hot|champagne|cocktail-tropical|croissant|cup-soda|cup-togo|cupcake|donut|drumstick|eggplant|frying-pan|glass-water|grape|hot-tea|martini|pear|pepper-hot|pie|pineapple|pitcher|popcorn|salad|slice|taco|teapot|tumbler|wine|wine-crack)$|^(coffee|cake|soup|bottle|cookie$|hamburger$|pizza$|cooking-pot(-off)?$|grill$|breakfast$|can-soda$|utensils$)/,
     blurb: "An apple, a pear, a pineapple and an avocado, an eggplant and a chili pepper, a chef's hat, the mug, a paper cup to go, the coffee maker and its pot, a teapot and a pitcher, breakfast, the cake, a slice of it, a cupcake and a pie, the bowl, a spoon and fork, a kitchen knife, a cooking pot, a frying pan, a grill, the bottles, the glasses from a tumbler to a champagne flute, a cracked wine glass, a soda can, a cookie, a burger and a slice of pizza.",
@@ -623,7 +623,7 @@ export const CATEGORIES = [
     // `drafting-compass`, `hook` and `gripper` joined on 20 Oct 2026 (2.1.0): the compass beside the
     // pencil and ruler, the crane's hook and the claw.
     // `flashlight` joined on 25 Oct 2026 (2.2.0): the torch from the same drawer.
-    // `bucket` joined on 22 Dec 2026 (3.10.0): the pail beside the broom.
+    // `bucket` joined on 22 Dec 2026 (4.0.0): the pail beside the broom.
     match: /^(toolbox|wrench|hammer|pencil-ruler|screwdriver|pliers|saw|ruler|scissors|broom|bucket$|drill$|drafting-compass$|hook$|gripper$|flashlight(-off)?$|hard-hat$|pipe-section$|crane$|tools$|bolt$)/,
     blurb: "The toolbox, the broom and what comes out of them, a bucket, a wrench crossed with a screwdriver, a bolt, a screwdriver, a drill, a drafting compass, a hook, a gripper, a flashlight, a hard hat, a crane, a pipe section and the rulers.",
   },
@@ -703,7 +703,7 @@ export const CATEGORIES = [
     // electric car plugs into, as the car's own fuel. `car` is anchored on (-|$), so `caravan` needs its own.
     // `cable-car`, `headlight` and `hazard-light` joined on 9 Dec 2026 (3.4.0): a car on a cable,
     // and the car's own lamp and warning switch, beside `car-battery`.
-    // `bulldozer`, `jet-fighter`, `shuttle-space` and `truck-tow` joined on 22 Dec 2026 (3.10.0): four more
+    // `bulldozer`, `jet-fighter`, `shuttle-space` and `truck-tow` joined on 22 Dec 2026 (4.0.0): four more
     // vehicles, beside the tractor, the plane, the rocket and the fire truck.
     match: /^(?:baggage-claim|bulldozer|cable-car|fire-truck|gearbox|fuel|hazard-light|headlight|helicopter|jerry-can|jet-fighter|moped|shuttle-space|steering-wheel|tractor|truck-tow)$|^(plane|ship|train|tram|bus|bike|rocket|car|caravan|sailboat|stroller|ev-charger)(-|$)/,
     blurb: "The vehicles: plane and its two states, a jet fighter, a helicopter, ship and a sailboat with the ship's wheel, train, tram, a cable car, bus and the double-decker, bike, car, taxi, a fire truck, a tow truck, a bulldozer, a caravan, a stroller, the rocket and a space shuttle, with their off states, a train out of a tunnel, a gearbox, a car battery, the hazard switch, a headlight and the charger an electric car plugs into.",

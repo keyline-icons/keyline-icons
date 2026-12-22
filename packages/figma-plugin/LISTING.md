@@ -124,7 +124,7 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
-3.10.0
+4.0.0
 29 new icons, taking the set to 2,731 names and 21,848 SVGs.
 
 * Food: a slice of cake, a paper cup to go, an eggplant, a chili pepper, a steaming pie and a pineapple
@@ -792,7 +792,7 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
-v3.10.0
+v4.0.0
 29 new icons, taking the set to 2,731 names and 21,848 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
 * Food: a slice of cake, a paper cup to go, an eggplant, a chili pepper, a steaming pie and a pineapple

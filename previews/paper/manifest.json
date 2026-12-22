@@ -6758,7 +6758,7 @@
       "parts": 1,
       "icons": 0,
       "variants": 18,
-      "bytes": 16581
+      "bytes": 16580
     },
     {
       "file": "changelog.html",
@@ -6769,7 +6769,7 @@
       "width": 1224,
       "icons": 0,
       "variants": 0,
-      "bytes": 1227
+      "bytes": 1226
     },
     {
       "file": "changelog-newest.html",
@@ -6780,7 +6780,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 51647
+      "bytes": 96313
     },
     {
       "file": "changelog-earlier.html",

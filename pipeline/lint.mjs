@@ -401,7 +401,7 @@ const SIZE_KNOWN = new Set([
   // its tentacles stands taller than it is wide, and a machine on its network line is a wide
   // drawing. Scaled to 22 both ways either would pass the canvas: hexagon's reason.
   'jellyfish', 'network',
-  // 3.10.0: three pieces of furniture and equipment, 22 wide, that the classifier takes for squares. The
+  // 4.0.0: three pieces of furniture and equipment, 22 wide, that the classifier takes for squares. The
   // chest of drawers is wardrobe's plan, a top that runs past the body on both sides with feet under it,
   // 22 x 22; wardrobe's straight legs stand in from the corners, the chest's bow out into all four. The
   // shelving unit is a landscape rack, 22 by 20, factory's and elevator's reason: its boards run past the

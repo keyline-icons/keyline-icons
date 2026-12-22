@@ -23,6 +23,10 @@
  * manifest's `mcpName` too: the registry proves the name by reading that field
  * out of the published package, so a mismatch is only discovered when the
  * listing is refused, one npm release too late to fix without another.
+ *
+ * And that no version has ten or more in the middle. After x.9 comes the next
+ * whole number (pipeline/README.md, "Cutting a release"). 4.0.0 first went out
+ * as 3.10.0 and had to be reissued, and npm never gives a number back.
  */
 
 import { readFile } from "node:fs/promises"
@@ -50,6 +54,16 @@ for (const name of PACKAGES) {
     problems.push(
       `${name}: package.json says ${manifest.version}, src/index.mjs says ${m[1]}`
     )
+  }
+}
+
+for (const name of ["react", "react-native", ...PACKAGES]) {
+  const { version } = JSON.parse(
+    await readFile(join(ROOT, "packages", name, "package.json"), "utf8")
+  )
+  const [major, second] = version.split(".").map(Number)
+  if (second > 9) {
+    problems.push(`${name}: ${version} should be ${major + 1}.0.0`)
   }
 }
 

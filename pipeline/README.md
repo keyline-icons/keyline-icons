@@ -968,6 +968,12 @@ and should have moved the second number, which is a mistake this file is
 recording rather than repeating. `lib/icon-history.json`'s `unreleased.names`
 answers it: non-empty means the second number moves.
 
+**After x.9 comes the next whole number.** 0.9.0 was followed by 1.0.0, 2.9.0 by
+3.0.0 and 3.9.2 by 4.0.0. The second number never reaches ten. 4.0.0 first went
+out as 3.10.0, on 22 Dec 2026, and had to be reissued on every surface the same
+night, and npm keeps a number for good, so `check-versions.mjs` refuses one like
+it before anything is tagged.
+
 ```bash
 git checkout main && git pull
 git tag v0.1.1 && git push origin v0.1.1

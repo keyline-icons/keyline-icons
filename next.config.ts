@@ -85,6 +85,12 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/shadcn", destination: "/install", permanent: true },
+      // 4.0.0 was announced as 3.10.0 for its first evening, 22 Dec 2026.
+      {
+        source: "/changelog/v3.10.0",
+        destination: "/changelog/v4.0.0",
+        permanent: true,
+      },
       // A reclaimed name (lib/icon-renames.json) is a drawing again: its page is its own.
       ...renames.filter((r) => !("reclaimed" in r)).map(({ from, to }) => ({
         source: `/icons/${from}`,
