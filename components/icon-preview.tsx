@@ -157,6 +157,10 @@ export function useIconPreview(initial?: { icon?: string }) {
   }
 }
 
+/** The grid's tile for an icon, when it is on the page on screen. */
+const tileOf = (name: string) =>
+  document.querySelector<HTMLElement>(`[data-icon-name="${CSS.escape(name)}"]`)
+
 export function IconPreview({
   icons,
   name,
@@ -230,9 +234,15 @@ export function IconPreview({
 
   const art = icon ? artOf(icon, style, corners) : undefined
 
+  /*
+    The import and the install line name the drawing, so they are ready before
+    it is. The markup is not: until the drawing lands there is nothing to copy
+    or save, and Download used to hand over an empty file.
+  */
+  const drawn = Boolean(art?.body)
   const code = React.useMemo(
     () =>
-      icon && art?.body
+      icon && art && (art.body || format === "react" || format === "cli")
         ? snippet(format, icon.name, style, art, { size, stroke, pm, corners })
         : "",
     [icon, art, format, style, size, stroke, pm, corners]
@@ -267,6 +277,20 @@ export function IconPreview({
     [icon, style, format]
   )
 
+  const panelRef = React.useRef<HTMLDivElement>(null)
+
+  /*
+    Closing hands the keyboard back to the tile. The panel takes its focused
+    button with it, and focus on nothing is focus at the top of the page: a
+    reader 60 tiles down started again from the logo.
+  */
+  const dismiss = React.useCallback(() => {
+    if (name && panelRef.current?.contains(document.activeElement)) {
+      tileOf(name)?.focus({ preventScroll: true })
+    }
+    onClose()
+  }, [name, onClose])
+
   /*
     Escape closes, and the arrows walk the grid. Stepping between neighbours
     without going back to the grid is most of what the panel is for: two icons
@@ -275,13 +299,48 @@ export function IconPreview({
     Bound to the window rather than to the panel because the panel is not modal
     — the grid underneath stays live, and focus is usually still on the tile
     that opened this.
+
+    Tab goes from that tile into the panel and Shift+Tab back out of it. The
+    panel comes after the whole grid in the page, so the way there was every
+    tile in between, 120 presses from the first one.
   */
   React.useEffect(() => {
     if (!name) return
 
     const onKeyDown = (event: KeyboardEvent) => {
+      const active = document.activeElement
+      // A menu open over the panel has the keys: Escape is for closing it and
+      // the arrows are for moving in it.
+      if (active?.closest('[role="menu"], [role="listbox"]')) return
+
+      const typing =
+        active instanceof HTMLInputElement ||
+        active instanceof HTMLTextAreaElement ||
+        (active instanceof HTMLElement && active.isContentEditable)
+
       if (event.key === "Escape") {
-        onClose()
+        // The search field clears itself first. The next press closes.
+        if (active instanceof HTMLInputElement && active.type !== "range") {
+          if (active.value && !panelRef.current?.contains(active)) return
+        }
+        dismiss()
+        return
+      }
+
+      if (event.key === "Tab") {
+        const first = panelRef.current?.querySelector<HTMLElement>(
+          "a[href], button:not([disabled])"
+        )
+        const tile = tileOf(name)
+        const to =
+          !event.shiftKey && active === tile
+            ? first
+            : event.shiftKey && active === first
+              ? tile
+              : null
+        if (!to) return
+        event.preventDefault()
+        to.focus({ preventScroll: true })
         return
       }
 
@@ -291,26 +350,22 @@ export function IconPreview({
 
       // The search field owns its own arrows, and so does anything else you can
       // type into.
-      const active = document.activeElement
-      if (
-        active instanceof HTMLInputElement ||
-        active instanceof HTMLTextAreaElement ||
-        (active instanceof HTMLElement && active.isContentEditable)
-      ) {
-        return
-      }
+      if (typing) return
 
       const at = order.indexOf(name)
       const next = order[at + step]
       if (at !== -1 && next) {
         event.preventDefault()
+        // From tile to tile when that is where the keyboard is, so Tab goes on
+        // from the icon being looked at and not from the one first opened.
+        if (active === tileOf(name)) tileOf(next)?.focus()
         onSelect(next)
       }
     }
 
     window.addEventListener("keydown", onKeyDown)
     return () => window.removeEventListener("keydown", onKeyDown)
-  }, [name, order, onSelect, onClose])
+  }, [name, order, onSelect, dismiss])
 
   if (!icon || !art) return null
 
@@ -341,9 +396,11 @@ export function IconPreview({
       Narrower than the page from `lg` up, centred over the bar: across the
       full container the code ran 1,300px wide and the drawing sat a long way
       from the chips that change it. Below `lg` it is the container's width,
-      as it always was.
+      as it always was. No padding of its own: the stack has the page's, and a
+      second one made the panel 48px narrower than the grid, which on a 320px
+      phone cut the React and CLI tabs off.
     */
-    <div className="mx-auto w-full px-6 lg:max-w-4xl lg:px-0">
+    <div className="mx-auto w-full lg:max-w-4xl">
       {/*
           Solid, not frosted. A blurred panel over a grid of small drawings
           turns the drawings into smears and the code underneath into grey on
@@ -351,6 +408,7 @@ export function IconPreview({
           it is readable. The border is what separates it from the page.
         */}
       <div
+        ref={panelRef}
         role="dialog"
         aria-label={`${icon.name} preview`}
         /* Half-strength edge: at full `--border` the outline competed with
@@ -627,7 +685,7 @@ export function IconPreview({
               <Button
                 variant="ghost"
                 size="icon"
-                onClick={onClose}
+                onClick={dismiss}
                 aria-label="Close preview"
                 className="absolute top-2 right-3 sm:static"
               >
@@ -899,6 +957,7 @@ export function IconPreview({
                 style={style}
                 corners={corners}
                 art={art}
+                disabled={!drawn}
                 size={size}
                 stroke={stroke}
                 color={color}
@@ -908,7 +967,7 @@ export function IconPreview({
                 onSaved={noteTaken}
               />
 
-              <Button onClick={() => copy(code)}>
+              <Button disabled={!code} onClick={() => copy(code)}>
                 {copied ? (
                   <Check data-icon="inline-start" />
                 ) : (

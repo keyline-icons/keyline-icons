@@ -33,6 +33,33 @@ export type Treatments = {
   ensure: (corners: Corners) => Promise<void>
 }
 
+type TreatmentFile = {
+  art: Record<string, IconArt["art"]>
+  history: Record<string, IconHistory>
+}
+
+/**
+ * The files this visit already fetched. Back mounts the page again, and
+ * without this every tile the server did not send stands empty until its file
+ * is read a second time. Filled only by the fetches below, so it is empty on
+ * the server and at hydration, where the markup has to match.
+ */
+const fetched = new Map<Corners, TreatmentFile>()
+
+/** The icons with one treatment's drawings and full dates folded in. */
+const withFile = (
+  icons: BrowserIcon[],
+  corners: Corners,
+  { art, history }: TreatmentFile
+) =>
+  icons.map((icon) => ({
+    ...icon,
+    history: history[icon.name] ?? icon.history,
+    ...(corners === "sharp"
+      ? { sharp: art[icon.name] ?? {} }
+      : { art: art[icon.name] ?? {} }),
+  }))
+
 /** A drawing still on its way: an empty box the size of the real one. */
 const BLANK: StyleArt = { body: "", root: {} }
 
@@ -75,15 +102,19 @@ export function useTreatments(
   first: { url: string; corners: Corners; style: Style }
 ) {
   const [icons, setIcons] = React.useState(() =>
-    initial.map((icon) => arrive(icon, carried))
+    [...fetched].reduce(
+      (set, [corners, file]) => withFile(set, corners, file),
+      initial.map((icon) => arrive(icon, carried))
+    )
   )
   const [loaded, setLoaded] = React.useState<ReadonlySet<Corners>>(
-    () => new Set(carried)
+    () => new Set([...carried, ...fetched.keys()])
   )
   const inflight = React.useRef(new Map<Corners, Promise<void>>())
 
   const ensure = React.useCallback(
     (corners: Corners) => {
+      if (fetched.has(corners)) return Promise.resolve()
       const url = urls[corners]
 
       let request = inflight.current.get(corners)
@@ -91,21 +122,11 @@ export function useTreatments(
         request = fetch(url)
           .then((response) => {
             if (!response.ok) throw new Error(`${url}: ${response.status}`)
-            return response.json() as Promise<{
-              art: Record<string, IconArt["art"]>
-              history: Record<string, IconHistory>
-            }>
+            return response.json() as Promise<TreatmentFile>
           })
-          .then(({ art, history }) => {
-            setIcons((current) =>
-              current.map((icon) => ({
-                ...icon,
-                history: history[icon.name] ?? icon.history,
-                ...(corners === "sharp"
-                  ? { sharp: art[icon.name] ?? {} }
-                  : { art: art[icon.name] ?? {} }),
-              }))
-            )
+          .then((file) => {
+            fetched.set(corners, file)
+            setIcons((current) => withFile(current, corners, file))
             setLoaded((current) => new Set(current).add(corners))
           })
         // A failed fetch is forgotten, so the next click tries again rather
@@ -131,6 +152,7 @@ export function useTreatments(
     case where the reader has something to do about it.
   */
   React.useEffect(() => {
+    if (carried.every((corners) => fetched.has(corners))) return
     let live = true
     let left = 2
     let timer: number | undefined

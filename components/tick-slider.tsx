@@ -140,11 +140,7 @@ function TickSlider({
 
       <span className="w-10 text-right text-sm text-muted-foreground tabular-nums">
         {value}
-        {unit && (
-          <span className="ml-0.5 text-xs text-muted-foreground/70">
-            {unit}
-          </span>
-        )}
+        {unit && <span className="ml-0.5 text-xs">{unit}</span>}
       </span>
     </div>
   )

@@ -448,9 +448,10 @@ export function IconSearch({
             <X className="size-4" />
           </button>
         )}
+        {/* Not on a phone, where there is no such key to press. */}
         <kbd
           aria-hidden="true"
-          className="pointer-events-none flex h-7 items-center rounded-md bg-muted px-2 font-sans text-xs text-muted-foreground"
+          className="pointer-events-none flex h-7 items-center rounded-md bg-muted px-2 font-sans text-xs text-muted-foreground max-sm:hidden pointer-coarse:hidden"
         >
           {shortcut}
         </kbd>

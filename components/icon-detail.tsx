@@ -366,7 +366,8 @@ export function IconDetail({
             {!color && <span>Color</span>}
             <input
               type="color"
-              value={color ?? "#000000"}
+              // Not black: the picker reports a change, and black over black is none.
+              value={color ?? "#000001"}
               onChange={(event) => update({ color: event.currentTarget.value })}
               aria-label="Icon colour"
               className="absolute inset-0 cursor-pointer opacity-0"

@@ -30,6 +30,16 @@ const readStored = () => {
   return cookie ? cookie.slice(prefix.length) : written
 }
 
+/** Saves a change over what is already saved, and tells every reader of it. */
+const store = (patch: Partial<BrowserSettings>) => {
+  const next = { ...parseSettings(readStored() || undefined), ...patch }
+  written = serializeSettings(next)
+  // `Lax` and no `Secure`: it is a display preference, and the site runs on
+  // plain http in development.
+  document.cookie = `${SETTINGS_COOKIE}=${written}; path=/; max-age=${SETTINGS_MAX_AGE}; SameSite=Lax`
+  listeners.forEach((listener) => listener())
+}
+
 /**
  * The settings on a page that is built ahead of time, read from the browser.
  *
@@ -43,36 +53,44 @@ export function useStoredSettings() {
   const raw = React.useSyncExternalStore(subscribe, readStored, () => "")
   const settings = React.useMemo(() => parseSettings(raw || undefined), [raw])
 
-  const update = React.useCallback((patch: Partial<BrowserSettings>) => {
-    const next = { ...parseSettings(readStored() || undefined), ...patch }
-    written = serializeSettings(next)
-    document.cookie = `${SETTINGS_COOKIE}=${written}; path=/; max-age=${SETTINGS_MAX_AGE}; SameSite=Lax`
-    listeners.forEach((listener) => listener())
-  }, [])
-
-  return [settings, update] as const
+  return [settings, store] as const
 }
 
+/** The two settings an address can ask for, over what is saved. */
+type Asked = Partial<Pick<BrowserSettings, "corners" | "sort">>
+
 /**
- * The settings, seeded by the server from the cookie it was sent.
+ * The settings on the browser page, which the server renders with the cookie
+ * it was sent.
  *
- * Because the initial value arrives as a prop, the first client render matches
- * the server's exactly — no hydration correction, so nothing moves after paint.
- * Writes go to state and to the cookie together: state for this page, the
- * cookie for the next request.
+ * The same store as above, hydrated on the server's own reading of the cookie,
+ * so the first client render matches the HTML and nothing moves after paint.
+ * After that the cookie in the browser is what counts, not the one in the
+ * props: Back brings this page out of Next's cache with the props of its first
+ * visit, and until 4.0.1 it came back at those settings and saved them
+ * over the reader's with the next change.
+ *
+ * `asked` is what the address says, `?corners=sharp` or `?sort=newest`. It
+ * draws the page that way without saving anything: the reader's own choice
+ * survives a link and takes over the moment they make one.
  */
-export function useBrowserSettings(initial: BrowserSettings) {
-  const [settings, setSettings] = React.useState(initial)
+export function useBrowserSettings(sent: BrowserSettings, asked: Asked) {
+  const seed = React.useMemo(() => serializeSettings(sent), [sent])
+  const raw = React.useSyncExternalStore(subscribe, readStored, () => seed)
+  const [over, setOver] = React.useState(asked)
+
+  const settings = React.useMemo(
+    () => ({ ...parseSettings(raw || undefined), ...over }),
+    [raw, over]
+  )
 
   const update = React.useCallback((patch: Partial<BrowserSettings>) => {
-    setSettings((current) => {
-      const next = { ...current, ...patch }
-
-      // `Lax` and no `Secure`: it is a display preference, and the site runs on
-      // plain http in development.
-      document.cookie = `${SETTINGS_COOKIE}=${serializeSettings(next)}; path=/; max-age=${SETTINGS_MAX_AGE}; SameSite=Lax`
-
-      return next
+    store(patch)
+    setOver((current) => {
+      const rest = { ...current }
+      if ("corners" in patch) delete rest.corners
+      if ("sort" in patch) delete rest.sort
+      return rest
     })
   }, [])
 

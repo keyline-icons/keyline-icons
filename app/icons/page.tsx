@@ -8,11 +8,12 @@ import {
   SETTINGS_DEFAULTS,
   SORTS,
 } from "@/lib/browser-settings"
-import { CONTAINERS, type BrowserIcon, type GridIcon } from "@/components/glyph"
+import type { BrowserIcon, GridIcon, Style } from "@/components/glyph"
 import { isNewSince, loadIcons, STYLES } from "@/lib/icons"
 import { CORNERS, type Corners } from "@/components/glyph"
 import { categoryLabelBySlug, categoryLinks } from "@/lib/icon-categories"
 import { DOCK_SAMPLES, gridPageCount } from "@/lib/icon-pages"
+import { pageOf, viewOf } from "@/lib/icon-view"
 import { iconsOnScreen } from "@/lib/icon-search"
 import { styleHref, treatmentHref } from "@/lib/icon-treatments"
 import { repoStars } from "@/lib/github"
@@ -28,17 +29,6 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteNav } from "@/components/site-nav"
 import { StarPrompt } from "@/components/star-prompt"
 import { Toaster } from "@/components/ui/sonner"
-
-/**
- * `?page=` as a page of the unfiltered grid, or `undefined` for page 1 and
- * for anything that is not a page. A lone string of digits from 2 up to the
- * last page; `?page=1` is the bare address and has no second spelling.
- */
-function pageOf(value: string | string[] | undefined, total: number) {
-  if (typeof value !== "string" || !/^\d{1,3}$/.test(value)) return undefined
-  const page = Number(value)
-  return page >= 2 && page <= gridPageCount(total) ? page : undefined
-}
 
 /** What an icon off this page needs to be filtered, sorted and counted. */
 function offScreen(icon: BrowserIcon): GridIcon {
@@ -195,120 +185,25 @@ export default async function Page({
   // the cost of rendering per request rather than once at build.
   const settings = parseSettings((await cookies()).get(SETTINGS_COOKIE)?.value)
 
-  /**
-   * `?search=circle+arrow` seeds the search, so a link can arrive at the grid
-   * already narrowed, and `?icon=circle-arrow-down` opens the dock on one
-   * drawing.
+  /*
+   * What the address asks for: the search, the filters, the page and the open
+   * drawing, which the browser writes back as it is used, so the address of
+   * what is on screen can be copied and sent. `lib/icon-view.ts` reads it, here
+   * and again in the browser.
    *
-   * Both are written back by the browser as you use it, which is the point:
-   * the address of a search you ran and an icon you opened can be copied out
-   * and sent. Neither is how an icon is *addressed* for a crawler.
+   * None of it is how an icon is *addressed* for a crawler.
    * `/icons/circle-arrow-down` is, and it is the canonical, indexed page; this
    * one canonicalises to a bare `/icons` on its own, because its canonical is
    * already absolute and self-referencing.
    *
-   * Repeating a key gives an array, so only a lone string is honoured.
-   *
-   * The search seed is a search term and nothing else: it reaches a text input
-   * and is never used to look anything up, so a junk value filters to nothing
-   * and stops there. The icon seed *is* looked up, against the set itself, for
-   * the reason the style and shape notes below give: an unchecked name would
-   * open a panel with no drawing in it.
-   *
-   * `?icon=` used to be the search seed, and the fallback below is what keeps
-   * every link that still spells it that way working. `/` submits its hero
-   * search as `?search=`, so the only `?icon=` values that are not icon names
-   * now come from links made before the split.
-   */
-  /**
-   * `?style=duotone` seeds the style filter, on the same terms.
-   *
-   * The landing page's three style cards are what needed it: a card headed
-   * "Duotone, 345 icons" has to arrive somewhere showing duotone, and until
-   * this existed the only honest destination for all three was the unfiltered
-   * grid. It is a seed and not an address — the page still declares `/icons` as
-   * its canonical, so the three URLs consolidate into one indexed page.
-   *
-   * `?shape=square` does the same for the container filter, and the container
-   * section's three cards are what needed that one: a panel about
-   * `square-check` goes to the square shelf, not to that one drawing's page.
-   *
-   * `?category=food-and-drink` does it for the rail, under the name the shelf's
-   * own page has. The pager made it necessary: page 2 of Arrows was written to
-   * the address as `?page=2`, so a refresh opened page 2 of the whole set.
-   *
-   * All three are validated against their own list rather than cast. The values
-   * reach `useState`, so an unknown string would put the grid in a state no
-   * control can name and no icon matches: a blank library with every filter
-   * looking untouched.
+   * Corners and sort are saved settings rather than page state, so a link that
+   * names one draws the page that way without writing the cookie: the reader's
+   * own preference survives until they change something themselves.
    */
   const params = await searchParams
-  const { icon, search, style, shape, category, corners, sort, page } = params
-  const named = typeof icon === "string" ? icon.trim().slice(0, 64) : ""
-  const initialIcon = icons.some((known) => known.name === named)
-    ? named
-    : undefined
-  const initialQuery =
-    typeof search === "string"
-      ? search.trim().slice(0, 64)
-      : // The legacy spelling: `?icon=arrow up` was a search term, and only a
-        // value that is not a drawing can still be one.
-        initialIcon
-        ? ""
-        : named
-  const initialShape = CONTAINERS.find((known) => known === shape)
-  const initialCategory = categoryLabelBySlug(category)
-
-  /*
-   * `?icon-style=` and `?icon-corners=` are how the preview panel used to say
-   * it was drawing the open icon differently from the grid. The panel has no
-   * picks of its own now, it draws what the dock sets, so a link that carries
-   * them is honoured by seeding the grid with them instead: it still opens
-   * showing that drawing the way the sender saw it. Only with `?icon=`, which
-   * is the only way they were ever written. Validated against the same lists.
-   */
-  const panelStyle = initialIcon
-    ? STYLES.find((known) => known === params["icon-style"])
-    : undefined
-  const panelCorners = initialIcon
-    ? CORNERS.find((known) => known === params["icon-corners"])
-    : undefined
-  const initialStyle = panelStyle ?? STYLES.find((known) => known === style)
-
-  /*
-   * `?corners=sharp` arrives as a seed like the four above, and lands one
-   * level down from them: the treatment is a persisted setting rather than
-   * component state, so it seeds by overriding the cookie for this render
-   * instead of by a prop.
-   *
-   * The changelog's preview is what needs it. A link that shows you thirty
-   * sharp drawings and then opens the browser on rounded is the same mismatch
-   * as a snippet that does not produce what is on the screen.
-   *
-   * Narrowed against `CORNERS`, for the reason the note above gives: an
-   * unchecked string out of the URL reaching `artOf` draws nothing at all.
-   * It does not write the cookie by arriving: the reader's own preference
-   * survives until they change something themselves.
-   *
-   * The browser writes this one back too, whenever the treatment on screen is
-   * not the shipped default, so the switch produces the link that reproduces
-   * it. Reading a parameter nothing can write is half a feature.
-   */
-  const seeded = panelCorners ?? CORNERS.find((known) => known === corners)
-
-  /*
-    `?sort=newest` the same way, one level down, and for the same reason: the
-    order persists, so a link has to be able to say it, and the browser writes
-    it back whenever it is not name order. A shared "what landed lately" link
-    opens newest-first for someone whose cookie says name, without changing
-    their cookie.
-  */
-  const seededSort = SORTS.find((known) => known === sort)
-  const initialSettings = {
-    ...settings,
-    ...(seeded && { corners: seeded }),
-    ...(seededSort && { sort: seededSort }),
-  }
+  const view = viewOf((key) => params[key as keyof typeof params], icons)
+  const corners = view.corners ?? settings.corners
+  const shownStyle = view.style ?? "stroke"
 
   /*
    * The drawings on screen, in the treatment the page opens in, and a line of
@@ -325,20 +220,19 @@ export default async function Page({
    * The open icon comes too, in the grid's treatment, which is the only one
    * the panel shows now.
    */
-  const carried = [initialSettings.corners]
-  const shownStyle = initialStyle ?? "stroke"
+  const carried = [corners]
   const onScreen = new Set(
     iconsOnScreen(icons, {
-      query: initialQuery,
+      query: view.query,
       style: shownStyle,
-      shape: initialShape ?? "all",
-      category: initialCategory ?? "all",
-      corners: initialSettings.corners,
-      sort: initialSettings.sort,
-      page: pageOf(page, icons.length) ?? 1,
+      shape: view.shape ?? "all",
+      category: view.category ?? "all",
+      corners,
+      sort: view.sort ?? settings.sort,
+      page: view.page ?? 1,
     }).map((icon) => icon.name)
   )
-  if (initialIcon) onScreen.add(initialIcon)
+  if (view.icon) onScreen.add(view.icon)
   // The dock draws its style and corner choices on these two; see
   // `DOCK_SAMPLES`.
   onScreen.add(DOCK_SAMPLES.style)
@@ -358,6 +252,20 @@ export default async function Page({
       CORNERS.map(async (known) => [known, await treatmentHref(known)] as const)
     )
   ) as Record<Corners, string>
+  // All eight, not the one on screen: Back can open this page on another view
+  // than the one it was sent for, and that view's drawings come first too.
+  const styles = Object.fromEntries(
+    await Promise.all(
+      CORNERS.map(async (known) => [
+        known,
+        Object.fromEntries(
+          await Promise.all(
+            STYLES.map(async (style) => [style, await styleHref(known, style)])
+          )
+        ),
+      ])
+    )
+  ) as Record<Corners, Record<Style, string>>
 
   return (
     <>
@@ -381,19 +289,9 @@ export default async function Page({
           icons={payload}
           treatments={treatments}
           carried={carried}
-          first={{
-            url: await styleHref(initialSettings.corners, shownStyle),
-            corners: initialSettings.corners,
-            style: shownStyle,
-          }}
+          styles={styles}
           suggestions={searchSuggestions(icons)}
-          initialSettings={initialSettings}
-          initialQuery={initialQuery}
-          initialStyle={initialStyle}
-          initialShape={initialShape}
-          initialCategory={initialCategory}
-          initialIcon={initialIcon}
-          initialPage={pageOf(page, icons.length)}
+          settings={settings}
         />
 
         {/*

@@ -40,6 +40,7 @@ export function DownloadMenu({
   pm,
   surface,
   buttonSize,
+  disabled = false,
   onSaved,
 }: {
   name: string
@@ -53,6 +54,8 @@ export function DownloadMenu({
   surface: "dock" | "page"
   /** Level with the Copy button beside it. */
   buttonSize: "icon" | "icon-lg"
+  /** While the drawing is still on its way: there is no file to save yet. */
+  disabled?: boolean
   onSaved?: () => void
 }) {
   const save = async (format: FileFormat) => {
@@ -77,10 +80,15 @@ export function DownloadMenu({
   }
 
   return (
-    <DropdownMenu>
+    <DropdownMenu disabled={disabled}>
       <DropdownMenuTrigger
         render={
-          <Button variant="outline" size={buttonSize} aria-label="Download" />
+          <Button
+            variant="outline"
+            size={buttonSize}
+            aria-label="Download"
+            disabled={disabled}
+          />
         }
       >
         <Download />

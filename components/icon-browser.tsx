@@ -58,11 +58,7 @@ import {
   ICONS_SEGMENT,
   iconHref,
 } from "@/lib/icon-pages"
-import {
-  CATEGORIES,
-  categoryOf,
-  OTHER_CATEGORY,
-} from "@/lib/icon-taxonomy"
+import { CATEGORIES, categoryOf, OTHER_CATEGORY } from "@/lib/icon-taxonomy"
 import { Segmented, SegmentedItem } from "@/components/segmented"
 import { CATEGORIES_PATH, categorySlug } from "@/lib/icon-categories"
 import {
@@ -73,6 +69,7 @@ import {
 import { PhoneToggle } from "@/components/phone-toggle"
 import { TickSlider } from "@/components/tick-slider"
 import { useBrowserSettings } from "@/hooks/use-browser-settings"
+import type { IconView } from "@/lib/icon-view"
 import { useEdgeFade } from "@/hooks/use-edge-fade"
 import { type Treatments, useTreatmentChoice } from "@/hooks/use-treatments"
 import {
@@ -186,46 +183,26 @@ const pageSignatureOf = (
 export function IconBrowser({
   icons,
   treatments,
-  initialSettings,
-  initialStyle = "stroke",
-  initialShape = "all",
-  initialCategory = "all",
-  initialIcon,
-  initialPage = 1,
+  settings: sent,
+  view,
+  onAddress,
   query,
   onQueryChange,
 }: {
   icons: BrowserIcon[]
   /** Which corner treatments are loaded, and how to load the other. */
   treatments: Treatments
-  initialSettings: BrowserSettings
+  /** The saved settings, as the server read them. */
+  settings: BrowserSettings
   /**
-   * Seeded from `?style=`, so a link can arrive at the grid already showing one
-   * weight. Same shape as the search seed: it starts the state, and the
-   * address follows the state from there.
+   * What the address asked for on arrival: the style, the shape, the shelf,
+   * the page, the open drawing. It starts the state, and the address follows
+   * the state from there. A page number can still be too high for a search it
+   * came with; the clamp below takes it back to the last page there is.
    */
-  initialStyle?: Style
-  /** Seeded from `?shape=`, on the same terms as the style above. */
-  initialShape?: ShapeFilter
-  /** Seeded from `?category=`, as the shelf's label. */
-  initialCategory?: string
-  /**
-   * Seeded from `?icon=`, so a link opens with the dock already on one drawing.
-   *
-   * Written back as well as read, like the seeds above: see the effect that
-   * keeps the address on the icon being looked at. It is validated on the
-   * server against the set, so an unknown name arrives here as `undefined`
-   * rather than opening a panel with nothing in it.
-   */
-  initialIcon?: string
-  /**
-   * Seeded from `?page=`, and written back like `?icon=`. Each page of the
-   * grid is an address a crawler can reach, which is how the icon pages past
-   * the first 120 get a link from here at all. Validated on the server against
-   * the unfiltered set; a seeded search can still make it too high, and the
-   * clamp below takes it back to the last page there is.
-   */
-  initialPage?: number
+  view: IconView
+  /** Told every address this writes, so `IconLibrary` knows it from a visit. */
+  onAddress: (search: string) => void
   /** Owned by `IconLibrary` — the field that drives it lives in the hero. */
   query: string
   onQueryChange: (next: string) => void
@@ -238,15 +215,31 @@ export function IconBrowser({
     all start fresh. They narrow the library, and a narrowed library on arrival
     looks like a missing one.
 
-    The exception is a link that asks for a narrowing on purpose: `?search=`
-    seeds the search, `?style=` the weight, `?shape=` the container,
-    `?category=` the shelf and `?icon=` the open dock. All five arrive as props
-    from the server rather than being read here, so the first paint is already
-    what was asked for, and all five are written back as you use the page, so
-    the link exists to be made. A bare URL still opens the whole set.
+    The exception is an address that asks for a narrowing on purpose, which is
+    what `view` holds. It is written back as you use the page, so the link
+    exists to be made. A bare URL still opens the whole set.
   */
-  const [settings, update] = useBrowserSettings(initialSettings)
-  const { size, stroke, color, showNames, columns, corners, sort } = settings
+  const [settings, update] = useBrowserSettings(sent, {
+    ...(view.corners && { corners: view.corners }),
+    ...(view.sort && { sort: view.sort }),
+  })
+  const { size, stroke, color, showNames, columns, sort } = settings
+
+  /*
+    The treatment asked for, or the one that is here until it lands. An arrival
+    can ask for one this page was never sent: a shared `?corners=sharp` brings
+    sharp alone, and "Icons" in the bar after it asks for rounded. Drawn at
+    once that is an empty grid, and nothing else would have fetched it.
+  */
+  const askedCorners = settings.corners
+  const { has: hasTreatment, ensure: ensureTreatment } = treatments
+  const corners = hasTreatment(askedCorners)
+    ? askedCorners
+    : (CORNERS.find(hasTreatment) ?? askedCorners)
+  React.useEffect(() => {
+    if (!hasTreatment(askedCorners))
+      ensureTreatment(askedCorners).catch(() => {})
+  }, [askedCorners, hasTreatment, ensureTreatment])
 
   /*
     The grid's treatment, switched only once its drawings are here. The page
@@ -257,15 +250,16 @@ export function IconBrowser({
     update({ corners: next })
   )
 
+  const [initialCategory] = React.useState(view.category ?? "all")
   const [category, setCategory] = React.useState(initialCategory)
-  const [style, setStyle] = React.useState<Style>(initialStyle)
-  const [shape, setShape] = React.useState<ShapeFilter>(initialShape)
+  const [style, setStyle] = React.useState<Style>(view.style ?? "stroke")
+  const [shape, setShape] = React.useState<ShapeFilter>(view.shape ?? "all")
   const [browseOpen, setBrowseOpen] = React.useState(false)
-  const [page, setPage] = React.useState(initialPage)
+  const [page, setPage] = React.useState(view.page ?? 1)
   // Starts on the seeded narrowing, or the first render would read it as a
   // change and put `?page=` back to 1 before anything had changed.
   const [lastPageSignature, setLastPageSignature] = React.useState(() =>
-    pageSignatureOf(query, initialShape, initialCategory, sort)
+    pageSignatureOf(query, shape, category, sort)
   )
   const gridRef = React.useRef<HTMLDivElement>(null)
   /** The whole browser: rail, filter row and grid, for the category scroll. */
@@ -277,7 +271,7 @@ export function IconBrowser({
    * The preview panel: which icon it is showing, and the ones shown before it.
    * It rides on the dock (see the sticky stack at the end of the browser).
    */
-  const preview = useIconPreview({ icon: initialIcon })
+  const preview = useIconPreview({ icon: view.icon })
 
   /**
    * Whether the controls belong in the drawer, decided by an actual media query
@@ -922,6 +916,19 @@ export function IconBrowser({
     if (!isNarrow) scrollAfterDrawer.current = false
   }, [isNarrow])
 
+  /*
+    The empty state's own buttons are gone the moment they work, and focus went
+    with them to the top of the page. It goes to the grid they brought back:
+    not to a tile, which would raise its tooltip, and not to the search field,
+    which would raise a phone's keyboard.
+  */
+  const refocus = React.useRef(false)
+  React.useEffect(() => {
+    if (!refocus.current || shown.length === 0) return
+    refocus.current = false
+    gridRef.current?.focus({ preventScroll: true })
+  }, [shown.length])
+
   /**
    * The address follows what is on screen: the query, the drawing the dock is
    * showing, the shelf, the three axes the filter row sets and the page of the
@@ -979,12 +986,12 @@ export function IconBrowser({
       carry(params, "style", style, "stroke")
       carry(params, "shape", shape, "all")
       carry(params, "category", categorySlug(category), "all")
-      carry(params, "corners", corners, SETTINGS_DEFAULTS.corners)
+      carry(params, "corners", askedCorners, SETTINGS_DEFAULTS.corners)
       carry(params, "sort", sort, SETTINGS_DEFAULTS.sort)
       carry(params, "page", String(pageNumber), "1")
       return params
     },
-    [query, style, shape, category, corners, sort]
+    [query, style, shape, category, askedCorners, sort]
   )
 
   const pageHref = (pageNumber: number) => {
@@ -993,7 +1000,18 @@ export function IconBrowser({
   }
 
   React.useEffect(() => {
-    const timer = window.setTimeout(() => {
+    /*
+      A press on a link writes at once rather than at the end of the wait. Next
+      drops a navigation that is under way when the address is written, so
+      "Open page" pressed inside those 250ms did nothing at all, and the entry
+      left behind has to say what was on screen for Back to return to it.
+    */
+    const write = () => {
+      window.clearTimeout(timer)
+      document.removeEventListener("click", write, true)
+      // Back, pressed inside the wait: the address is already another page's.
+      if (window.location.pathname !== ICONS_SEGMENT) return
+
       const params = carryView(
         new URLSearchParams(window.location.search),
         currentPage
@@ -1003,21 +1021,24 @@ export function IconBrowser({
       /*
         The panel's own style and corners are gone: it draws what the dock
         says, which `?style=` and `?corners=` already carry. A link made while
-        it had them is read once on the server (`app/icons/page.tsx`) and its
-        two keys are dropped here, so the address stops naming a pick that
-        no longer exists.
+        it had them is read once (`lib/icon-view.ts`) and its two keys are
+        dropped here, so the address stops naming a pick that no longer exists.
       */
       params.delete("icon-style")
       params.delete("icon-corners")
 
       const search = params.toString()
-      window.history.replaceState(
-        null,
-        "",
-        // The hash rides along: `#icons` is how the nav's "Get started" lands
-        // here, and dropping it would jump the page back to the top.
-        `${window.location.pathname}${search ? `?${search}` : ""}${window.location.hash}`
-      )
+      const now = new URLSearchParams(window.location.search).toString()
+      if (search !== now) {
+        onAddress(search)
+        window.history.replaceState(
+          null,
+          "",
+          // The hash rides along: `#icons` is how the nav's "Get started" lands
+          // here, and dropping it would jump the page back to the top.
+          `${window.location.pathname}${search ? `?${search}` : ""}${window.location.hash}`
+        )
+      }
 
       // The server titles pages 2 and on "…, page 3 of 9 · Keyline Icons".
       // A page turned in place never reaches the server, so the tab would go
@@ -1029,10 +1050,16 @@ export function IconBrowser({
           /(, page \d+ of \d+)? · /,
           currentPage > 1 ? `, page ${currentPage} of ${pageCount} · ` : " · "
         )
-    }, 250)
+    }
 
-    return () => window.clearTimeout(timer)
-  }, [carryView, currentPage, pageCount, openIcon, listed])
+    const timer = window.setTimeout(write, 250)
+    document.addEventListener("click", write, true)
+
+    return () => {
+      window.clearTimeout(timer)
+      document.removeEventListener("click", write, true)
+    }
+  }, [carryView, currentPage, pageCount, openIcon, listed, onAddress])
 
   /**
    * The category list: the sidebar on a wide screen, the head of the drawer on
@@ -1251,9 +1278,12 @@ export function IconBrowser({
         />
       </div>
 
-      <DropdownMenuSeparator className="my-3" />
+      {/* From `lg` up only: below it the grid fits as many tiles as the screen
+          takes and this number is not read, so the slider moved and nothing
+          else did. */}
+      <DropdownMenuSeparator className="my-3 max-lg:hidden" />
 
-      <div className="flex flex-col gap-2">
+      <div className="flex flex-col gap-2 max-lg:hidden">
         <span className="flex items-baseline justify-between">
           <span className="text-sm font-medium">Grid columns</span>
           <span className="text-xs text-muted-foreground tabular-nums">
@@ -1402,7 +1432,8 @@ export function IconBrowser({
         {!swatchOnly && <span className="text-sm">Color</span>}
         <input
           type="color"
-          value={color ?? "#000000"}
+          // Not black: the picker reports a change, and black over black is none.
+          value={color ?? "#000001"}
           onChange={(event) => update({ color: event.currentTarget.value })}
           aria-label="Icon colour"
           className="absolute inset-0 cursor-pointer opacity-0"
@@ -1472,12 +1503,16 @@ export function IconBrowser({
       <>
         {styleGroup}
         {cornersGroup}
+        {shapeMenu}
         {sizeSlider}
         {strokeSlider}
-        {shapeMenu}
-        {colorPicker}
-        {settingsMenu}
-        {resetButton}
+        {/* The three small ones wrap together: on a 390px phone Reset used to
+            stand on a row of its own under the rest. */}
+        <div className="flex items-center gap-2">
+          {colorPicker}
+          {settingsMenu}
+          {resetButton}
+        </div>
       </>
     )
   }
@@ -1714,7 +1749,7 @@ export function IconBrowser({
         Color
         <input
           type="color"
-          value={color ?? "#000000"}
+          value={color ?? "#000001"}
           onChange={(event) => update({ color: event.currentTarget.value })}
           aria-label="Icon colour"
           className="absolute inset-0 cursor-pointer opacity-0"
@@ -1852,7 +1887,9 @@ export function IconBrowser({
                 {!atDefaults && (
                   <span
                     aria-hidden="true"
-                    className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-primary"
+                    // Not past the top edge: once the row sticks, the site bar
+                    // covers everything above the button and cut the dot.
+                    className="absolute top-0 -right-0.5 size-2 rounded-full bg-primary"
                   />
                 )}
               </DrawerTrigger>
@@ -1872,7 +1909,9 @@ export function IconBrowser({
                 className="h-9 shrink-0 text-sm leading-9 whitespace-nowrap text-muted-foreground tabular-nums"
               >
                 {shown.length.toLocaleString("en-US")}{" "}
-                <span className="sr-only">icons </span>shown
+                <span className="sr-only">icons </span>
+                {/* On the narrowest phones "Newest" needs the room. */}
+                <span className="max-[359px]:sr-only">shown</span>
               </span>
 
               <div className="ml-auto flex shrink-0 items-center gap-1">
@@ -1967,6 +2006,7 @@ export function IconBrowser({
                         onClick={() => {
                           setShape("all")
                           setCategory("all")
+                          refocus.current = true
                         }}
                         className="rounded-sm font-medium text-foreground underline underline-offset-4 hover:no-underline"
                       >
@@ -1980,13 +2020,20 @@ export function IconBrowser({
                       Did you mean{" "}
                       <button
                         type="button"
-                        onClick={() => onQueryChange(suggestion)}
+                        onClick={() => {
+                          onQueryChange(suggestion)
+                          refocus.current = true
+                        }}
                         className="rounded-sm font-medium text-foreground underline underline-offset-4 hover:no-underline"
                       >
                         {suggestion}
                       </button>
                       ?
                     </>
+                  ) : !query.trim() ? (
+                    "Nothing here has all of these at once. Clear one of them to see more."
+                  ) : terms(query).length === 0 ? (
+                    "The search reads English words. Try one, or ask for the drawing if the set is missing one."
                   ) : (
                     "Try another word for it, or ask for the drawing if the set is missing one."
                   )}
@@ -1998,7 +2045,14 @@ export function IconBrowser({
                   the two read as one action reached two ways rather than as
                   two different ones.
                 */}
-                  <Button size="lg" variant="secondary" onClick={reset}>
+                  <Button
+                    size="lg"
+                    variant="secondary"
+                    onClick={() => {
+                      reset()
+                      refocus.current = true
+                    }}
+                  >
                     <RotateCcw className="size-4" />
                     Clear filters
                   </Button>
@@ -2083,7 +2137,8 @@ export function IconBrowser({
         */
               <div
                 ref={gridRef}
-                className="relative flex flex-col gap-6"
+                tabIndex={-1}
+                className="relative flex flex-col gap-6 outline-none"
                 onPointerOver={(event) => {
                   const tile = (
                     event.target as HTMLElement
