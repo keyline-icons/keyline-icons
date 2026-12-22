@@ -1,12 +1,21 @@
-import { CLI_PACKAGE, MCP_PACKAGE, REACT_PACKAGE } from "@/lib/icon-code"
+import {
+  CLI_PACKAGE,
+  MCP_PACKAGE,
+  REACT_NATIVE_PACKAGE,
+  REACT_PACKAGE,
+} from "@/lib/icon-code"
+
+/** Every package the scope publishes. A fifth belongs here the day it goes out. */
+const PACKAGES = [REACT_PACKAGE, REACT_NATIVE_PACKAGE, CLI_PACKAGE, MCP_PACKAGE]
 
 /**
  * How often the set has been downloaded from npm, or `null` when npm will not
  * say.
  *
- * Summed across all three packages, because the landing page states one fact
- * about the set rather than three about its entry points, and the badge that
- * shows it links to the scope's page, which lists all three.
+ * Summed across every package, because the landing page states one fact about
+ * the set rather than four about its entry points, and the badge that shows it
+ * links to the scope's page, which lists them all. React Native was missing
+ * from the sum until 4.0.1, 11,430 downloads of 134,602.
  *
  * Built the way `repoStars` in `lib/github.ts` is, for the same reasons:
  * server-side so the number is in the HTML at first paint and costs the browser
@@ -16,7 +25,7 @@ import { CLI_PACKAGE, MCP_PACKAGE, REACT_PACKAGE } from "@/lib/icon-code"
  * not an hour (see `repoStars`): a shorter timer here would set the landing
  * page rebuilding on it instead.
  *
- * `null` for any failure, including one package of three. A partial sum would
+ * `null` for any failure, including one package of the four. A partial sum would
  * be a number that looks right and is quietly low, and the badge simply not
  * rendering is the honest way to say npm did not answer.
  */
@@ -25,7 +34,7 @@ export async function npmDownloads(): Promise<{
   lastWeek: number
 } | null> {
   const perPackage = await Promise.all(
-    [REACT_PACKAGE, CLI_PACKAGE, MCP_PACKAGE].map(async (name) => {
+    PACKAGES.map(async (name) => {
       const [windows, lastWeek] = await Promise.all([
         Promise.all(totalPeriods().map((period) => downloads(period, name))),
         // npm's own "last-week", not the last seven days of a range: a range
@@ -50,7 +59,7 @@ export async function npmDownloads(): Promise<{
   }
 }
 
-/** The day `@keyline-icons/react`, the first of the three, was published. */
+/** The day `@keyline-icons/react`, the first of them, was published. */
 const FIRST_PUBLISHED = "2026-08-20"
 
 /**

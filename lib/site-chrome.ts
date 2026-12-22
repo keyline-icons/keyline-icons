@@ -164,7 +164,7 @@ export const SET_REPO_SLUG = "keyline-icons/keyline-icons"
 
 export const SET_REPO_URL = `https://github.com/${SET_REPO_SLUG}`
 
-/** The npm scope's page, which lists the React, CLI and MCP packages together. */
+/** The npm scope's page, which lists every package together. */
 export const SET_NPM_URL = "https://www.npmjs.com/org/keyline-icons"
 
 /**
