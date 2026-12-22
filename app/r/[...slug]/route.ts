@@ -58,6 +58,38 @@ import { absoluteUrl } from "@/lib/seo"
  * per request and the items are not: see `lib/registry.ts`.
  */
 
+/** Each catalog's components, by name, once something has asked for one. */
+const catalogs = new Map<string, Promise<Record<string, string>>>()
+
+/**
+ * A component's source, as `pipeline/build-github-registry.mjs` wrote it.
+ *
+ * Deployed, each catalog is one file under `lib/packed/registry/`, for the
+ * reason `readFolders` in `lib/icons.ts` gives. This route is the one that
+ * listed both folders.
+ */
+async function sourceOf(catalog: string, name: string) {
+  if (process.env.NODE_ENV === "development") {
+    return readFile(
+      join(process.cwd(), "registry", catalog, "icons", `${name}.tsx`),
+      "utf8"
+    )
+  }
+  let sources = catalogs.get(catalog)
+  if (!sources) {
+    sources = readFile(
+      join(process.cwd(), "lib", "packed", "registry", `${catalog}.json`),
+      "utf8"
+    ).then((text) => JSON.parse(text))
+    catalogs.set(catalog, sources)
+  }
+  const source = (await sources)[name]
+  if (source === undefined) {
+    throw new Error(`registry/${catalog}/icons/${name}.tsx is not there`)
+  }
+  return source
+}
+
 async function item(icon: Icon, style: Style, corners: Corners): Promise<RegistryItem> {
   // `@components/` resolves against components.json when the consumer has one
   // and falls back sanely when they do not, which is the case this whole route
@@ -88,10 +120,7 @@ async function item(icon: Icon, style: Style, corners: Corners): Promise<Registr
     files: [
       {
         path,
-        content: await readFile(
-          join(process.cwd(), "registry", catalog, "icons", `${icon.name}.tsx`),
-          "utf8"
-        ),
+        content: await sourceOf(catalog, icon.name),
         type: "registry:component",
         target,
       },
@@ -160,8 +189,8 @@ export async function GET(
 
 /**
  * Every item is built, so the registry is static files rather than a function
- * a CLI waits on. `loadIcons` memoises, so the cost is one read of the icon
- * directories for the whole set rather than one per route.
+ * a CLI waits on. `loadIcons` memoises, so the cost is one read of the whole
+ * set rather than one per route.
  */
 export async function generateStaticParams() {
   const icons = await loadIcons()

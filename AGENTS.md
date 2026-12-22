@@ -130,6 +130,13 @@ reader can open. Everything a contributor needs is in the table above.
   `pageMetadata()` in `lib/seo.ts`.
 - **`opengraph-image` does not inherit downward.** Every segment that should
   have a card needs its own re-export, or shared links unfurl blank.
+- **A route must not read a folder of thousands of files.** Each server function
+  deploys with a list of every file it may open, and Vercel's build reads that
+  list once per prerendered page. `icons/` read as a folder put 21,848 lines on
+  nearly every list, and on 22 Dec 2026 a deploy went from three and a half
+  minutes to 35, silent for the last half hour. `pnpm build` packs `icons/` and
+  `registry/` into `lib/packed/` first (`pipeline/pack-icons.mjs`), and fails if
+  a list grows back (`pipeline/check-traces.mjs`).
 - **Icons in the site's own chrome come from the set**, never another library.
   The site is the shop window; a borrowed glyph is a lie about coverage.
 

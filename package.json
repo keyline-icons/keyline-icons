@@ -6,7 +6,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "next dev --port 3002",
-    "build": "next build",
+    "build": "node pipeline/pack-icons.mjs && next build && node pipeline/check-traces.mjs",
     "start": "next start",
     "lint": "eslint --concurrency=4",
     "format": "prettier --write \"**/*.{ts,tsx}\"",

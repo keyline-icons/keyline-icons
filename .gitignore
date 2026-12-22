@@ -19,6 +19,10 @@
 # production
 /build
 
+# `icons/` and `registry/` over again, as the few files the deployed site reads.
+# `pipeline/pack-icons.mjs` writes them at the start of every `pnpm build`.
+/lib/packed/
+
 # package build output. `packages/*/src` is generated but committed, because
 # `build-react.mjs --check` diffs against it in CI; `dist` is compiled from
 # that source at publish time and would only be a second copy in the history.
