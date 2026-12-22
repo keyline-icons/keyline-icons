@@ -314,7 +314,7 @@ const shelves = [
 const unglyphed = shelves.filter((shelf) => !shelf.glyph).map((shelf) => shelf.label)
 if (unglyphed.length) {
   console.error(`  ${c(31, "✗")} no rail glyph for ${unglyphed.join(", ")}`)
-  console.error(`\n  Add a row to CATEGORY_ICONS in components/icon-browser.tsx.`)
+  console.error(`\n  Add a row to CATEGORY_ICONS in components/category-icons.ts.`)
   process.exit(1)
 }
 

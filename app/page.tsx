@@ -9,6 +9,7 @@ import {
   MakerSoon,
   NpmLogo,
 } from "@/components/brand-logos"
+import { CategoryLinks } from "@/components/category-links"
 import { Comparisons } from "@/components/compare-page"
 import { ArrowRight, ArrowUpRight } from "@/components/icons"
 import { Glyph } from "@/components/glyph"
@@ -40,6 +41,7 @@ import {
   pickFrameworkHintIcons,
   pickStyleSampleIcons,
 } from "@/lib/home"
+import { categoryLinks } from "@/lib/icon-categories"
 import { appsHref } from "@/lib/icon-treatments"
 import { pickMobileIcons } from "@/lib/mobile-demo"
 import { npmDownloads } from "@/lib/npm"
@@ -165,6 +167,7 @@ export default async function Page() {
   ])
 
   const total = icons.length
+  const shelves = categoryLinks(icons)
   /*
     Per style, counted rather than declared. `stroke` is complete by definition
     and the other two are not: they need a region to fill, and `bar-chart` is
@@ -665,6 +668,27 @@ export default async function Page() {
 
           <div className="mt-10 lg:mt-12">
             <CornersShowcase icons={icons} />
+          </div>
+        </section>
+
+        {/*
+          What the drawings are of, after the three sections on how they are
+          drawn and before how to get them.
+
+          Until 22 Dec 2026 the page linked only the hub, from its footer, and
+          Google had still not opened 37 of the 42 pages behind it, two weeks
+          after they went live. Plain links and not the hub's app screens: six
+          of those weigh more than this whole section, on the heaviest page of
+          the site.
+        */}
+        <section className={`${CONTAINER} py-16 lg:py-24`}>
+          <SectionHead
+            title="Icons by category"
+            lead={`${shelves.length} categories, from arrows to weather. Each has its own page with every icon in it.`}
+          />
+
+          <div className="mx-auto mt-10 max-w-5xl">
+            <CategoryLinks categories={shelves} />
           </div>
         </section>
 

@@ -1,7 +1,7 @@
 /**
  * The site's shelves, read by the pipeline scripts that cannot import them.
  *
- * `lib/icon-taxonomy.ts` holds the category table and `components/icon-browser.tsx`
+ * `lib/icon-taxonomy.ts` holds the category table and `components/category-icons.ts`
  * holds the glyph each shelf is drawn with on the rail. Both are TypeScript, and
  * the Paper boards and the data bundles are built by plain node, so the two are
  * parsed here rather than copied. A second copy of forty patterns is a second
@@ -70,11 +70,11 @@ export async function categories(root) {
  * build to catch it, only an installed copy reading whatever the CDN hands it.
  */
 export async function shelfGlyphs(root, names) {
-  const src = await readFile(join(root, "components", "icon-browser.tsx"), "utf8")
+  const src = await readFile(join(root, "components", "category-icons.ts"), "utf8")
   const start = src.indexOf("const CATEGORY_ICONS")
   const end = src.indexOf("const ALL_ICON")
   if (start < 0 || end < 0) {
-    throw new Error("components/icon-browser.tsx: no CATEGORY_ICONS block")
+    throw new Error("components/category-icons.ts: no CATEGORY_ICONS block")
   }
   const block = src.slice(start, end).replace(/\/\/[^\n]*/g, "")
 
@@ -93,7 +93,7 @@ export async function shelfGlyphs(root, names) {
     const name = byComponent.get(component)
     if (!name) {
       throw new Error(
-        `components/icon-browser.tsx: CATEGORY_ICONS draws ${label} with ` +
+        `components/category-icons.ts: CATEGORY_ICONS draws ${label} with ` +
           `${component}, which is not a component the set exports.`
       )
     }

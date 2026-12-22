@@ -230,6 +230,14 @@ export function categorySamples<
   )
 }
 
+/** Every shelf with a page to link to, and how many drawings it has. */
+export function categoryLinks(icons: readonly Icon[]) {
+  return CATEGORY_PAGES.map((page) => ({
+    ...page,
+    count: categoryIcons(page, icons).length,
+  })).filter((page) => page.count > 0)
+}
+
 /** How many tiles a category page shows before it folds the rest away. */
 export const SHELF_LEAD = 32
 

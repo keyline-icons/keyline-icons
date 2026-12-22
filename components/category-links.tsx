@@ -1,5 +1,6 @@
 import Link from "next/link"
 
+import { CATEGORY_ICONS } from "@/components/category-icons"
 import { Glyph, type Style } from "@/components/glyph"
 import { ArrowRight } from "@/components/icons"
 import { ScenePreview, hasScene } from "@/components/scenes"
@@ -14,8 +15,11 @@ import type { Icon } from "@/lib/icons"
 
 export type CategoryLink = CategoryPage & {
   count: number
-  /** The drawing that stands for the category. */
-  sample: Icon
+  /**
+   * The drawing a style page shows it by, one with the style in it. Everywhere
+   * else it is the rail's own glyph, picked by hand to say what the shelf is.
+   */
+  sample?: Icon
 }
 
 const artIn = (icon: Icon, style: Style) =>
@@ -77,6 +81,10 @@ export function CategoryCard({
 /**
  * Links to category pages, in columns. They were chips as wide as their words,
  * wrapped and centred, and 42 of those make a ragged cloud nobody can scan.
+ *
+ * On `/`, under the grid on `/icons`, and at the foot of the category and style
+ * pages. The hub alone was not enough: Google read it with all 42 links on it
+ * and two weeks later had opened five.
  */
 export function CategoryLinks({
   categories,
@@ -93,19 +101,30 @@ export function CategoryLinks({
     "flex h-10 items-center gap-2 rounded-lg bg-muted px-2.5 text-sm transition-colors hover:bg-muted-hover"
   return (
     <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
-      {categories.map((category) => (
-        <li key={category.slug}>
-          <Link href={categoryHref(category)} prefetch={false} className={row}>
-            <Glyph
-              art={artIn(category.sample, style)}
-              size={16}
-              stroke={2}
-              className="shrink-0"
-            />
-            <span className="truncate">{category.label}</span>
-          </Link>
-        </li>
-      ))}
+      {categories.map((category) => {
+        const Sign = CATEGORY_ICONS[category.label]
+        return (
+          <li key={category.slug}>
+            <Link
+              href={categoryHref(category)}
+              prefetch={false}
+              className={row}
+            >
+              {category.sample ? (
+                <Glyph
+                  art={artIn(category.sample, style)}
+                  size={16}
+                  stroke={2}
+                  className="shrink-0"
+                />
+              ) : (
+                Sign && <Sign className="size-4 shrink-0" />
+              )}
+              <span className="truncate">{category.label}</span>
+            </Link>
+          </li>
+        )
+      })}
       {hub && (
         <li>
           <Link href={CATEGORIES_PATH} className={row}>

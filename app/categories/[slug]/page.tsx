@@ -36,7 +36,7 @@ import {
   categoryHref,
   categoryIcons,
   categoryLead,
-  categorySamples,
+  categoryLinks,
 } from "@/lib/icon-categories"
 import { choicesFor, namesIn } from "@/lib/icon-choices"
 import {
@@ -151,15 +151,7 @@ export default async function Page({ params }: Props) {
   if (!found || found.icons.length === 0) notFound()
   const { page, all, icons } = found
 
-  const others = CATEGORY_PAGES.flatMap((other) => {
-    const list = categoryIcons(other, all)
-    if (other.slug === page.slug || !list.length) return []
-    return {
-      ...other,
-      count: list.length,
-      sample: categorySamples(list, 1)[0]!,
-    }
-  })
+  const others = categoryLinks(all).filter((other) => other.slug !== page.slug)
 
   const choices = choicesFor(page)
   // What its app screen draws, the ones from this shelf only: a screen borrows

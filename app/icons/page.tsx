@@ -11,14 +11,16 @@ import {
 import { CONTAINERS, type BrowserIcon, type GridIcon } from "@/components/glyph"
 import { isNewSince, loadIcons, STYLES } from "@/lib/icons"
 import { CORNERS, type Corners } from "@/components/glyph"
-import { CATEGORIES_PATH, categoryLabelBySlug } from "@/lib/icon-categories"
+import { categoryLabelBySlug, categoryLinks } from "@/lib/icon-categories"
 import { DOCK_SAMPLES, gridPageCount } from "@/lib/icon-pages"
 import { iconsOnScreen } from "@/lib/icon-search"
 import { styleHref, treatmentHref } from "@/lib/icon-treatments"
 import { repoStars } from "@/lib/github"
 import { searchSuggestions } from "@/lib/search-suggestions"
 import { pageMetadata } from "@/lib/seo"
+import { CategoryLinks } from "@/components/category-links"
 import { IconLibrary } from "@/components/icon-library"
+import { SectionHead } from "@/components/section-head"
 import { SET_LICENSE, SET_TAGLINE } from "@/lib/site-chrome"
 import { STYLE_PAGES, styleHref as stylePageHref } from "@/lib/style-pages"
 import { SiteFooter } from "@/components/site-footer"
@@ -408,30 +410,22 @@ export default async function Page({
           own.
         */}
         {/*
-          One line under the grid, which is still not prose about the set: it
-          is the way out for a reader whose product needs drawings the set does
-          not have.
+          The shelves as pages. The rail filters in place and links only the
+          hub, and so did a line here until 22 Dec 2026, when Google had read
+          the hub and still not opened 37 of the 42 pages behind it.
         */}
-        {/*
-          The shelves as pages. The rail filters in place and links nowhere, so
-          without this line the grid had no way to the category pages at all.
-        */}
-        <p className="mt-10 text-center text-sm text-muted-foreground">
-          Looking for one kind of icon?{" "}
-          <Link
-            href={CATEGORIES_PATH}
-            className="underline underline-offset-2 transition-colors hover:text-foreground"
-          >
-            Browse by category
-          </Link>
-          .
-        </p>
+        <section className="mx-auto max-w-5xl pt-16 lg:pt-20">
+          <SectionHead title="Icons by category" />
+          <div className="mt-8">
+            <CategoryLinks categories={categoryLinks(icons)} />
+          </div>
+        </section>
         {/*
           The style pages, the same way. Until 17 Dec 2026 the grid, the page
           a style is chosen on, never linked to either of them; the anchor
           text is the search each page is for.
         */}
-        <p className="mt-2 text-center text-sm text-muted-foreground">
+        <p className="mt-10 text-center text-sm text-muted-foreground">
           Looking for one style?{" "}
           {STYLE_PAGES.map((page, at) => (
             <span key={page.slug}>
@@ -446,6 +440,10 @@ export default async function Page({
           ))}
           .
         </p>
+        {/*
+          The way out for a reader whose product needs drawings the set does not
+          have.
+        */}
         <p className="mt-2 text-center text-sm text-muted-foreground">
           Need icons drawn for your own product?{" "}
           <Link
