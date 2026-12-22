@@ -29,16 +29,22 @@ import { cn } from "@/lib/utils"
  */
 
 /**
- * The page numbers to draw: always the first and last, always the neighbours of
- * the current one, and a gap for whatever is skipped. A gap is the list of pages
- * it stands for, because the ellipsis opens a menu of them: a skipped page
- * reachable only by stepping Next through its neighbours is not reachable.
+ * The page numbers to draw: always the first and last, the neighbours of the
+ * current one where there is room for them, and a gap for whatever is skipped.
+ * A gap is the list of pages it stands for, because the ellipsis opens a menu
+ * of them: a skipped page reachable only by stepping Next through its
+ * neighbours is not reachable.
  *
  * A gap of one is drawn as its number. The ellipsis takes the same room, so
  * hiding a single page saves nothing and costs the reader a click.
  */
-function pageNumbers(current: number, total: number): (number | number[])[] {
-  const wanted = new Set([1, total, current - 1, current, current + 1])
+function pageNumbers(
+  current: number,
+  total: number,
+  neighbours: boolean
+): (number | number[])[] {
+  const wanted = new Set([1, total, current])
+  if (neighbours) wanted.add(current - 1).add(current + 1)
   const out: (number | number[])[] = []
 
   for (let n = 1; n <= total; n++) {
@@ -80,7 +86,10 @@ function PagerStep({
 }) {
   const className = cn(
     buttonVariants({ variant: "ghost" }),
-    "h-9 disabled:pointer-events-none disabled:opacity-40"
+    // A square arrow below `sm`, where the word is for screen readers only. The
+    // `!` is against the button's own `has-data-[icon]` padding, which outranks
+    // a plain class and pushed the arrow off centre.
+    "h-9 disabled:pointer-events-none disabled:opacity-40 max-sm:w-9 max-sm:px-0!"
   )
 
   if (href === null)
@@ -136,11 +145,120 @@ export function Pager({
   if (total <= 1) return null
   const href = (n: number) => hrefs[n - 1]
 
+  /*
+    Drawn twice, and the stylesheet picks one: with the current page's
+    neighbours from `sm` up, and without them below it, where the arrows beside
+    them do the same job and nine buttons broke onto a second line. Five pages
+    or fewer fit a phone either way and keep them. Not a media query in the
+    script, which a phone's first paint would not have yet.
+  */
+  const numbers = (neighbours: boolean) =>
+    pageNumbers(current, total, neighbours).map((entry) =>
+      Array.isArray(entry) ? (
+        <DropdownMenu key={`gap-${entry[0]}`}>
+          {/* Opens on hover as well as on click; the click is what a
+              touch screen and a keyboard still have. `delay` is zero
+              because Base UI's is a rest timer, restarted by every mouse
+              move, so its default 100 waits for the pointer to stop and
+              reads as half a second. */}
+          <DropdownMenuTrigger
+            openOnHover
+            delay={0}
+            closeDelay={150}
+            aria-label={`Pages ${entry[0]} to ${entry.at(-1)}`}
+            className={cn(
+              buttonVariants({ variant: "ghost" }),
+              "h-9 w-9 text-muted-foreground"
+            )}
+          >
+            …
+          </DropdownMenuTrigger>
+          {/*
+            Upward, the pager being the foot of the list, and never flipped:
+            it caps itself at the room above (`--available-height`) and
+            scrolls inside it, stopping under the site bar.
+
+            On `/icons` it opens across the dock, which rests just above the
+            pager. It sat at `z-10`, under the dock, while the dock rested
+            below the pager and rode over it on the way down; since 27 Nov
+            2026 the dock rests above and can never cover the pager, so the
+            menu keeps the default rung and is never cut by the bar.
+          */}
+          <DropdownMenuContent
+            side="top"
+            align="center"
+            collisionAvoidance={{ side: "none" }}
+            collisionPadding={{
+              top: NAV_HEIGHT + 8,
+              right: 8,
+              bottom: 8,
+              left: 8,
+            }}
+            className="flex w-auto max-w-80 flex-col overflow-hidden p-0"
+          >
+            {/*
+              The rows scroll in a box of their own so that only they fade
+              at an end with more past it (`edge-fade`, as on the category
+              rail), while the menu's ground and edge stay solid. Faded on
+              the menu itself, the bottom of the box would melt into the
+              page.
+            */}
+            <div
+              ref={fadeRef}
+              className="edge-fade min-h-0 overflow-y-auto p-1"
+            >
+              {entry.map((n) => (
+                <DropdownMenuItem
+                  key={n}
+                  {...(onTurn
+                    ? { onClick: () => onTurn(n) }
+                    : { render: <a href={href(n)} /> })}
+                  className="gap-3 py-1.5"
+                >
+                  <span className="w-5 text-right font-medium tabular-nums">
+                    {n}
+                  </span>
+                  {describe && (
+                    <span className="truncate text-muted-foreground">
+                      {describe(n)}
+                    </span>
+                  )}
+                </DropdownMenuItem>
+              ))}
+            </div>
+          </DropdownMenuContent>
+        </DropdownMenu>
+      ) : (
+        <a
+          key={entry}
+          href={href(entry)}
+          data-in-place={onTurn ? "" : undefined}
+          onClick={
+            onTurn &&
+            ((event) => {
+              if (!plainClick(event)) return
+              event.preventDefault()
+              onTurn(entry)
+            })
+          }
+          aria-current={entry === current ? "page" : undefined}
+          className={cn(
+            buttonVariants({
+              variant: entry === current ? "default" : "ghost",
+            }),
+            "h-9 w-9 tabular-nums"
+          )}
+        >
+          {entry}
+        </a>
+      )
+    )
+
   return (
     <nav
       aria-label="Pages"
       className={cn(
-        "flex flex-wrap items-center justify-center gap-1",
+        "flex flex-wrap items-center justify-center gap-0.5 sm:gap-1",
         className
       )}
     >
@@ -149,115 +267,17 @@ export function Pager({
         onTurn={onTurn && (() => onTurn(current - 1))}
       >
         <ChevronLeft data-icon="inline-start" className="size-4" />
-        Previous
+        <span className="max-sm:sr-only">Previous</span>
       </PagerStep>
 
-      {pageNumbers(current, total).map((entry) =>
-        Array.isArray(entry) ? (
-          <DropdownMenu key={`gap-${entry[0]}`}>
-            {/* Opens on hover as well as on click; the click is what a
-                touch screen and a keyboard still have. `delay` is zero
-                because Base UI's is a rest timer, restarted by every mouse
-                move, so its default 100 waits for the pointer to stop and
-                reads as half a second. */}
-            <DropdownMenuTrigger
-              openOnHover
-              delay={0}
-              closeDelay={150}
-              aria-label={`Pages ${entry[0]} to ${entry.at(-1)}`}
-              className={cn(
-                buttonVariants({ variant: "ghost" }),
-                "h-9 w-9 text-muted-foreground"
-              )}
-            >
-              …
-            </DropdownMenuTrigger>
-            {/*
-              Upward, the pager being the foot of the list, and never flipped:
-              it caps itself at the room above (`--available-height`) and
-              scrolls inside it, stopping under the site bar.
-
-              On `/icons` it opens across the dock, which rests just above the
-              pager. It sat at `z-10`, under the dock, while the dock rested
-              below the pager and rode over it on the way down; since 27 Nov
-              2026 the dock rests above and can never cover the pager, so the
-              menu keeps the default rung and is never cut by the bar.
-            */}
-            <DropdownMenuContent
-              side="top"
-              align="center"
-              collisionAvoidance={{ side: "none" }}
-              collisionPadding={{
-                top: NAV_HEIGHT + 8,
-                right: 8,
-                bottom: 8,
-                left: 8,
-              }}
-              className="flex w-auto max-w-80 flex-col overflow-hidden p-0"
-            >
-              {/*
-                The rows scroll in a box of their own so that only they fade
-                at an end with more past it (`edge-fade`, as on the category
-                rail), while the menu's ground and edge stay solid. Faded on
-                the menu itself, the bottom of the box would melt into the
-                page.
-              */}
-              <div
-                ref={fadeRef}
-                className="edge-fade min-h-0 overflow-y-auto p-1"
-              >
-                {entry.map((n) => (
-                  <DropdownMenuItem
-                    key={n}
-                    {...(onTurn
-                      ? { onClick: () => onTurn(n) }
-                      : { render: <a href={href(n)} /> })}
-                    className="gap-3 py-1.5"
-                  >
-                    <span className="w-5 text-right font-medium tabular-nums">
-                      {n}
-                    </span>
-                    {describe && (
-                      <span className="truncate text-muted-foreground">
-                        {describe(n)}
-                      </span>
-                    )}
-                  </DropdownMenuItem>
-                ))}
-              </div>
-            </DropdownMenuContent>
-          </DropdownMenu>
-        ) : (
-          <a
-            key={entry}
-            href={href(entry)}
-            data-in-place={onTurn ? "" : undefined}
-            onClick={
-              onTurn &&
-              ((event) => {
-                if (!plainClick(event)) return
-                event.preventDefault()
-                onTurn(entry)
-              })
-            }
-            aria-current={entry === current ? "page" : undefined}
-            className={cn(
-              buttonVariants({
-                variant: entry === current ? "default" : "ghost",
-              }),
-              "h-9 w-9 tabular-nums"
-            )}
-          >
-            {entry}
-          </a>
-        )
-      )}
+      <div className="contents max-sm:hidden">{numbers(true)}</div>
+      <div className="contents sm:hidden">{numbers(total <= 5)}</div>
 
       <PagerStep
         href={current < total ? href(current + 1) : null}
         onTurn={onTurn && (() => onTurn(current + 1))}
       >
-        Next
+        <span className="max-sm:sr-only">Next</span>
         <ChevronRight data-icon="inline-end" className="size-4" />
       </PagerStep>
     </nav>
