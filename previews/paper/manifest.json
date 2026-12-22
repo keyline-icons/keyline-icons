@@ -364,7 +364,7 @@
       "width": 742,
       "icons": 0,
       "variants": 16,
-      "bytes": 29082
+      "bytes": 29071
     },
     {
       "file": "ai-4.html",
@@ -3772,7 +3772,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38512
+      "bytes": 38616
     },
     {
       "file": "layout-15.html",
@@ -5644,7 +5644,7 @@
       "width": 742,
       "icons": 84,
       "variants": 72,
-      "bytes": 42686
+      "bytes": 41842
     },
     {
       "file": "text-2.html",
@@ -6672,7 +6672,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 11772
+      "bytes": 12446
     },
     {
       "file": "changelog-earlier.html",
@@ -6683,7 +6683,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 34922
+      "bytes": 35447
     }
   ]
 }
