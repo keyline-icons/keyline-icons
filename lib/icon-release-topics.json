@@ -6113,6 +6113,26 @@
      "text": "\"About\", \"about me\" and \"about us\" now find the people and the ID cards, in the search here and in the CLI, the MCP server and the Figma plugin. Until now none of the three found a person."
     }
    ]
+  },
+  "4.0.1": {
+   "title": "Search leads with the icon you mean, and a colour fills it again",
+   "sections": [
+    {
+     "title": "Search",
+     "icon": "search",
+     "text": "A search now leads with the icon a word means: \"close\" with the cross, \"add\" with the plus, \"people\" with the group of people, \"arrow up\" with the plain arrow. Over 200 everyday words, the icon a person means comes first for 153 of them here, up from 75, and for 154 in the CLI and the MCP server, up from 107. The Figma plugin gets the same order with its next update. Names copied out of code find their icon too, such as `Grid2x2` and `Link2Off`."
+    },
+    {
+     "title": "React",
+     "logo": "react",
+     "text": "A colour set on an icon fills it again. `<Star fill=\"currentColor\" />` gave an empty star, and so did 764 more rounded icons and 1,007 sharp ones in the stroke style, while `Bell` and `Bookmark` filled. On React 18 a ref now reaches the icon, so a tooltip or a menu can be placed beside it. A size, a line width or a colour passed as `undefined` leaves the icon as it was drawn, in React Native too."
+    },
+    {
+     "title": "CLI",
+     "icon": "terminal",
+     "text": "`search` says how many icons match, 231 for \"arrow\", where it used to give the 25 it prints. `list | head` no longer ends in an error."
+    }
+   ]
   }
  }
 }

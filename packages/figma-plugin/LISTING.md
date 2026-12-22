@@ -124,6 +124,9 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+4.0.1
+Search opens on the icon a word means: "close" on the cross, "add" on the plus, "people" on the group of people, "photo" on the picture. Names copied out of code find their icon too, such as Grid2x2 and Link2Off.
+
 4.0.0
 29 new icons, taking the set to 2,731 names and 21,848 SVGs.
 
