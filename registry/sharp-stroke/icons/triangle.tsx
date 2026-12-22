@@ -21,7 +21,7 @@ export function Triangle({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 3L2 21L22 21L12 3Z" fill="none"/>
+      <path d="M12 3L2 21L22 21L12 3Z"/>
     </svg>
   )
 }

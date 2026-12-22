@@ -21,8 +21,8 @@ export function ScanZap({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 8L3 6C3 4.3431 4.3431 3 6 3L8 3M16 3L18 3C19.6569 3 21 4.3431 21 6L21 8M21 16L21 18C21 19.6569 19.6569 21 18 21L16 21M8 21L6 21C4.3431 21 3 19.6569 3 18L3 16" fill="none" strokeOpacity="0.4"/>
-      <path d="M13.5 8L9 12.5L15 12.5L10.5 17" fill="none"/>
+      <path d="M3 8L3 6C3 4.3431 4.3431 3 6 3L8 3M16 3L18 3C19.6569 3 21 4.3431 21 6L21 8M21 16L21 18C21 19.6569 19.6569 21 18 21L16 21M8 21L6 21C4.3431 21 3 19.6569 3 18L3 16" strokeOpacity="0.4"/>
+      <path d="M13.5 8L9 12.5L15 12.5L10.5 17"/>
     </svg>
   )
 }

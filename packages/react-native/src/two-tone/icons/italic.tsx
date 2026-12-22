@@ -9,7 +9,7 @@ export type { IconProps }
 export function Italic(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M10 3H21M3 21H14M16 3L9 21" fill="none" />
+      <Path d="M10 3H21M3 21H14M16 3L9 21" />
     </Icon>
   )
 }

@@ -22,7 +22,7 @@ export function CopyOff({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M22.2929 22.2929L21.5858 23L8 23C7.4477 23 7 22.5523 7 22L7 8C6.9997 7.7347 7.1051 7.4802 7.2929 7.2929L22.7071 22.7071ZM10.6569 7L22 7C22.5523 7 23 7.4477 23 8L23 19.3431L10.6569 7Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none"/>
-      <path d="M2 2.4142L2 16.0001L5 16M16 5L16.0001 2L6.6569 2M1.7071 1.7071L22.2929 22.2929" fill="none"/>
+      <path d="M2 2.4142L2 16.0001L5 16M16 5L16.0001 2L6.6569 2M1.7071 1.7071L22.2929 22.2929"/>
     </svg>
   )
 }

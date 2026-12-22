@@ -21,7 +21,7 @@ export function Hourglass({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 2L21 2M3 22L21 22M6 2L6 7L12 12L18 7L18 2L6 2ZM6 22L6 17L12 12L18 17L18 22L6 22Z" fill="none"/>
+      <path d="M3 2L21 2M3 22L21 22M6 2L6 7L12 12L18 7L18 2L6 2ZM6 22L6 17L12 12L18 17L18 22L6 22Z"/>
     </svg>
   )
 }

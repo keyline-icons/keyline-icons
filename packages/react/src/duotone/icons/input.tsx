@@ -9,7 +9,7 @@ export function Input(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
       <path d="M1 9C1 7.3431 2.3431 6 4 6L20 6C21.6569 6 23 7.3431 23 9L23 15C23 16.6569 21.6569 18 20 18L4 18C2.3431 18 1 16.6569 1 15L1 9Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M6 11L6 13" fill="none" />
+      <path d="M6 11L6 13" />
     </Icon>
   )
 }

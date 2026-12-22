@@ -9,7 +9,7 @@ export type { IconProps }
 export function GridMasonry(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21L3 3ZM3 12L21 12M9 3L9 12M15 12L15 21" fill="none" />
+      <Path d="M3 3L21 3L21 21L3 21L3 3ZM3 12L21 12M9 3L9 12M15 12L15 21" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function Airpods({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 3L22 3L22 21L2 21L2 3ZM2 9L22 9M8 8L16 8L16 10L8 10L8 8Z" fill="none"/>
+      <path d="M2 3L22 3L22 21L2 21L2 3ZM2 9L22 9M8 8L16 8L16 10L8 10L8 8Z"/>
       <path d="M13 14C13 14.5523 12.5523 15 12 15C11.4477 15 11 14.5523 11 14C11 13.4477 11.4477 13 12 13C12.5523 13 13 13.4477 13 14Z" fill="currentColor" stroke="none"/>
     </svg>
   )

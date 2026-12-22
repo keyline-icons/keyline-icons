@@ -8,7 +8,7 @@ export type { IconProps }
 export function ChartGantt(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 2L3 21L22 21M6 7L14 7M9 12L17 12M12 17L20 17" fill="none" />
+      <path d="M3 2L3 21L22 21M6 7L14 7M9 12L17 12M12 17L20 17" />
     </Icon>
   )
 }

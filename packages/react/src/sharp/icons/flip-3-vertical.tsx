@@ -8,7 +8,7 @@ export type { IconProps }
 export function Flip3Vertical(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M5 22L5 2M1.7071 18.7071L5 22L8.2929 18.7071M1.7071 5.2929L5 2L8.2929 5.2929M11 14L22 14L22 22ZM11 10L22 10L22 2Z" fill="none" />
+      <path d="M5 22L5 2M1.7071 18.7071L5 22L8.2929 18.7071M1.7071 5.2929L5 2L8.2929 5.2929M11 14L22 14L22 22ZM11 10L22 10L22 2Z" />
     </Icon>
   )
 }

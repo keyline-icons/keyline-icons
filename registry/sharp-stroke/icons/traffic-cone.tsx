@@ -21,7 +21,7 @@ export function TrafficCone({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4 22L10 2L14 2L20 22M1 22L23 22M8 8.6667L16 8.6667M6 15.3333L18 15.3333" fill="none"/>
+      <path d="M4 22L10 2L14 2L20 22M1 22L23 22M8 8.6667L16 8.6667M6 15.3333L18 15.3333"/>
     </svg>
   )
 }

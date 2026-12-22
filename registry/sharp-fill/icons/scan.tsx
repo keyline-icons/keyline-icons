@@ -21,7 +21,7 @@ export function Scan({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15" fill="none"/>
+      <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15"/>
     </svg>
   )
 }

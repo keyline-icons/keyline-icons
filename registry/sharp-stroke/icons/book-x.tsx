@@ -21,7 +21,7 @@ export function BookX({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M20 13L20 2L4 2L4 22M11 22L4 22L4 18L11 18M8 6L8 14M13.7071 15.7071L20.2929 22.2929M20.2929 15.7071L13.7071 22.2929" fill="none"/>
+      <path d="M20 13L20 2L4 2L4 22M11 22L4 22L4 18L11 18M8 6L8 14M13.7071 15.7071L20.2929 22.2929M20.2929 15.7071L13.7071 22.2929"/>
     </svg>
   )
 }

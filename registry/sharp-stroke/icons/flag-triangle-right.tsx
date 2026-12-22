@@ -21,7 +21,7 @@ export function FlagTriangleRight({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4 1L4 23M4 4L20 10L4 16" fill="none"/>
+      <path d="M4 1L4 23M4 4L20 10L4 16"/>
     </svg>
   )
 }

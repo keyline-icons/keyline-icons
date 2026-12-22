@@ -8,7 +8,7 @@ export type { IconProps }
 export function TextAlignTop(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21ZM6 7L18 7M6 11L14 11" fill="none" />
+      <path d="M3 3L21 3L21 21L3 21ZM6 7L18 7M6 11L14 11" />
     </Icon>
   )
 }

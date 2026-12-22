@@ -8,7 +8,7 @@ export type { IconProps }
 export function DiamondAlert(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M12 2L22 12L12 22L2 12L12 2ZM12 7L12 13" fill="none" />
+      <path d="M12 2L22 12L12 22L2 12L12 2ZM12 7L12 13" />
       <path d="M13 16C13 16.5523 12.5523 17 12 17C11.4477 17 11 16.5523 11 16C11 15.4477 11.4477 15 12 15C12.5523 15 13 15.4477 13 16Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
     </Icon>
   )

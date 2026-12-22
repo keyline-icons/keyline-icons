@@ -9,7 +9,7 @@ export type { IconProps }
 export function CopyCheck(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M16 5L16.0001 2L2 2L2 16.0001L5 16M8 8L22 8L22 22L8 22L8 8ZM11.7071 14.7071L14 17L18.2929 12.7071" fill="none" />
+      <Path d="M16 5L16.0001 2L2 2L2 16.0001L5 16M8 8L22 8L22 22L8 22L8 8ZM11.7071 14.7071L14 17L18.2929 12.7071" />
     </Icon>
   )
 }

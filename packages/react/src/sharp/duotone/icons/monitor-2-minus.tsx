@@ -9,7 +9,7 @@ export function Monitor2Minus(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M11 18L2 18C1.4477 18 1 17.5523 1 17L1 3C1 2.4477 1.4477 2 2 2L13 2L13 12L23 12L23 17C23 17.5523 22.5523 18 22 18L13 18L13 20L17 20L17 22L7 22L7 20L11 20L11 18Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M15 6L23 6" fill="none" />
+      <path d="M15 6L23 6" />
     </Icon>
   )
 }

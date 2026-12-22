@@ -8,7 +8,7 @@ export type { IconProps }
 export function AlignHorizontalJustifyEnd(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 8L8 8L8 16L3 16ZM12 4L17 4L17 20L12 20ZM21 1L21 23" fill="none" />
+      <path d="M3 8L8 8L8 16L3 16ZM12 4L17 4L17 20L12 20ZM21 1L21 23" />
     </Icon>
   )
 }

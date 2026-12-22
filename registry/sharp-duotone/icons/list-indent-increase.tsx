@@ -21,8 +21,8 @@ export function ListIndentIncrease({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1 12L8 12M4.7071 8.7071L8 12L4.7071 15.2929" fill="none" strokeOpacity="0.4"/>
-      <path d="M11 6L23 6M11 12L23 12M11 18L23 18" fill="none"/>
+      <path d="M1 12L8 12M4.7071 8.7071L8 12L4.7071 15.2929" strokeOpacity="0.4"/>
+      <path d="M11 6L23 6M11 12L23 12M11 18L23 18"/>
     </svg>
   )
 }

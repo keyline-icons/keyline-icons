@@ -21,7 +21,7 @@ export function Regex({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M17 3L17 13M13 11L21 5M13 5L21 11" fill="none"/>
+      <path d="M17 3L17 13M13 11L21 5M13 5L21 11"/>
       <path d="M6 20C6 21.1046 5.1046 22 4 22C2.8954 22 2 21.1046 2 20C2 18.8954 2.8954 18 4 18C5.1046 18 6 18.8954 6 20Z" fill="currentColor" stroke="none"/>
     </svg>
   )

@@ -21,7 +21,7 @@ export function Pentagon({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3.0022 10.5712L6.2741 21.0003L17.7259 21.0003L20.9978 10.5712L12 2.9997Z" fill="none"/>
+      <path d="M3.0022 10.5712L6.2741 21.0003L17.7259 21.0003L20.9978 10.5712L12 2.9997Z"/>
     </svg>
   )
 }

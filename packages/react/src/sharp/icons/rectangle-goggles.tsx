@@ -8,7 +8,7 @@ export type { IconProps }
 export function RectangleGoggles(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M22 6L22 18L16 18L12 13L8 18L2 18L2 6Z" fill="none" />
+      <path d="M22 6L22 18L16 18L12 13L8 18L2 18L2 6Z" />
     </Icon>
   )
 }

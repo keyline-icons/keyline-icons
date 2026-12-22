@@ -21,7 +21,7 @@ export function ChartCandlestick({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 2L3 21L22 21M7 5L11 5L11 10L7 10L7 5ZM15 9L19 9L19 15L15 15L15 9ZM9 2L9 5M9 10L9 14M17 5L17 9M17 15L17 18" fill="none"/>
+      <path d="M3 2L3 21L22 21M7 5L11 5L11 10L7 10L7 5ZM15 9L19 9L19 15L15 15L15 9ZM9 2L9 5M9 10L9 14M17 5L17 9M17 15L17 18"/>
     </svg>
   )
 }

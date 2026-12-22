@@ -21,7 +21,7 @@ export function Ratio916({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 2L18 2L18 22L6 22L6 2Z" fill="none"/>
+      <path d="M6 2L18 2L18 22L6 22L6 2Z"/>
     </svg>
   )
 }

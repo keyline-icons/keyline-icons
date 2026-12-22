@@ -21,7 +21,7 @@ export function ConciergeBell({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 15L22 15L22 21L2 21ZM4 15C4 10.5817 7.5817 7 12 7C16.4183 7 20 10.5817 20 15M12 7L12 3M8 3L16 3" fill="none"/>
+      <path d="M2 15L22 15L22 21L2 21ZM4 15C4 10.5817 7.5817 7 12 7C16.4183 7 20 10.5817 20 15M12 7L12 3M8 3L16 3"/>
     </svg>
   )
 }

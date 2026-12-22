@@ -21,7 +21,7 @@ export function Door({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 21L6 3L18 3L18 21L6 21ZM1 21L23 21M14 10L14 14" fill="none"/>
+      <path d="M6 21L6 3L18 3L18 21L6 21ZM1 21L23 21M14 10L14 14"/>
     </svg>
   )
 }

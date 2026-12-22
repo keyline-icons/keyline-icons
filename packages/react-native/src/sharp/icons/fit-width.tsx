@@ -9,7 +9,7 @@ export type { IconProps }
 export function FitWidth(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 4L22 4L22 20L2 20ZM6 12L18 12M9.2929 8.7071L6 12L9.2929 15.2929M14.7071 8.7071L18 12L14.7071 15.2929" fill="none" />
+      <Path d="M2 4L22 4L22 20L2 20ZM6 12L18 12M9.2929 8.7071L6 12L9.2929 15.2929M14.7071 8.7071L18 12L14.7071 15.2929" />
     </Icon>
   )
 }

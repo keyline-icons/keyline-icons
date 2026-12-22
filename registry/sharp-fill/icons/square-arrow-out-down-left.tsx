@@ -21,7 +21,7 @@ export function SquareArrowOutDownLeft({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 17L21 17L21 3L7 3L7 10M11.2929 12.7071L3.1464 20.8536M12 21L3 21L3 12" fill="none"/>
+      <path d="M14 17L21 17L21 3L7 3L7 10M11.2929 12.7071L3.1464 20.8536M12 21L3 21L3 12"/>
     </svg>
   )
 }

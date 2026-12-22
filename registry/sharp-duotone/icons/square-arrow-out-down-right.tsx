@@ -21,8 +21,8 @@ export function SquareArrowOutDownRight({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M10 17L3 17L3 3L17 3L17 10" fill="none" strokeOpacity="0.4"/>
-      <path d="M12.7071 12.7071L20.8536 20.8536M12 21L21 21L21 12" fill="none"/>
+      <path d="M10 17L3 17L3 3L17 3L17 10" strokeOpacity="0.4"/>
+      <path d="M12.7071 12.7071L20.8536 20.8536M12 21L21 21L21 12"/>
     </svg>
   )
 }

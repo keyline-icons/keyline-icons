@@ -8,7 +8,7 @@ export type { IconProps }
 export function ClipboardCopy(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M7 4L4 4L4 22L20 22L20 4L17 4M7 2L17 2L17 7L7 7L7 2ZM16 15L9 15M12.2929 11.7071L9 15L12.2929 18.2929" fill="none" />
+      <path d="M7 4L4 4L4 22L20 22L20 4L17 4M7 2L17 2L17 7L7 7L7 2ZM16 15L9 15M12.2929 11.7071L9 15L12.2929 18.2929" />
     </Icon>
   )
 }

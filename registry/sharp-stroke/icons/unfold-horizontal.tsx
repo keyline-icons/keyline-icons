@@ -21,7 +21,7 @@ export function UnfoldHorizontal({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9 12L2 12M5.2929 8.7071L2 12L5.2929 15.2929M15 12L22 12M18.7071 8.7071L22 12L18.7071 15.2929M12 4L12 20" fill="none"/>
+      <path d="M9 12L2 12M5.2929 8.7071L2 12L5.2929 15.2929M15 12L22 12M18.7071 8.7071L22 12L18.7071 15.2929M12 4L12 20"/>
     </svg>
   )
 }

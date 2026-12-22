@@ -21,7 +21,7 @@ export function TypeVariable({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 7L6 3L18 3L18 7M12 3L12 11M8 11L16 11M2 18L14 18M22 18L17 18M17 14L17 22" fill="none"/>
+      <path d="M6 7L6 3L18 3L18 7M12 3L12 11M8 11L16 11M2 18L14 18M22 18L17 18M17 14L17 22"/>
     </svg>
   )
 }

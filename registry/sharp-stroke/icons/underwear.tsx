@@ -21,7 +21,7 @@ export function Underwear({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 5L22 5L22 10L16.0001 12L14 19L10 19L7.9999 12L2 10Z" fill="none"/>
+      <path d="M2 5L22 5L22 10L16.0001 12L14 19L10 19L7.9999 12L2 10Z"/>
     </svg>
   )
 }

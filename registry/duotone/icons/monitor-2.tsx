@@ -21,7 +21,7 @@ export function Monitor2({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 17L12 21M8 21L16 21" fill="none" strokeOpacity="0.4"/>
+      <path d="M12 17L12 21M8 21L16 21" strokeOpacity="0.4"/>
       <path d="M5 2L19 2C21.2092 2 23 3.7908 23 6L23 14C23 16.2092 21.2092 18 19 18L5 18C2.7908 18 1 16.2092 1 14L1 6C1 3.7908 2.7908 2 5 2Z" fill="currentColor" stroke="none"/>
     </svg>
   )

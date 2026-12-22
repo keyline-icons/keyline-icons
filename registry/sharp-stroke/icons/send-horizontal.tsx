@@ -21,7 +21,7 @@ export function SendHorizontal({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 2L22 12L2 22L3.8856 12L2 2ZM3.8856 12L22 12" fill="none"/>
+      <path d="M2 2L22 12L2 22L3.8856 12L2 2ZM3.8856 12L22 12"/>
     </svg>
   )
 }

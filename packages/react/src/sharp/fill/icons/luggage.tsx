@@ -9,7 +9,7 @@ export function Luggage(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M5 5L19 5C19.5523 5 20 5.4477 20 6L20 20C20 20.5523 19.5523 21 19 21L5 21C4.4477 21 4 20.5523 4 20L4 6C4 5.4477 4.4477 5 5 5ZM6 10L6 12L18 12L18 10L6 10Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
-      <path d="M8 6L9 2L15 2L16 6M7 20L7 23M17 20L17 23" fill="none" />
+      <path d="M8 6L9 2L15 2L16 6M7 20L7 23M17 20L17 23" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function Lipstick({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M16 14L16 5.385L8 2.0013L8 15L6 15L6 22L18 22L18 15L16 15ZM16 11L8 11" fill="none"/>
+      <path d="M16 14L16 5.385L8 2.0013L8 15L6 15L6 22L18 22L18 15L16 15ZM16 11L8 11"/>
     </svg>
   )
 }

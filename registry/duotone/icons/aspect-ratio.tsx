@@ -22,7 +22,7 @@ export function AspectRatio({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M1 7C1 4.7909 2.7909 3 5 3L19 3C21.2091 3 23 4.7909 23 7L23 17C23 19.2091 21.2091 21 19 21L5 21C2.7909 21 1 19.2091 1 17L1 7Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M14 8L17 8C17.5523 8 18 8.4477 18 9L18 12M6 12L6 15C6 15.5523 6.4477 16 7 16L10 16" fill="none"/>
+      <path d="M14 8L17 8C17.5523 8 18 8.4477 18 9L18 12M6 12L6 15C6 15.5523 6.4477 16 7 16L10 16"/>
     </svg>
   )
 }

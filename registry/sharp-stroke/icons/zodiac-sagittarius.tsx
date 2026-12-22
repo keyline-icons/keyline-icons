@@ -21,7 +21,7 @@ export function ZodiacSagittarius({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 3L21 3L21 10M2.7071 21.2929L20.8243 3.1757M4.7071 12.7071L11.2929 19.2929" fill="none"/>
+      <path d="M14 3L21 3L21 10M2.7071 21.2929L20.8243 3.1757M4.7071 12.7071L11.2929 19.2929"/>
     </svg>
   )
 }

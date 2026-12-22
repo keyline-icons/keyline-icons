@@ -8,7 +8,7 @@ export type { IconProps }
 export function ThumbsDown(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M22 14L16 14L14 22L9 22L8 14L2 14L6.5 2L22 2ZM16 14L16 2" fill="none" />
+      <path d="M22 14L16 14L14 22L9 22L8 14L2 14L6.5 2L22 2ZM16 14L16 2" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function IndianRupee({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 2L18 2M6 7L18 7M15 2C15 5.9361 12.6333 9.4861 9 11L6 11L16 22" fill="none"/>
+      <path d="M6 2L18 2M6 7L18 7M15 2C15 5.9361 12.6333 9.4861 9 11L6 11L16 22"/>
     </svg>
   )
 }

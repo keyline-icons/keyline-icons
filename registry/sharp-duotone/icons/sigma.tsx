@@ -21,7 +21,7 @@ export function Sigma({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M19 3L6 3L12 12L6 21L19 21" fill="none"/>
+      <path d="M19 3L6 3L12 12L6 21L19 21"/>
     </svg>
   )
 }

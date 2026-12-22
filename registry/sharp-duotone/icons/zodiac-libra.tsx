@@ -21,7 +21,7 @@ export function ZodiacLibra({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1 13L6 13L6 11C6 7.6863 8.6863 5 12 5C15.3137 5 18 7.6863 18 11L18 13L23 13M1 19L23 19" fill="none"/>
+      <path d="M1 13L6 13L6 11C6 7.6863 8.6863 5 12 5C15.3137 5 18 7.6863 18 11L18 13L23 13M1 19L23 19"/>
     </svg>
   )
 }

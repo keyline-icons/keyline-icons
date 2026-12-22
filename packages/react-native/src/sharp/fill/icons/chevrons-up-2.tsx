@@ -9,7 +9,7 @@ export type { IconProps }
 export function ChevronsUp2(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M6.7071 21.2929L12 16L17.2929 21.2929M6.7071 14.7929L12 9.5L17.2929 14.7929" fill="none" />
+      <Path d="M6.7071 21.2929L12 16L17.2929 21.2929M6.7071 14.7929L12 9.5L17.2929 14.7929" />
     </Icon>
   )
 }

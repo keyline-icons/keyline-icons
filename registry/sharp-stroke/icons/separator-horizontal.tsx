@@ -21,7 +21,7 @@ export function SeparatorHorizontal({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M5 3L19 3L19 8L5 8ZM2 12L22 12M5 16L19 16L19 21L5 21Z" fill="none"/>
+      <path d="M5 3L19 3L19 8L5 8ZM2 12L22 12M5 16L19 16L19 21L5 21Z"/>
     </svg>
   )
 }

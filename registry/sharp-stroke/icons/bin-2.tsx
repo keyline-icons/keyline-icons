@@ -21,7 +21,7 @@ export function Bin2({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9 2L15 2M3 7L21 7M6 7L18 7L18 22L6 22L6 7ZM10 10L10 19M14 10L14 19" fill="none"/>
+      <path d="M9 2L15 2M3 7L21 7M6 7L18 7L18 22L6 22L6 7ZM10 10L10 19M14 10L14 19"/>
     </svg>
   )
 }

@@ -21,7 +21,7 @@ export function TextAlignCenter({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 3L22 3M5 9L19 9M2 15L22 15M5 21L19 21" fill="none"/>
+      <path d="M2 3L22 3M5 9L19 9M2 15L22 15M5 21L19 21"/>
     </svg>
   )
 }

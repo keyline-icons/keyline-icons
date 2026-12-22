@@ -21,7 +21,7 @@ export function Filter({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L14 11.5001L14 19L10 21L10 11.5001L3 3Z" fill="none"/>
+      <path d="M3 3L21 3L14 11.5001L14 19L10 21L10 11.5001L3 3Z"/>
     </svg>
   )
 }

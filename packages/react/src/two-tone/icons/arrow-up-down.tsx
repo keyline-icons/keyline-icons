@@ -8,8 +8,8 @@ export type { IconProps }
 export function ArrowUpDown(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M17 3L17 21M21 17L17 21L13 17" fill="none" strokeOpacity={0.4} />
-      <path d="M7 21L7 3M3 7L7 3L11 7" fill="none" />
+      <path d="M17 3L17 21M21 17L17 21L13 17" strokeOpacity={0.4} />
+      <path d="M7 21L7 3M3 7L7 3L11 7" />
     </Icon>
   )
 }

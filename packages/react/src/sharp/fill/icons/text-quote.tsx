@@ -8,7 +8,7 @@ export type { IconProps }
 export function TextQuote(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 5L17 5M3 11L3 20M6 12L22 12M6 19L22 19" fill="none" />
+      <path d="M2 5L17 5M3 11L3 20M6 12L22 12M6 19L22 19" />
     </Icon>
   )
 }

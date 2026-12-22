@@ -21,7 +21,7 @@ export function TextAlignTop({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21ZM6 7L18 7M6 11L14 11" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21ZM6 7L18 7M6 11L14 11"/>
     </svg>
   )
 }

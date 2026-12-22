@@ -9,7 +9,7 @@ export type { IconProps }
 export function Monitor2ArrowInUpRight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15 3L22 3L22 10M16.7071 8.2929L21.8536 3.1464" fill="none" />
+      <Path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15 3L22 3L22 10M16.7071 8.2929L21.8536 3.1464" />
     </Icon>
   )
 }

@@ -22,7 +22,7 @@ export function Luggage({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M5 5L19 5C19.5523 5 20 5.4477 20 6L20 20C20 20.5523 19.5523 21 19 21L5 21C4.4477 21 4 20.5523 4 20L4 6C4 5.4477 4.4477 5 5 5Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M5 6L19 6L19 20L5 20ZM5 11L19 11M7 20L7 23M17 20L17 23M8 6L9 2L15 2L16 6" fill="none"/>
+      <path d="M5 6L19 6L19 20L5 20ZM5 11L19 11M7 20L7 23M17 20L17 23M8 6L9 2L15 2L16 6"/>
     </svg>
   )
 }

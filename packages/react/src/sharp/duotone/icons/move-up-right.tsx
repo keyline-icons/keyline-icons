@@ -8,7 +8,7 @@ export type { IconProps }
 export function MoveUpRight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3.7071 20.2929L19.8243 4.1757M13 4L20 4L20 11" fill="none" />
+      <path d="M3.7071 20.2929L19.8243 4.1757M13 4L20 4L20 11" />
     </Icon>
   )
 }

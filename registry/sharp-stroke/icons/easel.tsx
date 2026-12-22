@@ -21,7 +21,7 @@ export function Easel({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4 3L20 3L20 16L4 16L4 3ZM1 16L23 16M8 16L6.2862 21.7127M16 16L17.7138 21.7127M12 16L12 20" fill="none"/>
+      <path d="M4 3L20 3L20 16L4 16L4 3ZM1 16L23 16M8 16L6.2862 21.7127M16 16L17.7138 21.7127M12 16L12 20"/>
     </svg>
   )
 }

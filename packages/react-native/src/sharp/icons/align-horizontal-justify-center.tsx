@@ -9,7 +9,7 @@ export type { IconProps }
 export function AlignHorizontalJustifyCenter(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 6L8 6L8 18L3 18ZM12 1L12 23M16 6L21 6L21 18L16 18Z" fill="none" />
+      <Path d="M3 6L8 6L8 18L3 18ZM12 1L12 23M16 6L21 6L21 18L16 18Z" />
     </Icon>
   )
 }

@@ -9,7 +9,7 @@ export type { IconProps }
 export function ImageAlignRight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M11 7L21 7L21 17L11 17ZM2 3L22 3M2 21L22 21" fill="none" />
+      <Path d="M11 7L21 7L21 17L11 17ZM2 3L22 3M2 21L22 21" />
     </Icon>
   )
 }

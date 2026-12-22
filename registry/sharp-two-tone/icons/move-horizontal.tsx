@@ -21,7 +21,7 @@ export function MoveHorizontal({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 12L21 12M16.7071 7.7071L21 12L16.7071 16.2929M7.2929 7.7071L3 12L7.2929 16.2929" fill="none"/>
+      <path d="M3 12L21 12M16.7071 7.7071L21 12L16.7071 16.2929M7.2929 7.7071L3 12L7.2929 16.2929"/>
     </svg>
   )
 }

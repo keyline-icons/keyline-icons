@@ -9,7 +9,7 @@ export type { IconProps }
 export function LayerArrowDown(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M7 4.001L11.998 6.75L7 9.499L2.002 6.75ZM1.4472 12.0326L7 14.809L12.5528 12.0326M1.4472 17.2826L7 20.059L12.5528 17.2826M19 2L19 21M15.7071 17.7071L19 21L22.2929 17.7071" fill="none" />
+      <Path d="M7 4.001L11.998 6.75L7 9.499L2.002 6.75ZM1.4472 12.0326L7 14.809L12.5528 12.0326M1.4472 17.2826L7 20.059L12.5528 17.2826M19 2L19 21M15.7071 17.7071L19 21L22.2929 17.7071" />
     </Icon>
   )
 }

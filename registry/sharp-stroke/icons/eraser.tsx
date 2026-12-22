@@ -21,7 +21,7 @@ export function Eraser({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14.929 3L22 10.071L11.0711 21L7.071 21L2 15.929L14.929 3ZM8 9.9289L15.0711 17M9.071 21L23 21" fill="none"/>
+      <path d="M14.929 3L22 10.071L11.0711 21L7.071 21L2 15.929L14.929 3ZM8 9.9289L15.0711 17M9.071 21L23 21"/>
     </svg>
   )
 }

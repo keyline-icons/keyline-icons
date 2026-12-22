@@ -23,7 +23,7 @@ export function ArchiveX({ size = 24, ...props }: IconProps) {
     >
       <path d="M4 8L20 8C20.5523 8 21 8.4477 21 9L21 20C21 20.5523 20.5523 21 20 21L4 21C3.4477 21 3 20.5523 3 20L3 9C3 8.4477 3.4477 8 4 8Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
       <path d="M2 3L22 3C22.5523 3 23 3.4477 23 4L23 9C23 9.5523 22.5523 10 22 10L2 10C1.4477 10 1 9.5523 1 9L1 4C1 3.4477 1.4477 3 2 3Z" fill="currentColor" stroke="none"/>
-      <path d="M10.2071 12.7071L13.7929 16.2929M13.7929 12.7071L10.2071 16.2929" fill="none"/>
+      <path d="M10.2071 12.7071L13.7929 16.2929M13.7929 12.7071L10.2071 16.2929"/>
     </svg>
   )
 }

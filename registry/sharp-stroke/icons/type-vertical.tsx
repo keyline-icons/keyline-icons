@@ -21,7 +21,7 @@ export function TypeVertical({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M7 5L7 2L17 2L17 5M12 2L12 10M9 10L15 10M7 17L7 14L17 14L17 17M12 14L12 22M9 22L15 22" fill="none"/>
+      <path d="M7 5L7 2L17 2L17 5M12 2L12 10M9 10L15 10M7 17L7 14L17 14L17 17M12 14L12 22M9 22L15 22"/>
     </svg>
   )
 }

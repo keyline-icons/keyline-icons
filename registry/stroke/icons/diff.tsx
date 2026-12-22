@@ -21,7 +21,7 @@ export function Diff({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 2L12 18M4 10L20 10M4 22L20 22" fill="none"/>
+      <path d="M12 2L12 18M4 10L20 10M4 22L20 22"/>
     </svg>
   )
 }

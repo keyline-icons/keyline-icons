@@ -8,7 +8,7 @@ export type { IconProps }
 export function Pyramid(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 16.8691L12 2L22 16.8691L12 22ZM12 2L12 22" fill="none" />
+      <path d="M2 16.8691L12 2L22 16.8691L12 22ZM12 2L12 22" />
     </Icon>
   )
 }

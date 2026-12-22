@@ -9,7 +9,7 @@ export type { IconProps }
 export function Monitor2Check(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15.7071 5.7071L18 8L22.2929 3.7071" fill="none" />
+      <Path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15.7071 5.7071L18 8L22.2929 3.7071" />
     </Icon>
   )
 }

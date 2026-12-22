@@ -9,7 +9,7 @@ export type { IconProps }
 export function Tent(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M3 21L11.0931 3.5786C11.4515 2.8071 12.5485 2.8071 12.9069 3.5786L21 21M2 21L22 21M12 3L12 21M12 12.3895L16 21" fill="none" />
+      <Path d="M3 21L11.0931 3.5786C11.4515 2.8071 12.5485 2.8071 12.9069 3.5786L21 21M2 21L22 21M12 3L12 21M12 12.3895L16 21" />
     </Icon>
   )
 }

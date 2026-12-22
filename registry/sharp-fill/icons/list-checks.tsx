@@ -21,7 +21,7 @@ export function ListChecks({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1.7071 6.7071L4 9L8.2929 4.7071M1.7071 16.7071L4 19L8.2929 14.7071M11 7L23 7M11 17L23 17" fill="none"/>
+      <path d="M1.7071 6.7071L4 9L8.2929 4.7071M1.7071 16.7071L4 19L8.2929 14.7071M11 7L23 7M11 17L23 17"/>
     </svg>
   )
 }

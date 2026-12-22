@@ -9,7 +9,7 @@ export type { IconProps }
 export function Iframe(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21ZM3 9L21 9M7 13L17 13L17 17L7 17Z" fill="none" />
+      <Path d="M3 3L21 3L21 21L3 21ZM3 9L21 9M7 13L17 13L17 17L7 17Z" />
     </Icon>
   )
 }

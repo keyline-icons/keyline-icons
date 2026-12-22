@@ -9,7 +9,7 @@ export type { IconProps }
 export function MoveDiagonalFlip(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M4.1757 4.1757L19.8243 19.8243M20 13L20 20L13 20M4 11L4 4L11 4" fill="none" />
+      <Path d="M4.1757 4.1757L19.8243 19.8243M20 13L20 20L13 20M4 11L4 4L11 4" />
     </Icon>
   )
 }

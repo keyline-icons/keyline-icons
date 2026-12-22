@@ -21,7 +21,7 @@ export function Tags({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 6L14 6L22 14.8284L14.8284 22L6 14ZM2 10L2 2L10 2" fill="none"/>
+      <path d="M6 6L14 6L22 14.8284L14.8284 22L6 14ZM2 10L2 2L10 2"/>
       <path d="M12.5 11C12.5 11.8284 11.8284 12.5 11 12.5C10.1716 12.5 9.5 11.8284 9.5 11C9.5 10.1716 10.1716 9.5 11 9.5C11.8284 9.5 12.5 10.1716 12.5 11Z" fill="currentColor" stroke="none"/>
     </svg>
   )

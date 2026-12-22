@@ -9,7 +9,7 @@ export type { IconProps }
 export function Pipe(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 4L12 20" fill="none" />
+      <Path d="M12 4L12 20" />
     </Icon>
   )
 }

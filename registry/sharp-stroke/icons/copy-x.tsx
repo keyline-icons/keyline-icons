@@ -21,7 +21,7 @@ export function CopyX({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M16 5L16.0001 2L2 2L2 16.0001L5 16M8 8L22 8L22 22L8 22L8 8ZM11.7071 11.7071L18.2929 18.2929M18.2929 11.7071L11.7071 18.2929" fill="none"/>
+      <path d="M16 5L16.0001 2L2 2L2 16.0001L5 16M8 8L22 8L22 22L8 22L8 8ZM11.7071 11.7071L18.2929 18.2929M18.2929 11.7071L11.7071 18.2929"/>
     </svg>
   )
 }

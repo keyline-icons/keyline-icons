@@ -8,7 +8,7 @@ export type { IconProps }
 export function TramFront(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M4 6L20 6L20 20L4 20ZM4 12L20 12M7 2L17 2M10 6L12 2L14 6M8 20L6.7236 22.5528M16 20L17.2764 22.5528" fill="none" />
+      <path d="M4 6L20 6L20 20L4 20ZM4 12L20 12M7 2L17 2M10 6L12 2L14 6M8 20L6.7236 22.5528M16 20L17.2764 22.5528" />
       <path d="M9 16C9 16.5523 8.5523 17 8 17C7.4477 17 7 16.5523 7 16C7 15.4477 7.4477 15 8 15C8.5523 15 9 15.4477 9 16ZM17 16C17 16.5523 16.5523 17 16 17C15.4477 17 15 16.5523 15 16C15 15.4477 15.4477 15 16 15C16.5523 15 17 15.4477 17 16Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
     </Icon>
   )

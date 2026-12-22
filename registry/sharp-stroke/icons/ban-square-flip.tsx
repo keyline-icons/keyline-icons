@@ -21,7 +21,7 @@ export function BanSquareFlip({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M21 3L3 3L3 21L21 21L21 3ZM21 3L3 21" fill="none"/>
+      <path d="M21 3L3 3L3 21L21 21L21 3ZM21 3L3 21"/>
     </svg>
   )
 }

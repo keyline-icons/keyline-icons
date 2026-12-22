@@ -8,7 +8,7 @@ export type { IconProps }
 export function GradientLinear(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21ZM3 11L11 3M3 17L17 3M7 21L21 7" fill="none" />
+      <path d="M3 3L21 3L21 21L3 21ZM3 11L11 3M3 17L17 3M7 21L21 7" />
     </Icon>
   )
 }

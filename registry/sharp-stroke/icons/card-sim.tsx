@@ -21,7 +21,7 @@ export function CardSim({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M5 2L14 2L19 7L19 22L5 22L5 2ZM9 12L15 12L15 18L9 18L9 12Z" fill="none"/>
+      <path d="M5 2L14 2L19 7L19 22L5 22L5 2ZM9 12L15 12L15 18L9 18L9 12Z"/>
     </svg>
   )
 }

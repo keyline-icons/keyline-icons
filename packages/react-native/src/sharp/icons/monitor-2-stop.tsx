@@ -9,7 +9,7 @@ export type { IconProps }
 export function Monitor2Stop(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 3L22 3L22 17L2 17ZM12 17L12 21M7 21L17 21M9 7L15 7L15 13L9 13Z" fill="none" />
+      <Path d="M2 3L22 3L22 17L2 17ZM12 17L12 21M7 21L17 21M9 7L15 7L15 13L9 13Z" />
     </Icon>
   )
 }

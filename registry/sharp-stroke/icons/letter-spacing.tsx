@@ -21,7 +21,7 @@ export function LetterSpacing({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6.928 18.6273L12 6L17.072 18.6273M9.188 13L14.812 13M2 3L2 21M22 3L22 21" fill="none"/>
+      <path d="M6.928 18.6273L12 6L17.072 18.6273M9.188 13L14.812 13M2 3L2 21M22 3L22 21"/>
     </svg>
   )
 }

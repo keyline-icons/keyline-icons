@@ -21,7 +21,7 @@ export function JapaneseYen({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4.7526 1.7172L5 2L12 10L19 2L19.2474 1.7172M12 9L12 10L12 22L12 23M5 14L6 14L18 14L19 14M5 18L6 18L18 18L19 18" fill="none"/>
+      <path d="M4.7526 1.7172L5 2L12 10L19 2L19.2474 1.7172M12 9L12 10L12 22L12 23M5 14L6 14L18 14L19 14M5 18L6 18L18 18L19 18"/>
     </svg>
   )
 }

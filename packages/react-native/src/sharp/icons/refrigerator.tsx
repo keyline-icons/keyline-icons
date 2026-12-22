@@ -9,7 +9,7 @@ export type { IconProps }
 export function Refrigerator(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M5 2L19 2L19 22L5 22ZM5 11L19 11M9 5L9 8M9 14L9 19" fill="none" />
+      <Path d="M5 2L19 2L19 22L5 22ZM5 11L19 11M9 5L9 8M9 14L9 19" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function CreditCardX({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M22 10L22 9L22 4L2 4L2 20L12 20L13 20M1 9L2 9L22 9L23 9M16 14L22 20M22 14L16 20" fill="none"/>
+      <path d="M22 10L22 9L22 4L2 4L2 20L12 20L13 20M1 9L2 9L22 9L23 9M16 14L22 20M22 14L16 20"/>
     </svg>
   )
 }

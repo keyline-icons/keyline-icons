@@ -9,7 +9,7 @@ export type { IconProps }
 export function LineDashed(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M1 12L5 12M7 12L11 12M13 12L17 12M19 12L23 12" fill="none" />
+      <Path d="M1 12L5 12M7 12L11 12M13 12L17 12M19 12L23 12" />
     </Icon>
   )
 }

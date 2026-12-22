@@ -21,7 +21,7 @@ export function LineDashed({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1 12L5 12M7 12L11 12M13 12L17 12M19 12L23 12" fill="none"/>
+      <path d="M1 12L5 12M7 12L11 12M13 12L17 12M19 12L23 12"/>
     </svg>
   )
 }

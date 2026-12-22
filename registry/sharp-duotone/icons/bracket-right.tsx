@@ -21,7 +21,7 @@ export function BracketRight({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9 2L14 2L14 22L9 22" fill="none"/>
+      <path d="M9 2L14 2L14 22L9 22"/>
     </svg>
   )
 }

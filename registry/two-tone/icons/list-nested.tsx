@@ -21,8 +21,8 @@ export function ListNested({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9 4.5L21 4.5M11 12L21 12M13 19.5L21 19.5" fill="none" strokeOpacity="0.4"/>
-      <path d="M3 3L5 4.5L3 6ZM5 10.5L7 12L5 13.5ZM7 18L9 19.5L7 21Z" fill="none"/>
+      <path d="M9 4.5L21 4.5M11 12L21 12M13 19.5L21 19.5" strokeOpacity="0.4"/>
+      <path d="M3 3L5 4.5L3 6ZM5 10.5L7 12L5 13.5ZM7 18L9 19.5L7 21Z"/>
     </svg>
   )
 }

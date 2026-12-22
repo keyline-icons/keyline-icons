@@ -22,7 +22,7 @@ export function BanSquareFlip({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M21 2L3 2C2.4477 2 2 2.4477 2 3L2 21C2 21.5523 2.4477 22 3 22L21 22C21.5523 22 22 21.5523 22 21L22 3C22 2.4477 21.5523 2 21 2Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M19.2929 4.7071L4.7071 19.2929" fill="none"/>
+      <path d="M19.2929 4.7071L4.7071 19.2929"/>
     </svg>
   )
 }

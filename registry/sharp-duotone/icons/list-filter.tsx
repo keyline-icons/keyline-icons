@@ -21,8 +21,8 @@ export function ListFilter({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1 6L23 6" fill="none" strokeOpacity="0.4"/>
-      <path d="M5 12L19 12M9 18L15 18" fill="none"/>
+      <path d="M1 6L23 6" strokeOpacity="0.4"/>
+      <path d="M5 12L19 12M9 18L15 18"/>
     </svg>
   )
 }

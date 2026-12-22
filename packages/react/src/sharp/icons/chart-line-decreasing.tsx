@@ -8,7 +8,7 @@ export type { IconProps }
 export function ChartLineDecreasing(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 2L3 21L22 21M7 7C8.09091 9.8125 12.0182 15.55 19 16" fill="none" />
+      <path d="M3 2L3 21L22 21M7 7C8.09091 9.8125 12.0182 15.55 19 16" />
     </Icon>
   )
 }

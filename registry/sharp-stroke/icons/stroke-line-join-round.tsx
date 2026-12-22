@@ -21,7 +21,7 @@ export function StrokeLineJoinRound({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 22L3 11C3 6.5817 6.5817 3 11 3L22 3M11 22L11 11L22 11" fill="none"/>
+      <path d="M3 22L3 11C3 6.5817 6.5817 3 11 3L22 3M11 22L11 11L22 11"/>
     </svg>
   )
 }

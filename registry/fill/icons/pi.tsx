@@ -21,7 +21,7 @@ export function Pi({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 5L22 5M8 5L8 19M16 5L16 16C16 17.6569 17.3431 19 19 19" fill="none"/>
+      <path d="M2 5L22 5M8 5L8 19M16 5L16 16C16 17.6569 17.3431 19 19 19"/>
     </svg>
   )
 }

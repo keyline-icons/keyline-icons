@@ -8,8 +8,8 @@ export type { IconProps }
 export function FoldVertical(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M5 12L19 12" fill="none" strokeOpacity={0.4} />
-      <path d="M12 2L12 8M9 5L12 8L15 5M12 22L12 16M9 19L12 16L15 19" fill="none" />
+      <path d="M5 12L19 12" strokeOpacity={0.4} />
+      <path d="M12 2L12 8M9 5L12 8L15 5M12 22L12 16M9 19L12 16L15 19" />
     </Icon>
   )
 }

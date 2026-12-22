@@ -8,7 +8,7 @@ export type { IconProps }
 export function ChartArea(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 2L3 21L22 21M7 15L13 9L16 12L21 7L21 17L7 17L7 15Z" fill="none" />
+      <path d="M3 2L3 21L22 21M7 15L13 9L16 12L21 7L21 17L7 17L7 15Z" />
     </Icon>
   )
 }

@@ -8,7 +8,7 @@ export type { IconProps }
 export function SwissFranc(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M18 2L9 2L9 22M9 11L16 11M6 16L14 16" fill="none" />
+      <path d="M18 2L9 2L9 22M9 11L16 11M6 16L14 16" />
     </Icon>
   )
 }

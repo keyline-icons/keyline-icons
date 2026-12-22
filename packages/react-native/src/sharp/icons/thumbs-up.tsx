@@ -9,7 +9,7 @@ export type { IconProps }
 export function ThumbsUp(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 10L8 10L10 2L15 2L16 10L22 10L17.5 22L2 22ZM8 10L8 22" fill="none" />
+      <Path d="M2 10L8 10L10 2L15 2L16 10L22 10L17.5 22L2 22ZM8 10L8 22" />
     </Icon>
   )
 }

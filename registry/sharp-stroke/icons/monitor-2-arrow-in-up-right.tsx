@@ -21,7 +21,7 @@ export function Monitor2ArrowInUpRight({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15 3L22 3L22 10M16.7071 8.2929L21.8536 3.1464" fill="none"/>
+      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15 3L22 3L22 10M16.7071 8.2929L21.8536 3.1464"/>
     </svg>
   )
 }

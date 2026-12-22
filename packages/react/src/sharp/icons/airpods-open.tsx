@@ -8,7 +8,7 @@ export type { IconProps }
 export function AirpodsOpen(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 9L22 9L22 21L2 21L2 9ZM3 9L3 3L21 3L21 9M8 9L8 10L16 10L16 9" fill="none" />
+      <path d="M2 9L22 9L22 21L2 21L2 9ZM3 9L3 3L21 3L21 9M8 9L8 10L16 10L16 9" />
       <path d="M13 14C13 14.5523 12.5523 15 12 15C11.4477 15 11 14.5523 11 14C11 13.4477 11.4477 13 12 13C12.5523 13 13 13.4477 13 14Z" fill="currentColor" stroke="none" />
     </Icon>
   )

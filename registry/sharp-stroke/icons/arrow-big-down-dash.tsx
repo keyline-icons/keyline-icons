@@ -21,7 +21,7 @@ export function ArrowBigDownDash({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 22L20 14L16 14L16 6L8 6L8 14L4 14ZM7 2L17 2" fill="none"/>
+      <path d="M12 22L20 14L16 14L16 6L8 6L8 14L4 14ZM7 2L17 2"/>
     </svg>
   )
 }

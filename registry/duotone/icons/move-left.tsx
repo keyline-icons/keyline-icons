@@ -21,7 +21,7 @@ export function MoveLeft({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M21 12L3 12M7 16L3 12L7 8" fill="none"/>
+      <path d="M21 12L3 12M7 16L3 12L7 8"/>
     </svg>
   )
 }

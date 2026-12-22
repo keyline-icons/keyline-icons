@@ -123,6 +123,11 @@ Two details worth knowing:
   stroke, a shape that had none would otherwise inherit one. This is the
   two-tone plate, the duotone's grey body and the filled body of any mixed
   fill/stroke icon.
+- **A path never carries `fill="none"`.** The root says it for the whole icon,
+  and a colour set on the root is meant to reach the drawing:
+  `<Star fill="currentColor" />` is a solid star. A path that says no for itself
+  never hears it. The tools that write `raw/` add one and Figma never does, so
+  which icons took a fill used to depend on which had been redrawn.
 - **Shapes carrying both paints are split in two.** A two-tone drawn in Figma as
   one vector with a muted fill and a full-strength stroke ships as two paths:
   the plate, then the outline. They are different things that happen to share a

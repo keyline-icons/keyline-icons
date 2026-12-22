@@ -21,8 +21,8 @@ export function Compact({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M7 4L20 4L20 17M17 20L4 20L4 7" fill="none" strokeOpacity="0.4"/>
-      <path d="M7 10L17 10M7 14L15 14" fill="none"/>
+      <path d="M7 4L20 4L20 17M17 20L4 20L4 7" strokeOpacity="0.4"/>
+      <path d="M7 10L17 10M7 14L15 14"/>
     </svg>
   )
 }

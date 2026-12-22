@@ -21,7 +21,7 @@ export function ChartNoAxesCombined({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M22.2781 2.7682L13 10.5L7.5 6.5L1.7071 12.2929M4 22L4 16M8 22L8 11M12 22L12 14M16 22L16 12.5M20 22L20 9" fill="none"/>
+      <path d="M22.2781 2.7682L13 10.5L7.5 6.5L1.7071 12.2929M4 22L4 16M8 22L8 11M12 22L12 14M16 22L16 12.5M20 22L20 9"/>
     </svg>
   )
 }

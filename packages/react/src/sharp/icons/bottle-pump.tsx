@@ -8,7 +8,7 @@ export type { IconProps }
 export function BottlePump(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M6 11L18 11L18 22L6 22ZM9 11L9 7L15 7L15 11M12 2L12 7M8 2L13.1716 2C14.9826 2 16.7194 2.7194 18 4L18.2929 4.2929" fill="none" />
+      <path d="M6 11L18 11L18 22L6 22ZM9 11L9 7L15 7L15 11M12 2L12 7M8 2L13.1716 2C14.9826 2 16.7194 2.7194 18 4L18.2929 4.2929" />
     </Icon>
   )
 }

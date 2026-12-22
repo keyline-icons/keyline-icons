@@ -21,7 +21,7 @@ export function ChartColumn({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 2L3 21L22 21M8 18L8 7M13 18L13 10M18 18L18 4" fill="none"/>
+      <path d="M3 2L3 21L22 21M8 18L8 7M13 18L13 10M18 18L18 4"/>
     </svg>
   )
 }

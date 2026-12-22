@@ -21,7 +21,7 @@ export function Anchor({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 8L12 22M7 13L3 13C3 17.9706 7.0294 22 12 22C16.9706 22 21 17.9706 21 13L17 13" fill="none" strokeOpacity="0.4"/>
+      <path d="M12 8L12 22M7 13L3 13C3 17.9706 7.0294 22 12 22C16.9706 22 21 17.9706 21 13L17 13" strokeOpacity="0.4"/>
       <path d="M16 5C16 7.2091 14.2091 9 12 9C9.7909 9 8 7.2091 8 5C8 2.7909 9.7909 1 12 1C14.2091 1 16 2.7909 16 5Z" fill="currentColor" stroke="none"/>
     </svg>
   )

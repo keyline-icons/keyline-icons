@@ -22,7 +22,7 @@ export function Flip2Vertical({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M3 2C2.4477 2 2 2.4477 2 3L2 9L22 9L22 3C22 2.4477 21.5523 2 21 2L3 2Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M3 9L3 3L21 3L21 9M2 12L22 12M3 15L3 21L7 21M9.5 21L14.5 21M17 21L21 21L21 15" fill="none"/>
+      <path d="M3 9L3 3L21 3L21 9M2 12L22 12M3 15L3 21L7 21M9.5 21L14.5 21M17 21L21 21L21 15"/>
     </svg>
   )
 }

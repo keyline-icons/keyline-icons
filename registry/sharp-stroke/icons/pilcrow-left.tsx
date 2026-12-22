@@ -21,7 +21,7 @@ export function PilcrowLeft({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M22 3L13 3C11.3431 3 10 4.3431 10 6C10 7.6569 11.3431 9 13 9L15 9M15 3L15 14M20 3L20 14M22 17L3 17M7.2929 12.7071L3 17L7.2929 21.2929" fill="none"/>
+      <path d="M22 3L13 3C11.3431 3 10 4.3431 10 6C10 7.6569 11.3431 9 13 9L15 9M15 3L15 14M20 3L20 14M22 17L3 17M7.2929 12.7071L3 17L7.2929 21.2929"/>
     </svg>
   )
 }

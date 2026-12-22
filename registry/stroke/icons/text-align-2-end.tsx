@@ -21,7 +21,7 @@ export function TextAlign2End({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M21 3L21 21M16 4.5L3 4.5M16 9.5L3 9.5M16 14.5L6 14.5M16 19.5L10 19.5" fill="none"/>
+      <path d="M21 3L21 21M16 4.5L3 4.5M16 9.5L3 9.5M16 14.5L6 14.5M16 19.5L10 19.5"/>
     </svg>
   )
 }

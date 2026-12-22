@@ -8,7 +8,7 @@ export type { IconProps }
 export function SymmetryVertical(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M5 17L5 7L19 2L19 22ZM1 12L23 12" fill="none" />
+      <path d="M5 17L5 7L19 2L19 22ZM1 12L23 12" />
     </Icon>
   )
 }

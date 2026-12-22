@@ -22,7 +22,7 @@ export function Box({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M22 6.8477L22 17.1523L12 22L2 17.1523L2 6.8477L12 12L22 6.8477Z" fill="currentColor" stroke="none"/>
-      <path d="M2 6.8477L12 12M12 12L22 6.8477M12 12L12 22M12 2L22 6.8477L22 17.1523L12 22L2 17.1523L2 6.8477L12 2Z" fill="none"/>
+      <path d="M2 6.8477L12 12M12 12L22 6.8477M12 12L12 22M12 2L22 6.8477L22 17.1523L12 22L2 17.1523L2 6.8477L12 2Z"/>
     </svg>
   )
 }

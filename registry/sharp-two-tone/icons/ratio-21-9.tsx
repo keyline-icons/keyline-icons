@@ -22,7 +22,7 @@ export function Ratio219({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M2 7L22 7C22.5523 7 23 7.4477 23 8L23 16C23 16.5523 22.5523 17 22 17L2 17C1.4477 17 1 16.5523 1 16L1 8C1 7.4477 1.4477 7 2 7Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M2 8L22 8L22 16L2 16L2 8Z" fill="none"/>
+      <path d="M2 8L22 8L22 16L2 16L2 8Z"/>
     </svg>
   )
 }

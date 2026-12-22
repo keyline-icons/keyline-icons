@@ -9,7 +9,7 @@ export type { IconProps }
 export function TriangleDot(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 3L2 21L22 21L12 3Z" fill="none" />
+      <Path d="M12 3L2 21L22 21L12 3Z" />
       <Path d="M14 14C14 15.1046 13.1046 16 12 16C10.8954 16 10 15.1046 10 14C10 12.8954 10.8954 12 12 12C13.1046 12 14 12.8954 14 14Z" fill="currentColor" stroke="none" />
     </Icon>
   )

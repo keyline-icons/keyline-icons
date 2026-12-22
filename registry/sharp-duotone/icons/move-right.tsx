@@ -21,7 +21,7 @@ export function MoveRight({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 12L21 12M16.7071 7.7071L21 12L16.7071 16.2929" fill="none"/>
+      <path d="M2 12L21 12M16.7071 7.7071L21 12L16.7071 16.2929"/>
     </svg>
   )
 }

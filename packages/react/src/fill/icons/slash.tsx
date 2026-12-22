@@ -8,7 +8,7 @@ export type { IconProps }
 export function Slash(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M2 22L22 2" fill="none" />
+      <path d="M2 22L22 2" />
     </Icon>
   )
 }

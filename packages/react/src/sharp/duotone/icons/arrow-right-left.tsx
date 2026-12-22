@@ -8,8 +8,8 @@ export type { IconProps }
 export function ArrowRightLeft(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 7L21 7M16.7071 2.7071L21 7L16.7071 11.2929" fill="none" strokeOpacity={0.4} />
-      <path d="M22 17L3 17M7.2929 21.2929L3 17L7.2929 12.7071" fill="none" />
+      <path d="M2 7L21 7M16.7071 2.7071L21 7L16.7071 11.2929" strokeOpacity={0.4} />
+      <path d="M22 17L3 17M7.2929 21.2929L3 17L7.2929 12.7071" />
     </Icon>
   )
 }

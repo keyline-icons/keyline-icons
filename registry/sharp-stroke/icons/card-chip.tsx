@@ -21,7 +21,7 @@ export function CardChip({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 4L22 4L22 20L2 20ZM9 4L9 20M15 4L15 20M2 9L9 9M2 15L9 15M15 9L22 9M15 15L22 15" fill="none"/>
+      <path d="M2 4L22 4L22 20L2 20ZM9 4L9 20M15 4L15 20M2 9L9 9M2 15L9 15M15 9L22 9M15 15L22 15"/>
     </svg>
   )
 }

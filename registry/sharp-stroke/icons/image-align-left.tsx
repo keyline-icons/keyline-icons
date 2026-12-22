@@ -21,7 +21,7 @@ export function ImageAlignLeft({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 7L13 7L13 17L3 17ZM2 3L22 3M2 21L22 21" fill="none"/>
+      <path d="M3 7L13 7L13 17L3 17ZM2 3L22 3M2 21L22 21"/>
     </svg>
   )
 }

@@ -21,7 +21,7 @@ export function Abacus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M5 2L5 21M19 2L19 21M2 21L22 21M5 8L19 8M5 15L19 15M9 5.5L9 10.5M13 5.5L13 10.5M11 12.5L11 17.5M15 12.5L15 17.5" fill="none"/>
+      <path d="M5 2L5 21M19 2L19 21M2 21L22 21M5 8L19 8M5 15L19 15M9 5.5L9 10.5M13 5.5L13 10.5M11 12.5L11 17.5M15 12.5L15 17.5"/>
     </svg>
   )
 }

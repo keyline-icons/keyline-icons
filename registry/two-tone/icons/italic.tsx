@@ -21,7 +21,7 @@ export function Italic({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M10 3H21M3 21H14M16 3L9 21" fill="none"/>
+      <path d="M10 3H21M3 21H14M16 3L9 21"/>
     </svg>
   )
 }

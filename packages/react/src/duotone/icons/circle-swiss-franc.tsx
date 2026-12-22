@@ -9,7 +9,7 @@ export function CircleSwissFranc(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
       <path d="M12 1C18.0753 1 23 5.9247 23 12C23 18.0753 18.0753 23 12 23C5.9247 23 1 18.0753 1 12C1 5.9247 5.9247 1 12 1Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M15.5 6L9.5 6L9.5 18M9.5 10L15 10M8.5 14L14 14" fill="none" />
+      <path d="M15.5 6L9.5 6L9.5 18M9.5 10L15 10M8.5 14L14 14" />
     </Icon>
   )
 }

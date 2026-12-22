@@ -9,7 +9,7 @@ export type { IconProps }
 export function FileChartColumn(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M8 19L8 13M12 19L12 14M16 19L16 11" fill="none" />
+      <Path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M8 19L8 13M12 19L12 14M16 19L16 11" />
     </Icon>
   )
 }

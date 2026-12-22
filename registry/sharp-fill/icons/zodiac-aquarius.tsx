@@ -21,7 +21,7 @@ export function ZodiacAquarius({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1.7071 10.2929L6 6L10 10L14 6L18 10L22.2929 5.7071M1.7071 18.2929L6 14L10 18L14 14L18 18L22.2929 13.7071" fill="none"/>
+      <path d="M1.7071 10.2929L6 6L10 10L14 6L18 10L22.2929 5.7071M1.7071 18.2929L6 14L10 18L14 14L18 18L22.2929 13.7071"/>
     </svg>
   )
 }

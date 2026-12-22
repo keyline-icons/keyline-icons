@@ -9,7 +9,7 @@ export function Ratio916(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M6 1L18 1C18.5523 1 19 1.4477 19 2L19 22C19 22.5523 18.5523 23 18 23L6 23C5.4477 23 5 22.5523 5 22L5 2C5 1.4477 5.4477 1 6 1Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M6 2L18 2L18 22L6 22L6 2Z" fill="none" />
+      <path d="M6 2L18 2L18 22L6 22L6 2Z" />
     </Icon>
   )
 }

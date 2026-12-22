@@ -21,7 +21,7 @@ export function Monitor2Pause({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 3L22 3L22 17L2 17ZM12 17L12 21M7 21L17 21M10 6L10 14M14 6L14 14" fill="none"/>
+      <path d="M2 3L22 3L22 17L2 17ZM12 17L12 21M7 21L17 21M10 6L10 14M14 6L14 14"/>
     </svg>
   )
 }

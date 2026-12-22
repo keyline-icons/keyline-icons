@@ -8,7 +8,7 @@ export type { IconProps }
 export function BookmarkOff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M20 20L20 22L12 18.4223L4 22L4 4M6.6569 2L20 2L20 15.3431M1.7071 1.7071L22.2929 22.2929" fill="none" />
+      <path d="M20 20L20 22L12 18.4223L4 22L4 4M6.6569 2L20 2L20 15.3431M1.7071 1.7071L22.2929 22.2929" />
     </Icon>
   )
 }

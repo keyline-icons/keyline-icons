@@ -10,7 +10,7 @@ export function Monitor2Pause(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M2 2L22 2C22.5523 2 23 2.4477 23 3L23 17C23 17.5523 22.5523 18 22 18L2 18C1.4477 18 1 17.5523 1 17L1 3C1 2.4477 1.4477 2 2 2ZM11 6L9 6L9 14L11 14L11 6ZM15 6L13 6L13 14L15 14L15 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
-      <Path d="M12 17L12 21M7 21L17 21" fill="none" />
+      <Path d="M12 17L12 21M7 21L17 21" />
     </Icon>
   )
 }

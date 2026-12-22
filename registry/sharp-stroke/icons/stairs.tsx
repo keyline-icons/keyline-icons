@@ -21,7 +21,7 @@ export function Stairs({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 21L2 15L8 15L8 9L14 9L14 3L22 3L22 21Z" fill="none"/>
+      <path d="M2 21L2 15L8 15L8 9L14 9L14 3L22 3L22 21Z"/>
     </svg>
   )
 }

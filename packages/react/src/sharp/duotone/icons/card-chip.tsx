@@ -9,7 +9,7 @@ export function CardChip(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M2 3L22 3C22.5523 3 23 3.4477 23 4L23 20C23 20.5523 22.5523 21 22 21L2 21C1.4477 21 1 20.5523 1 20L1 4C1 3.4477 1.4477 3 2 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M9 5L9 19M15 5L15 19M3 9L9 9M3 15L9 15M15 9L21 9M15 15L21 15" fill="none" />
+      <path d="M9 5L9 19M15 5L15 19M3 9L9 9M3 15L9 15M15 9L21 9M15 15L21 15" />
     </Icon>
   )
 }

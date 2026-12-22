@@ -21,7 +21,7 @@ export function Slash({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1.7071 22.2929L22.2929 1.7071" fill="none"/>
+      <path d="M1.7071 22.2929L22.2929 1.7071"/>
     </svg>
   )
 }

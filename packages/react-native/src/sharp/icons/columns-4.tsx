@@ -9,7 +9,7 @@ export type { IconProps }
 export function Columns4(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21L3 3ZM7.5 3L7.5 21M12 3L12 21M16.5 3L16.5 21" fill="none" />
+      <Path d="M3 3L21 3L21 21L3 21L3 3ZM7.5 3L7.5 21M12 3L12 21M16.5 3L16.5 21" />
     </Icon>
   )
 }

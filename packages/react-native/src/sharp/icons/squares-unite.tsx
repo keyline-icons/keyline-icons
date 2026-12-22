@@ -9,7 +9,7 @@ export type { IconProps }
 export function SquaresUnite(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L15 3L15 9L21 9L21 21L9 21L9 15L3 15Z" fill="none" />
+      <Path d="M3 3L15 3L15 9L21 9L21 21L9 21L9 15L3 15Z" />
     </Icon>
   )
 }

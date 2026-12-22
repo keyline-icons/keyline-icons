@@ -9,8 +9,8 @@ export type { IconProps }
 export function ListFilter(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M1 6L23 6" fill="none" strokeOpacity={0.4} />
-      <Path d="M5 12L19 12M9 18L15 18" fill="none" />
+      <Path d="M1 6L23 6" strokeOpacity={0.4} />
+      <Path d="M5 12L19 12M9 18L15 18" />
     </Icon>
   )
 }

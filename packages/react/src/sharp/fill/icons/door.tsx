@@ -9,7 +9,7 @@ export function Door(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M5 22L5 3C5 2.4477 5.4477 2 6 2L18 2C18.5523 2 19 2.4477 19 3L19 22L5 22ZM15 10L13 10L13 14L15 14L15 10Z" fill="currentColor" stroke="none" />
-      <path d="M1 21L23 21" fill="none" />
+      <path d="M1 21L23 21" />
     </Icon>
   )
 }

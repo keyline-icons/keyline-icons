@@ -21,7 +21,7 @@ export function FitHeight({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4 2L20 2L20 22L4 22ZM12 6L12 18M8.7071 9.2929L12 6L15.2929 9.2929M8.7071 14.7071L12 18L15.2929 14.7071" fill="none"/>
+      <path d="M4 2L20 2L20 22L4 22ZM12 6L12 18M8.7071 9.2929L12 6L15.2929 9.2929M8.7071 14.7071L12 18L15.2929 14.7071"/>
     </svg>
   )
 }

@@ -9,7 +9,7 @@ export type { IconProps }
 export function AspectRatio(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 4L22 4L22 20L2 20L2 4ZM13 8L18 8L18 13M6 11L6 16L11 16" fill="none" />
+      <Path d="M2 4L22 4L22 20L2 20L2 4ZM13 8L18 8L18 13M6 11L6 16L11 16" />
     </Icon>
   )
 }

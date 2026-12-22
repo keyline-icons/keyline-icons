@@ -22,7 +22,7 @@ export function Monitor2ArrowInUpRight({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M23 12L23 17C23 17.5523 22.5523 18 22 18L2 18C1.4477 18 1 17.5523 1 17L1 3C1 2.4477 1.4477 2 2 2L13 2L13 12L23 12Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15 3L22 3L22 10M16.7071 8.2929L21.8536 3.1464" fill="none"/>
+      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15 3L22 3L22 10M16.7071 8.2929L21.8536 3.1464"/>
     </svg>
   )
 }

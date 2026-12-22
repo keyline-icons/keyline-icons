@@ -21,7 +21,7 @@ export function Columns4({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM7.5 3L7.5 21M12 3L12 21M16.5 3L16.5 21" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM7.5 3L7.5 21M12 3L12 21M16.5 3L16.5 21"/>
     </svg>
   )
 }

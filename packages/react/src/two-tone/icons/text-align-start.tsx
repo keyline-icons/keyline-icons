@@ -8,7 +8,7 @@ export type { IconProps }
 export function TextAlignStart(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M3 3H21M3 9H15M3 15H21M3 21H15" fill="none" />
+      <path d="M3 3H21M3 9H15M3 15H21M3 21H15" />
     </Icon>
   )
 }

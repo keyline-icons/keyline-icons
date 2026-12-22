@@ -22,7 +22,7 @@ export function GalleryThumbnails({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 17C22 17.5523 21.5523 18 21 18L3 18C2.4477 18 2 17.5523 2 17L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M2 21L7 21M9.5 21L14.5 21M17 21L22 21" fill="none"/>
+      <path d="M2 21L7 21M9.5 21L14.5 21M17 21L22 21"/>
     </svg>
   )
 }

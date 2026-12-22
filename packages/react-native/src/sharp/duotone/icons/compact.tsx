@@ -9,8 +9,8 @@ export type { IconProps }
 export function Compact(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M7 4L20 4L20 17M17 20L4 20L4 7" fill="none" strokeOpacity={0.4} />
-      <Path d="M7 10L17 10M7 14L15 14" fill="none" />
+      <Path d="M7 4L20 4L20 17M17 20L4 20L4 7" strokeOpacity={0.4} />
+      <Path d="M7 10L17 10M7 14L15 14" />
     </Icon>
   )
 }

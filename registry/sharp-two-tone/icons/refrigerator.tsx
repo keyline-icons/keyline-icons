@@ -22,7 +22,7 @@ export function Refrigerator({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M5 1L19 1C19.5523 1 20 1.4477 20 2L20 22C20 22.5523 19.5523 23 19 23L5 23C4.4477 23 4 22.5523 4 22L4 2C4 1.4477 4.4477 1 5 1Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M5 2L19 2L19 22L5 22ZM5 11L19 11M9 5L9 8M9 14L9 19" fill="none"/>
+      <path d="M5 2L19 2L19 22L5 22ZM5 11L19 11M9 5L9 8M9 14L9 19"/>
     </svg>
   )
 }

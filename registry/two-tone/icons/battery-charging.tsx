@@ -21,8 +21,8 @@ export function BatteryCharging({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 6L5 6C3.3431 6 2 7.3431 2 9L2 15C2 16.6569 3.3431 18 5 18L5.5 18M14.5 6L15 6C16.6569 6 18 7.3431 18 9L18 15C18 16.6569 16.6569 18 15 18L14 18" fill="none" strokeOpacity="0.4"/>
-      <path d="M22 9.5L22 14.5M11 8L8 12L12 12L9 16" fill="none"/>
+      <path d="M6 6L5 6C3.3431 6 2 7.3431 2 9L2 15C2 16.6569 3.3431 18 5 18L5.5 18M14.5 6L15 6C16.6569 6 18 7.3431 18 9L18 15C18 16.6569 16.6569 18 15 18L14 18" strokeOpacity="0.4"/>
+      <path d="M22 9.5L22 14.5M11 8L8 12L12 12L9 16"/>
     </svg>
   )
 }

@@ -9,8 +9,8 @@ export type { IconProps }
 export function Grid2x2Check(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2 11L20 11L20 2L2 2L2 20L11 20L11 2" fill="none" strokeOpacity={0.4} />
-      <Path d="M15.7055 19.2971L18.3333 22L22.1467 15.76" fill="none" />
+      <Path d="M2 11L20 11L20 2L2 2L2 20L11 20L11 2" strokeOpacity={0.4} />
+      <Path d="M15.7055 19.2971L18.3333 22L22.1467 15.76" />
     </Icon>
   )
 }

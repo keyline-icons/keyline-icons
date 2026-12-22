@@ -21,7 +21,7 @@ export function BaselineShift({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1.928 14.6273L7 2L12.072 14.6273M4.188 9L9.812 9M19 19L19 2M15.7071 5.2929L19 2L22.2929 5.2929M1 22L23 22" fill="none"/>
+      <path d="M1.928 14.6273L7 2L12.072 14.6273M4.188 9L9.812 9M19 19L19 2M15.7071 5.2929L19 2L22.2929 5.2929M1 22L23 22"/>
     </svg>
   )
 }

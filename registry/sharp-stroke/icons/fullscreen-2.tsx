@@ -21,7 +21,7 @@ export function Fullscreen2({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M13 3L21 3L21 11M11 21L3 21L3 13" fill="none"/>
+      <path d="M13 3L21 3L21 11M11 21L3 21L3 13"/>
     </svg>
   )
 }

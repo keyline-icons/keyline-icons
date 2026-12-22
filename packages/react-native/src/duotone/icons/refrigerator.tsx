@@ -10,7 +10,7 @@ export function Refrigerator(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
       <Path d="M8 1L16 1C18.2092 1 20 2.7908 20 5L20 19C20 21.2092 18.2092 23 16 23L8 23C5.7908 23 4 21.2092 4 19L4 5C4 2.7908 5.7908 1 8 1Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M7 11L17 11M9 6L9 7M9 15L9 18" fill="none" />
+      <Path d="M7 11L17 11M9 6L9 7M9 15L9 18" />
     </Icon>
   )
 }

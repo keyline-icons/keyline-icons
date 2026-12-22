@@ -21,7 +21,7 @@ export function Input({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 7L22 7L22 17L2 17L2 7ZM6 10L6 14" fill="none"/>
+      <path d="M2 7L22 7L22 17L2 17L2 7ZM6 10L6 14"/>
     </svg>
   )
 }

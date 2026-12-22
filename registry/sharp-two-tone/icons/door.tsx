@@ -22,7 +22,7 @@ export function Door({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M5 22L5 3C5 2.4477 5.4477 2 6 2L18 2C18.5523 2 19 2.4477 19 3L19 22L5 22Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M6 21L6 3L18 3L18 21L6 21ZM1 21L23 21M14 10L14 14" fill="none"/>
+      <path d="M6 21L6 3L18 3L18 21L6 21ZM1 21L23 21M14 10L14 14"/>
     </svg>
   )
 }

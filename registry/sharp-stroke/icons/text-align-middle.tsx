@@ -21,7 +21,7 @@ export function TextAlignMiddle({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21ZM6 10L18 10M6 14L14 14" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21ZM6 10L18 10M6 14L14 14"/>
     </svg>
   )
 }

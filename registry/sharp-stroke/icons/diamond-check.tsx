@@ -21,7 +21,7 @@ export function DiamondCheck({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 2L22 12L12 22L2 12L12 2ZM8.2071 12.2071L10.5 14.5L14.7929 10.2071" fill="none"/>
+      <path d="M12 2L22 12L12 22L2 12L12 2ZM8.2071 12.2071L10.5 14.5L14.7929 10.2071"/>
     </svg>
   )
 }

@@ -8,7 +8,7 @@ export type { IconProps }
 export function SendHorizontal(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 2L22 12L2 22L3.8856 12L2 2ZM3.8856 12L22 12" fill="none" />
+      <path d="M2 2L22 12L2 22L3.8856 12L2 2ZM3.8856 12L22 12" />
     </Icon>
   )
 }

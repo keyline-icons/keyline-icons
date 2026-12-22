@@ -21,7 +21,7 @@ export function SquarePadding({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21ZM9.5 7L14.5 7M17 9.5L17 14.5M9.5 17L14.5 17M7 9.5L7 14.5" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21ZM9.5 7L14.5 7M17 9.5L17 14.5M9.5 17L14.5 17M7 9.5L7 14.5"/>
     </svg>
   )
 }

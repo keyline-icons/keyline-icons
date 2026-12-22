@@ -8,7 +8,7 @@ export type { IconProps }
 export function Frame(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M2 6L22 6M2 18L22 18M6 2L6 22M18 2L18 22" fill="none" />
+      <path d="M2 6L22 6M2 18L22 18M6 2L6 22M18 2L18 22" />
     </Icon>
   )
 }

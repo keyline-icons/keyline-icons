@@ -8,7 +8,7 @@ export type { IconProps }
 export function MoveDiagonal(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M4.1757 19.8243L19.8243 4.1757M13 4L20 4L20 11M11 20L4 20L4 13" fill="none" />
+      <path d="M4.1757 19.8243L19.8243 4.1757M13 4L20 4L20 11M11 20L4 20L4 13" />
     </Icon>
   )
 }

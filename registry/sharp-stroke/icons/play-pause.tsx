@@ -21,7 +21,7 @@ export function PlayPause({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 6L12 12L2 18L2 6ZM17 5L17 19M22 5L22 19" fill="none"/>
+      <path d="M2 6L12 12L2 18L2 6ZM17 5L17 19M22 5L22 19"/>
     </svg>
   )
 }

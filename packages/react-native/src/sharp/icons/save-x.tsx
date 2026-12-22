@@ -9,7 +9,7 @@ export type { IconProps }
 export function SaveX(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L17 3L21 7L21 21L3 21L3 3ZM7 3L7 7L13 7L13 3M8.7071 10.7071L15.2929 17.2929M15.2929 10.7071L8.7071 17.2929" fill="none" />
+      <Path d="M3 3L17 3L21 7L21 21L3 21L3 3ZM7 3L7 7L13 7L13 3M8.7071 10.7071L15.2929 17.2929M15.2929 10.7071L8.7071 17.2929" />
     </Icon>
   )
 }

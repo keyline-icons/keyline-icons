@@ -8,7 +8,7 @@ export type { IconProps }
 export function Vault(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21ZM7 7L17 7L17 17L7 17ZM3 10L7 10M3 14L7 14M13 10L13 14" fill="none" />
+      <path d="M3 3L21 3L21 21L3 21ZM7 7L17 7L17 17L7 17ZM3 10L7 10M3 14L7 14M13 10L13 14" />
     </Icon>
   )
 }

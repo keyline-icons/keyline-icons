@@ -21,7 +21,7 @@ export function Monitor2Plus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M19 2L19 10M15 6L23 6" fill="none"/>
+      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M19 2L19 10M15 6L23 6"/>
     </svg>
   )
 }

@@ -11,7 +11,7 @@ export function TrafficCone(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M3.0422 21.7127L9.0422 1.7127C9.1691 1.2897 9.5584 1 10 1L14 1C14.4416 1 14.8309 1.2897 14.9578 1.7127L20.9578 21.7127C20.9858 21.8059 21 21.9027 21 22C21 22.5523 20.5523 23 20 23L4 23C3.4477 23 3 22.5523 3 22C3 21.9027 3.0142 21.8059 3.0422 21.7127Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M7.256 7.6667L16.744 7.6667L17.344 9.6667L6.656 9.6667L7.256 7.6667ZM5.256 14.3333L18.744 14.3333L19.344 16.3333L4.656 16.3333L5.256 14.3333Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none" />
-      <Path d="M1 22L23 22" fill="none" />
+      <Path d="M1 22L23 22" />
     </Icon>
   )
 }

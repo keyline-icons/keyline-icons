@@ -21,8 +21,8 @@ export function Shuffle2({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2.7071 2.7071L9.8787 9.8787M14.1213 14.1213L20.8243 20.8243M14 21L21 21L21 14" fill="none" strokeOpacity="0.4"/>
-      <path d="M2.7071 21.2929L20.8243 3.1757M14 3L21 3L21 10" fill="none"/>
+      <path d="M2.7071 2.7071L9.8787 9.8787M14.1213 14.1213L20.8243 20.8243M14 21L21 21L21 14" strokeOpacity="0.4"/>
+      <path d="M2.7071 21.2929L20.8243 3.1757M14 3L21 3L21 10"/>
     </svg>
   )
 }

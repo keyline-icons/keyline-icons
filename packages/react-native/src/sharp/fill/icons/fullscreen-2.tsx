@@ -9,7 +9,7 @@ export type { IconProps }
 export function Fullscreen2(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M13 3L21 3L21 11M11 21L3 21L3 13" fill="none" />
+      <Path d="M13 3L21 3L21 11M11 21L3 21L3 13" />
     </Icon>
   )
 }

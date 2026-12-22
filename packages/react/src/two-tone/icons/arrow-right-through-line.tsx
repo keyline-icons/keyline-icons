@@ -8,7 +8,7 @@ export type { IconProps }
 export function ArrowRightThroughLine(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M3 12L21 12M17 8L21 12L17 16M12 3L12 8M12 16L12 21" fill="none" />
+      <path d="M3 12L21 12M17 8L21 12L17 16M12 3L12 8M12 16L12 21" />
     </Icon>
   )
 }

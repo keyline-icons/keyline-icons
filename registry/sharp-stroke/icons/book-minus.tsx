@@ -21,7 +21,7 @@ export function BookMinus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M20 13L20 2L4 2L4 22M11 22L4 22L4 18L11 18M8 6L8 14M13 19L21 19" fill="none"/>
+      <path d="M20 13L20 2L4 2L4 22M11 22L4 22L4 18L11 18M8 6L8 14M13 19L21 19"/>
     </svg>
   )
 }

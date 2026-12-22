@@ -22,7 +22,7 @@ export function Bin2({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M5 6L19 6L19 22C19 22.5523 18.5523 23 18 23L6 23C5.4477 23 5 22.5523 5 22L5 6Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M9 2L15 2M3 7L21 7M10 10L10 19M14 10L14 19" fill="none"/>
+      <path d="M9 2L15 2M3 7L21 7M10 10L10 19M14 10L14 19"/>
     </svg>
   )
 }

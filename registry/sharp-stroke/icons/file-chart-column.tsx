@@ -21,7 +21,7 @@ export function FileChartColumn({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M8 19L8 13M12 19L12 14M16 19L16 11" fill="none"/>
+      <path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M8 19L8 13M12 19L12 14M16 19L16 11"/>
     </svg>
   )
 }

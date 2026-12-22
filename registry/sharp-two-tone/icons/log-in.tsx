@@ -21,8 +21,8 @@ export function LogIn({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 4L21 4L21 20L14 20" fill="none" strokeOpacity="0.4"/>
-      <path d="M13.6493 12L2 12M7.7469 6.204L13.8907 12L7.7469 17.796" fill="none"/>
+      <path d="M14 4L21 4L21 20L14 20" strokeOpacity="0.4"/>
+      <path d="M13.6493 12L2 12M7.7469 6.204L13.8907 12L7.7469 17.796"/>
     </svg>
   )
 }

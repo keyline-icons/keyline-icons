@@ -21,7 +21,7 @@ export function AlignHorizontalJustifyStart({ size = 24, ...props }: IconProps) 
       focusable="false"
       {...props}
     >
-      <path d="M3 1L3 23M7 4L12 4L12 20L7 20ZM16 8L21 8L21 16L16 16Z" fill="none"/>
+      <path d="M3 1L3 23M7 4L12 4L12 20L7 20ZM16 8L21 8L21 16L16 16Z"/>
     </svg>
   )
 }

@@ -21,7 +21,7 @@ export function FitWidth({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 4L22 4L22 20L2 20ZM6 12L18 12M9.2929 8.7071L6 12L9.2929 15.2929M14.7071 8.7071L18 12L14.7071 15.2929" fill="none"/>
+      <path d="M2 4L22 4L22 20L2 20ZM6 12L18 12M9.2929 8.7071L6 12L9.2929 15.2929M14.7071 8.7071L18 12L14.7071 15.2929"/>
     </svg>
   )
 }

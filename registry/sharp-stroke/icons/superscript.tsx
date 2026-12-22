@@ -21,7 +21,7 @@ export function Superscript({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1.7681 7.7217L2 8L12 20L12.2998 20.3598M12.2998 7.6402L12 8L1.7704 20.3625M16.4323 6.3965L16.75 6.1L19 4L19 11M15 11L23 11" fill="none"/>
+      <path d="M1.7681 7.7217L2 8L12 20L12.2998 20.3598M12.2998 7.6402L12 8L1.7704 20.3625M16.4323 6.3965L16.75 6.1L19 4L19 11M15 11L23 11"/>
     </svg>
   )
 }

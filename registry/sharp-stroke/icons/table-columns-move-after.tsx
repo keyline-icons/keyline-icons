@@ -21,7 +21,7 @@ export function TableColumnsMoveAfter({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M20 6L20 3L2 3L2 21L20 21L20 18M11 3L11 21M15 12L22 12M18.7071 8.7071L22 12L18.7071 15.2929" fill="none"/>
+      <path d="M20 6L20 3L2 3L2 21L20 21L20 18M11 3L11 21M15 12L22 12M18.7071 8.7071L22 12L18.7071 15.2929"/>
     </svg>
   )
 }

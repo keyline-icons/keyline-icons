@@ -21,7 +21,7 @@ export function Bandage({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M16.0294 3L21 7.9706L7.9706 21L3 16.0294L16.0294 3ZM12 7.0294L16.9706 12M7.0294 12L12 16.9706" fill="none"/>
+      <path d="M16.0294 3L21 7.9706L7.9706 21L3 16.0294L16.0294 3ZM12 7.0294L16.9706 12M7.0294 12L12 16.9706"/>
     </svg>
   )
 }

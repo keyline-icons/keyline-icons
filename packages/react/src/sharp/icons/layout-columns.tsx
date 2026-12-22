@@ -8,7 +8,7 @@ export type { IconProps }
 export function LayoutColumns(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 5L6 5L6 19L2 19ZM10 5L14 5L14 19L10 19ZM18 5L22 5L22 19L18 19Z" fill="none" />
+      <path d="M2 5L6 5L6 19L2 19ZM10 5L14 5L14 19L10 19ZM18 5L22 5L22 19L18 19Z" />
     </Icon>
   )
 }

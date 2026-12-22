@@ -21,7 +21,7 @@ export function ThumbsDown({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M22 14L16 14L14 22L9 22L8 14L2 14L6.5 2L22 2ZM16 14L16 2" fill="none"/>
+      <path d="M22 14L16 14L14 22L9 22L8 14L2 14L6.5 2L22 2ZM16 14L16 2"/>
     </svg>
   )
 }

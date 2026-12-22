@@ -8,7 +8,7 @@ export type { IconProps }
 export function TextAlignJustify(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 3L22 3M2 9L22 9M2 15L22 15M2 21L22 21" fill="none" />
+      <path d="M2 3L22 3M2 9L22 9M2 15L22 15M2 21L22 21" />
     </Icon>
   )
 }

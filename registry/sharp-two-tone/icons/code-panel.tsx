@@ -21,8 +21,8 @@ export function CodePanel({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M17 4L21 4L21 20L3 20L3 15" fill="none" strokeOpacity="0.4"/>
-      <path d="M6.7279 3.6508L3 8L6.7279 12.3492M10.7007 3.6508L14.4286 8L10.7007 12.3492" fill="none"/>
+      <path d="M17 4L21 4L21 20L3 20L3 15" strokeOpacity="0.4"/>
+      <path d="M6.7279 3.6508L3 8L6.7279 12.3492M10.7007 3.6508L14.4286 8L10.7007 12.3492"/>
     </svg>
   )
 }

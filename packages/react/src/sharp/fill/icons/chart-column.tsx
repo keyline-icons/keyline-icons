@@ -8,7 +8,7 @@ export type { IconProps }
 export function ChartColumn(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 2L3 21L22 21M8 18L8 7M13 18L13 10M18 18L18 4" fill="none" />
+      <path d="M3 2L3 21L22 21M8 18L8 7M13 18L13 10M18 18L18 4" />
     </Icon>
   )
 }

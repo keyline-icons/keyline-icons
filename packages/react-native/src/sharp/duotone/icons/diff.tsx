@@ -9,7 +9,7 @@ export type { IconProps }
 export function Diff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 1L12 19M3 10L21 10M3 22L21 22" fill="none" />
+      <Path d="M12 1L12 19M3 10L21 10M3 22L21 22" />
     </Icon>
   )
 }

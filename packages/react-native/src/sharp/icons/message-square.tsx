@@ -9,7 +9,7 @@ export type { IconProps }
 export function MessageSquare(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 17L7 17L3 21L3 3Z" fill="none" />
+      <Path d="M3 3L21 3L21 17L7 17L3 21L3 3Z" />
     </Icon>
   )
 }

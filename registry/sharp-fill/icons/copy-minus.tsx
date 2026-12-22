@@ -21,7 +21,7 @@ export function CopyMinus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M16 5L16.0001 2L2 2L2 16.0001L5 16" fill="none"/>
+      <path d="M16 5L16.0001 2L2 2L2 16.0001L5 16"/>
       <path d="M8 7L22 7C22.5523 7 23 7.4477 23 8L23 22C23 22.5523 22.5523 23 22 23L8 23C7.4477 23 7 22.5523 7 22L7 8C7 7.4477 7.4477 7 8 7ZM11 14L11 16L19 16L19 14L11 14Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none"/>
     </svg>
   )

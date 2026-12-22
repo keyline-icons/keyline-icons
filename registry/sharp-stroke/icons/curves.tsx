@@ -21,7 +21,7 @@ export function Curves({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21ZM3 18C12 18 12 6 21 6" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21ZM3 18C12 18 12 6 21 6"/>
     </svg>
   )
 }

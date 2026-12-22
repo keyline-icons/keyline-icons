@@ -9,7 +9,7 @@ export type { IconProps }
 export function BraceRight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M9 2L12 2L12 10L14 12L12 14L12 22L9 22" fill="none" />
+      <Path d="M9 2L12 2L12 10L14 12L12 14L12 22L9 22" />
     </Icon>
   )
 }

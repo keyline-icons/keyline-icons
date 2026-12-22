@@ -21,7 +21,7 @@ export function FoldVertical({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 2L12 8M9 5L12 8L15 5M12 22L12 16M9 19L12 16L15 19M5 12L19 12" fill="none"/>
+      <path d="M12 2L12 8M9 5L12 8L15 5M12 22L12 16M9 19L12 16L15 19M5 12L19 12"/>
     </svg>
   )
 }

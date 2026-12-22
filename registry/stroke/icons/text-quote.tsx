@@ -21,7 +21,7 @@ export function TextQuote({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 5H16M3 12V19M7 12H21M7 19H21" fill="none"/>
+      <path d="M3 5H16M3 12V19M7 12H21M7 19H21"/>
     </svg>
   )
 }

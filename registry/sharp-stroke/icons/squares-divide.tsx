@@ -21,7 +21,7 @@ export function SquaresDivide({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L15 3L15 15L3 15ZM9 9L21 9L21 21L9 21Z" fill="none"/>
+      <path d="M3 3L15 3L15 15L3 15ZM9 9L21 9L21 21L9 21Z"/>
     </svg>
   )
 }

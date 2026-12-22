@@ -10,7 +10,7 @@ export function BanSquareFlip(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <Path d="M21 2L3 2C2.4477 2 2 2.4477 2 3L2 21C2 21.5523 2.4477 22 3 22L21 22C21.5523 22 22 21.5523 22 21L22 3C22 2.4477 21.5523 2 21 2Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <Path d="M19.2929 4.7071L4.7071 19.2929" fill="none" />
+      <Path d="M19.2929 4.7071L4.7071 19.2929" />
     </Icon>
   )
 }

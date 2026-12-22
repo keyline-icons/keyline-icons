@@ -9,7 +9,7 @@ export type { IconProps }
 export function FlagSwallowtail(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M4 1L4 23M4 4L20 4L16.8668 10L20 16L4 16" fill="none" />
+      <Path d="M4 1L4 23M4 4L20 4L16.8668 10L20 16L4 16" />
     </Icon>
   )
 }

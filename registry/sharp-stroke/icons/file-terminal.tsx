@@ -21,7 +21,7 @@ export function FileTerminal({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M7.6508 10.7007L11.5 14L7.6508 17.2993M12 18L17 18" fill="none"/>
+      <path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM14 2L14 8L20 8M7.6508 10.7007L11.5 14L7.6508 17.2993M12 18L17 18"/>
     </svg>
   )
 }

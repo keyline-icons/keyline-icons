@@ -21,7 +21,7 @@ export function ArrowUpThroughLine({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 21L12 3M8 7L12 3L16 7M3 12L8 12M16 12L21 12" fill="none"/>
+      <path d="M12 21L12 3M8 7L12 3L16 7M3 12L8 12M16 12L21 12"/>
     </svg>
   )
 }

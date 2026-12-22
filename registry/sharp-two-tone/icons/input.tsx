@@ -22,7 +22,7 @@ export function Input({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M2 6L22 6C22.5523 6 23 6.4477 23 7L23 17C23 17.5523 22.5523 18 22 18L2 18C1.4477 18 1 17.5523 1 17L1 7C1 6.4477 1.4477 6 2 6Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M2 7L22 7L22 17L2 17L2 7ZM6 10L6 14" fill="none"/>
+      <path d="M2 7L22 7L22 17L2 17L2 7ZM6 10L6 14"/>
     </svg>
   )
 }

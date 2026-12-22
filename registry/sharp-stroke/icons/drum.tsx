@@ -21,7 +21,7 @@ export function Drum({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 11L3 11L21 11L22 11M2 21L22 21M5 11L5 21M12 11L12 21M19 11L19 21M3.7071 2.7071L4 3L8 7L8.2929 7.2929M20.2929 2.7071L20 3L16 7L15.7071 7.2929" fill="none"/>
+      <path d="M2 11L3 11L21 11L22 11M2 21L22 21M5 11L5 21M12 11L12 21M19 11L19 21M3.7071 2.7071L4 3L8 7L8.2929 7.2929M20.2929 2.7071L20 3L16 7L15.7071 7.2929"/>
     </svg>
   )
 }

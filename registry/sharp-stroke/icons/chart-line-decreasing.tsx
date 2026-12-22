@@ -21,7 +21,7 @@ export function ChartLineDecreasing({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 2L3 21L22 21M7 7C8.09091 9.8125 12.0182 15.55 19 16" fill="none"/>
+      <path d="M3 2L3 21L22 21M7 7C8.09091 9.8125 12.0182 15.55 19 16"/>
     </svg>
   )
 }

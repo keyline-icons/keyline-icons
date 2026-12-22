@@ -21,7 +21,7 @@ export function MessageSquareMinus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 17L7 17L3 21L3 3ZM8 10L16 10" fill="none"/>
+      <path d="M3 3L21 3L21 17L7 17L3 21L3 3ZM8 10L16 10"/>
     </svg>
   )
 }

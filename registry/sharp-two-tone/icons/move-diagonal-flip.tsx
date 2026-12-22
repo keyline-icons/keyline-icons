@@ -21,7 +21,7 @@ export function MoveDiagonalFlip({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4.1757 4.1757L19.8243 19.8243M20 13L20 20L13 20M4 11L4 4L11 4" fill="none"/>
+      <path d="M4.1757 4.1757L19.8243 19.8243M20 13L20 20L13 20M4 11L4 4L11 4"/>
     </svg>
   )
 }

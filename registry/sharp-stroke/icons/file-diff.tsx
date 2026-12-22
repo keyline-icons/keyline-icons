@@ -21,7 +21,7 @@ export function FileDiff({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM12 7L12 15M8 11L16 11M8 18L16 18" fill="none"/>
+      <path d="M14 2L4 2L4 22L20 22L20 8L14 2ZM12 7L12 15M8 11L16 11M8 18L16 18"/>
     </svg>
   )
 }

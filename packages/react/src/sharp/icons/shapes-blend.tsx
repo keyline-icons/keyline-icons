@@ -8,7 +8,7 @@ export type { IconProps }
 export function ShapesBlend(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 13L3 3L13 3M7 17L7 10C7 8.3431 8.3431 7 10 7L17 7M16 11C18.7614 11 21 13.2386 21 16C21 18.7614 18.7614 21 16 21C13.2386 21 11 18.7614 11 16C11 13.2386 13.2386 11 16 11Z" fill="none" />
+      <path d="M3 13L3 3L13 3M7 17L7 10C7 8.3431 8.3431 7 10 7L17 7M16 11C18.7614 11 21 13.2386 21 16C21 18.7614 18.7614 21 16 21C13.2386 21 11 18.7614 11 16C11 13.2386 13.2386 11 16 11Z" />
     </Icon>
   )
 }

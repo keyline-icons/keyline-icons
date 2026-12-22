@@ -8,7 +8,7 @@ export type { IconProps }
 export function Sigma(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M19 3L6 3L12 12L6 21L19 21" fill="none" />
+      <path d="M19 3L6 3L12 12L6 21L19 21" />
     </Icon>
   )
 }

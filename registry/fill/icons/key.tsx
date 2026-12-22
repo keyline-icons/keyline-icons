@@ -22,7 +22,7 @@ export function Key({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M11 12C11 14.7614 8.7614 17 6 17C3.2386 17 1 14.7614 1 12C1 9.2386 3.2386 7 6 7C8.7614 7 11 9.2386 11 12Z" fill="currentColor" stroke="none"/>
-      <path d="M10 12L22 12M17 12L17 16M21 12L21 16" fill="none"/>
+      <path d="M10 12L22 12M17 12L17 16M21 12L21 16"/>
     </svg>
   )
 }

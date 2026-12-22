@@ -22,7 +22,7 @@ export function CircleSigma({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M12 1C17.937 1 23 6.0629 23 12C23 17.937 17.937 23 12 23C6.0629 23 1 17.937 1 12C1 6.0629 6.0629 1 12 1Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M15.6836 7.2639L8.8426 7.2639L12 12L8.8426 16.7361L15.6836 16.7361" fill="none"/>
+      <path d="M15.6836 7.2639L8.8426 7.2639L12 12L8.8426 16.7361L15.6836 16.7361"/>
     </svg>
   )
 }

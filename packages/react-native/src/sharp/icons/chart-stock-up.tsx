@@ -9,7 +9,7 @@ export type { IconProps }
 export function ChartStockUp(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21L3 3ZM3 15L7 11L10 14L15 9L17 11L21 7" fill="none" />
+      <Path d="M3 3L21 3L21 21L3 21L3 3ZM3 15L7 11L10 14L15 9L17 11L21 7" />
     </Icon>
   )
 }

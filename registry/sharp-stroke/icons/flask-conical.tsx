@@ -21,7 +21,7 @@ export function FlaskConical({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9.5 2L14.5 2L14.5 8L19.9999 22L4.0001 22L9.5 8L9.5 2ZM7 2L17 2M5.5715 18L18.4285 18" fill="none"/>
+      <path d="M9.5 2L14.5 2L14.5 8L19.9999 22L4.0001 22L9.5 8L9.5 2ZM7 2L17 2M5.5715 18L18.4285 18"/>
     </svg>
   )
 }

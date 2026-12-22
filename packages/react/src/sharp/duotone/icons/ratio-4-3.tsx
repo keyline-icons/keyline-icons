@@ -8,7 +8,7 @@ export type { IconProps }
 export function Ratio43(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 4L22 4L22 20L2 20L2 4Z" fill="none" />
+      <path d="M2 4L22 4L22 20L2 20L2 4Z" />
     </Icon>
   )
 }

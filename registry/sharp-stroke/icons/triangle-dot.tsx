@@ -21,7 +21,7 @@ export function TriangleDot({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 3L2 21L22 21L12 3Z" fill="none"/>
+      <path d="M12 3L2 21L22 21L12 3Z"/>
       <path d="M14 14C14 15.1046 13.1046 16 12 16C10.8954 16 10 15.1046 10 14C10 12.8954 10.8954 12 12 12C13.1046 12 14 12.8954 14 14Z" fill="currentColor" stroke="none"/>
     </svg>
   )

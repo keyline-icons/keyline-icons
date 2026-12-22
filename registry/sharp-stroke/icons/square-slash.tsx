@@ -21,7 +21,7 @@ export function SquareSlash({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM15.2929 8.7071L8.7071 15.2929" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM15.2929 8.7071L8.7071 15.2929"/>
     </svg>
   )
 }

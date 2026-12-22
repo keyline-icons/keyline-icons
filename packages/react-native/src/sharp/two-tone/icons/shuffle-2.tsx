@@ -9,8 +9,8 @@ export type { IconProps }
 export function Shuffle2(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M2.7071 2.7071L9.8787 9.8787M14.1213 14.1213L20.8243 20.8243M14 21L21 21L21 14" fill="none" strokeOpacity={0.4} />
-      <Path d="M2.7071 21.2929L20.8243 3.1757M14 3L21 3L21 10" fill="none" />
+      <Path d="M2.7071 2.7071L9.8787 9.8787M14.1213 14.1213L20.8243 20.8243M14 21L21 21L21 14" strokeOpacity={0.4} />
+      <Path d="M2.7071 21.2929L20.8243 3.1757M14 3L21 3L21 10" />
     </Icon>
   )
 }

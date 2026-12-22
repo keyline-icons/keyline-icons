@@ -9,7 +9,7 @@ export type { IconProps }
 export function Bath(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 11L3 19L21 19L21 11M1 11L23 11M8 19L6.7236 21.5528M16 19L17.2764 21.5528M3 11L3 6C3 4.3431 4.3431 3 6 3C7.0463 3 8.0169 3.5451 8.5615 4.4384M7.2071 5.7929L10.2929 2.7071" fill="none" />
+      <Path d="M3 11L3 19L21 19L21 11M1 11L23 11M8 19L6.7236 21.5528M16 19L17.2764 21.5528M3 11L3 6C3 4.3431 4.3431 3 6 3C7.0463 3 8.0169 3.5451 8.5615 4.4384M7.2071 5.7929L10.2929 2.7071" />
     </Icon>
   )
 }

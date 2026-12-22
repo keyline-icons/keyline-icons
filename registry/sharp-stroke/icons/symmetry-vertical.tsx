@@ -21,7 +21,7 @@ export function SymmetryVertical({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M5 17L5 7L19 2L19 22ZM1 12L23 12" fill="none"/>
+      <path d="M5 17L5 7L19 2L19 22ZM1 12L23 12"/>
     </svg>
   )
 }

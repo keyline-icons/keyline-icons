@@ -11,7 +11,7 @@ export function ArchiveX(props: IconProps) {
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
       <Path d="M4 8L20 8C20.5523 8 21 8.4477 21 9L21 17C21 19.2091 19.2091 21 17 21L7 21C4.7909 21 3 19.2091 3 17L3 9C3 8.4477 3.4477 8 4 8Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
       <Path d="M4 3L20 3C21.6569 3 23 4.3431 23 6L23 7C23 8.6569 21.6569 10 20 10L4 10C2.3431 10 1 8.6569 1 7L1 6C1 4.3431 2.3431 3 4 3Z" fill="currentColor" stroke="none" />
-      <Path d="M10.5 13L13.5 16M13.5 13L10.5 16" fill="none" />
+      <Path d="M10.5 13L13.5 16M13.5 13L10.5 16" />
     </Icon>
   )
 }

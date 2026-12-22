@@ -21,8 +21,8 @@ export function ChevronsDownUp({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M7 4L12 9L17 4" fill="none" strokeOpacity="0.4"/>
-      <path d="M7 20L12 15L17 20" fill="none"/>
+      <path d="M7 4L12 9L17 4" strokeOpacity="0.4"/>
+      <path d="M7 20L12 15L17 20"/>
     </svg>
   )
 }

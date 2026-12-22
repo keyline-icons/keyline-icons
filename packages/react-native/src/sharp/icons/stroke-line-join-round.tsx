@@ -9,7 +9,7 @@ export type { IconProps }
 export function StrokeLineJoinRound(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 22L3 11C3 6.5817 6.5817 3 11 3L22 3M11 22L11 11L22 11" fill="none" />
+      <Path d="M3 22L3 11C3 6.5817 6.5817 3 11 3L22 3M11 22L11 11L22 11" />
     </Icon>
   )
 }

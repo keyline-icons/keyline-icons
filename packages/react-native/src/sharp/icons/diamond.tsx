@@ -9,7 +9,7 @@ export type { IconProps }
 export function Diamond(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 2L22 12L12 22L2 12L12 2Z" fill="none" />
+      <Path d="M12 2L22 12L12 22L2 12L12 2Z" />
     </Icon>
   )
 }

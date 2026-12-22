@@ -8,7 +8,7 @@ export type { IconProps }
 export function Underwear(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 5L22 5L22 10L16.0001 12L14 19L10 19L7.9999 12L2 10Z" fill="none" />
+      <path d="M2 5L22 5L22 10L16.0001 12L14 19L10 19L7.9999 12L2 10Z" />
     </Icon>
   )
 }

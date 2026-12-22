@@ -21,8 +21,8 @@ export function Grid2x2Check({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 11L20 11L20 2L2 2L2 20L11 20L11 2" fill="none" strokeOpacity="0.4"/>
-      <path d="M15.7055 19.2971L18.3333 22L22.1467 15.76" fill="none"/>
+      <path d="M2 11L20 11L20 2L2 2L2 20L11 20L11 2" strokeOpacity="0.4"/>
+      <path d="M15.7055 19.2971L18.3333 22L22.1467 15.76"/>
     </svg>
   )
 }

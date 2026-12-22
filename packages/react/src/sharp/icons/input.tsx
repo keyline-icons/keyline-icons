@@ -8,7 +8,7 @@ export type { IconProps }
 export function Input(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 7L22 7L22 17L2 17L2 7ZM6 10L6 14" fill="none" />
+      <path d="M2 7L22 7L22 17L2 17L2 7ZM6 10L6 14" />
     </Icon>
   )
 }

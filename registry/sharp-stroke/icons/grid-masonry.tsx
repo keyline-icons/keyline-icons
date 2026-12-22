@@ -21,7 +21,7 @@ export function GridMasonry({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 12L21 12M9 3L9 12M15 12L15 21" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 12L21 12M9 3L9 12M15 12L15 21"/>
     </svg>
   )
 }

@@ -8,7 +8,7 @@ export type { IconProps }
 export function Parallelogram(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M5.921 4L21.999 4L18.079 20L2.001 20Z" fill="none" />
+      <path d="M5.921 4L21.999 4L18.079 20L2.001 20Z" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function RectangleGoggles({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M22 6L22 18L16 18L12 13L8 18L2 18L2 6Z" fill="none"/>
+      <path d="M22 6L22 18L16 18L12 13L8 18L2 18L2 6Z"/>
     </svg>
   )
 }

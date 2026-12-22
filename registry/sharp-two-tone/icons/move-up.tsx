@@ -21,7 +21,7 @@ export function MoveUp({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 22L12 3M7.7071 7.2929L12 3L16.2929 7.2929" fill="none"/>
+      <path d="M12 22L12 3M7.7071 7.2929L12 3L16.2929 7.2929"/>
     </svg>
   )
 }

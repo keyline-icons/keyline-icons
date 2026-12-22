@@ -21,7 +21,7 @@ export function MoveVertical({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 21L12 3M8 7L12 3L16 7M8 17L12 21L16 17" fill="none"/>
+      <path d="M12 21L12 3M8 7L12 3L16 7M8 17L12 21L16 17"/>
     </svg>
   )
 }

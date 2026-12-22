@@ -21,7 +21,7 @@ export function Tent({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 21L12 3L21 21M1 21L23 21M12 3L12 21M12 13L16 21" fill="none"/>
+      <path d="M3 21L12 3L21 21M1 21L23 21M12 3L12 21M12 13L16 21"/>
     </svg>
   )
 }

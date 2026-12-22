@@ -21,7 +21,7 @@ export function ChartStockUp({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 15L7 11L10 14L15 9L17 11L21 7" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 15L7 11L10 14L15 9L17 11L21 7"/>
     </svg>
   )
 }

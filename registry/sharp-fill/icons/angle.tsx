@@ -22,7 +22,7 @@ export function Angle({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M3 21L7.1053 12.1852C10.3544 13.9258 12.3832 17.314 12.3832 21Z" fill="currentColor" stroke="none"/>
-      <path d="M22 21L3 21L11.6523 2.4222" fill="none"/>
+      <path d="M22 21L3 21L11.6523 2.4222"/>
     </svg>
   )
 }

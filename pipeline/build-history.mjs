@@ -302,6 +302,24 @@ const continues = (old, twoTone, duotone) => {
 }
 
 /**
+ * Whether two files hold one drawing.
+ *
+ * `fill="none"` on a path says what the root above it already says, so a file
+ * that gained or lost it paints exactly what it painted. 4.0.1 took it off
+ * 4,971 files at once, so that a colour set on the root reaches the drawing
+ * again, and compared as text that is 1,047 redraws with two identical tiles
+ * each, and 1,047 icons "last updated" on a day nobody drew anything.
+ *
+ * Held against everything already published before it was let in: none of the
+ * 837 pairs on the record differ by this alone, so no entry loses one.
+ */
+const plain = (svg) => {
+  const body = svg.indexOf(">") + 1
+  return svg.slice(0, body) + svg.slice(body).replaceAll(' fill="none"', "")
+}
+const sameDrawing = (a, b) => a === b || plain(a) === plain(b)
+
+/**
  * A redrawn icon as the two drawings a reader is being asked to compare.
  *
  * A changelog that only *names* what was redrawn is asking the reader to
@@ -324,8 +342,8 @@ const continues = (old, twoTone, duotone) => {
  * across the window, and `corners` with `style` say which one it is. A drawing
  * can be committed without changing — a rename, a reformat, a change confined
  * to one style — and printing two identical tiles under "before" and "after"
- * reads as a broken page rather than as a small change. Where nothing differs,
- * the pair is left null and the surfaces fall back to naming it.
+ * reads as a broken page rather than as a small change. Where nothing differs
+ * nothing was redrawn, and the name is left out.
  *
  * **`corners` is not decoration.** A sharp pair drawn without it reads as a
  * correction to the rounded drawing, which for the 315 names the diagonal end
@@ -341,7 +359,6 @@ const continues = (old, twoTone, duotone) => {
  * so calling it redrawn would put a "before" on the page that never shipped.
  */
 const redrawn = (name, from, to) => {
-  let existed = false
   /* Across the split the old duotone is read once, under `two-tone`, and
      `duotone` has no "before" of its own. See `continues`. */
   const across = !isSplit(from) && isSplit(to)
@@ -362,7 +379,6 @@ const redrawn = (name, from, to) => {
       const root = corners === "sharp" ? "icons/sharp" : "icons"
       const old = fileAt(from, `${root}/duotone/${name}.svg`)
       if (!old) continue
-      existed = true
       const twoTone = latest(path)
       const duotone = latest(`${root}/duotone/${name}.svg`)
       const became = continues(old, twoTone, duotone)
@@ -372,19 +388,16 @@ const redrawn = (name, from, to) => {
     }
     const before = fileAt(from, path)
     if (!before) continue
-    existed = true
     const after = latest(path)
-    if (!after || before === after) continue
+    if (!after || sameDrawing(before, after)) continue
     return { name, style, corners, before: before.trim(), after: after.trim() }
   }
-  /* Reached across the split, where a duotone file nominated by the diff
-     turns out to continue as its two-tone: nothing was redrawn, so nothing is
-     listed. Before the split `changedBetween` nominated modifications only and
-     this was unreachable, so no published entry ever took the caption-only
-     form this used to return. */
-  return across || !existed
-    ? null
-    : { name, style: null, corners: null, before: null, after: null }
+  /* Two ways here: across the split, a duotone file nominated by the diff that
+     turns out to continue as its two-tone, and since 4.0.1 a file whose text
+     moved and whose drawing did not. Nothing was redrawn in either, so nothing
+     is listed. This used to return the name with no pair for the second, which
+     no published entry has ever carried. */
+  return null
 }
 
 /**
@@ -544,10 +557,29 @@ const known = new Map(
 const log = git(
   "log",
   "--diff-filter=AMR",
-  "--name-only",
+  "--raw",
+  "--no-abbrev",
   "--format=commit %cI%x09%an%x09%ae",
   "--",
   "icons"
+).split("\n")
+
+/**
+ * A file as the log lists it: `:<modes> <blob before> <blob after> M<TAB><path>`,
+ * where a rename carries both paths and the newer one is last.
+ *
+ * The blobs are what tell an edit to a drawing from an edit to its file. Both
+ * sides of every modification are read in one batch, and one that paints what
+ * it painted is nobody touching the drawing. See `sameDrawing`.
+ */
+const TOUCHED =
+  /^:\S+ \S+ (\S+) (\S+) ([AMR])\d*\t(?:.+\t)?icons\/(?:stroke|two-tone|duotone|fill)\/(.+)\.svg$/
+
+readBlobs(
+  log.flatMap((line) => {
+    const [, was, is, how] = TOUCHED.exec(line) ?? []
+    return how === "M" ? [was, is] : []
+  })
 )
 
 /** name -> { added, updated, by: Set<"name\temail"> }. Dates are ISO 8601. */
@@ -555,7 +587,7 @@ const dates = new Map()
 let at = null
 let who = null
 
-for (const line of log.split("\n")) {
+for (const line of log) {
   if (line.startsWith("commit ")) {
     const [date, author, email] = line.slice(7).split("\t")
     at = date.trim()
@@ -564,8 +596,9 @@ for (const line of log.split("\n")) {
     continue
   }
 
-  const path = /^icons\/(?:stroke|two-tone|duotone|fill)\/(.+)\.svg$/.exec(line)?.[1]
+  const [, was, is, how, path] = TOUCHED.exec(line) ?? []
   if (!path || !at) continue
+  if (how === "M" && sameDrawing(blobs.get(was), blobs.get(is))) continue
   const name = canon(path, at)
 
   const entry = dates.get(name)

@@ -9,7 +9,7 @@ export function Mars(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M16 15C16 18.866 12.866 22 9 22C5.134 22 2 18.866 2 15C2 11.134 5.134 8 9 8C12.866 8 16 11.134 16 15Z" fill="currentColor" stroke="none" />
-      <path d="M14.5 3L21 3L21 9.5M13.2426 10.7574L20.8243 3.1757" fill="none" />
+      <path d="M14.5 3L21 3L21 9.5M13.2426 10.7574L20.8243 3.1757" />
     </Icon>
   )
 }

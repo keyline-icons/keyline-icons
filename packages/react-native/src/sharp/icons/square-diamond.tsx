@@ -9,7 +9,7 @@ export type { IconProps }
 export function SquareDiamond(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 3L21 3L21 21L3 21ZM12 7L17 12L12 17L7 12Z" fill="none" />
+      <Path d="M3 3L21 3L21 21L3 21ZM12 7L17 12L12 17L7 12Z" />
     </Icon>
   )
 }

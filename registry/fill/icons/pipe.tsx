@@ -21,7 +21,7 @@ export function Pipe({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 5L12 19" fill="none"/>
+      <path d="M12 5L12 19"/>
     </svg>
   )
 }

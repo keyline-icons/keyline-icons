@@ -21,7 +21,7 @@ export function Frame({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1 6L23 6M1 18L23 18M6 1L6 23M18 1L18 23" fill="none"/>
+      <path d="M1 6L23 6M1 18L23 18M6 1L6 23M18 1L18 23"/>
     </svg>
   )
 }

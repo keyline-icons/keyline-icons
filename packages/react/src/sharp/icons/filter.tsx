@@ -8,7 +8,7 @@ export type { IconProps }
 export function Filter(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L14 11.5001L14 19L10 21L10 11.5001L3 3Z" fill="none" />
+      <path d="M3 3L21 3L14 11.5001L14 19L10 21L10 11.5001L3 3Z" />
     </Icon>
   )
 }

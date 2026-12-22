@@ -22,7 +22,7 @@ export function SquareSlash2({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M4 3L20 3C20.5523 3 21 3.4477 21 4L21 20C21 20.5523 20.5523 21 20 21L4 21C3.4477 21 3 20.5523 3 20L3 4C3 3.4477 3.4477 3 4 3Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M2.7071 21.2929L21.2929 2.7071" fill="none"/>
+      <path d="M2.7071 21.2929L21.2929 2.7071"/>
     </svg>
   )
 }

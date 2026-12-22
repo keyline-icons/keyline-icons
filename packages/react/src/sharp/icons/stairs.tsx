@@ -8,7 +8,7 @@ export type { IconProps }
 export function Stairs(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 21L2 15L8 15L8 9L14 9L14 3L22 3L22 21Z" fill="none" />
+      <path d="M2 21L2 15L8 15L8 9L14 9L14 3L22 3L22 21Z" />
     </Icon>
   )
 }

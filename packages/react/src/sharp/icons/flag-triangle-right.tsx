@@ -8,7 +8,7 @@ export type { IconProps }
 export function FlagTriangleRight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M4 1L4 23M4 4L20 10L4 16" fill="none" />
+      <path d="M4 1L4 23M4 4L20 10L4 16" />
     </Icon>
   )
 }

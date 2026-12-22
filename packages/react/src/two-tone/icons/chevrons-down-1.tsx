@@ -8,7 +8,7 @@ export type { IconProps }
 export function ChevronsDown1(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M7 3L12 8L17 3" fill="none" />
+      <path d="M7 3L12 8L17 3" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function AspectRatio({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 4L22 4L22 20L2 20L2 4ZM13 8L18 8L18 13M6 11L6 16L11 16" fill="none"/>
+      <path d="M2 4L22 4L22 20L2 20L2 4ZM13 8L18 8L18 13M6 11L6 16L11 16"/>
     </svg>
   )
 }

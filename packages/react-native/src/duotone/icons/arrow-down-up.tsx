@@ -9,8 +9,8 @@ export type { IconProps }
 export function ArrowDownUp(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M17 21L17 3M13 7L17 3L21 7" fill="none" strokeOpacity={0.4} />
-      <Path d="M7 3L7 21M11 17L7 21L3 17" fill="none" />
+      <Path d="M17 21L17 3M13 7L17 3L21 7" strokeOpacity={0.4} />
+      <Path d="M7 3L7 21M11 17L7 21L3 17" />
     </Icon>
   )
 }

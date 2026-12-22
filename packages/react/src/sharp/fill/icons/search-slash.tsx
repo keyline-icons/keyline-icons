@@ -9,7 +9,7 @@ export function SearchSlash(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M18 10C18 14.4183 14.4183 18 10 18C5.5817 18 2 14.4183 2 10C2 5.5817 5.5817 2 10 2C14.4183 2 18 5.5817 18 10ZM13.1213 8.2929L11.7071 6.8787L6.8787 11.7071L8.2929 13.1213L13.1213 8.2929Z" fill="currentColor" stroke="none" />
-      <path d="M14.2929 14.2929L21.2929 21.2929" fill="none" />
+      <path d="M14.2929 14.2929L21.2929 21.2929" />
     </Icon>
   )
 }

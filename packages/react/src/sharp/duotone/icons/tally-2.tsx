@@ -8,7 +8,7 @@ export type { IconProps }
 export function Tally2(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M6 4L6 20M10 4L10 20" fill="none" />
+      <path d="M6 4L6 20M10 4L10 20" />
     </Icon>
   )
 }

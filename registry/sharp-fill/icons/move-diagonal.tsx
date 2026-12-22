@@ -21,7 +21,7 @@ export function MoveDiagonal({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M4.1757 19.8243L19.8243 4.1757M13 4L20 4L20 11M11 20L4 20L4 13" fill="none"/>
+      <path d="M4.1757 19.8243L19.8243 4.1757M13 4L20 4L20 11M11 20L4 20L4 13"/>
     </svg>
   )
 }

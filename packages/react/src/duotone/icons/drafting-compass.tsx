@@ -8,8 +8,8 @@ export type { IconProps }
 export function DraftingCompass(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M21 13.9373C18.722 16.5203 15.444 18 12 18C8.556 18 5.278 16.5203 3 13.9373" fill="none" strokeOpacity={0.4} />
-      <path d="M12 2L12 4M11.1984 7.8323L5 22M12.8016 7.8323L19 22" fill="none" />
+      <path d="M21 13.9373C18.722 16.5203 15.444 18 12 18C8.556 18 5.278 16.5203 3 13.9373" strokeOpacity={0.4} />
+      <path d="M12 2L12 4M11.1984 7.8323L5 22M12.8016 7.8323L19 22" />
       <path d="M15 6C15 7.6569 13.6569 9 12 9C10.3431 9 9 7.6569 9 6C9 4.3431 10.3431 3 12 3C13.6569 3 15 4.3431 15 6Z" fill="currentColor" stroke="none" />
     </Icon>
   )

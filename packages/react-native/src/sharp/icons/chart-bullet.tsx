@@ -9,7 +9,7 @@ export type { IconProps }
 export function ChartBullet(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 2L3 21L22 21M7 10L21 10L21 14L7 14ZM16 6L16 18" fill="none" />
+      <Path d="M3 2L3 21L22 21M7 10L21 10L21 14L7 14ZM16 6L16 18" />
     </Icon>
   )
 }

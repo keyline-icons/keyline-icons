@@ -21,7 +21,7 @@ export function TextAlignBottom({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21ZM6 13L18 13M6 17L14 17" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21ZM6 13L18 13M6 17L14 17"/>
     </svg>
   )
 }

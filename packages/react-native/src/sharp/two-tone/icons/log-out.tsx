@@ -9,8 +9,8 @@ export type { IconProps }
 export function LogOut(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M10 4L3 4L3 20L10 20" fill="none" strokeOpacity={0.4} />
-      <Path d="M20.7586 12L9.1093 12M14.8562 6.204L21 12L14.8562 17.796" fill="none" />
+      <Path d="M10 4L3 4L3 20L10 20" strokeOpacity={0.4} />
+      <Path d="M20.7586 12L9.1093 12M14.8562 6.204L21 12L14.8562 17.796" />
     </Icon>
   )
 }

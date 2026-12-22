@@ -9,8 +9,8 @@ export type { IconProps }
 export function ListNested(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M9 4.5L21 4.5M11 12L21 12M13 19.5L21 19.5" fill="none" strokeOpacity={0.4} />
-      <Path d="M3 3L5 4.5L3 6ZM5 10.5L7 12L5 13.5ZM7 18L9 19.5L7 21Z" fill="none" />
+      <Path d="M9 4.5L21 4.5M11 12L21 12M13 19.5L21 19.5" strokeOpacity={0.4} />
+      <Path d="M3 3L5 4.5L3 6ZM5 10.5L7 12L5 13.5ZM7 18L9 19.5L7 21Z" />
     </Icon>
   )
 }

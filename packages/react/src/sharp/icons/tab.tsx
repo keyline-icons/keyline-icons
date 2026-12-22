@@ -8,7 +8,7 @@ export type { IconProps }
 export function Tab(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 3L21 3L21 21L3 21ZM12 3L12 8L21 8" fill="none" />
+      <path d="M3 3L21 3L21 21L3 21ZM12 3L12 8L21 8" />
     </Icon>
   )
 }

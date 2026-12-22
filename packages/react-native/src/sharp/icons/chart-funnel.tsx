@@ -9,7 +9,7 @@ export type { IconProps }
 export function ChartFunnel(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M3 2L3 21L22 21M6 7L22 7M9 12L19 12M12 17L16 17" fill="none" />
+      <Path d="M3 2L3 21L22 21M6 7L22 7M9 12L19 12M12 17L16 17" />
     </Icon>
   )
 }

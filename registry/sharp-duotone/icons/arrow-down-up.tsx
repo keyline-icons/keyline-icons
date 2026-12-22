@@ -21,8 +21,8 @@ export function ArrowDownUp({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M17 22L17 3M12.7071 7.2929L17 3L21.2929 7.2929" fill="none" strokeOpacity="0.4"/>
-      <path d="M7 2L7 21M11.2929 16.7071L7 21L2.7071 16.7071" fill="none"/>
+      <path d="M17 22L17 3M12.7071 7.2929L17 3L21.2929 7.2929" strokeOpacity="0.4"/>
+      <path d="M7 2L7 21M11.2929 16.7071L7 21L2.7071 16.7071"/>
     </svg>
   )
 }

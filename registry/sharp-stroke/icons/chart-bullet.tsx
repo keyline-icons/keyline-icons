@@ -21,7 +21,7 @@ export function ChartBullet({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 2L3 21L22 21M7 10L21 10L21 14L7 14ZM16 6L16 18" fill="none"/>
+      <path d="M3 2L3 21L22 21M7 10L21 10L21 14L7 14ZM16 6L16 18"/>
     </svg>
   )
 }

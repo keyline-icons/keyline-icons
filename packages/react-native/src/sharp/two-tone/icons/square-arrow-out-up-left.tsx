@@ -9,8 +9,8 @@ export type { IconProps }
 export function SquareArrowOutUpLeft(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M14 7L21 7L21 21L7 21L7 14" fill="none" strokeOpacity={0.4} />
-      <Path d="M11.2929 11.2929L3.1464 3.1464M12 3L3 3L3 12" fill="none" />
+      <Path d="M14 7L21 7L21 21L7 21L7 14" strokeOpacity={0.4} />
+      <Path d="M11.2929 11.2929L3.1464 3.1464M12 3L3 3L3 12" />
     </Icon>
   )
 }

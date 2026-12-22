@@ -9,7 +9,7 @@ export function Angle(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
       <path d="M3 21L7.1053 12.1852C10.3544 13.9258 12.3832 17.314 12.3832 21Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
-      <path d="M22 21L3 21L11.6523 2.4222" fill="none" />
+      <path d="M22 21L3 21L11.6523 2.4222" />
     </Icon>
   )
 }

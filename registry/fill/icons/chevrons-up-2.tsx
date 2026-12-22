@@ -21,7 +21,7 @@ export function ChevronsUp2({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M7 21L12 16L17 21M7 14.5L12 9.5L17 14.5" fill="none"/>
+      <path d="M7 21L12 16L17 21M7 14.5L12 9.5L17 14.5"/>
     </svg>
   )
 }

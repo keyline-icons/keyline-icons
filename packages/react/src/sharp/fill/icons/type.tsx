@@ -8,7 +8,7 @@ export type { IconProps }
 export function Type(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M4 7L4 3L20 3L20 7M12 3L12 21M7 21L17 21" fill="none" />
+      <path d="M4 7L4 3L20 3L20 7M12 3L12 21M7 21L17 21" />
     </Icon>
   )
 }

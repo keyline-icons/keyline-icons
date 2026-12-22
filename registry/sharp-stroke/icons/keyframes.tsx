@@ -21,7 +21,7 @@ export function Keyframes({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9.4343 3L15.8685 12L9.4343 21L3 12L9.4343 3ZM14.8048 2.5482L21 12L14.8048 21.4518" fill="none"/>
+      <path d="M9.4343 3L15.8685 12L9.4343 21L3 12L9.4343 3ZM14.8048 2.5482L21 12L14.8048 21.4518"/>
     </svg>
   )
 }

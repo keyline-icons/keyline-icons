@@ -22,8 +22,8 @@ export function ListTodo({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M2 3L8 3C8.5523 3 9 3.4477 9 4L9 10C9 10.5523 8.5523 11 8 11L2 11C1.4477 11 1 10.5523 1 10L1 4C1 3.4477 1.4477 3 2 3Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M11 7L23 7M11 18L23 18" fill="none" strokeOpacity="0.4"/>
-      <path d="M2 4L8 4L8 10L2 10L2 4ZM1.7071 17.7071L4 20L8.2929 15.7071" fill="none"/>
+      <path d="M11 7L23 7M11 18L23 18" strokeOpacity="0.4"/>
+      <path d="M2 4L8 4L8 10L2 10L2 4ZM1.7071 17.7071L4 20L8.2929 15.7071"/>
     </svg>
   )
 }

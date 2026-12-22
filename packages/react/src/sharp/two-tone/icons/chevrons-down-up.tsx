@@ -8,8 +8,8 @@ export type { IconProps }
 export function ChevronsDownUp(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M6.7071 3.7071L12 9L17.2929 3.7071" fill="none" strokeOpacity={0.4} />
-      <path d="M6.7071 20.2929L12 15L17.2929 20.2929" fill="none" />
+      <path d="M6.7071 3.7071L12 9L17.2929 3.7071" strokeOpacity={0.4} />
+      <path d="M6.7071 20.2929L12 15L17.2929 20.2929" />
     </Icon>
   )
 }

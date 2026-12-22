@@ -21,7 +21,7 @@ export function AccentGrave({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M10.7721 8.3162L13.2279 15.6838" fill="none"/>
+      <path d="M10.7721 8.3162L13.2279 15.6838"/>
     </svg>
   )
 }

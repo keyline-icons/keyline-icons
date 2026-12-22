@@ -21,7 +21,7 @@ export function Activity({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M1 12L5 12L8 4L16 20L19 12L23 12" fill="none"/>
+      <path d="M1 12L5 12L8 4L16 20L19 12L23 12"/>
     </svg>
   )
 }

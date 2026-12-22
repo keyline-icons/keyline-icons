@@ -9,8 +9,8 @@ export type { IconProps }
 export function ListIndentDecrease(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M9 12L2 12M5.2929 8.7071L2 12L5.2929 15.2929" fill="none" strokeOpacity={0.4} />
-      <Path d="M11 6L23 6M11 12L23 12M11 18L23 18" fill="none" />
+      <Path d="M9 12L2 12M5.2929 8.7071L2 12L5.2929 15.2929" strokeOpacity={0.4} />
+      <Path d="M11 6L23 6M11 12L23 12M11 18L23 18" />
     </Icon>
   )
 }

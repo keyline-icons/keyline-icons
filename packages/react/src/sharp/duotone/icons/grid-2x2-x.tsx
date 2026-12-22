@@ -8,8 +8,8 @@ export type { IconProps }
 export function Grid2x2X(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 11L20 11L20 2L2 2L2 20L11 20L11 2" fill="none" strokeOpacity={0.4} />
-      <path d="M15.7071 15.7071L22.2929 22.2929M22.2929 15.7071L15.7071 22.2929" fill="none" />
+      <path d="M2 11L20 11L20 2L2 2L2 20L11 20L11 2" strokeOpacity={0.4} />
+      <path d="M15.7071 15.7071L22.2929 22.2929M22.2929 15.7071L15.7071 22.2929" />
     </Icon>
   )
 }

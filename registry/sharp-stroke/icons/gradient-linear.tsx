@@ -21,7 +21,7 @@ export function GradientLinear({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21ZM3 11L11 3M3 17L17 3M7 21L21 7" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21ZM3 11L11 3M3 17L17 3M7 21L21 7"/>
     </svg>
   )
 }

@@ -21,7 +21,7 @@ export function DiceD8({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M12 2.0023L21 6.7872L21 17.2128L12 21.9977L3 17.2128L3 6.7872ZM12 2L3.3978 16.9846L20.6022 16.9846Z" fill="none"/>
+      <path d="M12 2.0023L21 6.7872L21 17.2128L12 21.9977L3 17.2128L3 6.7872ZM12 2L3.3978 16.9846L20.6022 16.9846Z"/>
     </svg>
   )
 }

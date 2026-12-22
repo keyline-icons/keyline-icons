@@ -8,8 +8,8 @@ export type { IconProps }
 export function ScanZap(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15" fill="none" strokeOpacity={0.4} />
-      <path d="M13.7929 7.7071L9 12.5L15 12.5L10.2071 17.2929" fill="none" />
+      <path d="M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15" strokeOpacity={0.4} />
+      <path d="M13.7929 7.7071L9 12.5L15 12.5L10.2071 17.2929" />
     </Icon>
   )
 }

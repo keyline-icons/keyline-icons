@@ -21,7 +21,7 @@ export function SwissFranc({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M18 2L9 2L9 22M9 11L16 11M6 16L14 16" fill="none"/>
+      <path d="M18 2L9 2L9 22M9 11L16 11M6 16L14 16"/>
     </svg>
   )
 }

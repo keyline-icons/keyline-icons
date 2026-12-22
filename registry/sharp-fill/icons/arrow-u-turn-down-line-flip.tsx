@@ -21,7 +21,7 @@ export function ArrowUTurnDownLineFlip({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M19 15L19 12C19 9.2386 16.7614 7 14 7C11.2386 7 9 9.2386 9 12L9 20.6247M4.7809 15.7261L9 21L13.3002 15.6247M3 3L21 3" fill="none"/>
+      <path d="M19 15L19 12C19 9.2386 16.7614 7 14 7C11.2386 7 9 9.2386 9 12L9 20.6247M4.7809 15.7261L9 21L13.3002 15.6247M3 3L21 3"/>
     </svg>
   )
 }

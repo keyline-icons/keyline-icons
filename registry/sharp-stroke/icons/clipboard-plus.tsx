@@ -21,7 +21,7 @@ export function ClipboardPlus({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M7 4L4 4L4 22L20 22L20 4L17 4M7 2L17 2L17 7L7 7L7 2ZM12 11L12 19M8 15L16 15" fill="none"/>
+      <path d="M7 4L4 4L4 22L20 22L20 4L17 4M7 2L17 2L17 7L7 7L7 2ZM12 11L12 19M8 15L16 15"/>
     </svg>
   )
 }

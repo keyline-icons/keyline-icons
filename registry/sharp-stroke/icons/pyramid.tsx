@@ -21,7 +21,7 @@ export function Pyramid({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 16.8691L12 2L22 16.8691L12 22ZM12 2L12 22" fill="none"/>
+      <path d="M2 16.8691L12 2L22 16.8691L12 22ZM12 2L12 22"/>
     </svg>
   )
 }

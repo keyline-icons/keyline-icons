@@ -9,7 +9,7 @@ export type { IconProps }
 export function ArrowBigDownDash(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 22L20 14L16 14L16 6L8 6L8 14L4 14ZM7 2L17 2" fill="none" />
+      <Path d="M12 22L20 14L16 14L16 6L8 6L8 14L4 14ZM7 2L17 2" />
     </Icon>
   )
 }

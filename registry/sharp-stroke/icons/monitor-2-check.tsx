@@ -21,7 +21,7 @@ export function Monitor2Check({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15.7071 5.7071L18 8L22.2929 3.7071" fill="none"/>
+      <path d="M13 3L2 3L2 17L22 17L22 12M12 17L12 21M7 21L17 21M15.7071 5.7071L18 8L22.2929 3.7071"/>
     </svg>
   )
 }

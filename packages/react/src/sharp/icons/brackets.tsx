@@ -8,7 +8,7 @@ export type { IconProps }
 export function Brackets(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M9 2L4 2L4 22L9 22M15 2L20 2L20 22L15 22" fill="none" />
+      <path d="M9 2L4 2L4 22L9 22M15 2L20 2L20 22L15 22" />
     </Icon>
   )
 }

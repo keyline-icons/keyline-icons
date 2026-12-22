@@ -9,7 +9,7 @@ export type { IconProps }
 export function TextQuote(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M3 5H16M3 12V19M7 12H21M7 19H21" fill="none" />
+      <Path d="M3 5H16M3 12V19M7 12H21M7 19H21" />
     </Icon>
   )
 }

@@ -21,7 +21,7 @@ export function ListIndentDecrease({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M8 12L2 12M5 9L2 12L5 15M12 6L22 6M12 12L22 12M12 18L22 18" fill="none"/>
+      <path d="M8 12L2 12M5 9L2 12L5 15M12 6L22 6M12 12L22 12M12 18L22 18"/>
     </svg>
   )
 }

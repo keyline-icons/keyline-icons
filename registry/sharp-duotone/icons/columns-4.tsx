@@ -22,7 +22,7 @@ export function Columns4({ size = 24, ...props }: IconProps) {
       {...props}
     >
       <path d="M3 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2Z" fill="currentColor" fillOpacity="0.4" stroke="none"/>
-      <path d="M7.5 4L7.5 20M12 4L12 20M16.5 4L16.5 20" fill="none"/>
+      <path d="M7.5 4L7.5 20M12 4L12 20M16.5 4L16.5 20"/>
     </svg>
   )
 }

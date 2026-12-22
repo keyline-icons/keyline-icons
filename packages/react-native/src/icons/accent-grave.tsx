@@ -9,7 +9,7 @@ export type { IconProps }
 export function AccentGrave(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M11 9L13 15" fill="none" />
+      <Path d="M11 9L13 15" />
     </Icon>
   )
 }

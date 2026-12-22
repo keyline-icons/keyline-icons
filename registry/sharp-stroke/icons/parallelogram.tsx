@@ -21,7 +21,7 @@ export function Parallelogram({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M5.921 4L21.999 4L18.079 20L2.001 20Z" fill="none"/>
+      <path d="M5.921 4L21.999 4L18.079 20L2.001 20Z"/>
     </svg>
   )
 }

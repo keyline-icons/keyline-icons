@@ -8,7 +8,7 @@ export type { IconProps }
 export function PlayPause(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <path d="M2 6L12 12L2 18L2 6ZM17 5L17 19M22 5L22 19" fill="none" />
+      <path d="M2 6L12 12L2 18L2 6ZM17 5L17 19M22 5L22 19" />
     </Icon>
   )
 }

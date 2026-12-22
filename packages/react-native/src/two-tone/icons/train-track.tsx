@@ -9,7 +9,7 @@ export type { IconProps }
 export function TrainTrack(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <Path d="M9 3L3 21M15 3L21 21M6 6L18 6M4 12L20 12M2 18L22 18" fill="none" />
+      <Path d="M9 3L3 21M15 3L21 21M6 6L18 6M4 12L20 12M2 18L22 18" />
     </Icon>
   )
 }

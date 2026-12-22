@@ -21,7 +21,7 @@ export function MessageSquareOff({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M17 17L7 17L3 21L3 3M7.6569 3L21 3L21 16.3431M1.7071 1.7071L22.2929 22.2929" fill="none"/>
+      <path d="M17 17L7 17L3 21L3 3M7.6569 3L21 3L21 16.3431M1.7071 1.7071L22.2929 22.2929"/>
     </svg>
   )
 }

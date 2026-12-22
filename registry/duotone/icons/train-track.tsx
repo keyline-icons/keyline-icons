@@ -21,7 +21,7 @@ export function TrainTrack({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M9 3L3 21M15 3L21 21M6 6L18 6M4 12L20 12M2 18L22 18" fill="none"/>
+      <path d="M9 3L3 21M15 3L21 21M6 6L18 6M4 12L20 12M2 18L22 18"/>
     </svg>
   )
 }

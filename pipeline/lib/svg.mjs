@@ -143,6 +143,13 @@ function emitShape(shape, strokeWidth, rootStroked, linecap = 'round') {
 
   // Attributes carried by the root are redundant on children.
   else if (keep.stroke === 'currentColor') delete keep.stroke;
+  // `fill="none"` is redundant too, and it takes something away. A colour set
+  // on the root is meant to reach the drawing, which is how
+  // `<Star fill="currentColor" />` makes a solid star, and a path that says no
+  // for itself never hears it. A Figma export never carries one. The tools that
+  // write `raw/` do, so star, heart and 763 others stopped filling as each was
+  // redrawn, star itself in 3.2.0.
+  if (keep.fill?.toLowerCase() === 'none') delete keep.fill;
   if (keep['stroke-width'] === String(strokeWidth)) delete keep['stroke-width'];
   if (keep['stroke-linecap'] === linecap) delete keep['stroke-linecap'];
   if (keep['stroke-linejoin'] === 'round') delete keep['stroke-linejoin'];

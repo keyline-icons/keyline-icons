@@ -21,7 +21,7 @@ export function ArrowRightLeft4({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 8L21 8L17 4M21 16L3 16L7 20" fill="none"/>
+      <path d="M3 8L21 8L17 4M21 16L3 16L7 20"/>
     </svg>
   )
 }

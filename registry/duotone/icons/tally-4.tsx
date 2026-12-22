@@ -21,7 +21,7 @@ export function Tally4({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M6 5L6 19M10 5L10 19M14 5L14 19M18 5L18 19" fill="none"/>
+      <path d="M6 5L6 19M10 5L10 19M14 5L14 19M18 5L18 19"/>
     </svg>
   )
 }

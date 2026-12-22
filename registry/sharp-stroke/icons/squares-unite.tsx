@@ -21,7 +21,7 @@ export function SquaresUnite({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L15 3L15 9L21 9L21 21L9 21L9 15L3 15Z" fill="none"/>
+      <path d="M3 3L15 3L15 9L21 9L21 21L9 21L9 15L3 15Z"/>
     </svg>
   )
 }

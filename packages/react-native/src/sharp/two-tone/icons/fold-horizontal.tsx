@@ -9,8 +9,8 @@ export type { IconProps }
 export function FoldHorizontal(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M12 4L12 20" fill="none" strokeOpacity={0.4} />
-      <Path d="M1 12L8 12M4.7071 8.7071L8 12L4.7071 15.2929M23 12L16 12M19.2929 8.7071L16 12L19.2929 15.2929" fill="none" />
+      <Path d="M12 4L12 20" strokeOpacity={0.4} />
+      <Path d="M1 12L8 12M4.7071 8.7071L8 12L4.7071 15.2929M23 12L16 12M19.2929 8.7071L16 12L19.2929 15.2929" />
     </Icon>
   )
 }

@@ -8,7 +8,7 @@ export type { IconProps }
 export function MoveHorizontal(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M3 12L21 12M17 8L21 12L17 16M7 8L3 12L7 16" fill="none" />
+      <path d="M3 12L21 12M17 8L21 12L17 16M7 8L3 12L7 16" />
     </Icon>
   )
 }

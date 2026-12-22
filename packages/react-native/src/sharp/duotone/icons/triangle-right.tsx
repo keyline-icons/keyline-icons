@@ -9,7 +9,7 @@ export type { IconProps }
 export function TriangleRight(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...props}>
-      <Path d="M21 3L21 21L3 21Z" fill="none" />
+      <Path d="M21 3L21 21L3 21Z" />
     </Icon>
   )
 }

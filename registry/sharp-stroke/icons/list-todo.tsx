@@ -21,7 +21,7 @@ export function ListTodo({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M2 4L8 4L8 10L2 10L2 4ZM1.7071 17.7071L4 20L8.2929 15.7071M11 7L23 7M11 18L23 18" fill="none"/>
+      <path d="M2 4L8 4L8 10L2 10L2 4ZM1.7071 17.7071L4 20L8.2929 15.7071M11 7L23 7M11 18L23 18"/>
     </svg>
   )
 }

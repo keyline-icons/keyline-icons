@@ -21,7 +21,7 @@ export function BanSquare({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 3L21 21" fill="none"/>
+      <path d="M3 3L21 3L21 21L3 21L3 3ZM3 3L21 21"/>
     </svg>
   )
 }
