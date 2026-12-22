@@ -27,6 +27,7 @@ export function IconLibrary({
   initialQuery = "",
   initialStyle,
   initialShape,
+  initialCategory,
   initialIcon,
   initialPage,
 }: {
@@ -51,6 +52,8 @@ export function IconLibrary({
   initialStyle?: Style
   /** Seeded from `?shape=`, so a link can open on one container form. */
   initialShape?: Container
+  /** Seeded from `?category=`, so a link can open on one shelf of the rail. */
+  initialCategory?: string
   /** Seeded from `?icon=`, so a link can open with the dock on one drawing. */
   initialIcon?: string
   /** Seeded from `?page=`, so each page of the grid has its own address. */
@@ -118,6 +121,7 @@ export function IconLibrary({
           initialSettings={initialSettings}
           initialStyle={initialStyle}
           initialShape={initialShape}
+          initialCategory={initialCategory}
           initialIcon={initialIcon}
           initialPage={initialPage}
           query={query}

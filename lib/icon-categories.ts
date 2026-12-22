@@ -124,8 +124,11 @@ export type CategoryPage = {
   blurb: string
 }
 
-/** `Food & Drink` to `food-and-drink`. */
-const slugOf = (label: string) =>
+/**
+ * `Food & Drink` to `food-and-drink`: what a shelf is called in an address, at
+ * `/categories/<slug>` and in the grid's own `?category=<slug>`.
+ */
+export const categorySlug = (label: string) =>
   label
     .toLowerCase()
     .replace(/\s*&\s*/g, "-and-")
@@ -146,7 +149,7 @@ export const CATEGORY_PAGES: readonly CategoryPage[] = CATEGORIES.filter(
     const phrase = PHRASES[category.label] ?? category.label.toLowerCase()
     return {
       label: category.label,
-      slug: slugOf(category.label),
+      slug: categorySlug(category.label),
       phrase,
       heading: `${capitalised(phrase)} icons`,
       use: USES[category.label as keyof typeof USES],
@@ -164,6 +167,14 @@ export const categoryBySlug = (slug: string) =>
 /** The page a shelf label links to, or `undefined` for Other and the review shelf. */
 export const categoryPageOf = (label: string) =>
   CATEGORY_PAGES.find((page) => page.label === label)
+
+/**
+ * The shelf `?category=` names, or `undefined` for a word that is not one. Read
+ * off `CATEGORIES` rather than the pages, so the review shelf survives a
+ * refresh of the grid while it is open.
+ */
+export const categoryLabelBySlug = (slug: unknown) =>
+  CATEGORIES.find((category) => categorySlug(category.label) === slug)?.label
 
 const CONTAINER_ORDER = { regular: 0, circle: 1, square: 2 } as const
 

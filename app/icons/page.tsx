@@ -11,7 +11,7 @@ import {
 import { CONTAINERS, type BrowserIcon, type GridIcon } from "@/components/glyph"
 import { isNewSince, loadIcons, STYLES } from "@/lib/icons"
 import { CORNERS, type Corners } from "@/components/glyph"
-import { CATEGORIES_PATH } from "@/lib/icon-categories"
+import { CATEGORIES_PATH, categoryLabelBySlug } from "@/lib/icon-categories"
 import { DOCK_SAMPLES, gridPageCount } from "@/lib/icon-pages"
 import { iconsOnScreen } from "@/lib/icon-search"
 import { styleHref, treatmentHref } from "@/lib/icon-treatments"
@@ -70,6 +70,7 @@ export async function generateMetadata({
   searchParams: Promise<{
     page?: string | string[]
     sort?: string | string[]
+    category?: string | string[]
   }>
 }): Promise<Metadata> {
   const total = (await loadIcons()).length
@@ -79,12 +80,16 @@ export async function generateMetadata({
     newest holds different drawings from `/icons?page=3`, so it takes the bare
     canonical every other query form does rather than claiming to be a copy of
     a page it is not. The cookie is not read here: a crawler sends none, so the
-    order it is served is always name order.
+    order it is served is always name order. Page 2 of one category is the same
+    case: other drawings under the same number.
   */
   const sorted = SORTS.some(
     (known) => known === params.sort && known !== SETTINGS_DEFAULTS.sort
   )
-  const page = sorted ? undefined : pageOf(params.page, total)
+  const page =
+    sorted || categoryLabelBySlug(params.category)
+      ? undefined
+      : pageOf(params.page, total)
 
   /*
     Pages 2 and on are their own pages, with their own canonical, and not
@@ -167,6 +172,7 @@ export default async function Page({
     search?: string | string[]
     style?: string | string[]
     shape?: string | string[]
+    category?: string | string[]
     corners?: string | string[]
     sort?: string | string[]
     page?: string | string[]
@@ -224,13 +230,17 @@ export default async function Page({
    * section's three cards are what needed that one: a panel about
    * `square-check` goes to the square shelf, not to that one drawing's page.
    *
-   * Both are validated against their own list rather than cast. The values
+   * `?category=food-and-drink` does it for the rail, under the name the shelf's
+   * own page has. The pager made it necessary: page 2 of Arrows was written to
+   * the address as `?page=2`, so a refresh opened page 2 of the whole set.
+   *
+   * All three are validated against their own list rather than cast. The values
    * reach `useState`, so an unknown string would put the grid in a state no
    * control can name and no icon matches: a blank library with every filter
    * looking untouched.
    */
   const params = await searchParams
-  const { icon, search, style, shape, corners, sort, page } = params
+  const { icon, search, style, shape, category, corners, sort, page } = params
   const named = typeof icon === "string" ? icon.trim().slice(0, 64) : ""
   const initialIcon = icons.some((known) => known.name === named)
     ? named
@@ -244,6 +254,7 @@ export default async function Page({
         ? ""
         : named
   const initialShape = CONTAINERS.find((known) => known === shape)
+  const initialCategory = categoryLabelBySlug(category)
 
   /*
    * `?icon-style=` and `?icon-corners=` are how the preview panel used to say
@@ -262,7 +273,7 @@ export default async function Page({
   const initialStyle = panelStyle ?? STYLES.find((known) => known === style)
 
   /*
-   * `?corners=sharp` arrives as a seed like the three above, and lands one
+   * `?corners=sharp` arrives as a seed like the four above, and lands one
    * level down from them: the treatment is a persisted setting rather than
    * component state, so it seeds by overriding the cookie for this render
    * instead of by a prop.
@@ -306,7 +317,7 @@ export default async function Page({
    * request. The rest is now a static file the browser fetches right after load
    * (`lib/icon-treatments.ts`, `hooks/use-treatments.ts`), once for all pages.
    *
-   * The 120 are the ones this address shows, `?page=` and `?search=` included,
+   * The 120 are the ones this address shows, whatever it is narrowed by,
    * so every page of the grid still has its real tiles and links in the HTML.
    * The open icon comes too, in the grid's treatment, which is the only one
    * the panel shows now.
@@ -318,6 +329,7 @@ export default async function Page({
       query: initialQuery,
       style: shownStyle,
       shape: initialShape ?? "all",
+      category: initialCategory ?? "all",
       corners: initialSettings.corners,
       sort: initialSettings.sort,
       page: pageOf(page, icons.length) ?? 1,
@@ -376,6 +388,7 @@ export default async function Page({
           initialQuery={initialQuery}
           initialStyle={initialStyle}
           initialShape={initialShape}
+          initialCategory={initialCategory}
           initialIcon={initialIcon}
           initialPage={pageOf(page, icons.length)}
         />

@@ -8,7 +8,7 @@ import {
 } from "@/components/glyph"
 import type { Sort } from "@/lib/browser-settings"
 import { GRID_PAGE_SIZE } from "@/lib/icon-pages"
-import { aliasesFor, iconNamedElsewhere } from "@/lib/icon-taxonomy"
+import { aliasesFor, categoryOf, iconNamedElsewhere } from "@/lib/icon-taxonomy"
 
 /*
   How the grid finds and orders drawings, in a module both halves can import.
@@ -291,8 +291,7 @@ const gridOrder = (query: string, sort: Sort) =>
  * carry those and nothing else.
  *
  * The same steps as the grid's `matches`, `shown`, `ordered` and `paged`, in
- * that order. The category is left out because no address can name one: it
- * always starts on all of them.
+ * that order.
  */
 export function iconsOnScreen(
   icons: BrowserIcon[],
@@ -300,17 +299,20 @@ export function iconsOnScreen(
     query: string
     style: Style
     shape: Container | "all"
+    /** A shelf's label, or `"all"`. */
+    category: string
     corners: Corners
     sort: Sort
     page: number
   }
 ) {
-  const { query, style, shape, corners, sort, page } = view
+  const { query, style, shape, category, corners, sort, page } = view
   const words = terms(query)
   const ordered = icons
     .filter(
       (icon) =>
         artOf(icon, style, corners) &&
+        (category === "all" || categoryOf(icon.base) === category) &&
         answersQuery(icon, query, words) &&
         (shape === "all" || icon.container === shape)
     )

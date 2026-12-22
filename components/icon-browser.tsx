@@ -106,7 +106,7 @@ import {
   OTHER_CATEGORY,
 } from "@/lib/icon-taxonomy"
 import { Segmented, SegmentedItem } from "@/components/segmented"
-import { CATEGORIES_PATH } from "@/lib/icon-categories"
+import { CATEGORIES_PATH, categorySlug } from "@/lib/icon-categories"
 import {
   Tooltip,
   TooltipContent,
@@ -314,6 +314,7 @@ export function IconBrowser({
   initialSettings,
   initialStyle = "stroke",
   initialShape = "all",
+  initialCategory = "all",
   initialIcon,
   initialPage = 1,
   query,
@@ -325,17 +326,19 @@ export function IconBrowser({
   initialSettings: BrowserSettings
   /**
    * Seeded from `?style=`, so a link can arrive at the grid already showing one
-   * weight. Same shape as the search seed: it starts the state and nothing
-   * writes back to the URL afterwards.
+   * weight. Same shape as the search seed: it starts the state, and the
+   * address follows the state from there.
    */
   initialStyle?: Style
   /** Seeded from `?shape=`, on the same terms as the style above. */
   initialShape?: ShapeFilter
+  /** Seeded from `?category=`, as the shelf's label. */
+  initialCategory?: string
   /**
    * Seeded from `?icon=`, so a link opens with the dock already on one drawing.
    *
-   * Unlike the three seeds above, this one is also *written*: see the effect
-   * that keeps the address on the icon being looked at. It is validated on the
+   * Written back as well as read, like the seeds above: see the effect that
+   * keeps the address on the icon being looked at. It is validated on the
    * server against the set, so an unknown name arrives here as `undefined`
    * rather than opening a panel with nothing in it.
    */
@@ -361,11 +364,11 @@ export function IconBrowser({
     looks like a missing one.
 
     The exception is a link that asks for a narrowing on purpose: `?search=`
-    seeds the search, `?style=` the weight, `?shape=` the container and `?icon=`
-    the open dock. All four arrive as props from the server rather than being
-    read here, so the first paint is already what was asked for, and all four
-    are written back as you use the page, so the link exists to be made. A bare
-    URL still opens the whole set.
+    seeds the search, `?style=` the weight, `?shape=` the container,
+    `?category=` the shelf and `?icon=` the open dock. All five arrive as props
+    from the server rather than being read here, so the first paint is already
+    what was asked for, and all five are written back as you use the page, so
+    the link exists to be made. A bare URL still opens the whole set.
   */
   const [settings, update] = useBrowserSettings(initialSettings)
   const { size, stroke, color, showNames, columns, corners, sort } = settings
@@ -379,7 +382,7 @@ export function IconBrowser({
     update({ corners: next })
   )
 
-  const [category, setCategory] = React.useState("all")
+  const [category, setCategory] = React.useState(initialCategory)
   const [style, setStyle] = React.useState<Style>(initialStyle)
   const [shape, setShape] = React.useState<ShapeFilter>(initialShape)
   const [browseOpen, setBrowseOpen] = React.useState(false)
@@ -387,7 +390,7 @@ export function IconBrowser({
   // Starts on the seeded narrowing, or the first render would read it as a
   // change and put `?page=` back to 1 before anything had changed.
   const [lastPageSignature, setLastPageSignature] = React.useState(() =>
-    pageSignatureOf(query, initialShape, "all", sort)
+    pageSignatureOf(query, initialShape, initialCategory, sort)
   )
   const gridRef = React.useRef<HTMLDivElement>(null)
   /** The whole browser: rail, filter row and grid, for the category scroll. */
@@ -1018,6 +1021,23 @@ export function IconBrowser({
   }, [category, scrollToBrowserTop])
 
   /*
+    A link or a refresh can open on a shelf far down the rail, and a short grid
+    with no row marked in sight reads as a library with most of it missing. So
+    a row past the fold is brought up to three rows from the rail's top.
+    Scrolled by hand, because `scrollIntoView` would take the page along.
+  */
+  React.useEffect(() => {
+    if (initialCategory === "all") return
+    const row = sectionRef.current?.querySelector("aside [aria-pressed=true]")
+    const rail = row?.closest(".edge-fade")
+    if (!row || !rail) return
+    const at = row.getBoundingClientRect()
+    const box = rail.getBoundingClientRect()
+    if (at.bottom <= Math.min(box.bottom, window.innerHeight)) return
+    rail.scrollTop += at.top - box.top - 3 * at.height
+  }, [initialCategory])
+
+  /*
     A drawer pick's scroll can strand: resizing past `lg` mid-close unmounts
     the popup, and a close whose popup is already gone never reaches
     `onOpenChangeComplete`. The flag would then fire on some later drawer
@@ -1029,7 +1049,8 @@ export function IconBrowser({
 
   /**
    * The address follows what is on screen: the query, the drawing the dock is
-   * showing, the three axes the filter row sets and the page of the grid.
+   * showing, the shelf, the three axes the filter row sets and the page of the
+   * grid.
    *
    * Every one of these was already a seed a link could carry *in*. This is the
    * other direction, and it is the whole point: what you narrowed to and what
@@ -1068,6 +1089,8 @@ export function IconBrowser({
    * fifth of a second is an address that can be copied wrong.
    */
   const openIcon = preview.closing ? null : preview.name
+  /** What the tab counts: the list on screen, or the set when it is empty. */
+  const listed = shown.length || icons.length
 
   /*
     The grid's half of the address: what it is narrowed by and which page of it
@@ -1080,12 +1103,13 @@ export function IconBrowser({
       carry(params, "search", query, "")
       carry(params, "style", style, "stroke")
       carry(params, "shape", shape, "all")
+      carry(params, "category", categorySlug(category), "all")
       carry(params, "corners", corners, SETTINGS_DEFAULTS.corners)
       carry(params, "sort", sort, SETTINGS_DEFAULTS.sort)
       carry(params, "page", String(pageNumber), "1")
       return params
     },
-    [query, style, shape, corners, sort]
+    [query, style, shape, category, corners, sort]
   )
 
   const pageHref = (pageNumber: number) => {
@@ -1122,15 +1146,18 @@ export function IconBrowser({
 
       // The server titles pages 2 and on "…, page 3 of 9 · Keyline Icons".
       // A page turned in place never reaches the server, so the tab would go
-      // on naming the page the visit arrived on.
-      document.title = document.title.replace(
-        /(, page \d+ of \d+)? · /,
-        currentPage > 1 ? `, page ${currentPage} of ${pageCount} · ` : " · "
-      )
+      // on naming the page the visit arrived on. The count follows the list
+      // too, or page 2 of Arrows reads "2,702 free icons, page 2 of 2".
+      document.title = document.title
+        .replace(/[\d,]+(?= free icons)/, listed.toLocaleString("en-US"))
+        .replace(
+          /(, page \d+ of \d+)? · /,
+          currentPage > 1 ? `, page ${currentPage} of ${pageCount} · ` : " · "
+        )
     }, 250)
 
     return () => window.clearTimeout(timer)
-  }, [carryView, currentPage, pageCount, openIcon])
+  }, [carryView, currentPage, pageCount, openIcon, listed])
 
   /**
    * The category list: the sidebar on a wide screen, the head of the drawer on
