@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 
 import { CategoryCard, CategoryLinks } from "@/components/category-links"
 import { CodeBlock } from "@/components/code-block"
+import { HoverLink } from "@/components/hover-link"
 import { LiveScene } from "@/components/scenes"
 import {
   ICON_LINK_GRID,
@@ -124,12 +125,12 @@ function StyleName({ page, current }: { page: StylePage; current: StylePage }) {
   return page.slug === current.slug ? (
     <span className="whitespace-nowrap text-foreground">{name}</span>
   ) : (
-    <Link
+    <HoverLink
       href={styleHref(page)}
       className="whitespace-nowrap text-foreground underline underline-offset-2"
     >
       {name}
-    </Link>
+    </HoverLink>
   )
 }
 

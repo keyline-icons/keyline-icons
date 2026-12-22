@@ -9,6 +9,7 @@ import type { Corners, Style } from "@/components/glyph"
 import { CopyName } from "@/components/copy-name"
 import { DesignFileLinks } from "@/components/design-file-links"
 import { FaqSection } from "@/components/faq"
+import { HoverLink } from "@/components/hover-link"
 import { IconDetail } from "@/components/icon-detail"
 import {
   ICON_LINK_GRID,
@@ -211,12 +212,12 @@ function StyleTile({
   if (!page) return <li className={tile}>{body}</li>
   return (
     <li>
-      <Link
+      <HoverLink
         href={styleHref(page)}
         className={cn(tile, "group transition-colors hover:bg-muted-hover")}
       >
         {body}
-      </Link>
+      </HoverLink>
     </li>
   )
 }
@@ -317,7 +318,9 @@ export default async function Page({
             {shelf && (
               <>
                 <BreadcrumbItem>
-                  <BreadcrumbLink render={<Link href={categoryHref(shelf)} />}>
+                  <BreadcrumbLink
+                    render={<HoverLink href={categoryHref(shelf)} />}
+                  >
                     {shelf.label}
                   </BreadcrumbLink>
                 </BreadcrumbItem>
@@ -407,12 +410,12 @@ export default async function Page({
                   rest of its kind. Other has no page, so it stays a label.
                 */}
                 {shelf ? (
-                  <Link
+                  <HoverLink
                     href={categoryHref(shelf)}
                     className="underline underline-offset-2 transition-colors hover:text-muted-foreground"
                   >
                     {category}
-                  </Link>
+                  </HoverLink>
                 ) : (
                   category
                 )}
@@ -615,7 +618,8 @@ export default async function Page({
           */}
           <FaqSection items={faq} className="border-t pt-12">
             Questions about the whole set are answered on{" "}
-            <Link href="/">the home page</Link>, and the install guide covers{" "}
+            <HoverLink href="/">the home page</HoverLink>, and the install guide
+            covers{" "}
             <Link href="/install">
               installing the set in a shadcn/ui project
             </Link>

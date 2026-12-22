@@ -23,6 +23,7 @@ import {
 import { BlogImage } from "@/components/blog-image"
 import { CodeBlock } from "@/components/code-block"
 import { Glyph } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { ArrowRight } from "@/components/icons"
 import { prose } from "@/components/prose"
 
@@ -109,7 +110,7 @@ const FIGURE_STROKE = 1.5
 function Tile({ icon }: { icon: Icon }) {
   return (
     <li>
-      <Link
+      <HoverLink
         href={iconHref(icon.name)}
         className="flex flex-col items-center gap-2.5 rounded-lg bg-muted px-3 py-4 transition-colors hover:bg-accent"
       >
@@ -131,7 +132,7 @@ function Tile({ icon }: { icon: Icon }) {
         <span className="w-full text-center text-[11px] leading-tight break-words text-muted-foreground">
           {icon.name}
         </span>
-      </Link>
+      </HoverLink>
     </li>
   )
 }
@@ -253,7 +254,7 @@ function StylesFigure({ icons, caption }: { icons: Icon[]; caption: string }) {
                 </th>
                 {icons.map((icon) => (
                   <td key={icon.name} className="align-middle">
-                    <Link
+                    <HoverLink
                       href={iconHref(icon.name)}
                       aria-label={`${icon.name}, ${style}`}
                       className="block text-foreground"
@@ -264,7 +265,7 @@ function StylesFigure({ icons, caption }: { icons: Icon[]; caption: string }) {
                         stroke={FIGURE_STROKE}
                         className="size-6 sm:size-9"
                       />
-                    </Link>
+                    </HoverLink>
                   </td>
                 ))}
               </tr>

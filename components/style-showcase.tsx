@@ -1,7 +1,6 @@
 "use client"
 
 import * as React from "react"
-import Link from "next/link"
 
 import {
   CORNERS,
@@ -11,6 +10,7 @@ import {
   type Corners,
   type Style,
 } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { Segmented, SegmentedItem } from "@/components/segmented"
 import {
   STYLE_BLURBS,
@@ -203,7 +203,7 @@ function Card({
       sentence about how the style is derived, which is a long thing to announce
       and a poor description of where it goes.
     */
-    <Link
+    <HoverLink
       href={
         corners === "sharp"
           ? `/icons?style=${style}&corners=sharp`
@@ -240,7 +240,7 @@ function Card({
       <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
         {STYLE_BLURBS[style]}
       </p>
-    </Link>
+    </HoverLink>
   )
 }
 

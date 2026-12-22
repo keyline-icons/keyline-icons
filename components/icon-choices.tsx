@@ -1,6 +1,5 @@
-import Link from "next/link"
-
 import { Glyph } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { namesIn, type IconChoice } from "@/lib/icon-choices"
 import { iconHref, stylesOf } from "@/lib/icon-pages"
 import type { Icon } from "@/lib/icons"
@@ -9,7 +8,7 @@ import { cn } from "@/lib/utils"
 /** An icon in its tile with its name beside it, linked to its page. */
 function Named({ icon, quiet }: { icon: Icon; quiet?: boolean }) {
   return (
-    <Link
+    <HoverLink
       href={iconHref(icon.name)}
       className={cn(
         "group flex min-w-0 items-center gap-3 transition-colors",
@@ -36,7 +35,7 @@ function Named({ icon, quiet }: { icon: Icon; quiet?: boolean }) {
       >
         {icon.name}
       </span>
-    </Link>
+    </HoverLink>
   )
 }
 

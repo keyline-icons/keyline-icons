@@ -1,7 +1,6 @@
-import Link from "next/link"
-
 import { CATEGORY_ICONS } from "@/components/category-icons"
 import { Glyph, type Style } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { ArrowRight } from "@/components/icons"
 import { ScenePreview, hasScene } from "@/components/scenes"
 import {
@@ -42,9 +41,8 @@ export function CategoryCard({
   style?: Style
 }) {
   return (
-    <Link
+    <HoverLink
       href={categoryHref(category)}
-      prefetch={false}
       className="group block [contain-intrinsic-size:auto_18rem] [content-visibility:auto]"
     >
       {hasScene(category) ? (
@@ -74,7 +72,7 @@ export function CategoryCard({
       <span className="mt-0.5 block text-sm text-muted-foreground max-sm:hidden">
         {category.use.charAt(0).toUpperCase() + category.use.slice(1)}
       </span>
-    </Link>
+    </HoverLink>
   )
 }
 
@@ -105,11 +103,7 @@ export function CategoryLinks({
         const Sign = CATEGORY_ICONS[category.label]
         return (
           <li key={category.slug}>
-            <Link
-              href={categoryHref(category)}
-              prefetch={false}
-              className={row}
-            >
+            <HoverLink href={categoryHref(category)} className={row}>
               {category.sample ? (
                 <Glyph
                   art={artIn(category.sample, style)}
@@ -121,16 +115,16 @@ export function CategoryLinks({
                 Sign && <Sign className="size-4 shrink-0" />
               )}
               <span className="truncate">{category.label}</span>
-            </Link>
+            </HoverLink>
           </li>
         )
       })}
       {hub && (
         <li>
-          <Link href={CATEGORIES_PATH} className={row}>
+          <HoverLink href={CATEGORIES_PATH} className={row}>
             <span className="flex-1 truncate font-medium">All categories</span>
             <ArrowRight className="size-4 shrink-0" />
-          </Link>
+          </HoverLink>
         </li>
       )}
     </ul>

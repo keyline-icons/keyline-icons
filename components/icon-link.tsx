@@ -1,6 +1,5 @@
-import Link from "next/link"
-
 import { Glyph, type Style } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { iconHref, iconSvgHref, stylesOf } from "@/lib/icon-pages"
 import type { Icon } from "@/lib/icons"
 import { cn } from "@/lib/utils"
@@ -25,7 +24,9 @@ export const ICON_LINK_GRID =
  * A real `<a href>`, not a tile that opens something: these are the internal
  * link graph of every page that draws them. The icon page links its family and
  * its shelf, a category page its whole shelf, so a crawler that finds one icon
- * finds the set without the sitemap having to carry it alone.
+ * finds the set without the sitemap having to carry it alone. A `HoverLink`,
+ * because a category page draws up to two hundred of these and a reader opens
+ * one.
  *
  * With a `style`, the drawing is that style's file from `/svg/` rather than
  * inline stroke: a style page is a page of pictures of the style, and only an
@@ -45,7 +46,7 @@ export function IconLink({
   const art = icon.art.stroke ?? icon.art[stylesOf(icon)[0]!]!
 
   return (
-    <Link
+    <HoverLink
       href={iconHref(icon.name)}
       aria-current={current ? "page" : undefined}
       className={cn(
@@ -74,6 +75,6 @@ export function IconLink({
       <span className="w-full truncate text-center text-xs leading-tight text-muted-foreground group-hover:text-foreground">
         {icon.name}
       </span>
-    </Link>
+    </HoverLink>
   )
 }

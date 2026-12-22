@@ -19,6 +19,7 @@ import { repoStars } from "@/lib/github"
 import { searchSuggestions } from "@/lib/search-suggestions"
 import { pageMetadata } from "@/lib/seo"
 import { CategoryLinks } from "@/components/category-links"
+import { HoverLink } from "@/components/hover-link"
 import { IconLibrary } from "@/components/icon-library"
 import { SectionHead } from "@/components/section-head"
 import { SET_LICENSE, SET_TAGLINE } from "@/lib/site-chrome"
@@ -430,12 +431,12 @@ export default async function Page({
           {STYLE_PAGES.map((page, at) => (
             <span key={page.slug}>
               {at > 0 && " or "}
-              <Link
+              <HoverLink
                 href={stylePageHref(page)}
                 className="underline underline-offset-2 transition-colors hover:text-foreground"
               >
                 {at === 0 ? page.heading : `${page.phrase} icons`}
-              </Link>
+              </HoverLink>
             </span>
           ))}
           .

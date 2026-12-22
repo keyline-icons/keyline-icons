@@ -31,6 +31,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { HoverLink } from "@/components/hover-link"
 import { ShareDialog } from "@/components/share-dialog"
 import type { ShareCounts } from "@/lib/share"
 import { ThemeToggle } from "@/components/theme-toggle"
@@ -157,7 +158,7 @@ export function SiteNavBar({
             width puts the pressure back on the group that has a fold built
             into it.
           */}
-          <Link
+          <HoverLink
             href="/"
             className="flex shrink-0 items-center gap-2 rounded-xl p-2 pr-3"
           >
@@ -165,7 +166,7 @@ export function SiteNavBar({
             <span className="text-base font-medium tracking-tight">
               {SET_TITLE}
             </span>
-          </Link>
+          </HoverLink>
 
           {/*
             The group keeps its 4px of padding so the controls in it stay 36px

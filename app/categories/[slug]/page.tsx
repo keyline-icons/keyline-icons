@@ -7,6 +7,7 @@ import { CategoryLinks } from "@/components/category-links"
 import { CodeTabs } from "@/components/code-tabs"
 import { FaqSection } from "@/components/faq"
 import { Glyph } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { Terminal } from "@/components/icons"
 import { IconChoices } from "@/components/icon-choices"
 import { ICON_PAGE_CONTAINER, IconLink } from "@/components/icon-link"
@@ -203,7 +204,7 @@ export default async function Page({ params }: Props) {
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
-              <BreadcrumbLink render={<Link href={CATEGORIES_PATH} />}>
+              <BreadcrumbLink render={<HoverLink href={CATEGORIES_PATH} />}>
                 Categories
               </BreadcrumbLink>
             </BreadcrumbItem>
@@ -259,19 +260,19 @@ export default async function Page({ params }: Props) {
             <LiveScene page={page} all={all} />
             <p className="mt-4 text-center text-sm text-balance text-muted-foreground">
               More about the{" "}
-              <Link
+              <HoverLink
                 href={styleHref(twoTone)}
                 className="underline underline-offset-2 hover:text-foreground"
               >
                 two-tone
-              </Link>{" "}
+              </HoverLink>{" "}
               and{" "}
-              <Link
+              <HoverLink
                 href={styleHref(duotone)}
                 className="underline underline-offset-2 hover:text-foreground"
               >
                 duotone
-              </Link>{" "}
+              </HoverLink>{" "}
               styles.
             </p>
           </PackageSection>
