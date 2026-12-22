@@ -2060,7 +2060,9 @@ export function IconBrowser({
               not a thing you find while reading a sentence about no results.
             */
               <div className="flex flex-col items-center px-6 py-16 text-center">
-                <p className="text-lg font-medium">
+                {/* `anywhere`: a pasted link has no space to break at, and
+                    held the page wider than a phone. */}
+                <p className="text-lg font-medium wrap-anywhere">
                   No icons match{query ? ` “${query}”` : " these filters"}
                 </p>
 
