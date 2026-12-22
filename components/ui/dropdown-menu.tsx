@@ -10,8 +10,40 @@ import {
 } from "@/components/icons"
 import { DemoIcon } from "@/components/demo-icon"
 
-function DropdownMenu({ ...props }: MenuPrimitive.Root.Props) {
-  return <MenuPrimitive.Root data-slot="dropdown-menu" {...props} />
+/**
+ * A menu closes with its button.
+ *
+ * Several buttons here exist on one side of a width only: the bar's Menu below
+ * `lg`, the grid's Settings and the dock above it. Turning a tablet hid the
+ * button and left its menu open with nothing to hang from, in the top left
+ * corner, with the page behind it locked until it was dismissed.
+ */
+function DropdownMenu({ onOpenChange, ...props }: MenuPrimitive.Root.Props) {
+  const actions = React.useRef<MenuPrimitive.Root.Actions | null>(null)
+  const [button, setButton] = React.useState<Element | null>(null)
+
+  React.useEffect(() => {
+    if (!button) return
+    const closeWithButton = () => {
+      // No box at all is `display: none`. A button scrolled or clipped out of
+      // sight still has one, and keeps its menu.
+      if (button.getClientRects().length === 0) actions.current?.close()
+    }
+    window.addEventListener("resize", closeWithButton)
+    return () => window.removeEventListener("resize", closeWithButton)
+  }, [button])
+
+  return (
+    <MenuPrimitive.Root
+      data-slot="dropdown-menu"
+      actionsRef={actions}
+      onOpenChange={(open, details) => {
+        setButton(open ? (details.trigger ?? null) : null)
+        onOpenChange?.(open, details)
+      }}
+      {...props}
+    />
+  )
 }
 
 function DropdownMenuPortal({ ...props }: MenuPrimitive.Portal.Props) {
