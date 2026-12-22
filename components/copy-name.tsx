@@ -58,9 +58,10 @@ export function CopyName({
     <button
       type="button"
       onClick={copy}
-      /* The label says what the click does, because the button's own text is
-         the name and reads as a heading rather than as an action. */
-      aria-label={`Copy the name ${name}`}
+      /* A title rather than a label. A label replaces the text inside, and
+         this text is the page's heading: with one, every icon page announced
+         itself as "Copy the name user". A title is read after the name. */
+      title="Copy the name"
       className={cn(
         // `text-left` because a button centres its text by UA default, which
         // is invisible until a name is long enough to wrap — and then the two

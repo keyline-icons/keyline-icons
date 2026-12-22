@@ -2,6 +2,7 @@
 
 import * as React from "react"
 
+import { sidebarLink } from "@/components/sidebar-link"
 import {
   SidebarGroup,
   SidebarGroupContent,
@@ -26,7 +27,7 @@ export function NavSecondary({
         <SidebarMenu>
           {items.map((item) => (
             <SidebarMenuItem key={item.title}>
-              <SidebarMenuButton render={<a href={item.url} />}>
+              <SidebarMenuButton render={sidebarLink(item.url)}>
                 {item.icon}
                 <span>{item.title}</span>
               </SidebarMenuButton>

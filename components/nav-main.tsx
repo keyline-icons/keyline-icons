@@ -1,7 +1,5 @@
 "use client"
 
-import Link from "next/link"
-
 import { Button } from "@/components/ui/button"
 import {
   SidebarGroup,
@@ -15,6 +13,7 @@ import {
   Mail as MailIcon,
 } from "@/components/icons"
 import { DemoIcon } from "@/components/demo-icon"
+import { sidebarLink } from "@/components/sidebar-link"
 
 export function NavMain({
   items,
@@ -52,7 +51,7 @@ export function NavMain({
             <SidebarMenuItem key={item.title}>
               <SidebarMenuButton
                 tooltip={item.title}
-                render={<Link href={item.url} />}
+                render={sidebarLink(item.url)}
               >
                 {item.icon}
                 <span>{item.title}</span>

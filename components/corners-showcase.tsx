@@ -1,6 +1,5 @@
-import Link from "next/link"
-
 import { Glyph, artOf, type Corners } from "@/components/glyph"
+import { HoverLink } from "@/components/hover-link"
 import { CORNER_SAMPLE_ICON_NAMES } from "@/lib/home"
 import type { Icon } from "@/lib/icons"
 
@@ -108,7 +107,7 @@ function Panel({
       "Rounded" that opens the grid in sharp because that is where the reader
       last left it would be the one mismatch this section exists to rule out.
     */
-    <Link href={href} aria-label={label} className="group block">
+    <HoverLink href={href} aria-label={label} className="group block">
       <div className="relative aspect-5/4 overflow-hidden rounded-lg bg-muted transition-colors group-hover:bg-muted-hover">
         {hero && (
           <span className="absolute inset-0 flex items-center justify-center text-foreground">
@@ -157,7 +156,7 @@ function Panel({
       <p className="mt-5 text-base leading-relaxed text-muted-foreground">
         <span className="font-medium text-foreground">{name}</span> {rest}
       </p>
-    </Link>
+    </HoverLink>
   )
 }
 

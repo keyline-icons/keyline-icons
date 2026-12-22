@@ -3,6 +3,7 @@ import { Fragment, type ReactNode } from "react"
 
 import { BrandMark } from "@/components/brand-mark"
 import { BrowseAll } from "@/components/browse-all"
+import { HoverLink } from "@/components/hover-link"
 import { ArrowRight, Check } from "@/components/icons"
 import { PackageSection } from "@/components/package-page"
 import {
@@ -317,7 +318,7 @@ export function Comparisons({
     <ul className={className}>
       {RIVALS.filter((rival) => rival !== current).map((rival) => (
         <li key={rival.slug}>
-          <Link
+          <HoverLink
             href={compareHref(rival)}
             className="flex items-center gap-3 rounded-lg bg-muted p-3 transition-colors hover:bg-muted-hover"
           >
@@ -333,7 +334,7 @@ export function Comparisons({
               </span>
             </span>
             <ArrowRight className="size-4 shrink-0 text-muted-foreground" />
-          </Link>
+          </HoverLink>
         </li>
       ))}
     </ul>

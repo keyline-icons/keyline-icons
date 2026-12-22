@@ -23,8 +23,9 @@ const REST_MS = 100
  * So the tiles are these, in a post as well as on the icon, category and style
  * pages, and so are the links to a category or a style, 35 to 106 KB each, and
  * to the homepage, which is 115: the logo loaded it behind every visit to every
- * other page. The bar's menu keeps `Link`, being the few small pages people do
- * go to next, and the footer loads nothing ahead.
+ * other page. The package pages and the comparisons are too, since the homepage
+ * lists all ten of them. The bar's menu keeps `Link`, being the few small pages
+ * people do go to next, and the footer loads nothing ahead.
  *
  * `prefetch={false}` alone would stop that and move the wait to the click, up
  * to 0.7 seconds of it. A pointer rests on a tile before it presses and a tab

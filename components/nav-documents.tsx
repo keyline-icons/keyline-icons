@@ -23,6 +23,7 @@ import {
   Bin as BinIcon,
 } from "@/components/icons"
 import { DemoIcon } from "@/components/demo-icon"
+import { sidebarLink } from "@/components/sidebar-link"
 
 export function NavDocuments({
   items,
@@ -40,7 +41,7 @@ export function NavDocuments({
       <SidebarMenu>
         {items.map((item) => (
           <SidebarMenuItem key={item.name}>
-            <SidebarMenuButton render={<a href={item.url} />}>
+            <SidebarMenuButton render={sidebarLink(item.url)}>
               {item.icon}
               <span>{item.name}</span>
             </SidebarMenuButton>

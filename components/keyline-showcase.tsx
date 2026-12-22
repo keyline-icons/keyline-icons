@@ -1,5 +1,4 @@
-import Link from "next/link"
-
+import { HoverLink } from "@/components/hover-link"
 import { Check, CircleCheck, SquareCheck } from "@/components/icons"
 import { PhoneToggleFace } from "@/components/phone-toggle"
 
@@ -66,7 +65,7 @@ function Column({
   rest: string
 }) {
   return (
-    <Link href={href} aria-label={label} className="group block">
+    <HoverLink href={href} aria-label={label} className="group block">
       {/*
         `overflow-hidden` is the crop. Each scene is laid out larger than this
         box and runs off its edges, which is what makes it read as a piece of a
@@ -85,7 +84,7 @@ function Column({
       <p className="mt-5 text-base leading-relaxed text-muted-foreground">
         {lead} {rest}
       </p>
-    </Link>
+    </HoverLink>
   )
 }
 

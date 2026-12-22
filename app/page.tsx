@@ -14,6 +14,7 @@ import { Comparisons } from "@/components/compare-page"
 import { ArrowRight, ArrowUpRight } from "@/components/icons"
 import { Glyph } from "@/components/glyph"
 import { HomeSearch } from "@/components/home-search"
+import { HoverLink } from "@/components/hover-link"
 import { IconWall } from "@/components/icon-wall"
 import { APP_COUNT, AppTeaser, EverydayAppsPreview } from "@/components/apps"
 import { SiteFooter } from "@/components/site-footer"
@@ -432,9 +433,12 @@ export default async function Page() {
                 addresses, on a plan that meters requests.
 
                 So: the bar keeps its prefetch, this button keeps its prefetch,
-                and every other link to those pages sets `prefetch={false}` and
-                loads when someone actually clicks. The one that stays is the
-                one the page is built to be clicked on.
+                and every other link on the page sets `prefetch={false}` and
+                loads when someone actually clicks, or is a `HoverLink` and
+                loads when a pointer rests on it. The one that stays is the one
+                the page is built to be clicked on. A plain `Link` further down
+                undoes it: on 22 Dec 2026 a reader who scrolled to the end had
+                loaded 14 other pages, 308 KB, without pressing anything.
               */}
               <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
                 <Button
@@ -732,33 +736,33 @@ export default async function Page() {
           */}
           <p className="mt-6 text-center text-base text-balance text-muted-foreground">
             More on the{" "}
-            <Link
+            <HoverLink
               href="/react-icons"
               className="underline underline-offset-2 hover:text-foreground"
             >
               React
-            </Link>{" "}
+            </HoverLink>{" "}
             and{" "}
-            <Link
+            <HoverLink
               href="/react-native-icons"
               className="underline underline-offset-2 hover:text-foreground"
             >
               React Native
-            </Link>{" "}
+            </HoverLink>{" "}
             packages, the{" "}
-            <Link
+            <HoverLink
               href="/cli"
               className="underline underline-offset-2 hover:text-foreground"
             >
               command line tool
-            </Link>{" "}
+            </HoverLink>{" "}
             and the{" "}
-            <Link
+            <HoverLink
               href="/mcp"
               className="underline underline-offset-2 hover:text-foreground"
             >
               MCP server
-            </Link>{" "}
+            </HoverLink>{" "}
             for coding agents.
           </p>
         </section>

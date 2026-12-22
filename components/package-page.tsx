@@ -1,7 +1,7 @@
 import type { ReactNode } from "react"
-import Link from "next/link"
 
 import { McpLogo, ReactLogo, VueSvelteLogo } from "@/components/brand-logos"
+import { HoverLink } from "@/components/hover-link"
 import { ArrowRight, Terminal } from "@/components/icons"
 import { SectionHead } from "@/components/section-head"
 import { cn } from "@/lib/utils"
@@ -164,8 +164,10 @@ export function OtherWays({ current }: { current: string }) {
     <PackageSection title="Other ways to use the set">
       <ul className="grid gap-2 sm:grid-cols-2">
         {WAYS.filter((way) => way.href !== current).map((way) => (
-          <li key={way.href}>
-            <Link
+          // A grid item is as wide as its longest line unless told otherwise,
+          // and that line is `truncate`: at 320px it pushed the page to 356.
+          <li key={way.href} className="min-w-0">
+            <HoverLink
               href={way.href}
               className="group flex items-center gap-3 rounded-lg bg-muted p-3 transition-colors hover:bg-muted-hover"
             >
@@ -179,7 +181,7 @@ export function OtherWays({ current }: { current: string }) {
                 </span>
               </span>
               <ArrowRight className="size-4 shrink-0 text-muted-foreground" />
-            </Link>
+            </HoverLink>
           </li>
         ))}
       </ul>

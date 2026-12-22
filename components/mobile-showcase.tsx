@@ -567,7 +567,11 @@ export function MobileShowcase({
               scrolls it to the half worth looking at, and from there you can
               scroll the rest yourself — the framing is a starting point, not a
               fixed crop. Scrollbar hidden because the phone's own edge already
-              says which way it moves. */}
+              says which way it moves.
+
+              At either end the page takes over. This had `overscroll-contain`,
+              which stops that, and on a phone the window is 88% of the width
+              and half the height: a thumb in the middle never got past it. */}
           <div className="order-1 lg:order-2">
             <div
               ref={stageRef}
@@ -581,7 +585,7 @@ export function MobileShowcase({
                 Filling the track and capping the fill leaves nothing to floor
                 it, and looks identical from `lg` up.
               */
-              className="relative w-full max-w-[27rem] [scrollbar-width:none] overflow-y-auto overscroll-contain rounded-[2.5rem] bg-gradient-to-b from-muted to-muted/30 ring-1 ring-border/60 [&::-webkit-scrollbar]:hidden"
+              className="relative w-full max-w-[27rem] [scrollbar-width:none] overflow-y-auto rounded-[2.5rem] bg-gradient-to-b from-muted to-muted/30 ring-1 ring-border/60 [&::-webkit-scrollbar]:hidden"
               style={{ height: STAGE_HEIGHT }}
             >
               <div
