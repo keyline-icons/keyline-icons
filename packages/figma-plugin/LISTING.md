@@ -124,6 +124,19 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+3.10.0
+29 new icons, taking the set to 2,731 names and 21,848 SVGs.
+
+* Food: a slice of cake, a paper cup to go, an eggplant, a chili pepper, a steaming pie and a pineapple
+* Music and film: an electric guitar, a record player, a microphone on a desk stand, an instant camera and a movie camera on a tripod
+* Around the house: a chest of drawers, a shelving unit, a vacuum cleaner, a bucket and a Christmas stocking
+* On the street and beyond: a street lamp, a fire hydrant, a circus tent, a tow truck, a bulldozer, a jet fighter and a space shuttle
+* And more: a maple leaf, a battle axe, a cannon, two bowling pins, handcuffs and a walkie-talkie
+
+Also redrawn: 3 drawings. Baseline shift is now a capital, an arrow up and the line they stand on, the first dot of the group moved to the bottom left, and the open book with sparkles ends its spine round in sharp duotone.
+
+Search also answers "about", "about me" and "about us" with the people and the ID cards.
+
 3.9.2
 Five drawings corrected, with the count where it was.
 
@@ -179,20 +192,6 @@ Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes th
 * Video: resolution badges for SD, HD, 2K, 4K, 5K and 8K, and a GIF badge
 
 Also redrawn: 83 drawings now fill the face their outline closes, among them the circle and square math marks, the big arrows with a dash, eject, the calendar and cloud signs, sunrise and sunset, and the objects beside the sparkles.
-
-3.4.0
-46 new icons, taking the set to 2,475 names and 19,800 SVGs.
-
-* Storage and devices: the hard drive with a plus, a cross, a tick and an alert, a monitor with an alert, a phone with a tick and with a plus, a database joined to a network, a memory card and a classic game pad on its cord
-* The road and the sky: a cable car, a car battery, the hazard switch and a headlight; the moon rising and setting, a windsock and a flag on a hill
-* And more: an alarm clock and a clock with an alert, a stopwatch, a light bulb, a bin and a house crossed out, a house with an alert, a padlock with a cross, a shield with a bolt, a microphone with a plus and with a cross, a film reel, a bot with a plus, a person and a page with a question mark, a folder with an arrow out and a dashed folder, a pull request ticked, a right click menu, a bag and a trolley with a minus, a fast trainer, a ball with speed lines, a volleyball, a smoke alarm, a drill, a fence and a virus
-
-3.3.0
-49 new icons, taking the set to 2,429 names and 19,432 SVGs.
-
-* Music and video: a single note, in a square and with a plus for a playlist, an artist, the speaker turned low in a circle, and video, a speaker and a clapperboard crossed out
-* Design apps: line ends with a dot, a diamond and a triangle, the scale tool, tangent handles, a circle's vector nodes, type on a path, justify start, centre and end, and the table's inner borders one way at a time
-* And more: a coin, a student, the copyright mark, a classic computer, the ethernet port, a d-pad, a stack of files, a clock fading, history paused, an inbox all done, and the heart and the diff mark in a square and a circle
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -793,6 +792,17 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v3.10.0
+29 new icons, taking the set to 2,731 names and 21,848 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Food: a slice of cake, a paper cup to go, an eggplant, a chili pepper, a steaming pie and a pineapple
+* Music and film: an electric guitar, a record player, a microphone on a desk stand, an instant camera and a movie camera on a tripod
+* Around the house: a chest of drawers, a shelving unit, a vacuum cleaner, a bucket and a Christmas stocking
+* On the street and beyond: a street lamp, a fire hydrant, a circus tent, a tow truck, a bulldozer, a jet fighter and a space shuttle
+* And more: a maple leaf, a battle axe, a cannon, two bowling pins, handcuffs and a walkie-talkie
+
+Also redrawn: 3 drawings. Baseline shift is now a capital, an arrow up and the line they stand on, the first dot of the group moved to the bottom left, and the open book with sparkles ends its spine round in sharp duotone. The vectors were swapped inside the existing sets, so their instances update in place.
+
 v3.9.2
 Five drawings corrected, with the count where it was. Nothing was renamed and no component was replaced: the vectors were swapped inside the existing sets, so their instances update in place.
 
@@ -846,13 +856,6 @@ v3.5.0
 * Video: resolution badges for SD, HD, 2K, 4K, 5K and 8K, and a GIF badge
 
 Also redrawn: 83 drawings now fill the face their outline closes, among them the circle and square math marks, the big arrows with a dash, eject, the calendar and cloud signs, sunrise and sunset, and the objects beside the sparkles. The vectors were swapped inside the existing sets, so their instances update in place.
-
-v3.4.0
-46 new icons, taking the set to 2,475 names and 19,800 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Storage and devices: the hard drive with a plus, a cross, a tick and an alert, a monitor with an alert, a phone with a tick and with a plus, a database joined to a network, a memory card and a classic game pad on its cord
-* The road and the sky: a cable car, a car battery, the hazard switch and a headlight; the moon rising and setting, a windsock and a flag on a hill
-* And more: an alarm clock and a clock with an alert, a stopwatch, a light bulb, a bin and a house crossed out, a house with an alert, a padlock with a cross, a shield with a bolt, a microphone with a plus and with a cross, a film reel, a bot with a plus, a person and a page with a question mark, a folder with an arrow out and a dashed folder, a pull request ticked, a right click menu, a bag and a trolley with a minus, a fast trainer, a ball with speed lines, a volleyball, a smoke alarm, a drill, a fence and a virus
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
