@@ -134,7 +134,12 @@ export function Segmented<T extends string>({
             aria-checked={isActive}
             onClick={() => onChange(option.value)}
             className={cn(
-              "h-7 flex-1 rounded-full px-3.5 text-xs font-medium transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring/50",
+              "h-7 rounded-full text-xs font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring/50",
+              // Two options halve the track. Four take what their words need
+              // and share out the rest, so every word has the same air. In
+              // quarters "Two-tone" broke over two lines, and "Fill" hung
+              // outside the card where the panel is narrowest, at 1024.
+              options.length > 2 ? "flex-auto px-1" : "flex-1 px-2",
               isActive
                 ? "bg-background text-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground"
