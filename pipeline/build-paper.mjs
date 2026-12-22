@@ -1337,12 +1337,12 @@ function changelogSheet(icons, release) {
           ? `No new drawings. ${entry.updatedNames.length} redrawn since ` +
             `${entry.previous}, so the set still holds ${entry.count}:`
           : entry.updatedNames.length === 0
-          ? `${plural(entry.names.length, "drawing")} added since ` +
+          ? `${plural(entry.added ?? entry.names.length, "drawing")} added since ` +
             `${entry.previous}, bringing the set to ${entry.count}:`
           /* A release that both adds and corrects used to announce only
              the additions and draw only their tiles, so every redrawn
              icon in a release like that went out unmentioned. */
-          : `${plural(entry.names.length, "drawing")} added since ` +
+          : `${plural(entry.added ?? entry.names.length, "drawing")} added since ` +
             `${entry.previous}, bringing the set to ${entry.count}, and ` +
             `${entry.updatedNames.length} redrawn:`) +
     `</p>` +
