@@ -1,0 +1,28 @@
+import type { SVGProps } from "react"
+
+type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string
+}
+
+export function CameraMovie({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="butt"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+      {...props}
+    >
+      <path d="M4 11C2.741 10.0557 2 8.5738 2 7C2 4.2386 4.2386 2 7 2C9.7614 2 12 4.2386 12 7C12 8.5738 11.259 10.0557 10 11M10 3C10.8655 2.3509 11.9181 2 13 2C15.7614 2 18 4.2386 18 7C18 8.5738 17.259 10.0557 16 11M4 11L16 11L16 17L4 17ZM16 12.6L22 10.4L22 17.6L16 15.4M10 17L5.3014 22.3394M10 17L14.6986 22.3394"/>
+      <path d="M8 7C8 7.5523 7.5523 8 7 8C6.4477 8 6 7.5523 6 7C6 6.4477 6.4477 6 7 6C7.5523 6 8 6.4477 8 7Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" stroke="none"/>
+    </svg>
+  )
+}

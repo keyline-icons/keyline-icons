@@ -5974,6 +5974,145 @@
      "text": "Fifteen icons answered to the wrong words, in the search here and in the CLI, the MCP server and the Figma plugin. The six one-line align icons were the worst: \"align right\" found the one that aligns to the bottom."
     }
    ]
+  },
+  "3.10.0": {
+   "title": "2,731 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 21,848 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "Commerce",
+       "text": "A Christmas stocking on its hanging loop.",
+       "names": [
+        "stocking"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "A walkie-talkie with its aerial up.",
+       "names": [
+        "walkie-talkie"
+       ]
+      },
+      {
+       "title": "Food & Drink",
+       "text": "A slice of cake with a cherry on top, a paper cup to go, an eggplant, a chili pepper, a steaming pie and a pineapple.",
+       "names": [
+        "cake-slice",
+        "cup-togo",
+        "eggplant",
+        "pepper-hot",
+        "pie",
+        "pineapple"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "A chest of drawers on curved legs, an open shelving unit and a vacuum cleaner.",
+       "names": [
+        "chest-drawers",
+        "shelving-unit",
+        "vacuum"
+       ]
+      },
+      {
+       "title": "Law",
+       "text": "A pair of handcuffs.",
+       "names": [
+        "handcuffs"
+       ]
+      },
+      {
+       "title": "Maps",
+       "text": "A fire hydrant, a street lamp and a circus tent with its flag up.",
+       "names": [
+        "fire-hydrant",
+        "lamp-street",
+        "tent-circus"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "An instant camera with its photo coming out, a movie camera on a tripod, an electric guitar, a microphone on a desk stand and a record player.",
+       "names": [
+        "camera-instant",
+        "camera-movie",
+        "guitar-electric",
+        "mic-stand",
+        "turntable"
+       ]
+      },
+      {
+       "title": "Nature",
+       "text": "A maple leaf.",
+       "names": [
+        "leaf-maple"
+       ]
+      },
+      {
+       "title": "Sport",
+       "text": "A battle axe, a cannon, and two bowling pins with one of them falling.",
+       "names": [
+        "axe-battle",
+        "cannon",
+        "bowling-pins"
+       ]
+      },
+      {
+       "title": "Tools",
+       "text": "A bucket with its handle down.",
+       "names": [
+        "bucket"
+       ]
+      },
+      {
+       "title": "Transport",
+       "text": "A bulldozer, a jet fighter, a space shuttle and a tow truck with its hook out.",
+       "names": [
+        "bulldozer",
+        "jet-fighter",
+        "shuttle-space",
+        "truck-tow"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "Three drawings that already shipped were drawn again. Before and after below.",
+     "sections": [
+      {
+       "title": "AI",
+       "text": "The open book with sparkles. In sharp duotone its spine ended flat at the foot. It ends round now, as it does in the other styles.",
+       "redraws": [
+        "book-open-sparkles"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "Group. The first of its three dots moved from the top left of the box to the bottom left.",
+       "redraws": [
+        "group"
+       ]
+      },
+      {
+       "title": "Text",
+       "text": "Baseline shift showed a small raised letter and no baseline. It is now a capital, an arrow up and the line they stand on.",
+       "redraws": [
+        "baseline-shift"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Search",
+     "icon": "search",
+     "text": "\"About\", \"about me\" and \"about us\" now find the people and the ID cards, in the search here and in the CLI, the MCP server and the Figma plugin. Until now none of the three found a person."
+    }
+   ]
   }
  }
 }

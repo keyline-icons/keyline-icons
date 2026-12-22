@@ -2298,6 +2298,20 @@
       ]
     },
     {
+      "name": "sharp/axe-battle",
+      "type": "registry:component",
+      "title": "AxeBattle",
+      "description": "AxeBattle, the stroke drawing of axe-battle on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of axe-battle: https://keylineicons.com/icons/axe-battle",
+      "files": [
+        {
+          "path": "icons/axe-battle.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/axe-battle.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/baby-2-boy",
       "type": "registry:component",
       "title": "Baby2Boy",
@@ -4468,6 +4482,20 @@
       ]
     },
     {
+      "name": "sharp/bowling-pins",
+      "type": "registry:component",
+      "title": "BowlingPins",
+      "description": "BowlingPins, the stroke drawing of bowling-pins on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of bowling-pins: https://keylineicons.com/icons/bowling-pins",
+      "files": [
+        {
+          "path": "icons/bowling-pins.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/bowling-pins.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/box",
       "type": "registry:component",
       "title": "Box",
@@ -4972,6 +5000,20 @@
       ]
     },
     {
+      "name": "sharp/bucket",
+      "type": "registry:component",
+      "title": "Bucket",
+      "description": "Bucket, the stroke drawing of bucket on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of bucket: https://keylineicons.com/icons/bucket",
+      "files": [
+        {
+          "path": "icons/bucket.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/bucket.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/bug",
       "type": "registry:component",
       "title": "Bug",
@@ -5024,6 +5066,20 @@
           "path": "icons/buildings.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/buildings.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/bulldozer",
+      "type": "registry:component",
+      "title": "Bulldozer",
+      "description": "Bulldozer, the stroke drawing of bulldozer on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of bulldozer: https://keylineicons.com/icons/bulldozer",
+      "files": [
+        {
+          "path": "icons/bulldozer.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/bulldozer.tsx"
         }
       ]
     },
@@ -5150,6 +5206,20 @@
           "path": "icons/cake.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/cake.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/cake-slice",
+      "type": "registry:component",
+      "title": "CakeSlice",
+      "description": "CakeSlice, the stroke drawing of cake-slice on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cake-slice: https://keylineicons.com/icons/cake-slice",
+      "files": [
+        {
+          "path": "icons/cake-slice.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/cake-slice.tsx"
         }
       ]
     },
@@ -5546,6 +5616,34 @@
       ]
     },
     {
+      "name": "sharp/camera-instant",
+      "type": "registry:component",
+      "title": "CameraInstant",
+      "description": "CameraInstant, the stroke drawing of camera-instant on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-instant: https://keylineicons.com/icons/camera-instant",
+      "files": [
+        {
+          "path": "icons/camera-instant.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/camera-instant.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/camera-movie",
+      "type": "registry:component",
+      "title": "CameraMovie",
+      "description": "CameraMovie, the stroke drawing of camera-movie on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-movie: https://keylineicons.com/icons/camera-movie",
+      "files": [
+        {
+          "path": "icons/camera-movie.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/camera-movie.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/camera-off",
       "type": "registry:component",
       "title": "CameraOff",
@@ -5612,6 +5710,20 @@
           "path": "icons/can-soda.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/can-soda.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/cannon",
+      "type": "registry:component",
+      "title": "Cannon",
+      "description": "Cannon, the stroke drawing of cannon on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cannon: https://keylineicons.com/icons/cannon",
+      "files": [
+        {
+          "path": "icons/cannon.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/cannon.tsx"
         }
       ]
     },
@@ -6746,6 +6858,20 @@
           "path": "icons/chess-rook.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/chess-rook.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/chest-drawers",
+      "type": "registry:component",
+      "title": "ChestDrawers",
+      "description": "ChestDrawers, the stroke drawing of chest-drawers on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of chest-drawers: https://keylineicons.com/icons/chest-drawers",
+      "files": [
+        {
+          "path": "icons/chest-drawers.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/chest-drawers.tsx"
         }
       ]
     },
@@ -11398,6 +11524,20 @@
       ]
     },
     {
+      "name": "sharp/cup-togo",
+      "type": "registry:component",
+      "title": "CupTogo",
+      "description": "CupTogo, the stroke drawing of cup-togo on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cup-togo: https://keylineicons.com/icons/cup-togo",
+      "files": [
+        {
+          "path": "icons/cup-togo.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/cup-togo.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/cupcake",
       "type": "registry:component",
       "title": "Cupcake",
@@ -12794,6 +12934,20 @@
           "path": "icons/easel-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/easel-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/eggplant",
+      "type": "registry:component",
+      "title": "Eggplant",
+      "description": "Eggplant, the stroke drawing of eggplant on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eggplant: https://keylineicons.com/icons/eggplant",
+      "files": [
+        {
+          "path": "icons/eggplant.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/eggplant.tsx"
         }
       ]
     },
@@ -14894,6 +15048,20 @@
           "path": "icons/fire-extinguisher.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/fire-extinguisher.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/fire-hydrant",
+      "type": "registry:component",
+      "title": "FireHydrant",
+      "description": "FireHydrant, the stroke drawing of fire-hydrant on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of fire-hydrant: https://keylineicons.com/icons/fire-hydrant",
+      "files": [
+        {
+          "path": "icons/fire-hydrant.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/fire-hydrant.tsx"
         }
       ]
     },
@@ -17712,6 +17880,20 @@
       ]
     },
     {
+      "name": "sharp/guitar-electric",
+      "type": "registry:component",
+      "title": "GuitarElectric",
+      "description": "GuitarElectric, the stroke drawing of guitar-electric on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of guitar-electric: https://keylineicons.com/icons/guitar-electric",
+      "files": [
+        {
+          "path": "icons/guitar-electric.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/guitar-electric.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/gun",
       "type": "registry:component",
       "title": "Gun",
@@ -17974,6 +18156,20 @@
           "path": "icons/handbag-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/handbag-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/handcuffs",
+      "type": "registry:component",
+      "title": "Handcuffs",
+      "description": "Handcuffs, the stroke drawing of handcuffs on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of handcuffs: https://keylineicons.com/icons/handcuffs",
+      "files": [
+        {
+          "path": "icons/handcuffs.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/handcuffs.tsx"
         }
       ]
     },
@@ -20008,6 +20204,20 @@
       ]
     },
     {
+      "name": "sharp/jet-fighter",
+      "type": "registry:component",
+      "title": "JetFighter",
+      "description": "JetFighter, the stroke drawing of jet-fighter on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of jet-fighter: https://keylineicons.com/icons/jet-fighter",
+      "files": [
+        {
+          "path": "icons/jet-fighter.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/jet-fighter.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/joystick",
       "type": "registry:component",
       "title": "Joystick",
@@ -20228,6 +20438,20 @@
           "path": "icons/lamp-floor.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/lamp-floor.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/lamp-street",
+      "type": "registry:component",
+      "title": "LampStreet",
+      "description": "LampStreet, the stroke drawing of lamp-street on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of lamp-street: https://keylineicons.com/icons/lamp-street",
+      "files": [
+        {
+          "path": "icons/lamp-street.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/lamp-street.tsx"
         }
       ]
     },
@@ -20760,6 +20984,20 @@
           "path": "icons/leaf.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/leaf.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/leaf-maple",
+      "type": "registry:component",
+      "title": "LeafMaple",
+      "description": "LeafMaple, the stroke drawing of leaf-maple on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of leaf-maple: https://keylineicons.com/icons/leaf-maple",
+      "files": [
+        {
+          "path": "icons/leaf-maple.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/leaf-maple.tsx"
         }
       ]
     },
@@ -23014,6 +23252,20 @@
           "path": "icons/mic-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/mic-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/mic-stand",
+      "type": "registry:component",
+      "title": "MicStand",
+      "description": "MicStand, the stroke drawing of mic-stand on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of mic-stand: https://keylineicons.com/icons/mic-stand",
+      "files": [
+        {
+          "path": "icons/mic-stand.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/mic-stand.tsx"
         }
       ]
     },
@@ -25510,6 +25762,20 @@
       ]
     },
     {
+      "name": "sharp/pepper-hot",
+      "type": "registry:component",
+      "title": "PepperHot",
+      "description": "PepperHot, the stroke drawing of pepper-hot on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of pepper-hot: https://keylineicons.com/icons/pepper-hot",
+      "files": [
+        {
+          "path": "icons/pepper-hot.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/pepper-hot.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/percent",
       "type": "registry:component",
       "title": "Percent",
@@ -25874,6 +26140,20 @@
       ]
     },
     {
+      "name": "sharp/pie",
+      "type": "registry:component",
+      "title": "Pie",
+      "description": "Pie, the stroke drawing of pie on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of pie: https://keylineicons.com/icons/pie",
+      "files": [
+        {
+          "path": "icons/pie.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/pie.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/pig",
       "type": "registry:component",
       "title": "Pig",
@@ -25996,6 +26276,20 @@
           "path": "icons/pin-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/pin-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/pineapple",
+      "type": "registry:component",
+      "title": "Pineapple",
+      "description": "Pineapple, the stroke drawing of pineapple on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of pineapple: https://keylineicons.com/icons/pineapple",
+      "files": [
+        {
+          "path": "icons/pineapple.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/pineapple.tsx"
         }
       ]
     },
@@ -28954,6 +29248,20 @@
       ]
     },
     {
+      "name": "sharp/shelving-unit",
+      "type": "registry:component",
+      "title": "ShelvingUnit",
+      "description": "ShelvingUnit, the stroke drawing of shelving-unit on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shelving-unit: https://keylineicons.com/icons/shelving-unit",
+      "files": [
+        {
+          "path": "icons/shelving-unit.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/shelving-unit.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/shepherds-hut",
       "type": "registry:component",
       "title": "ShepherdsHut",
@@ -29538,6 +29846,20 @@
           "path": "icons/shuffle-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/shuffle-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/shuttle-space",
+      "type": "registry:component",
+      "title": "ShuttleSpace",
+      "description": "ShuttleSpace, the stroke drawing of shuttle-space on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shuttle-space: https://keylineicons.com/icons/shuttle-space",
+      "files": [
+        {
+          "path": "icons/shuttle-space.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/shuttle-space.tsx"
         }
       ]
     },
@@ -32552,6 +32874,20 @@
       ]
     },
     {
+      "name": "sharp/stocking",
+      "type": "registry:component",
+      "title": "Stocking",
+      "description": "Stocking, the stroke drawing of stocking on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of stocking: https://keylineicons.com/icons/stocking",
+      "files": [
+        {
+          "path": "icons/stocking.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/stocking.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/stop",
       "type": "registry:component",
       "title": "Stop",
@@ -33994,6 +34330,20 @@
       ]
     },
     {
+      "name": "sharp/tent-circus",
+      "type": "registry:component",
+      "title": "TentCircus",
+      "description": "TentCircus, the stroke drawing of tent-circus on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of tent-circus: https://keylineicons.com/icons/tent-circus",
+      "files": [
+        {
+          "path": "icons/tent-circus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/tent-circus.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/terminal",
       "type": "registry:component",
       "title": "Terminal",
@@ -35366,6 +35716,20 @@
       ]
     },
     {
+      "name": "sharp/truck-tow",
+      "type": "registry:component",
+      "title": "TruckTow",
+      "description": "TruckTow, the stroke drawing of truck-tow on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of truck-tow: https://keylineicons.com/icons/truck-tow",
+      "files": [
+        {
+          "path": "icons/truck-tow.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/truck-tow.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/truck-x",
       "type": "registry:component",
       "title": "TruckX",
@@ -35404,6 +35768,20 @@
           "path": "icons/tumbler.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/tumbler.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/turntable",
+      "type": "registry:component",
+      "title": "Turntable",
+      "description": "Turntable, the stroke drawing of turntable on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of turntable: https://keylineicons.com/icons/turntable",
+      "files": [
+        {
+          "path": "icons/turntable.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/turntable.tsx"
         }
       ]
     },
@@ -36304,6 +36682,20 @@
       ]
     },
     {
+      "name": "sharp/vacuum",
+      "type": "registry:component",
+      "title": "Vacuum",
+      "description": "Vacuum, the stroke drawing of vacuum on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of vacuum: https://keylineicons.com/icons/vacuum",
+      "files": [
+        {
+          "path": "icons/vacuum.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/vacuum.tsx"
+        }
+      ]
+    },
+    {
       "name": "sharp/variable",
       "type": "registry:component",
       "title": "Variable",
@@ -36860,6 +37252,20 @@
           "path": "icons/volume-x.tsx",
           "type": "registry:component",
           "target": "@components/icons/sharp/volume-x.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sharp/walkie-talkie",
+      "type": "registry:component",
+      "title": "WalkieTalkie",
+      "description": "WalkieTalkie, the stroke drawing of walkie-talkie on a 24×24 grid, with squared corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of walkie-talkie: https://keylineicons.com/icons/walkie-talkie",
+      "files": [
+        {
+          "path": "icons/walkie-talkie.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/sharp/walkie-talkie.tsx"
         }
       ]
     },
