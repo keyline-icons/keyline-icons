@@ -45,11 +45,13 @@ export default async function Page() {
     <>
       <JsonLd data={pageJsonLd(metadata, { crumb: "Demo" })} />
       <SiteNav />
-      <DashboardShowcase
-        icons={pickDashboardIcons(icons)}
-        data={data}
-        totalIcons={icons.length}
-      />
+      <main>
+        <DashboardShowcase
+          icons={pickDashboardIcons(icons)}
+          data={data}
+          totalIcons={icons.length}
+        />
+      </main>
       <SiteFooter />
     </>
   )

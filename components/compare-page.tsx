@@ -79,9 +79,9 @@ function Drawings({
   return (
     <div className="rounded-md bg-background px-4 py-4 sm:px-5">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-        <h3 className="text-sm font-medium">
+        <h2 className="text-sm font-medium">
           <SetName rival={rival}>{name}</SetName>
-        </h3>
+        </h2>
         <p className="text-sm text-muted-foreground">{note}</p>
       </div>
       <ul className="mt-3 divide-y">

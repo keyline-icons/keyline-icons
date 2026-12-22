@@ -102,6 +102,23 @@ export function SiteNavBar({
   return (
     <>
       {/*
+        The first stop for a keyboard, and out of sight until it has the focus:
+        every page starts with the whole bar, so without it every page starts
+        with walking through the bar again. It moves the focus itself rather
+        than following its address, which would put a `#content` in the
+        history of `/icons`, where Back means the last search.
+      */}
+      <a
+        href="#content"
+        onClick={(event) => {
+          event.preventDefault()
+          document.getElementById("content")?.focus()
+        }}
+        className="sr-only rounded-lg bg-primary text-sm font-medium text-primary-foreground outline-none focus:not-sr-only focus:fixed focus:top-2 focus:left-6 focus:z-40 focus:px-6 focus:py-2 focus-visible:ring-3 focus-visible:ring-ring/50 lg:focus:top-4"
+      >
+        Skip to content
+      </a>
+      {/*
         One bar the full width of the window, filled with the page's own
         background.
 
@@ -715,7 +732,7 @@ export function SiteNavBar({
         lg:py-3`. The constants still carry the numbers for everything that has
         to scroll against them.
       */}
-      <div aria-hidden="true" className="h-13 lg:h-17" />
+      <div id="content" tabIndex={-1} className="h-13 outline-none lg:h-17" />
     </>
   )
 }

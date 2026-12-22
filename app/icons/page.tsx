@@ -284,7 +284,7 @@ export default async function Page({
         exists.
       */}
       <SiteNav />
-      <div className="mx-auto w-full max-w-360 px-6 py-10 lg:px-8">
+      <main className="mx-auto w-full max-w-360 px-6 py-10 lg:px-8">
         <IconLibrary
           icons={payload}
           treatments={treatments}
@@ -357,10 +357,10 @@ export default async function Page({
         <Toaster />
         {/*
           Read again rather than handed down from the bar: `repoStars` caches
-          for an hour, so this is the bar's number without a second call.
+          for a day, so this is the bar's number without a second call.
         */}
         <StarPrompt stars={await repoStars()} />
-      </div>
+      </main>
       <SiteFooter />
     </>
   )

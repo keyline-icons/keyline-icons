@@ -53,10 +53,12 @@ export default async function Page() {
         })}
       />
       <SiteNav />
-      <MobileShowcase
-        icons={pickMobileIcons(icons)}
-        totalIcons={icons.length}
-      />
+      <main>
+        <MobileShowcase
+          icons={pickMobileIcons(icons)}
+          totalIcons={icons.length}
+        />
+      </main>
       <SiteFooter />
     </>
   )
