@@ -157,7 +157,17 @@ function PhoneFrame({
                 `-webkit-` beside it because unprefixed `mask-image` is Safari
                 15.4 and up.
               */
-              "[mask-image:linear-gradient(#000,#000)] [-webkit-mask-image:linear-gradient(#000,#000)]"
+              "[mask-image:linear-gradient(#000,#000)] [-webkit-mask-image:linear-gradient(#000,#000)]",
+              /*
+                And the screen is one layer, because the phone slides in its
+                window. Safari gives the blurred wallpaper a layer of its own
+                and crops it to the window as it stood before the finger moved,
+                so past that line the screen went blank, two thirds of it, and
+                stayed blank until the page itself was scrolled. Inside a layer
+                that moves whole there is no crop to go stale. Like the mask,
+                only an iPhone or its simulator shows it.
+              */
+              "will-change-transform"
             )}
           >
             {/* Every wallpaper is mounted and the inactive ones are held at
