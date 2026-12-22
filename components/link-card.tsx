@@ -157,16 +157,40 @@ export const ART = W - 2 * PAD - TEXT - 40
 export const MUTED = "#737373"
 
 /**
- * The largest size at which the longest line still fits the column. Lines are
- * broken by hand in the routes, so no word is ever left alone on a row; Geist
- * at this tracking runs a little under half an em a character.
+ * What X takes off the bottom of a card. It prints the site's address over
+ * the picture's bottom left corner, which is where the words ended: until
+ * 23 Dec 2026 every card on this file lost its last line under it. The words
+ * stop above the label now, and the drawings beside them stay where they were.
  */
-const fit = (lines: readonly string[]) =>
+const LABEL = 48
+const MARK = 48
+/** The air between the mark and the headline, at the least. */
+const AIR = 56
+const LEADING = 1.04
+/** A plain line under the headline, at its two rows. */
+const SUB = { size: 30, leading: 1.3, above: 22 }
+
+/**
+ * The largest size at which the longest line still fits the column and the
+ * rows still fit under the mark. Lines are broken by hand in the routes, so no
+ * word is ever left alone on a row; Geist at this tracking runs a little under
+ * half an em a character.
+ */
+const fit = (lines: readonly string[], sub: boolean) =>
   Math.max(
     40,
     Math.min(
       96,
-      Math.floor(TEXT / (Math.max(...lines.map((l) => l.length)) * 0.48))
+      Math.floor(TEXT / (Math.max(...lines.map((l) => l.length)) * 0.48)),
+      Math.floor(
+        (H -
+          2 * PAD -
+          LABEL -
+          MARK -
+          AIR -
+          (sub ? SUB.above + 2 * SUB.size * SUB.leading : 0)) /
+          (lines.length * LEADING)
+      )
     )
   )
 
@@ -181,8 +205,8 @@ export type Words = {
 }
 
 export function Words({ tone, head, tail = [], sub }: Words) {
-  const size = fit([...head, ...tail])
-  const row = { fontSize: size, letterSpacing: -2.5, lineHeight: 1.04 }
+  const size = fit([...head, ...tail], Boolean(sub))
+  const row = { fontSize: size, letterSpacing: -2.5, lineHeight: LEADING }
 
   return (
     <div
@@ -191,11 +215,11 @@ export function Words({ tone, head, tail = [], sub }: Words) {
         flexDirection: "column",
         justifyContent: "space-between",
         width: TEXT,
-        height: H - 2 * PAD,
+        height: H - 2 * PAD - LABEL,
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-        <BrandMarkFlat size={48} color={KEYLINE.ink} />
+        <BrandMarkFlat size={MARK} color={KEYLINE.ink} />
         <div style={{ fontSize: 34, color: MUTED, letterSpacing: -0.5 }}>
           {SET_TITLE}
         </div>
@@ -215,10 +239,10 @@ export function Words({ tone, head, tail = [], sub }: Words) {
         {sub && (
           <div
             style={{
-              fontSize: 30,
+              fontSize: SUB.size,
               color: MUTED,
-              lineHeight: 1.3,
-              marginTop: 22,
+              lineHeight: SUB.leading,
+              marginTop: SUB.above,
             }}
           >
             {sub}

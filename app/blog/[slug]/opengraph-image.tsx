@@ -162,7 +162,9 @@ export default async function Image({
         flexDirection: "column",
         justifyContent: "space-between",
         background: "#ffffff",
-        padding: 72,
+        // More under than over: X prints the site's address across the bottom
+        // left corner, where the date and the reading time are.
+        padding: "60px 72px 92px",
         fontFamily: "sans-serif",
       }}
     >
@@ -201,7 +203,7 @@ export default async function Image({
       {/* The drawings the post is about, on their own tiles, over a hairline
             with the date. The tiles are the site's own muted surface, so the
             card looks like the page it came from. */}
-      <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
           {(logos ?? drawings).map((drawing) => (
             <div
@@ -210,8 +212,8 @@ export default async function Image({
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                width: 132,
-                height: 132,
+                width: 120,
+                height: 120,
                 borderRadius: 24,
                 background: SURFACE,
               }}
@@ -219,7 +221,7 @@ export default async function Image({
               {/* Satori renders `img`, not `next/image`: this tree is
                     rasterised at build rather than served to a browser, so
                     there is nothing for an image component to optimise. */}
-              <img src={drawing.src} width={72} height={72} alt="" />
+              <img src={drawing.src} width={66} height={66} alt="" />
             </div>
           ))}
         </div>
@@ -229,7 +231,7 @@ export default async function Image({
             display: "flex",
             alignItems: "center",
             gap: 20,
-            paddingTop: 28,
+            paddingTop: 24,
             borderTop: `2px solid ${HAIRLINE}`,
             fontSize: 28,
             color: MUTED,
