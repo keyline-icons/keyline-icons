@@ -23,20 +23,6 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: dirname(fileURLToPath(import.meta.url)),
   },
-  experimental: {
-    /*
-      Turbopack's disk cache stays off for builds. `next build` ends by waiting
-      for that cache to finish saving, and Vercel hands every build the last
-      one's cache to start from. On 3.10.0 the wait never ended: all the pages
-      were built in five minutes, the route list printed, and the process sat
-      there. Two deploys hung like that while CI, which starts with no cache,
-      built the same commit and exited.
-
-      The price is compiling from scratch on every deploy. `next dev` has its
-      own cache behind its own option, and that one stays on.
-    */
-    turbopackFileSystemCacheForBuild: false,
-  },
   /*
     `/shadcn` became `/install` when the page outgrew its name. A rename with no
     redirect is the one way to actually lose what a URL has earned: a link into
