@@ -168,7 +168,8 @@ function squareOf(node) {
  *
  * An icon standing there sends the new one to its right, on the same line, and
  * a row that would pass `right` starts again under its first icon. Only icons
- * are in the way: one that lands over a card or a photo is being put there.
+ * are in the way, and only ones that show: one that lands over a card or a photo
+ * is being put there, and room left for a hidden layer looks like a mistake.
  *
  * When the free spot is past `bottom` the point is kept. A 40px button holds
  * one icon, and a second one outside it would be clipped, which looks like
@@ -178,7 +179,7 @@ function freeSpot(node, siblings, x, y, right, bottom) {
   const side = node.width
   // The import is already on the page, at 0,0, so it is a sibling of its own.
   const icons = siblings
-    .filter((other) => other.id !== node.id)
+    .filter((other) => other.id !== node.id && other.visible)
     .map(squareOf)
     .filter(Boolean)
   const standingAt = (x, y) =>
