@@ -328,6 +328,9 @@ function build(msg) {
   return frame
 }
 
+/** The last "Inserted" message, kept so the next one can take its place. */
+let said = null
+
 /**
  * The frame survives in a design file and is dissolved in FigJam, which is not
  * a hedge: the two editors want different things and only one of them has a
@@ -353,7 +356,11 @@ function finish(frame) {
   OURS[node.id] = side
 
   figma.currentPage.selection = [node]
-  figma.notify(`Inserted ${node.name}`)
+
+  // Figma plays its messages one after another, three seconds each, so without
+  // this a few icons clicked in a row are still being named after they land.
+  if (said) said.cancel()
+  said = figma.notify(`Inserted ${node.name}`)
 }
 
 figma.ui.onmessage = (msg) => {
