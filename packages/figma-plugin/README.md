@@ -125,6 +125,13 @@ somewhere the user did not point at. A frame nested inside an instance still
 reads as a frame and still refuses, so the append is tried rather than
 predicted and a refusal lands the icon on the page at the same point.
 
+**Clicked one after another, icons line up.** That centre is where the looking
+starts. An icon already standing there sends the next one to its right, 8px on
+and on the same line, and a row that reaches the edge of the frame or the view
+carries on underneath. Only icons count as in the way, so one can still be
+centred over a card or a photo. A frame with no room left for another, a 40px
+button say, keeps the centre, because outside the frame it would be clipped.
+
 **A drag lands where it is let go.** A tile dragged out of the panel is posted
 to Figma as `pluginDrop`, which comes back to `code.js` as a `drop` event with
 the node under the pointer and the canvas point. The same parent rule applies:
@@ -149,9 +156,9 @@ you selected first. Predictable, and not what most people would guess.
 **An icon this plugin inserted is never the parent of the next one.** An insert
 is a 24×24 frame and it stays selected, so without this, clicking two icons in a
 row put the second inside the first at 0,0, exactly on top of it, visible only in
-the layer tree. `place` walks up out of its own nodes first, which puts a second
-icon beside the first rather than inside it. FigJam never had the problem: an
-insert is a group there, and a group is not an accepted parent.
+the layer tree. `place` walks up out of its own nodes first, which makes a second
+icon the first one's neighbour rather than its child. FigJam never had the
+problem: an insert is a group there, and a group is not an accepted parent.
 
 **Browsing is by shelf, searching is by rank.** With nothing typed, the grid is
 the site's shelves in the rail's order, each under a heading that sticks while

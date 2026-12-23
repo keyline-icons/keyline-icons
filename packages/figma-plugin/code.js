@@ -32,13 +32,18 @@ const PREFS = "prefs"
  */
 const SIZES = [16, 20, 24, 32]
 
+/** Room between two icons inserted one after the other, at any size. */
+const GAP = 8
+
 /**
- * Every node this plugin has inserted this session, by id.
+ * Every node this plugin has inserted this session, by id, and the side of the
+ * square it was inserted at.
  *
- * A plain object rather than a Set because the ids are only ever read back by
- * `parentFor`, and it needs one lookup per insert. Stale entries from deleted
- * nodes cost nothing: an id that no longer resolves is never the current
- * selection.
+ * The side is kept for FigJam, where an insert ends up as a group no bigger
+ * than its ink: `check` is 14 by 10 there, and a row spaced off that would be
+ * tighter after a small drawing than after a large one. Stale entries from
+ * deleted nodes cost nothing, because an id is only looked up for a node that
+ * is still in the document.
  */
 const OURS = Object.create(null)
 
@@ -85,11 +90,11 @@ function isIcon(node) {
  * An inserted icon is a 24x24 frame and it stays selected, so clicking two icons
  * in a row put the second one inside the first, centred at 0,0, where it sat
  * exactly on top and showed up only in the layer tree. Twenty in a row nested
- * twenty deep. Its parent is what the user actually meant: a second icon lands
- * beside the first, in the same frame, or on the page if the first was on the
- * page. An icon is never a useful container, so this applies however the node
- * got there, this session or an earlier one (see `isIcon`), and to a drop on
- * one as much as to a click with one selected.
+ * twenty deep. Its parent is what the user actually meant: a second icon goes in
+ * the same frame as the first, or on the page if the first was on the page, and
+ * `freeSpot` finds it room there. An icon is never a useful container, so this
+ * applies however the node got there, this session or an earlier one (see
+ * `isIcon`), and to a drop on one as much as to a click with one selected.
  *
  * FigJam never had this. An insert becomes a group there, and a group is not an
  * accepted parent, so the second icon already fell through.
@@ -126,13 +131,93 @@ function putAt(node, box, x, y) {
 }
 
 /**
+ * The square an icon stands in, by its middle and its side. Null for a node
+ * that is not an icon.
+ *
+ * Read through the transform and not off `x` and `y`, which follow a corner: an
+ * arrow turned a quarter keeps its middle and moves its corner a whole icon
+ * away, and the spot it stands on would read as free.
+ *
+ * FigJam's icons are groups, and `isIcon` knows a group only in the run that
+ * inserted it. A small one of vector ink is an icon from an earlier run.
+ */
+function squareOf(node) {
+  const older =
+    node.type === "GROUP" &&
+    node.width <= 48 &&
+    node.height <= 48 &&
+    node.children.every((child) => INK_TYPES.has(child.type))
+  if (!older && !isIcon(node)) return null
+
+  const [[a, c, left], [b, d, top]] = node.relativeTransform
+  return {
+    x: left + (a * node.width + c * node.height) / 2,
+    y: top + (b * node.width + d * node.height) / 2,
+    side: Math.max(node.width, node.height, OURS[node.id] || 0),
+  }
+}
+
+/**
+ * The middle of the first free spot for `node` among its `siblings`, looking
+ * from `x`, `y`.
+ *
+ * Every click used to take that point, so two icons clicked in a row were
+ * stacked exactly and read as one broken drawing. `parentFor` had made them
+ * neighbours in the layer tree and nothing had made them neighbours on the
+ * canvas.
+ *
+ * An icon standing there sends the new one to its right, on the same line, and
+ * a row that would pass `right` starts again under its first icon. Only icons
+ * are in the way: one that lands over a card or a photo is being put there.
+ *
+ * When the free spot is past `bottom` the point is kept. A 40px button holds
+ * one icon, and a second one outside it would be clipped, which looks like
+ * nothing was inserted at all.
+ */
+function freeSpot(node, siblings, x, y, right, bottom) {
+  const side = node.width
+  // The import is already on the page, at 0,0, so it is a sibling of its own.
+  const icons = siblings
+    .filter((other) => other.id !== node.id)
+    .map(squareOf)
+    .filter(Boolean)
+  const standingAt = (x, y) =>
+    icons.find(
+      (icon) => Math.max(Math.abs(icon.x - x), Math.abs(icon.y - y)) < (icon.side + side) / 2
+    )
+
+  const first = standingAt(x, y)
+  if (!first) return { x, y }
+
+  let across = first.x
+  let down = first.y
+  let tallest = 0
+  for (let icon = first; icon; icon = standingAt(across, down)) {
+    tallest = Math.max(tallest, icon.side)
+    across = icon.x + (icon.side + side) / 2 + GAP
+    if (across + side / 2 > right) {
+      across = first.x
+      down += (tallest + side) / 2 + GAP
+      tallest = 0
+    }
+  }
+  return down + side / 2 > bottom ? { x, y } : { x: across, y: down }
+}
+
+/**
  * Centre the node in the selected frame, or in the viewport when nothing usable
- * is selected.
+ * is selected, or beside the icons already standing there.
+ *
+ * The view has a right edge and no bottom: a row that runs off the side is out
+ * of sight, and past the last row there is only more canvas.
  */
 function place(node) {
   const box = parentFor(figma.currentPage.selection[0])
-  if (box) putAt(node, box, box.width / 2, box.height / 2)
-  else putAt(node, null, figma.viewport.center.x, figma.viewport.center.y)
+  const { center, bounds } = figma.viewport
+  const spot = box
+    ? freeSpot(node, box.children, box.width / 2, box.height / 2, box.width, box.height)
+    : freeSpot(node, figma.currentPage.children, center.x, center.y, bounds.x + bounds.width, Infinity)
+  putAt(node, box, spot.x, spot.y)
 }
 
 /**
@@ -259,11 +344,12 @@ function build(msg) {
  * swatch, and one swatch aimed at a frame paints the frame.
  */
 function finish(frame) {
+  const side = frame.width
   const node = figma.editorType === "figjam" ? toGroup(frame, frame.name) : frame
 
   // After toGroup, so FigJam registers the group rather than the frame it
   // dissolved. Registering the wrong one would leave the real node unrecognised.
-  OURS[node.id] = true
+  OURS[node.id] = side
 
   figma.currentPage.selection = [node]
   figma.notify(`Inserted ${node.name}`)
