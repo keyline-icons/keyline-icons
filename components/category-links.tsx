@@ -80,9 +80,9 @@ export function CategoryCard({
  * Links to category pages, in columns. They were chips as wide as their words,
  * wrapped and centred, and 42 of those make a ragged cloud nobody can scan.
  *
- * On `/`, under the grid on `/icons`, and at the foot of the category and style
- * pages. The hub alone was not enough: Google read it with all 42 links on it
- * and two weeks later had opened five.
+ * On `/` and at the foot of the category and style pages. The hub alone was not
+ * enough: Google read it with all 42 links on it and two weeks later had opened
+ * five. Not on `/icons`, where the list beside the grid has the same names.
  */
 export function CategoryLinks({
   categories,
