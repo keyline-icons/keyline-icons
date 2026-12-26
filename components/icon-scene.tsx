@@ -166,7 +166,7 @@ export function LookStage({
  * A category's app mock-up under a style and a corner switch.
  *
  * The screen itself comes in drawn, as `children` from the server, so none of
- * the 41 is in the page's script.
+ * the 42 is in the page's script.
  *
  * One screen with a switch rather than a screen per style: there are eight
  * looks, and the same screen changing under the eye compares them better than

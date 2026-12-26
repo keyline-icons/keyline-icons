@@ -39,6 +39,7 @@ const REVIEW_SHELF: string = "New"
  * quietly falling back.
  */
 const PHRASES: Partial<Record<CategoryLabel, string>> = {
+  "3D": "3D",
   AI: "AI",
   Arrows: "arrow",
   "Chevrons & Carets": "chevron and caret",
@@ -67,6 +68,7 @@ const PHRASES: Partial<Record<CategoryLabel, string>> = {
  * Every label has one, so a new shelf fails `tsc` here until it does.
  */
 const USES: Record<Exclude<CategoryLabel, "New" | "Other">, string> = {
+  "3D": "for models, scenes and printing",
   AI: "for chat, writing and images",
   Arrows: "for links, sorting and moving things",
   "Chevrons & Carets": "for menus, sorting and paging",

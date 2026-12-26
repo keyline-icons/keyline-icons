@@ -2,7 +2,7 @@
 
 # @keyline-icons/react-native
 
-2,731 icons on one 24×24 grid, as React Native components. Works in Expo,
+2,819 icons on one 24×24 grid, as React Native components. Works in Expo,
 free under MIT.
 
 [keylineicons.com](https://keylineicons.com) to browse the full set.
@@ -51,10 +51,10 @@ pass `aria-hidden={false}` and an `aria-label`.
 **Four styles, two corner treatments, eight entry points.**
 
 ```tsx
-import { Bell } from "@keyline-icons/react-native"          // stroke,  2,731 icons
-import { Bell } from "@keyline-icons/react-native/two-tone" // two-tone, 2,731 icons
-import { Bell } from "@keyline-icons/react-native/duotone"  // duotone, 2,731 icons
-import { Bell } from "@keyline-icons/react-native/fill"     // fill,    2,731 icons
+import { Bell } from "@keyline-icons/react-native"          // stroke,  2,819 icons
+import { Bell } from "@keyline-icons/react-native/two-tone" // two-tone, 2,819 icons
+import { Bell } from "@keyline-icons/react-native/duotone"  // duotone, 2,819 icons
+import { Bell } from "@keyline-icons/react-native/fill"     // fill,    2,819 icons
 
 import { Bell } from "@keyline-icons/react-native/sharp"           // the same four,
 import { Bell } from "@keyline-icons/react-native/sharp/two-tone"  // cut sharp,
@@ -70,7 +70,7 @@ nothing else. That includes the `Icon`-suffixed twin every icon carries,
 **One path per icon, because Metro keeps everything.** Metro does not leave
 out the icons a module exports and nobody imports, so
 `import { Check } from "@keyline-icons/react-native"` bundles every stroke
-drawing, about 1.6 MB minified, to show one. Each drawing also has a module of
+drawing, about 1.7 MB minified, to show one. Each drawing also has a module of
 its own, under the style it belongs to:
 
 ```tsx

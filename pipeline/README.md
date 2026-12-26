@@ -277,6 +277,10 @@ asked for full beads of 3 and took the cost as an exception: three pips of 3 in
 the 16 units inside the box leave four gaps of 1.75, so `PIP_GAP` holds the seven
 `dice-*` to 1.75 instead of 2 (`dice-6-horizontal` keeps 2 between its rows).
 
+**`house-percent` is the other.** Its two beads stand between a wall, the roof and
+the floor with the slash between them, and 2 units to each of those caps them at
+`d <= 2.89`. They are drawn at 2.8, and `DOT_CAP` holds that one name to it.
+
 Above 4 units a filled circle is a drawn object — `map-pin`'s knocked-out hole,
 `circle-user`'s head, a petal — and answers to its drawing, not to this ladder.
 

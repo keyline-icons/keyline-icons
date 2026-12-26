@@ -67,13 +67,14 @@ export const TONES: readonly Tone[] = [
 ]
 
 /**
- * A shelf's colour, by its place in the A to Z the rail uses. Forty-two
- * shelves over four colours ends on the second, so the last and the first
- * differ too. A drawing on no shelf with a page takes Keyline's blue.
+ * A shelf's colour, by its place in the A to Z the rail uses, counted from
+ * Actions. 3D opened ahead of it on 26 Dec 2026 and took the last colour, so
+ * the other forty-two kept theirs; the last shelf ends on the second, so it and
+ * the first differ too. A drawing on no shelf with a page takes Keyline's blue.
  */
 export function shelfTone(label: string): Tone {
   const index = CATEGORY_PAGES.findIndex((page) => page.label === label)
-  return index < 0 ? KEYLINE : TONES[index % TONES.length]!
+  return index < 0 ? KEYLINE : TONES[(index + TONES.length - 1) % TONES.length]!
 }
 
 /** A release's colour, counted from the oldest so it keeps it as new ones arrive. */

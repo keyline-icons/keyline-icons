@@ -14,28 +14,148 @@
     "The drawings to rename are the createdNodes with component === 'SVG'. Do not match on the name or on /svg/i — the nested paths come back as SVGVisualElement and a loose filter catches those too, which is 18 candidates on the catalogue sheet where there are 7 drawings.",
     "rename_nodes takes updates: [{ nodeId, name }] — nodeId singular here, unlike update_styles, which takes nodeIds as an array. The two are inconsistent and each rejects the other's shape."
   ],
-  "icons": 2567,
-  "names": 2731,
-  "variants": 21848,
+  "icons": 2655,
+  "names": 2819,
+  "variants": 22552,
   "sheets": [
+    {
+      "file": "3d-1.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 1,
+      "parts": 10,
+      "into": "artboard",
+      "width": 742,
+      "icons": 42,
+      "variants": 48,
+      "bytes": 41481
+    },
+    {
+      "file": "3d-2.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 2,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 39640
+    },
+    {
+      "file": "3d-3.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 3,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 33866
+    },
+    {
+      "file": "3d-4.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 4,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 35993
+    },
+    {
+      "file": "3d-5.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 5,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 24,
+      "bytes": 37488
+    },
+    {
+      "file": "3d-6.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 6,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 36913
+    },
+    {
+      "file": "3d-7.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 7,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 37385
+    },
+    {
+      "file": "3d-8.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 8,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 36289
+    },
+    {
+      "file": "3d-9.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 9,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 34508
+    },
+    {
+      "file": "3d-10.html",
+      "artboard": "3D",
+      "category": "3D",
+      "part": 10,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 16,
+      "bytes": 13142
+    },
     {
       "file": "actions-1.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 1,
-      "parts": 26,
+      "parts": 27,
       "into": "artboard",
       "width": 742,
-      "icons": 98,
+      "icons": 103,
       "variants": 40,
-      "bytes": 33881
+      "bytes": 33905
     },
     {
       "file": "actions-2.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 2,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -47,7 +167,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 3,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -59,7 +179,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 4,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -71,7 +191,7 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 5,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -83,55 +203,67 @@
       "artboard": "Actions",
       "category": "Actions",
       "part": 6,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37078
+      "bytes": 35057
     },
     {
       "file": "actions-7.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 7,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36076
+      "bytes": 36549
     },
     {
       "file": "actions-8.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 8,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 36641
+      "variants": 48,
+      "bytes": 39902
     },
     {
       "file": "actions-9.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 9,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 39204
+      "variants": 32,
+      "bytes": 29203
     },
     {
       "file": "actions-10.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 10,
-      "parts": 26,
+      "parts": 27,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 16,
+      "bytes": 31221
+    },
+    {
+      "file": "actions-11.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 11,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -139,23 +271,23 @@
       "bytes": 35859
     },
     {
-      "file": "actions-11.html",
-      "artboard": "Actions",
-      "category": "Actions",
-      "part": 11,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 32,
-      "bytes": 40288
-    },
-    {
       "file": "actions-12.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 12,
-      "parts": 26,
+      "parts": 27,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 40077
+    },
+    {
+      "file": "actions-13.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 13,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -163,23 +295,23 @@
       "bytes": 36211
     },
     {
-      "file": "actions-13.html",
-      "artboard": "Actions",
-      "category": "Actions",
-      "part": 13,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 48,
-      "bytes": 39147
-    },
-    {
       "file": "actions-14.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 14,
-      "parts": 26,
+      "parts": 27,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 48,
+      "bytes": 38936
+    },
+    {
+      "file": "actions-15.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 15,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -187,23 +319,23 @@
       "bytes": 40039
     },
     {
-      "file": "actions-15.html",
-      "artboard": "Actions",
-      "category": "Actions",
-      "part": 15,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 40,
-      "bytes": 36791
-    },
-    {
       "file": "actions-16.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 16,
-      "parts": 26,
+      "parts": 27,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 36580
+    },
+    {
+      "file": "actions-17.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 17,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -211,11 +343,11 @@
       "bytes": 39702
     },
     {
-      "file": "actions-17.html",
+      "file": "actions-18.html",
       "artboard": "Actions",
       "category": "Actions",
-      "part": 17,
-      "parts": 26,
+      "part": 18,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -223,11 +355,11 @@
       "bytes": 40203
     },
     {
-      "file": "actions-18.html",
+      "file": "actions-19.html",
       "artboard": "Actions",
       "category": "Actions",
-      "part": 18,
-      "parts": 26,
+      "part": 19,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -235,11 +367,11 @@
       "bytes": 37139
     },
     {
-      "file": "actions-19.html",
+      "file": "actions-20.html",
       "artboard": "Actions",
       "category": "Actions",
-      "part": 19,
-      "parts": 26,
+      "part": 20,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -247,11 +379,11 @@
       "bytes": 38563
     },
     {
-      "file": "actions-20.html",
+      "file": "actions-21.html",
       "artboard": "Actions",
       "category": "Actions",
-      "part": 20,
-      "parts": 26,
+      "part": 21,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -259,11 +391,11 @@
       "bytes": 35151
     },
     {
-      "file": "actions-21.html",
+      "file": "actions-22.html",
       "artboard": "Actions",
       "category": "Actions",
-      "part": 21,
-      "parts": 26,
+      "part": 22,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -271,23 +403,23 @@
       "bytes": 37238
     },
     {
-      "file": "actions-22.html",
-      "artboard": "Actions",
-      "category": "Actions",
-      "part": 22,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 32,
-      "bytes": 35879
-    },
-    {
       "file": "actions-23.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 23,
-      "parts": 26,
+      "parts": 27,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 35668
+    },
+    {
+      "file": "actions-24.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 24,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -295,40 +427,40 @@
       "bytes": 33297
     },
     {
-      "file": "actions-24.html",
-      "artboard": "Actions",
-      "category": "Actions",
-      "part": 24,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 32,
-      "bytes": 40369
-    },
-    {
       "file": "actions-25.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 25,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40430
+      "variants": 32,
+      "bytes": 39332
     },
     {
       "file": "actions-26.html",
       "artboard": "Actions",
       "category": "Actions",
       "part": 26,
-      "parts": 26,
+      "parts": 27,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 7931
+      "variants": 56,
+      "bytes": 39322
+    },
+    {
+      "file": "actions-27.html",
+      "artboard": "Actions",
+      "category": "Actions",
+      "part": 27,
+      "parts": 27,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 16,
+      "bytes": 15937
     },
     {
       "file": "ai-1.html",
@@ -400,7 +532,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 31691
+      "bytes": 31480
     },
     {
       "file": "ai-7.html",
@@ -1031,10 +1163,10 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 1,
-      "parts": 21,
+      "parts": 20,
       "into": "artboard",
       "width": 742,
-      "icons": 140,
+      "icons": 137,
       "variants": 48,
       "bytes": 41451
     },
@@ -1043,7 +1175,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 2,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1055,7 +1187,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 3,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1067,7 +1199,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 4,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1079,7 +1211,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 5,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1091,7 +1223,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 6,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1103,7 +1235,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 7,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1115,7 +1247,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 8,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1127,7 +1259,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 9,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1139,7 +1271,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 10,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1151,7 +1283,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 11,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1163,7 +1295,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 12,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1175,7 +1307,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 13,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1187,7 +1319,7 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 14,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1199,84 +1331,72 @@
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 15,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 64,
-      "bytes": 39067
+      "variants": 80,
+      "bytes": 39490
     },
     {
       "file": "arrows-16.html",
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 16,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 88,
-      "bytes": 37856
+      "variants": 80,
+      "bytes": 37523
     },
     {
       "file": "arrows-17.html",
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 17,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38363
+      "variants": 40,
+      "bytes": 40425
     },
     {
       "file": "arrows-18.html",
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 18,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 40927
+      "variants": 40,
+      "bytes": 39506
     },
     {
       "file": "arrows-19.html",
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 19,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 32934
+      "variants": 56,
+      "bytes": 37034
     },
     {
       "file": "arrows-20.html",
       "artboard": "Arrows",
       "category": "Arrows",
       "part": 20,
-      "parts": 21,
+      "parts": 20,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37207
-    },
-    {
-      "file": "arrows-21.html",
-      "artboard": "Arrows",
-      "category": "Arrows",
-      "part": 21,
-      "parts": 21,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 56,
-      "bytes": 32188
+      "bytes": 32207
     },
     {
       "file": "art-1.html",
@@ -1286,9 +1406,9 @@
       "parts": 12,
       "into": "artboard",
       "width": 742,
-      "icons": 57,
+      "icons": 56,
       "variants": 16,
-      "bytes": 32444
+      "bytes": 32223
     },
     {
       "file": "art-2.html",
@@ -1359,8 +1479,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 39868
+      "variants": 56,
+      "bytes": 39293
     },
     {
       "file": "art-8.html",
@@ -1371,8 +1491,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 36638
+      "variants": 40,
+      "bytes": 33482
     },
     {
       "file": "art-9.html",
@@ -1383,8 +1503,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38122
+      "variants": 40,
+      "bytes": 33377
     },
     {
       "file": "art-10.html",
@@ -1396,7 +1516,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39539
+      "bytes": 39520
     },
     {
       "file": "art-11.html",
@@ -1432,7 +1552,7 @@
       "width": 742,
       "icons": 55,
       "variants": 64,
-      "bytes": 38969
+      "bytes": 38984
     },
     {
       "file": "charts-2.html",
@@ -1515,8 +1635,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38821
+      "variants": 56,
+      "bytes": 40204
     },
     {
       "file": "charts-9.html",
@@ -1527,8 +1647,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 30057
+      "variants": 24,
+      "bytes": 34529
     },
     {
       "file": "charts-10.html",
@@ -1539,8 +1659,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 37629
+      "variants": 48,
+      "bytes": 36999
     },
     {
       "file": "charts-11.html",
@@ -1551,8 +1671,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 72,
-      "bytes": 39712
+      "variants": 64,
+      "bytes": 39026
     },
     {
       "file": "charts-12.html",
@@ -1563,8 +1683,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 15741
+      "variants": 16,
+      "bytes": 11687
     },
     {
       "file": "chevrons-carets-1.html",
@@ -1660,7 +1780,7 @@
       "width": 742,
       "icons": 87,
       "variants": 32,
-      "bytes": 40190
+      "bytes": 40581
     },
     {
       "file": "commerce-2.html",
@@ -1672,7 +1792,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 30516
+      "bytes": 35944
     },
     {
       "file": "commerce-3.html",
@@ -1684,7 +1804,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 34749
+      "bytes": 30773
     },
     {
       "file": "commerce-4.html",
@@ -1695,8 +1815,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 39018
+      "variants": 32,
+      "bytes": 34555
     },
     {
       "file": "commerce-5.html",
@@ -1708,7 +1828,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 37766
+      "bytes": 35753
     },
     {
       "file": "commerce-6.html",
@@ -1720,7 +1840,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35424
+      "bytes": 35957
     },
     {
       "file": "commerce-7.html",
@@ -1732,7 +1852,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38063
+      "bytes": 39273
     },
     {
       "file": "commerce-8.html",
@@ -1744,7 +1864,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38193
+      "bytes": 38164
     },
     {
       "file": "commerce-9.html",
@@ -1756,7 +1876,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35425
+      "bytes": 35792
     },
     {
       "file": "commerce-10.html",
@@ -1768,7 +1888,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36289
+      "bytes": 36991
     },
     {
       "file": "commerce-11.html",
@@ -1779,8 +1899,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 33575
+      "variants": 48,
+      "bytes": 39787
     },
     {
       "file": "commerce-12.html",
@@ -1792,7 +1912,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 40785
+      "bytes": 40574
     },
     {
       "file": "commerce-13.html",
@@ -1804,7 +1924,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 30467
+      "bytes": 30256
     },
     {
       "file": "commerce-14.html",
@@ -1943,19 +2063,19 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 1,
-      "parts": 40,
+      "parts": 39,
       "into": "artboard",
       "width": 742,
-      "icons": 204,
+      "icons": 202,
       "variants": 48,
-      "bytes": 36967
+      "bytes": 36957
     },
     {
       "file": "devices-2.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 2,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1967,7 +2087,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 3,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1979,7 +2099,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 4,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -1991,7 +2111,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 5,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -2003,7 +2123,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 6,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -2015,7 +2135,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 7,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -2027,7 +2147,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 8,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -2039,7 +2159,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 9,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -2051,7 +2171,7 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 10,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -2063,360 +2183,348 @@
       "artboard": "Devices",
       "category": "Devices",
       "part": 11,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 40825
+      "bytes": 40614
     },
     {
       "file": "devices-12.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 12,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 39272
+      "bytes": 35693
     },
     {
       "file": "devices-13.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 13,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 34249
+      "variants": 24,
+      "bytes": 34592
     },
     {
       "file": "devices-14.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 14,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 37741
+      "variants": 40,
+      "bytes": 34872
     },
     {
       "file": "devices-15.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 15,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 34497
+      "variants": 16,
+      "bytes": 27755
     },
     {
       "file": "devices-16.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 16,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 32757
+      "bytes": 39721
     },
     {
       "file": "devices-17.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 17,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 33254
+      "variants": 40,
+      "bytes": 39881
     },
     {
       "file": "devices-18.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 18,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 39501
+      "variants": 40,
+      "bytes": 35482
     },
     {
       "file": "devices-19.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 19,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 39228
+      "bytes": 40547
     },
     {
       "file": "devices-20.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 20,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37013
+      "bytes": 36616
     },
     {
       "file": "devices-21.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 21,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 36397
+      "bytes": 36433
     },
     {
       "file": "devices-22.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 22,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 34269
+      "variants": 56,
+      "bytes": 40112
     },
     {
       "file": "devices-23.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 23,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 34956
+      "variants": 48,
+      "bytes": 40858
     },
     {
       "file": "devices-24.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 24,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34122
+      "bytes": 34141
     },
     {
       "file": "devices-25.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 25,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 37876
+      "bytes": 37646
     },
     {
       "file": "devices-26.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 26,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38251
+      "bytes": 38270
     },
     {
       "file": "devices-27.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 27,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35625
+      "bytes": 35606
     },
     {
       "file": "devices-28.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 28,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 34272
+      "variants": 56,
+      "bytes": 37595
     },
     {
       "file": "devices-29.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 29,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38771
+      "bytes": 37589
     },
     {
       "file": "devices-30.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 30,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 33716
+      "variants": 32,
+      "bytes": 34209
     },
     {
       "file": "devices-31.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 31,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 36157
+      "variants": 40,
+      "bytes": 39537
     },
     {
       "file": "devices-32.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 32,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 36644
+      "variants": 56,
+      "bytes": 37941
     },
     {
       "file": "devices-33.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 33,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 39107
+      "bytes": 38103
     },
     {
       "file": "devices-34.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 34,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40429
+      "variants": 48,
+      "bytes": 35995
     },
     {
       "file": "devices-35.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 35,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40067
+      "variants": 48,
+      "bytes": 35961
     },
     {
       "file": "devices-36.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 36,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39023
+      "bytes": 37882
     },
     {
       "file": "devices-37.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 37,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 36455
+      "variants": 64,
+      "bytes": 40643
     },
     {
       "file": "devices-38.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 38,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40333
+      "variants": 48,
+      "bytes": 40686
     },
     {
       "file": "devices-39.html",
       "artboard": "Devices",
       "category": "Devices",
       "part": 39,
-      "parts": 40,
+      "parts": 39,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 36205
-    },
-    {
-      "file": "devices-40.html",
-      "artboard": "Devices",
-      "category": "Devices",
-      "part": 40,
-      "parts": 40,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 16,
-      "bytes": 12306
+      "variants": 32,
+      "bytes": 26868
     },
     {
       "file": "diagrams-1.html",
@@ -2426,9 +2534,9 @@
       "parts": 5,
       "into": "artboard",
       "width": 742,
-      "icons": 27,
-      "variants": 56,
-      "bytes": 43192
+      "icons": 28,
+      "variants": 48,
+      "bytes": 41387
     },
     {
       "file": "diagrams-2.html",
@@ -2440,7 +2548,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38635
+      "bytes": 37463
     },
     {
       "file": "diagrams-3.html",
@@ -2451,8 +2559,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 35858
+      "variants": 56,
+      "bytes": 39345
     },
     {
       "file": "diagrams-4.html",
@@ -2464,7 +2572,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 32269
+      "bytes": 32552
     },
     {
       "file": "diagrams-5.html",
@@ -2475,8 +2583,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 22558
+      "variants": 32,
+      "bytes": 31004
     },
     {
       "file": "education.html",
@@ -2488,7 +2596,7 @@
       "width": 742,
       "icons": 6,
       "variants": 48,
-      "bytes": 40717
+      "bytes": 40506
     },
     {
       "file": "emoji-1.html",
@@ -2570,9 +2678,9 @@
       "parts": 28,
       "into": "artboard",
       "width": 742,
-      "icons": 154,
+      "icons": 156,
       "variants": 56,
-      "bytes": 39217
+      "bytes": 39006
     },
     {
       "file": "files-2.html",
@@ -2644,7 +2752,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38242
+      "bytes": 37820
     },
     {
       "file": "files-8.html",
@@ -2668,7 +2776,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34981
+      "bytes": 34770
     },
     {
       "file": "files-10.html",
@@ -2680,7 +2788,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38665
+      "bytes": 38032
     },
     {
       "file": "files-11.html",
@@ -2692,7 +2800,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38995
+      "bytes": 38151
     },
     {
       "file": "files-12.html",
@@ -2704,7 +2812,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38552
+      "bytes": 37708
     },
     {
       "file": "files-13.html",
@@ -2716,7 +2824,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38299
+      "bytes": 37455
     },
     {
       "file": "files-14.html",
@@ -2728,7 +2836,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35951
+      "bytes": 35107
     },
     {
       "file": "files-15.html",
@@ -2740,7 +2848,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36360
+      "bytes": 35516
     },
     {
       "file": "files-16.html",
@@ -2752,7 +2860,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39670
+      "bytes": 38826
     },
     {
       "file": "files-17.html",
@@ -2764,7 +2872,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38332
+      "bytes": 37488
     },
     {
       "file": "files-18.html",
@@ -2776,7 +2884,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 32370
+      "bytes": 31948
     },
     {
       "file": "files-19.html",
@@ -2788,7 +2896,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36260
+      "bytes": 35627
     },
     {
       "file": "files-20.html",
@@ -2800,7 +2908,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38619
+      "bytes": 37986
     },
     {
       "file": "files-21.html",
@@ -2812,7 +2920,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39099
+      "bytes": 38466
     },
     {
       "file": "files-22.html",
@@ -2824,7 +2932,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 40156
+      "bytes": 40933
     },
     {
       "file": "files-23.html",
@@ -2836,7 +2944,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38010
+      "bytes": 38324
     },
     {
       "file": "files-24.html",
@@ -2848,7 +2956,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38561
+      "bytes": 35851
     },
     {
       "file": "files-25.html",
@@ -2860,7 +2968,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38571
+      "bytes": 40057
     },
     {
       "file": "files-26.html",
@@ -2871,8 +2979,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 32694
+      "variants": 48,
+      "bytes": 38315
     },
     {
       "file": "files-27.html",
@@ -2884,7 +2992,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34057
+      "bytes": 36093
     },
     {
       "file": "files-28.html",
@@ -2895,8 +3003,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 34329
+      "variants": 48,
+      "bytes": 39909
     },
     {
       "file": "finance-1.html",
@@ -2906,7 +3014,7 @@
       "parts": 10,
       "into": "artboard",
       "width": 742,
-      "icons": 43,
+      "icons": 44,
       "variants": 40,
       "bytes": 40628
     },
@@ -2944,7 +3052,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38886
+      "bytes": 38675
     },
     {
       "file": "finance-5.html",
@@ -3015,27 +3123,27 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 7316
+      "variants": 16,
+      "bytes": 13725
     },
     {
       "file": "food-drink-1.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 1,
-      "parts": 17,
+      "parts": 18,
       "into": "artboard",
       "width": 742,
-      "icons": 55,
+      "icons": 56,
       "variants": 24,
-      "bytes": 40683
+      "bytes": 40697
     },
     {
       "file": "food-drink-2.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 2,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3047,7 +3155,7 @@
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 3,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3059,7 +3167,7 @@
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 4,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3071,7 +3179,7 @@
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 5,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3083,91 +3191,103 @@
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 6,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 39612
+      "variants": 32,
+      "bytes": 33404
     },
     {
       "file": "food-drink-7.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 7,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 37706
+      "variants": 32,
+      "bytes": 36131
     },
     {
       "file": "food-drink-8.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 8,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 37375
+      "bytes": 33104
     },
     {
       "file": "food-drink-9.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 9,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 37190
+      "variants": 24,
+      "bytes": 36295
     },
     {
       "file": "food-drink-10.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 10,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 37047
+      "bytes": 34166
     },
     {
       "file": "food-drink-11.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 11,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 36470
+      "variants": 24,
+      "bytes": 36157
     },
     {
       "file": "food-drink-12.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 12,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40778
+      "bytes": 36201
     },
     {
       "file": "food-drink-13.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 13,
-      "parts": 17,
+      "parts": 18,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 24,
+      "bytes": 31011
+    },
+    {
+      "file": "food-drink-14.html",
+      "artboard": "Food & Drink",
+      "category": "Food & Drink",
+      "part": 14,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3175,52 +3295,52 @@
       "bytes": 33873
     },
     {
-      "file": "food-drink-14.html",
-      "artboard": "Food & Drink",
-      "category": "Food & Drink",
-      "part": 14,
-      "parts": 17,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 24,
-      "bytes": 32073
-    },
-    {
       "file": "food-drink-15.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 15,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 35625
+      "bytes": 32092
     },
     {
       "file": "food-drink-16.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 16,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 38061
+      "bytes": 35606
     },
     {
       "file": "food-drink-17.html",
       "artboard": "Food & Drink",
       "category": "Food & Drink",
       "part": 17,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 31481
+      "bytes": 38080
+    },
+    {
+      "file": "food-drink-18.html",
+      "artboard": "Food & Drink",
+      "category": "Food & Drink",
+      "part": 18,
+      "parts": 18,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 24,
+      "bytes": 31462
     },
     {
       "file": "gender.html",
@@ -3280,7 +3400,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40109
+      "bytes": 39898
     },
     {
       "file": "git-5.html",
@@ -3400,38 +3520,38 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 38435
+      "bytes": 38224
     },
     {
       "file": "home-1.html",
       "artboard": "Home",
       "category": "Home",
       "part": 1,
-      "parts": 14,
+      "parts": 15,
       "into": "artboard",
       "width": 742,
-      "icons": 70,
+      "icons": 74,
       "variants": 48,
-      "bytes": 40263
+      "bytes": 39090
     },
     {
       "file": "home-2.html",
       "artboard": "Home",
       "category": "Home",
       "part": 2,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 34070
+      "variants": 56,
+      "bytes": 40490
     },
     {
       "file": "home-3.html",
       "artboard": "Home",
       "category": "Home",
       "part": 3,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3443,19 +3563,19 @@
       "artboard": "Home",
       "category": "Home",
       "part": 4,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 39651
+      "bytes": 39632
     },
     {
       "file": "home-5.html",
       "artboard": "Home",
       "category": "Home",
       "part": 5,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3467,79 +3587,91 @@
       "artboard": "Home",
       "category": "Home",
       "part": 6,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35649
+      "bytes": 33945
     },
     {
       "file": "home-7.html",
       "artboard": "Home",
       "category": "Home",
       "part": 7,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 40777
+      "bytes": 39127
     },
     {
       "file": "home-8.html",
       "artboard": "Home",
       "category": "Home",
       "part": 8,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 40195
+      "variants": 32,
+      "bytes": 34992
     },
     {
       "file": "home-9.html",
       "artboard": "Home",
       "category": "Home",
       "part": 9,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 35069
+      "variants": 40,
+      "bytes": 38131
     },
     {
       "file": "home-10.html",
       "artboard": "Home",
       "category": "Home",
       "part": 10,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40586
+      "variants": 40,
+      "bytes": 40602
     },
     {
       "file": "home-11.html",
       "artboard": "Home",
       "category": "Home",
       "part": 11,
-      "parts": 14,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 37778
+      "bytes": 31721
     },
     {
       "file": "home-12.html",
       "artboard": "Home",
       "category": "Home",
       "part": 12,
-      "parts": 14,
+      "parts": 15,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 31352
+    },
+    {
+      "file": "home-13.html",
+      "artboard": "Home",
+      "category": "Home",
+      "part": 13,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3547,23 +3679,23 @@
       "bytes": 40337
     },
     {
-      "file": "home-13.html",
-      "artboard": "Home",
-      "category": "Home",
-      "part": 13,
-      "parts": 14,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 48,
-      "bytes": 40705
-    },
-    {
       "file": "home-14.html",
       "artboard": "Home",
       "category": "Home",
       "part": 14,
-      "parts": 14,
+      "parts": 15,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 48,
+      "bytes": 40494
+    },
+    {
+      "file": "home-15.html",
+      "artboard": "Home",
+      "category": "Home",
+      "part": 15,
+      "parts": 15,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3623,19 +3755,19 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 1,
-      "parts": 32,
+      "parts": 34,
       "into": "artboard",
       "width": 742,
-      "icons": 195,
+      "icons": 206,
       "variants": 48,
-      "bytes": 39212
+      "bytes": 39252
     },
     {
       "file": "layout-2.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 2,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3647,7 +3779,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 3,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3659,7 +3791,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 4,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3671,7 +3803,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 5,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3683,7 +3815,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 6,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3695,91 +3827,91 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 7,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 36469
+      "bytes": 36258
     },
     {
       "file": "layout-8.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 8,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 40190
+      "bytes": 40445
     },
     {
       "file": "layout-9.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 9,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39924
+      "bytes": 40913
     },
     {
       "file": "layout-10.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 10,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 72,
-      "bytes": 38851
+      "bytes": 37714
     },
     {
       "file": "layout-11.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 11,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 35949
+      "bytes": 33918
     },
     {
       "file": "layout-12.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 12,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 34350
+      "bytes": 34374
     },
     {
       "file": "layout-13.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 13,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 40378
+      "bytes": 35982
     },
     {
       "file": "layout-14.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 14,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3791,7 +3923,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 15,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3803,7 +3935,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 16,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3815,7 +3947,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 17,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3827,7 +3959,7 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 18,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3839,79 +3971,91 @@
       "artboard": "Layout",
       "category": "Layout",
       "part": 19,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40907
+      "bytes": 40491
     },
     {
       "file": "layout-20.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 20,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38900
+      "variants": 24,
+      "bytes": 34437
     },
     {
       "file": "layout-21.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 21,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 80,
-      "bytes": 40368
+      "variants": 64,
+      "bytes": 39759
     },
     {
       "file": "layout-22.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 22,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 36754
+      "variants": 72,
+      "bytes": 37163
     },
     {
       "file": "layout-23.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 23,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 72,
-      "bytes": 39571
+      "variants": 56,
+      "bytes": 37901
     },
     {
       "file": "layout-24.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 24,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 39326
+      "variants": 72,
+      "bytes": 39590
     },
     {
       "file": "layout-25.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 25,
-      "parts": 32,
+      "parts": 34,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 56,
+      "bytes": 39307
+    },
+    {
+      "file": "layout-26.html",
+      "artboard": "Layout",
+      "category": "Layout",
+      "part": 26,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -3919,83 +4063,95 @@
       "bytes": 40214
     },
     {
-      "file": "layout-26.html",
-      "artboard": "Layout",
-      "category": "Layout",
-      "part": 26,
-      "parts": 32,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 56,
-      "bytes": 36208
-    },
-    {
       "file": "layout-27.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 27,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37286
+      "bytes": 36227
     },
     {
       "file": "layout-28.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 28,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 36850
+      "variants": 64,
+      "bytes": 40737
     },
     {
       "file": "layout-29.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 29,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 36105
+      "bytes": 39755
     },
     {
       "file": "layout-30.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 30,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 64,
-      "bytes": 39956
+      "variants": 56,
+      "bytes": 36404
     },
     {
       "file": "layout-31.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 31,
-      "parts": 32,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38631
+      "bytes": 36612
     },
     {
       "file": "layout-32.html",
       "artboard": "Layout",
       "category": "Layout",
       "part": 32,
-      "parts": 32,
+      "parts": 34,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 64,
+      "bytes": 40245
+    },
+    {
+      "file": "layout-33.html",
+      "artboard": "Layout",
+      "category": "Layout",
+      "part": 33,
+      "parts": 34,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 56,
+      "bytes": 40695
+    },
+    {
+      "file": "layout-34.html",
+      "artboard": "Layout",
+      "category": "Layout",
+      "part": 34,
+      "parts": 34,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4007,19 +4163,19 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 1,
-      "parts": 17,
+      "parts": 18,
       "into": "artboard",
       "width": 742,
-      "icons": 94,
+      "icons": 100,
       "variants": 40,
-      "bytes": 37110
+      "bytes": 37112
     },
     {
       "file": "mail-2.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 2,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4031,7 +4187,7 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 3,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4043,7 +4199,7 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 4,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4055,7 +4211,7 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 5,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4067,7 +4223,7 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 6,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4079,7 +4235,7 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 7,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4091,7 +4247,7 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 8,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -4103,108 +4259,120 @@
       "artboard": "Mail",
       "category": "Mail",
       "part": 9,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38836
+      "bytes": 38200
     },
     {
       "file": "mail-10.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 10,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38879
+      "bytes": 40242
     },
     {
       "file": "mail-11.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 11,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40885
+      "variants": 40,
+      "bytes": 37142
     },
     {
       "file": "mail-12.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 12,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38401
+      "variants": 48,
+      "bytes": 37693
     },
     {
       "file": "mail-13.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 13,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37343
+      "bytes": 34372
     },
     {
       "file": "mail-14.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 14,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 35358
+      "variants": 48,
+      "bytes": 39062
     },
     {
       "file": "mail-15.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 15,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 38612
+      "variants": 40,
+      "bytes": 29431
     },
     {
       "file": "mail-16.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 16,
-      "parts": 17,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 22666
+      "variants": 48,
+      "bytes": 40894
     },
     {
       "file": "mail-17.html",
       "artboard": "Mail",
       "category": "Mail",
       "part": 17,
-      "parts": 17,
+      "parts": 18,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 48,
+      "bytes": 38664
+    },
+    {
+      "file": "mail-18.html",
+      "artboard": "Mail",
+      "category": "Mail",
+      "part": 18,
+      "parts": 18,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 35792
+      "bytes": 35581
     },
     {
       "file": "maps-1.html",
@@ -4214,9 +4382,9 @@
       "parts": 14,
       "into": "artboard",
       "width": 742,
-      "icons": 65,
-      "variants": 40,
-      "bytes": 37370
+      "icons": 67,
+      "variants": 48,
+      "bytes": 43007
     },
     {
       "file": "maps-2.html",
@@ -4252,7 +4420,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40174
+      "bytes": 35383
     },
     {
       "file": "maps-5.html",
@@ -4264,7 +4432,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36784
+      "bytes": 40134
     },
     {
       "file": "maps-6.html",
@@ -4276,7 +4444,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 40814
+      "bytes": 38044
     },
     {
       "file": "maps-7.html",
@@ -4288,7 +4456,7 @@
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 39283
+      "bytes": 38112
     },
     {
       "file": "maps-8.html",
@@ -4299,8 +4467,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 37762
+      "variants": 40,
+      "bytes": 35189
     },
     {
       "file": "maps-9.html",
@@ -4311,8 +4479,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 35663
+      "variants": 48,
+      "bytes": 40800
     },
     {
       "file": "maps-10.html",
@@ -4324,7 +4492,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34942
+      "bytes": 36333
     },
     {
       "file": "maps-11.html",
@@ -4336,7 +4504,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39644
+      "bytes": 37891
     },
     {
       "file": "maps-12.html",
@@ -4347,8 +4515,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 31629
+      "variants": 40,
+      "bytes": 38734
     },
     {
       "file": "maps-13.html",
@@ -4490,9 +4658,9 @@
       "parts": 33,
       "into": "artboard",
       "width": 742,
-      "icons": 168,
+      "icons": 170,
       "variants": 48,
-      "bytes": 41691
+      "bytes": 41701
     },
     {
       "file": "media-2.html",
@@ -4504,7 +4672,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 39962
+      "bytes": 39751
     },
     {
       "file": "media-3.html",
@@ -4564,7 +4732,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34880
+      "bytes": 34669
     },
     {
       "file": "media-8.html",
@@ -4600,7 +4768,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37622
+      "bytes": 37411
     },
     {
       "file": "media-11.html",
@@ -4612,7 +4780,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 32836
+      "bytes": 32625
     },
     {
       "file": "media-12.html",
@@ -4660,7 +4828,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38949
+      "bytes": 38738
     },
     {
       "file": "media-16.html",
@@ -4671,8 +4839,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 34191
+      "variants": 48,
+      "bytes": 40765
     },
     {
       "file": "media-17.html",
@@ -4696,7 +4864,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34425
+      "bytes": 34406
     },
     {
       "file": "media-19.html",
@@ -4708,7 +4876,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36015
+      "bytes": 36034
     },
     {
       "file": "media-20.html",
@@ -4732,7 +4900,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39689
+      "bytes": 39056
     },
     {
       "file": "media-22.html",
@@ -4743,8 +4911,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 40552
+      "variants": 48,
+      "bytes": 37439
     },
     {
       "file": "media-23.html",
@@ -4755,8 +4923,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 35368
+      "variants": 56,
+      "bytes": 40461
     },
     {
       "file": "media-24.html",
@@ -4768,7 +4936,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 37599
+      "bytes": 37012
     },
     {
       "file": "media-25.html",
@@ -4779,8 +4947,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 80,
-      "bytes": 40948
+      "variants": 72,
+      "bytes": 38992
     },
     {
       "file": "media-26.html",
@@ -4791,8 +4959,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 36079
+      "variants": 64,
+      "bytes": 38193
     },
     {
       "file": "media-27.html",
@@ -4804,7 +4972,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38932
+      "bytes": 36204
     },
     {
       "file": "media-28.html",
@@ -4815,8 +4983,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 38378
+      "variants": 40,
+      "bytes": 38284
     },
     {
       "file": "media-29.html",
@@ -4827,8 +4995,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 32452
+      "variants": 48,
+      "bytes": 32483
     },
     {
       "file": "media-30.html",
@@ -4840,7 +5008,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 35673
+      "bytes": 38457
     },
     {
       "file": "media-31.html",
@@ -4852,7 +5020,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36030
+      "bytes": 35233
     },
     {
       "file": "media-32.html",
@@ -4864,7 +5032,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35026
+      "bytes": 36394
     },
     {
       "file": "media-33.html",
@@ -4875,8 +5043,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 17670
+      "variants": 32,
+      "bytes": 23029
     },
     {
       "file": "nature-1.html",
@@ -5054,9 +5222,9 @@
       "parts": 5,
       "into": "artboard",
       "width": 742,
-      "icons": 17,
-      "variants": 40,
-      "bytes": 33724
+      "icons": 19,
+      "variants": 48,
+      "bytes": 41109
     },
     {
       "file": "pointers-2.html",
@@ -5068,7 +5236,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38138
+      "bytes": 39226
     },
     {
       "file": "pointers-3.html",
@@ -5079,8 +5247,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 31284
+      "variants": 32,
+      "bytes": 37677
     },
     {
       "file": "pointers-4.html",
@@ -5159,19 +5327,19 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 1,
-      "parts": 26,
+      "parts": 25,
       "into": "artboard",
       "width": 742,
-      "icons": 131,
+      "icons": 127,
       "variants": 40,
-      "bytes": 34448
+      "bytes": 34388
     },
     {
       "file": "shapes-2.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 2,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5183,7 +5351,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 3,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5195,7 +5363,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 4,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5207,7 +5375,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 5,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5219,7 +5387,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 6,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5231,7 +5399,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 7,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5243,7 +5411,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 8,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5255,19 +5423,19 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 9,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38855
+      "bytes": 38644
     },
     {
       "file": "shapes-10.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 10,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5279,19 +5447,7 @@
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 11,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 24,
-      "bytes": 37488
-    },
-    {
-      "file": "shapes-12.html",
-      "artboard": "Shapes",
-      "category": "Shapes",
-      "part": 12,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5299,23 +5455,23 @@
       "bytes": 39922
     },
     {
-      "file": "shapes-13.html",
+      "file": "shapes-12.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 13,
-      "parts": 26,
+      "part": 12,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35737
+      "bytes": 35718
     },
     {
-      "file": "shapes-14.html",
+      "file": "shapes-13.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 14,
-      "parts": 26,
+      "part": 13,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5323,11 +5479,11 @@
       "bytes": 34483
     },
     {
-      "file": "shapes-15.html",
+      "file": "shapes-14.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 15,
-      "parts": 26,
+      "part": 14,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5335,11 +5491,11 @@
       "bytes": 39707
     },
     {
-      "file": "shapes-16.html",
+      "file": "shapes-15.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 16,
-      "parts": 26,
+      "part": 15,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5347,59 +5503,59 @@
       "bytes": 35270
     },
     {
-      "file": "shapes-17.html",
+      "file": "shapes-16.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 17,
-      "parts": 26,
+      "part": 16,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35294
+      "bytes": 35313
+    },
+    {
+      "file": "shapes-17.html",
+      "artboard": "Shapes",
+      "category": "Shapes",
+      "part": 17,
+      "parts": 25,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 40,
+      "bytes": 38456
     },
     {
       "file": "shapes-18.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 18,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 38475
+      "bytes": 36706
     },
     {
       "file": "shapes-19.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 19,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36687
+      "bytes": 33800
     },
     {
       "file": "shapes-20.html",
       "artboard": "Shapes",
       "category": "Shapes",
       "part": 20,
-      "parts": 26,
-      "into": "rows",
-      "width": 742,
-      "icons": 0,
-      "variants": 48,
-      "bytes": 40280
-    },
-    {
-      "file": "shapes-21.html",
-      "artboard": "Shapes",
-      "category": "Shapes",
-      "part": 21,
-      "parts": 26,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5407,23 +5563,23 @@
       "bytes": 40732
     },
     {
-      "file": "shapes-22.html",
+      "file": "shapes-21.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 22,
-      "parts": 26,
+      "part": 21,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 39743
+      "bytes": 39532
     },
     {
-      "file": "shapes-23.html",
+      "file": "shapes-22.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 23,
-      "parts": 26,
+      "part": 22,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5431,11 +5587,11 @@
       "bytes": 40320
     },
     {
-      "file": "shapes-24.html",
+      "file": "shapes-23.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 24,
-      "parts": 26,
+      "part": 23,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5443,11 +5599,11 @@
       "bytes": 40074
     },
     {
-      "file": "shapes-25.html",
+      "file": "shapes-24.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 25,
-      "parts": 26,
+      "part": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5455,11 +5611,11 @@
       "bytes": 36269
     },
     {
-      "file": "shapes-26.html",
+      "file": "shapes-25.html",
       "artboard": "Shapes",
       "category": "Shapes",
-      "part": 26,
-      "parts": 26,
+      "part": 25,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -5474,9 +5630,9 @@
       "parts": 11,
       "into": "artboard",
       "width": 742,
-      "icons": 42,
+      "icons": 43,
       "variants": 32,
-      "bytes": 41495
+      "bytes": 39459
     },
     {
       "file": "sport-2.html",
@@ -5488,7 +5644,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 36106
+      "bytes": 25918
     },
     {
       "file": "sport-3.html",
@@ -5499,8 +5655,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 30759
+      "variants": 16,
+      "bytes": 32842
     },
     {
       "file": "sport-4.html",
@@ -5511,8 +5667,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 33499
+      "variants": 32,
+      "bytes": 36894
     },
     {
       "file": "sport-5.html",
@@ -5523,8 +5679,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 36257
+      "variants": 24,
+      "bytes": 34622
     },
     {
       "file": "sport-6.html",
@@ -5535,8 +5691,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 28342
+      "variants": 40,
+      "bytes": 38476
     },
     {
       "file": "sport-7.html",
@@ -5548,7 +5704,7 @@
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38371
+      "bytes": 39272
     },
     {
       "file": "sport-8.html",
@@ -5560,7 +5716,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36672
+      "bytes": 33586
     },
     {
       "file": "sport-9.html",
@@ -5572,7 +5728,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39107
+      "bytes": 40171
     },
     {
       "file": "sport-10.html",
@@ -5584,7 +5740,7 @@
       "width": 742,
       "icons": 0,
       "variants": 24,
-      "bytes": 39634
+      "bytes": 22197
     },
     {
       "file": "sport-11.html",
@@ -5595,8 +5751,8 @@
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 16,
-      "bytes": 12772
+      "variants": 24,
+      "bytes": 38032
     },
     {
       "file": "stationery-1.html",
@@ -5692,7 +5848,7 @@
       "width": 742,
       "icons": 0,
       "variants": 64,
-      "bytes": 38829
+      "bytes": 38618
     },
     {
       "file": "text-4.html",
@@ -5776,7 +5932,7 @@
       "width": 742,
       "icons": 0,
       "variants": 72,
-      "bytes": 40835
+      "bytes": 40624
     },
     {
       "file": "text-11.html",
@@ -5800,7 +5956,7 @@
       "width": 742,
       "icons": 68,
       "variants": 48,
-      "bytes": 42947
+      "bytes": 42736
     },
     {
       "file": "time-2.html",
@@ -5872,7 +6028,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 36335
+      "bytes": 36124
     },
     {
       "file": "time-8.html",
@@ -5896,7 +6052,7 @@
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 37070
+      "bytes": 36859
     },
     {
       "file": "time-10.html",
@@ -5920,7 +6076,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 31160
+      "bytes": 30949
     },
     {
       "file": "tools-1.html",
@@ -5944,7 +6100,7 @@
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 37685
+      "bytes": 37474
     },
     {
       "file": "tools-3.html",
@@ -5999,19 +6155,19 @@
       "artboard": "Transport",
       "category": "Transport",
       "part": 1,
-      "parts": 15,
+      "parts": 17,
       "into": "artboard",
       "width": 742,
-      "icons": 58,
+      "icons": 66,
       "variants": 32,
-      "bytes": 38222
+      "bytes": 38281
     },
     {
       "file": "transport-2.html",
       "artboard": "Transport",
       "category": "Transport",
       "part": 2,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6023,7 +6179,7 @@
       "artboard": "Transport",
       "category": "Transport",
       "part": 3,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6035,67 +6191,91 @@
       "artboard": "Transport",
       "category": "Transport",
       "part": 4,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 37669
+      "variants": 48,
+      "bytes": 40868
     },
     {
       "file": "transport-5.html",
       "artboard": "Transport",
       "category": "Transport",
       "part": 5,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 32,
-      "bytes": 40015
+      "bytes": 40337
     },
     {
       "file": "transport-6.html",
       "artboard": "Transport",
       "category": "Transport",
       "part": 6,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 37467
+      "variants": 24,
+      "bytes": 31643
     },
     {
       "file": "transport-7.html",
       "artboard": "Transport",
       "category": "Transport",
       "part": 7,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 37433
+      "variants": 32,
+      "bytes": 35728
     },
     {
       "file": "transport-8.html",
       "artboard": "Transport",
       "category": "Transport",
       "part": 8,
-      "parts": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 39950
+      "variants": 32,
+      "bytes": 35534
     },
     {
       "file": "transport-9.html",
       "artboard": "Transport",
       "category": "Transport",
       "part": 9,
-      "parts": 15,
+      "parts": 17,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 48,
+      "bytes": 39839
+    },
+    {
+      "file": "transport-10.html",
+      "artboard": "Transport",
+      "category": "Transport",
+      "part": 10,
+      "parts": 17,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 32,
+      "bytes": 37949
+    },
+    {
+      "file": "transport-11.html",
+      "artboard": "Transport",
+      "category": "Transport",
+      "part": 11,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6103,11 +6283,11 @@
       "bytes": 40184
     },
     {
-      "file": "transport-10.html",
+      "file": "transport-12.html",
       "artboard": "Transport",
       "category": "Transport",
-      "part": 10,
-      "parts": 15,
+      "part": 12,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6115,11 +6295,11 @@
       "bytes": 27041
     },
     {
-      "file": "transport-11.html",
+      "file": "transport-13.html",
       "artboard": "Transport",
       "category": "Transport",
-      "part": 11,
-      "parts": 15,
+      "part": 13,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6127,11 +6307,11 @@
       "bytes": 37537
     },
     {
-      "file": "transport-12.html",
+      "file": "transport-14.html",
       "artboard": "Transport",
       "category": "Transport",
-      "part": 12,
-      "parts": 15,
+      "part": 14,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6139,11 +6319,11 @@
       "bytes": 38366
     },
     {
-      "file": "transport-13.html",
+      "file": "transport-15.html",
       "artboard": "Transport",
       "category": "Transport",
-      "part": 13,
-      "parts": 15,
+      "part": 15,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6151,11 +6331,11 @@
       "bytes": 30496
     },
     {
-      "file": "transport-14.html",
+      "file": "transport-16.html",
       "artboard": "Transport",
       "category": "Transport",
-      "part": 14,
-      "parts": 15,
+      "part": 16,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6163,11 +6343,11 @@
       "bytes": 39892
     },
     {
-      "file": "transport-15.html",
+      "file": "transport-17.html",
       "artboard": "Transport",
       "category": "Transport",
-      "part": 15,
-      "parts": 15,
+      "part": 17,
+      "parts": 17,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6179,10 +6359,10 @@
       "artboard": "Users",
       "category": "Users",
       "part": 1,
-      "parts": 9,
+      "parts": 10,
       "into": "artboard",
       "width": 742,
-      "icons": 46,
+      "icons": 47,
       "variants": 40,
       "bytes": 37555
     },
@@ -6191,7 +6371,7 @@
       "artboard": "Users",
       "category": "Users",
       "part": 2,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6203,94 +6383,106 @@
       "artboard": "Users",
       "category": "Users",
       "part": 3,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39941
+      "bytes": 37992
     },
     {
       "file": "users-4.html",
       "artboard": "Users",
       "category": "Users",
       "part": 4,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 35729
+      "bytes": 37349
     },
     {
       "file": "users-5.html",
       "artboard": "Users",
       "category": "Users",
       "part": 5,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 38270
+      "bytes": 37645
     },
     {
       "file": "users-6.html",
       "artboard": "Users",
       "category": "Users",
       "part": 6,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 34959
+      "bytes": 36402
     },
     {
       "file": "users-7.html",
       "artboard": "Users",
       "category": "Users",
       "part": 7,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 40689
+      "bytes": 38923
     },
     {
       "file": "users-8.html",
       "artboard": "Users",
       "category": "Users",
       "part": 8,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36424
+      "bytes": 33198
     },
     {
       "file": "users-9.html",
       "artboard": "Users",
       "category": "Users",
       "part": 9,
-      "parts": 9,
+      "parts": 10,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 32944
+      "bytes": 36516
+    },
+    {
+      "file": "users-10.html",
+      "artboard": "Users",
+      "category": "Users",
+      "part": 10,
+      "parts": 10,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 8,
+      "bytes": 6668
     },
     {
       "file": "weather-1.html",
       "artboard": "Weather",
       "category": "Weather",
       "part": 1,
-      "parts": 10,
+      "parts": 11,
       "into": "artboard",
       "width": 742,
-      "icons": 53,
+      "icons": 55,
       "variants": 56,
       "bytes": 41837
     },
@@ -6299,7 +6491,7 @@
       "artboard": "Weather",
       "category": "Weather",
       "part": 2,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6311,7 +6503,7 @@
       "artboard": "Weather",
       "category": "Weather",
       "part": 3,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6323,7 +6515,7 @@
       "artboard": "Weather",
       "category": "Weather",
       "part": 4,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6335,31 +6527,31 @@
       "artboard": "Weather",
       "category": "Weather",
       "part": 5,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39450
+      "bytes": 39239
     },
     {
       "file": "weather-6.html",
       "artboard": "Weather",
       "category": "Weather",
       "part": 6,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 30323
+      "bytes": 30112
     },
     {
       "file": "weather-7.html",
       "artboard": "Weather",
       "category": "Weather",
       "part": 7,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6371,55 +6563,67 @@
       "artboard": "Weather",
       "category": "Weather",
       "part": 8,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 36220
+      "bytes": 37475
     },
     {
       "file": "weather-9.html",
       "artboard": "Weather",
       "category": "Weather",
       "part": 9,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 40,
-      "bytes": 39562
+      "bytes": 37360
     },
     {
       "file": "weather-10.html",
       "artboard": "Weather",
       "category": "Weather",
       "part": 10,
-      "parts": 10,
+      "parts": 11,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 39909
+      "variants": 32,
+      "bytes": 33831
+    },
+    {
+      "file": "weather-11.html",
+      "artboard": "Weather",
+      "category": "Weather",
+      "part": 11,
+      "parts": 11,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 24,
+      "bytes": 22773
     },
     {
       "file": "web-1.html",
       "artboard": "Web",
       "category": "Web",
       "part": 1,
-      "parts": 24,
+      "parts": 25,
       "into": "artboard",
       "width": 742,
-      "icons": 115,
+      "icons": 122,
       "variants": 48,
-      "bytes": 38494
+      "bytes": 38525
     },
     {
       "file": "web-2.html",
       "artboard": "Web",
       "category": "Web",
       "part": 2,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6431,7 +6635,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 3,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6443,7 +6647,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 4,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6455,7 +6659,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 5,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6467,7 +6671,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 6,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6479,7 +6683,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 7,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6491,7 +6695,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 8,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6503,7 +6707,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 9,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6515,7 +6719,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 10,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6527,7 +6731,7 @@
       "artboard": "Web",
       "category": "Web",
       "part": 11,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
@@ -6539,156 +6743,168 @@
       "artboard": "Web",
       "category": "Web",
       "part": 12,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 39026
+      "bytes": 40109
     },
     {
       "file": "web-13.html",
       "artboard": "Web",
       "category": "Web",
       "part": 13,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 32,
-      "bytes": 39855
+      "variants": 40,
+      "bytes": 34170
     },
     {
       "file": "web-14.html",
       "artboard": "Web",
       "category": "Web",
       "part": 14,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 38010
+      "variants": 32,
+      "bytes": 40938
     },
     {
       "file": "web-15.html",
       "artboard": "Web",
       "category": "Web",
       "part": 15,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 40589
+      "variants": 40,
+      "bytes": 39466
     },
     {
       "file": "web-16.html",
       "artboard": "Web",
       "category": "Web",
       "part": 16,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 48,
-      "bytes": 40049
+      "bytes": 40302
     },
     {
       "file": "web-17.html",
       "artboard": "Web",
       "category": "Web",
       "part": 17,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 38211
+      "variants": 48,
+      "bytes": 38186
     },
     {
       "file": "web-18.html",
       "artboard": "Web",
       "category": "Web",
       "part": 18,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 48,
-      "bytes": 35089
+      "variants": 32,
+      "bytes": 32725
     },
     {
       "file": "web-19.html",
       "artboard": "Web",
       "category": "Web",
       "part": 19,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 56,
-      "bytes": 37903
+      "variants": 48,
+      "bytes": 39218
     },
     {
       "file": "web-20.html",
       "artboard": "Web",
       "category": "Web",
       "part": 20,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
       "variants": 56,
-      "bytes": 38479
+      "bytes": 37598
     },
     {
       "file": "web-21.html",
       "artboard": "Web",
       "category": "Web",
       "part": 21,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 24,
-      "bytes": 34352
+      "variants": 56,
+      "bytes": 38580
     },
     {
       "file": "web-22.html",
       "artboard": "Web",
       "category": "Web",
       "part": 22,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 33174
+      "variants": 32,
+      "bytes": 38349
     },
     {
       "file": "web-23.html",
       "artboard": "Web",
       "category": "Web",
       "part": 23,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 40,
-      "bytes": 36229
+      "variants": 48,
+      "bytes": 40222
     },
     {
       "file": "web-24.html",
       "artboard": "Web",
       "category": "Web",
       "part": 24,
-      "parts": 24,
+      "parts": 25,
       "into": "rows",
       "width": 742,
       "icons": 0,
-      "variants": 8,
-      "bytes": 7233
+      "variants": 40,
+      "bytes": 38176
+    },
+    {
+      "file": "web-25.html",
+      "artboard": "Web",
+      "category": "Web",
+      "part": 25,
+      "parts": 25,
+      "into": "rows",
+      "width": 742,
+      "icons": 0,
+      "variants": 16,
+      "bytes": 14299
     },
     {
       "file": "catalog.html",
@@ -6720,7 +6936,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 3045
+      "bytes": 134039
     },
     {
       "file": "changelog-earlier.html",
@@ -6731,7 +6947,7 @@
       "width": 744,
       "icons": 0,
       "variants": 0,
-      "bytes": 36028
+      "bytes": 36541
     }
   ]
 }

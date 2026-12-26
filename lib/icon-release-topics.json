@@ -6133,6 +6133,230 @@
      "text": "`search` says how many icons match, 231 for \"arrow\", where it used to give the 25 it prints. `list | head` no longer ends in an error."
     }
    ]
+  },
+  "4.1.0": {
+   "title": "2,819 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 22,552 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "3D",
+       "text": "A new category, opened with these twenty-seven and fifteen that already shipped, the cone, the cylinder and the move, rotate and scale tools among them. The box with a plus, an arrow up, a magnifier and a slash, drawn in dashes, seen from the top, the left and the right, turned both ways, with a point picked, cut open, taken apart, stood on a floor and built from small cubes, and three boxes in a pile. Then the three axes, a surface of triangles and the way a surface faces, an inset, stripes and a lattice, a grid plate, loose particles, a piece of land, and a 3D printer with its nozzle.",
+       "names": [
+        "box-plus",
+        "box-arrow-up",
+        "box-search",
+        "box-off",
+        "box-dashed",
+        "box-face-top",
+        "box-face-left",
+        "box-face-right",
+        "box-rotate-left",
+        "box-rotate-right",
+        "box-vertex",
+        "box-cutaway",
+        "box-expand",
+        "box-stage",
+        "box-grid",
+        "boxes",
+        "axis-3d",
+        "mesh-triangles",
+        "normals",
+        "square-inset",
+        "square-stripes",
+        "square-lattice",
+        "layer-grid",
+        "particles",
+        "terrain",
+        "printer-3d",
+        "nozzle"
+       ]
+      },
+      {
+       "title": "Actions",
+       "text": "The download arrow with a check, the eye with a check and with a cross, a funnel beside sorted lines, and a warning triangle with a bolt.",
+       "names": [
+        "download-check",
+        "eye-check",
+        "eye-x",
+        "filter-sort",
+        "triangle-zap"
+       ]
+      },
+      {
+       "title": "Charts",
+       "text": "A dial over a drop of water, for a water meter.",
+       "names": [
+        "water-meter"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "A delivery robot on its wheels with its flag up.",
+       "names": [
+        "delivery-robot"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The database with a magnifier.",
+       "names": [
+        "database-search"
+       ]
+      },
+      {
+       "title": "Diagrams",
+       "text": "A node with three below it.",
+       "names": [
+        "binary-tree"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "The folder with an alert and with angle brackets.",
+       "names": [
+        "folder-alert",
+        "folder-code"
+       ]
+      },
+      {
+       "title": "Finance",
+       "text": "The wallet with a plus.",
+       "names": [
+        "wallet-plus"
+       ]
+      },
+      {
+       "title": "Food & Drink",
+       "text": "A butcher's cleaver.",
+       "names": [
+        "cleaver"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "A balcony, a door hanger, a hammock and a sewing machine.",
+       "names": [
+        "balcony",
+        "door-hanger",
+        "hammock",
+        "sewing-machine"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "The table with an arrow in each of four directions, a check, a cross, a minus, a plus and a magnifier, a list with a picture on every row, steps down a timeline, a layout with a star, and a box with its width and height measured.",
+       "names": [
+        "table-arrow-down",
+        "table-arrow-left",
+        "table-arrow-right",
+        "table-arrow-up",
+        "table-check",
+        "table-x",
+        "table-minus",
+        "table-plus",
+        "table-search",
+        "layout-list",
+        "list-timeline",
+        "layout-star",
+        "dimensions"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "Both message bubbles with a bookmark, a heart and a magnifier.",
+       "names": [
+        "message-bookmark",
+        "message-heart",
+        "message-search",
+        "message-square-bookmark",
+        "message-square-heart",
+        "message-square-search"
+       ]
+      },
+      {
+       "title": "Maps",
+       "text": "A car park barrier and a crosswalk.",
+       "names": [
+        "barrier-gate",
+        "crosswalk"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "A picture in a dashed frame and a panorama.",
+       "names": [
+        "image-dashed",
+        "panorama"
+       ]
+      },
+      {
+       "title": "Pointers",
+       "text": "The cursor with a plus and with a minus.",
+       "names": [
+        "cursor-plus",
+        "cursor-minus"
+       ]
+      },
+      {
+       "title": "Sport",
+       "text": "The award struck off.",
+       "names": [
+        "award-off"
+       ]
+      },
+      {
+       "title": "Transport",
+       "text": "A car's front and rear doors, the car with a shield and under a wifi signal, a child seat, a chairlift, a drone, and a kayak beside its paddle.",
+       "names": [
+        "car-door",
+        "car-door-rear",
+        "car-shield",
+        "car-wifi",
+        "child-seat",
+        "chairlift",
+        "drone",
+        "kayak"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "A person beside two arrows, for switching account.",
+       "names": [
+        "user-arrow-left-right"
+       ]
+      },
+      {
+       "title": "Weather",
+       "text": "The thermometer with an arrow up and with an arrow down.",
+       "names": [
+        "temperature-arrow-up",
+        "temperature-arrow-down"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "The house with an arrow in each of four directions, with a key and with a percent sign, and the wifi signal with a padlock.",
+       "names": [
+        "house-arrow-down",
+        "house-arrow-left",
+        "house-arrow-right",
+        "house-arrow-up",
+        "house-key",
+        "house-percent",
+        "wifi-lock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Figma plugin",
+     "icon": "puzzle",
+     "text": "Icons clicked one after another now land in a row, 8px apart. They used to land on the same spot, one on top of the other. The message names the icon that just landed, where it used to run a step behind."
+    }
+   ]
   }
  }
 }

@@ -2783,8 +2783,7 @@
       "cloud-backup"
     ],
     "database": [
-      "database-backup",
-      "database-search"
+      "database-backup"
     ],
     "file": [
       "file-axis-3d",
@@ -2832,7 +2831,6 @@
       "folder-bookmark",
       "folder-clock",
       "folder-closed",
-      "folder-code",
       "folder-dot",
       "folder-git",
       "folder-git-2",
@@ -2927,7 +2925,6 @@
     "message-square": [
       "message-square-diff",
       "message-square-exclamation-point",
-      "message-square-heart",
       "message-square-quote",
       "message-square-reply",
       "message-square-share",

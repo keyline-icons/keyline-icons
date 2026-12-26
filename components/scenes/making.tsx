@@ -845,6 +845,173 @@ const text: Scene = {
   ),
 }
 
+/**
+ * The teapot's box and the three arrows that move it, in the picture's own
+ * pixels, 1080 by 640. All worked out from the camera the picture was taken
+ * with, so none of it is placed by eye.
+ */
+const BOX = {
+  near: "M319.7 174L631 219.3L536.4 287.5L186.6 223.5ZM186.6 223.5L200.5 397.6L527.6 487.8L617.9 391.6L631 219.3M536.4 287.5L527.6 487.8",
+  far: "M324.6 326.5L617.9 391.6M324.6 326.5L319.7 174M324.6 326.5L200.5 397.6",
+  corners: [
+    [319.7, 174],
+    [631, 219.3],
+    [536.4, 287.5],
+    [186.6, 223.5],
+    [200.5, 397.6],
+    [527.6, 487.8],
+    [617.9, 391.6],
+  ],
+} as const
+
+/** An arrow from the middle of one side: where it starts and where it points. */
+const AXES = [
+  ["X", "24.0 cm", "#ff6a5a", [582.2, 346], [670.2, 364.1]],
+  ["Y", "12.1 cm", "#63cf86", [410.2, 221.4], [410.1, 136]],
+  ["Z", "14.8 cm", "#5ea6f5", [348.6, 349.1], [295.6, 382]],
+] as const
+
+/** The line and the head of one of those arrows. */
+const arrow = (
+  [x, y]: readonly [number, number],
+  [tx, ty]: readonly [number, number]
+) => {
+  const long = Math.hypot(tx - x, ty - y)
+  const [ux, uy] = [(tx - x) / long, (ty - y) / long]
+  const [bx, by] = [tx - ux * 17, ty - uy * 17]
+  const n = (v: number) => +v.toFixed(1)
+  return {
+    line: `M${x} ${y}L${n(bx)} ${n(by)}`,
+    head: `M${tx} ${ty}L${n(bx - uy * 7.5)} ${n(by + ux * 7.5)}L${n(bx + uy * 7.5)} ${n(by - ux * 7.5)}Z`,
+  }
+}
+
+/* Built around a teapot, the model 3D programs have been tried out on since 1975. */
+const threeD: Scene = {
+  alt: "A teapot in a 3D editor, inside its box with three arrows to move it by, and its view, size and material beside it",
+  draw: (i) => (
+    <div className="absolute inset-0 bg-[#1f1f21] text-white">
+      <div className="absolute top-[calc(49%-331px)] left-[calc(50%-138px-414px)] h-160 w-270 origin-[414px_331px] scale-88 @max-xl:top-[calc(43%-331px)] @max-xl:left-[calc(50%-421px)] @max-xl:scale-64 @max-xs:scale-50">
+        <Photo name="teapot" />
+        <svg
+          viewBox="0 0 1080 640"
+          className="absolute inset-0 size-full"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d={BOX.far} stroke="#fff" strokeOpacity="0.18" />
+          <path d={BOX.near} stroke="#fff" strokeOpacity="0.7" />
+          {BOX.corners.map(([x, y]) => (
+            <rect
+              key={x}
+              x={x - 4}
+              y={y - 4}
+              width="8"
+              height="8"
+              rx="2"
+              fill="#fff"
+            />
+          ))}
+          {AXES.map(([axis, , ink, from, to]) => {
+            const { line, head } = arrow(from, to)
+            return (
+              <g key={axis} stroke={ink} strokeLinejoin="round">
+                <path d={line} strokeWidth="4" strokeLinecap="round" />
+                <path d={head} strokeWidth="2" fill={ink} />
+              </g>
+            )
+          })}
+        </svg>
+      </div>
+      <div className="absolute inset-x-0 bottom-0 hidden h-44 bg-linear-to-t from-[#1f1f21] from-45% to-transparent @max-xl:block @max-xs:h-56 @max-xs:from-55%" />
+      <Glass className="absolute top-7 left-7 flex h-11 items-center gap-2.5 rounded-full pr-5 pl-4 text-[13px] font-medium @max-xl:top-4 @max-xl:left-4">
+        {i("box", 20)} Teapot
+      </Glass>
+      <Glass className="absolute bottom-7 left-[calc(50%-138px)] flex -translate-x-1/2 gap-1 rounded-full p-2 @max-xl:bottom-4 @max-xl:left-1/2 @max-xs:w-[calc(100%-2rem)] @max-xs:justify-between @max-xs:gap-0">
+        {[
+          "move-3d",
+          "rotate-3d",
+          "scale-3d",
+          "square-inset",
+          "box-cutaway",
+          "mesh-triangles",
+        ].map((name, k) => (
+          <span
+            key={name}
+            className={cn(
+              "flex size-11 items-center justify-center rounded-full @max-xs:size-9",
+              !k && "bg-white text-black"
+            )}
+          >
+            {i(name, 23)}
+          </span>
+        ))}
+      </Glass>
+      <Glass
+        bend={["model.svg", 248, 424]}
+        className="absolute top-7 right-7 flex h-106 w-62 flex-col justify-between rounded-[2rem] p-5 @max-xl:hidden"
+      >
+        <div>
+          <Caption className="text-white/60">View</Caption>
+          <div className="mt-2.5 grid grid-cols-4 gap-2">
+            {[
+              "perspective",
+              "box-face-top",
+              "box-face-left",
+              "box-face-right",
+            ].map((name, k) => (
+              <span
+                key={name}
+                className={cn(
+                  "flex h-11 items-center justify-center rounded-xl",
+                  k ? "bg-white/10" : "bg-white text-black"
+                )}
+              >
+                {i(name, 22)}
+              </span>
+            ))}
+          </div>
+        </div>
+        <div>
+          <Caption className="text-white/60" end="16,384 triangles">
+            Size
+          </Caption>
+          <div className="mt-2.5 space-y-2 text-sm">
+            {AXES.map(([axis, size, ink]) => (
+              <span key={axis} className="flex justify-between">
+                <span className="font-semibold" style={{ color: ink }}>
+                  {axis}
+                </span>
+                <span className="font-medium tabular-nums">{size}</span>
+              </span>
+            ))}
+          </div>
+        </div>
+        <div>
+          <Caption className="text-white/60" end="Coral, gloss">
+            Material
+          </Caption>
+          <div className="mt-2.5 grid grid-cols-4 gap-2">
+            {range(4).map((k) => (
+              <span
+                key={k}
+                className={cn(
+                  "aspect-square rounded-full bg-[url(/scenes/materials.webp)] bg-size-[400%_100%]",
+                  !k && "ring-2 ring-white ring-offset-2 ring-offset-[#232325]"
+                )}
+                style={{ backgroundPositionX: `${(k * 100) / 3}%` }}
+              />
+            ))}
+          </div>
+        </div>
+        <span className="flex h-11 items-center justify-center gap-2 rounded-xl bg-white text-sm font-medium text-black">
+          {i("printer-3d", 20)} Print, 14 hours
+        </span>
+      </Glass>
+    </div>
+  ),
+}
+
 /* Built around the drawing of the thing being made. */
 const tools: Scene = {
   alt: "A building plan for a shelf with its measurements, and the tools the next step needs",
@@ -1024,6 +1191,7 @@ const web: Scene = {
 }
 
 export const MAKING: Record<string, Scene> = {
+  "3D": threeD,
   Layout: layout,
   Mail: mail,
   Math: math,

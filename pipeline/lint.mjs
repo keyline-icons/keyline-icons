@@ -409,6 +409,17 @@ const SIZE_KNOWN = new Set([
   // turntable's deck is 22 by 20 because the record and the arm fill 12 of it with the house 2 above and
   // below, so a deck of 18 has no room for both.
   'chest-drawers', 'shelving-unit', 'turntable',
+  // 4.1.0: three drawings 22 on the long side that the classifier takes for squares. The drone is four
+  // rotors at the corners of a square with the body between them: run in to 20 the rotors close on the
+  // body past the house 2, which the sharp half's square body already leans into. The 3D printer is its
+  // head over three layers that grow, every gap the house 2, so the stack is 22 tall with no unit to
+  // give back and the gantry runs as wide. The sewing machine is a landscape drawing, 22 by 20, whose
+  // bed and hand wheel reach the corners: factory's and elevator's reason.
+  'drone', 'printer-3d', 'sewing-machine',
+  // 4.1.0: only their sharp halves read as squares. The child seat is 22 x 22 on round corners that
+  // sharp squares off: armchair's reason. layout-star is the layout's own 20 x 20 frame with the star
+  // seated in its open corner and running past the frame on both sides: square-sparkles' reason.
+  'child-seat', 'layout-star',
 ]);
 /**
  * Drawings of a real product, which keep the product's proportions and radii
@@ -624,6 +635,8 @@ const DERIVED_RADII = {
   martini: [2.5], screwdriver: [2.5], 'ice-skate': [2.5], jacket: [2.5], armchair: [6],
   // 3.1.0: the same growth on r = 1.5 corners, the gun's grip and the scroll's curls
   gun: [2.5], scroll: [2.5],
+  // 4.1.0: the same growth, the end of the barrier's arm
+  'barrier-gate': [2.5],
 };
 
 /**
@@ -641,7 +654,9 @@ const SHOULDER = new Set(['user', 'users', 'user-alert', 'user-arrow-left', 'use
   'user-pen', 'user-plus', 'user-search', 'user-shield', 'user-sparkles', 'user-unlock', 'user-voice', 'user-x',
   'user-zap',
   // 3.3.0: user's figure verbatim under a mortarboard, and with a note in the sign box.
-  'student', 'user-music']);
+  'student', 'user-music',
+  // 4.1.0: user-arrow-left's figure verbatim, with an arrow each way in the sign box.
+  'user-arrow-left-right']);
 
 /**
  * Dot sizes, in painted diameter. The radius ladder's counterpart for circles.
@@ -675,6 +690,15 @@ const SHOULDER = new Set(['user', 'users', 'user-alert', 'user-arrow-left', 'use
  */
 const DOT_SIZES = [2, 8 / 3, 3, 4];
 const DOT_TOL = 0.05;
+/**
+ * A bead at its ceiling in a box whose walls are not the 20-unit body's.
+ *
+ * `house-percent` stands its two beads between a wall, the roof and the floor, with the slash between
+ * them. Two units to each of those leaves the beads `10 - d` apart across and `7.46 - 0.73d` down, and
+ * half of that diagonal has to hold `d/2 + 3` (the bead, the gap and half the slash), so `d <= 2.89`.
+ * The percent's full bead of 3 stands 1.88 from its slash there. Drawn at 2.8, and held to it.
+ */
+const DOT_CAP = { 'house-percent': 2.8 };
 /**
  * Above this a filled circle is a drawn object rather than a dot — `map-pin`'s
  * knocked-out hole, `circle-user`'s head, a flower's petal — and it answers to
@@ -1227,7 +1251,8 @@ async function main() {
         // solids above. (2026-09-10, his picture of what a stacked fill is.)
         if (style !== 'stroke' && /^chart-(column|bar)-stacked$/.test(name)
             && Math.abs(d - 2 * Math.SQRT2) <= dotTol) continue;
-        if (!DOT_SIZES.some((s) => Math.abs(s - d) <= dotTol)) offDot.add(d.toFixed(2));
+        if (![...DOT_SIZES, ...(DOT_CAP[name] ? [DOT_CAP[name]] : [])].some((s) => Math.abs(s - d) <= dotTol))
+          offDot.add(d.toFixed(2));
       }
       if (offDot.size)
         add('warn', 'DOT', id,

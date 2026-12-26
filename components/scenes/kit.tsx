@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils"
 /**
  * The parts every category's app mock-up is built from.
  *
- * One kit and 41 screens: type, greys, corners, shadow and icon weight never
+ * One kit and 42 screens: type, greys, corners, shadow and icon weight never
  * change, and what the screen is built around always does. The first version
  * was one list with the words swapped, and "you can't use one random list group
  * for all" was the answer to it (Zafar, 20 Dec 2026).

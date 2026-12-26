@@ -1,6 +1,38 @@
 {
   "$comment": "Which icon to use, per category page: a job, the drawing for it, and why it beats the one it is mixed up with. Hand-written, read by lib/icon-choices.ts and checked by pipeline/check-choices.mjs. Names in backticks are drawn and linked.",
   "choices": {
+    "3D": [
+      {
+        "job": "A 3D model",
+        "icon": "box",
+        "why": "The plain shape, with no tape on it. `package` is a parcel, so it reads as shipping."
+      },
+      {
+        "job": "Turn the model",
+        "icon": "box-rotate-right",
+        "why": "An arrow turns under the model, as in a 360° view. `rotate-3d` is the tool for turning it freely."
+      },
+      {
+        "job": "Move an object",
+        "icon": "move-3d",
+        "why": "Its three arms end in arrowheads. `scale-3d` has blocks on the ends, and it changes the size."
+      },
+      {
+        "job": "Show the wireframe",
+        "icon": "mesh-triangles",
+        "why": "A surface drawn as its triangles. `box-grid` is a solid made of small cubes."
+      },
+      {
+        "job": "Look inside",
+        "icon": "box-cutaway",
+        "why": "A corner is cut out and the inside shows. `box-expand` is for splitting the model into parts."
+      },
+      {
+        "job": "Print the model",
+        "icon": "printer-3d",
+        "why": "The head is laying down layers. `nozzle` is the print head alone, for its heat or its size."
+      }
+    ],
     "Actions": [
       {
         "job": "A warning",

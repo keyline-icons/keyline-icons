@@ -7,6 +7,7 @@ import {
   Bird,
   Bold,
   Bot,
+  Box,
   Boy,
   Check,
   ChevronRight,
@@ -69,6 +70,9 @@ export const CATEGORY_ICONS: Record<
   // the entry here would make reopening a two-file edit, which is the thing
   // that row's own comment exists to avoid.
   New: Star,
+  // Opened 26 Dec 2026 (4.1.0). The plain box: most of the shelf is that box with something done to it, and at 16px
+  // it is a solid where the axes are three sticks.
+  "3D": Box,
   Arrows: ArrowRight,
   "Chevrons & Carets": ChevronRight,
   Git: GitBranch,

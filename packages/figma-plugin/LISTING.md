@@ -73,14 +73,14 @@ Keyline Icons
 ## Tagline
 
 ```
-2,731 icons, four styles, rounded or sharp corners. Searchable in Figma and FigJam.
+2,819 icons, four styles, rounded or sharp corners. Searchable in Figma and FigJam.
 ```
 
 Capped at 100 characters. The line above is 81, so there is still room. A
 shorter alternative if it ever needs one:
 
 ```
-2,731 icons in four styles, cut rounded or sharp.
+2,819 icons in four styles, cut rounded or sharp.
 ```
 
 ## Description
@@ -94,20 +94,20 @@ which only ever shows the newest entry. Someone deciding whether to install
 wants to see the set is maintained, and that is what a history says.
 
 ```
-Search 2,731 icons and drop one on the canvas. No library to publish, no file to duplicate, no plan requirement.
+Search 2,819 icons and drop one on the canvas. No library to publish, no file to duplicate, no plan requirement.
 
 Four styles
 
-* Stroke: 2,731 icons, 2px, round caps and joins
-* Two-tone: 2,731 icons, a 40% plate under the line
-* Duotone: 2,731 icons, no outline, a grey body with the detail in black
-* Fill: 2,731 icons, solid where the glyph has a region to fill
+* Stroke: 2,819 icons, 2px, round caps and joins
+* Two-tone: 2,819 icons, a 40% plate under the line
+* Duotone: 2,819 icons, no outline, a grey body with the detail in black
+* Fill: 2,819 icons, solid where the glyph has a region to fill
 
-Two corner treatments, and every drawing has both. Rounded is the keyline the set was drawn on; sharp takes every corner to a true point and ends each stroke square. Coverage is identical, so switching never costs you a drawing. 21,848 SVGs in total.
+Two corner treatments, and every drawing has both. Rounded is the keyline the set was drawn on; sharp takes every corner to a true point and ends each stroke square. Coverage is identical, so switching never costs you a drawing. 22,552 SVGs in total.
 
 82 icons also come in a square- form and 82 in a circle- form, so a container is a search away rather than a second drawing.
 
-Search knows more than the file names. 2,567 icons carry curated words, so "south" finds arrow-down, "torch" finds flashlight and "trash" finds bin. Paste a component name straight out of your code and it resolves: CheckCircle2 finds circle-check.
+Search knows more than the file names. 2,655 icons carry curated words, so "south" finds arrow-down, "torch" finds flashlight and "trash" finds bin. Paste a component name straight out of your code and it resolves: CheckCircle2 finds circle-check.
 
 Browse the set the way the site files it, shelf by shelf, with every shelf a click away from wherever you are. The icons you used last wait at the top, and the panel opens next time on the style, corners and size you left it on.
 
@@ -123,6 +123,17 @@ github.com/keyline-icons/keyline-icons
 Need icons drawn for your own product? Custom sets on the same grid, as SVG, Figma and React: keylineicons.com/custom
 
 Changelog
+
+4.1.0
+88 new icons and a new 3D category, taking the set to 2,819 names and 22,552 SVGs.
+
+* 3D: the box with a plus, an arrow up, a magnifier and a slash, drawn in dashes, seen from the top and both sides, turned, cut open, taken apart, with a corner picked, on a floor and built from small cubes, a pile of boxes, the three axes, a surface of triangles and the way it faces, an inset, stripes, a lattice, a grid plate, loose particles, a piece of land, a 3D printer and its nozzle
+* Getting around: a car's front and rear doors, the car with a shield and with a wifi signal, a child seat, a crosswalk, a car park barrier, a delivery robot, a chairlift, a kayak and a drone
+* Around the house: a balcony, a door hanger, a hammock, a sewing machine, a cleaver and a water meter
+* Signs: the table and the house with an arrow in each of four directions, the table with a plus, a minus, a check, a cross and a magnifier, the house with a key and a percent sign, the message bubbles with a bookmark, a heart and a magnifier, the eye with a check and a cross, the cursor with a plus and a minus, the folder with an alert and with angle brackets, the thermometer with an arrow up and down, the database with a magnifier, the wallet with a plus, the wifi signal with a padlock, the award struck off, the download arrow with a check and a warning triangle with a bolt
+* And more: a list with pictures, a layout with a star, steps down a timeline, a box with its width and height, a funnel beside sorted lines, a tree of nodes, a picture in a dashed frame, a panorama and a person beside two arrows
+
+Icons clicked one after another land in a row, 8px apart, and the message names the one that just landed.
 
 4.0.1
 Search opens on the icon a word means: "close" on the cross, "add" on the plus, "people" on the group of people, "photo" on the picture. Names copied out of code find their icon too, such as Grid2x2 and Link2Off.
@@ -181,21 +192,6 @@ Also redrawn: 6 drawings. The sprinter takes the solid head the other figures ha
 
 Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes that stay open at small sizes, and the play in a square sits in the middle.
 
-3.6.0
-26 new icons, taking the set to 2,551 names and 20,408 SVGs.
-
-* Image and motion: extending a picture's canvas, replacing its background, a picture in a circle, a ball on its path, a bezier curve, a shader, a warped grid, a brush that turns back the look, and a letter with speed lines
-* Film and sound: a director's chair, focus locked, a record button on the sound bars and on a selected area, the translate mark with a voice, and a person half turned into scan lines
-* And more: study cards, a thought bubble, a wardrobe, a person at a laptop, a clock with a Z, a file with a pen, a folder off limits, a plant scanner, a search over tiles, coins with a plus and a heart with a dollar sign
-
-3.5.0
-50 new icons, taking the set to 2,525 names and 20,200 SVGs.
-
-* File formats: 43 pages with their extension written on, from PDF, DOC, XLS and PPT to JPG, PNG, SVG and HEIC, MP3, WAV, MP4 and MOV, TTF and OTF, and code from JS, TSX and PY to SQL, XML and YML, with braces for JSON and a closing tag for HTML
-* Video: resolution badges for SD, HD, 2K, 4K, 5K and 8K, and a GIF badge
-
-Also redrawn: 83 drawings now fill the face their outline closes, among them the circle and square math marks, the big arrows with a dash, eject, the calendar and cloud signs, sunrise and sunset, and the objects beside the sparkles.
-
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
 
@@ -227,7 +223,7 @@ expectation for an icon set. `free icons` overlaps `open source`, and page four
 marks the plugin Free natively.
 
 That leaves the five that actually distinguish it: FigJam support is rare among
-icon plugins, 2,731 duotone drawings are rare among icon sets, a set that ships
+icon plugins, 2,819 duotone drawings are rare among icon sets, a set that ships
 every drawing rounded *and* sharp is rarer still, and the rest name the audience
 rather than the artefact.
 
@@ -780,20 +776,29 @@ Keyline Icons
 ### Description
 
 ```
-2,731 icons on a 24×24 grid, in four styles and two corner treatments: stroke, two-tone, duotone and fill, cut rounded or sharp. MIT licensed, free for commercial work, no attribution required.
+2,819 icons on a 24×24 grid, in four styles and two corner treatments: stroke, two-tone, duotone and fill, cut rounded or sharp. MIT licensed, free for commercial work, no attribution required.
 
-2,567 component sets, each with three variant properties, Container, Style and Corners, so you switch between regular, square and circle, between the four styles, and between rounded and sharp, without swapping components. 82 icons carry a square- form and 82 a circle-.
+2,655 component sets, each with three variant properties, Container, Style and Corners, so you switch between regular, square and circle, between the four styles, and between rounded and sharp, without swapping components. 82 icons carry a square- form and 82 a circle-.
 
-Every name comes in all four styles. Two-tone keeps the outline over a 40% plate, which is what duotone meant until 0.9.0; duotone now drops the outline and puts the part that matters in black. The four counts: stroke 2,731, two-tone 2,731, duotone 2,731, fill 2,731.
+Every name comes in all four styles. Two-tone keeps the outline over a 40% plate, which is what duotone meant until 0.9.0; duotone now drops the outline and puts the part that matters in black. The four counts: stroke 2,819, two-tone 2,819, duotone 2,819, fill 2,819.
 
-Every drawing exists in both treatments, so sharp is a switch rather than a second library: 21,848 variants over the same 2,731 names.
+Every drawing exists in both treatments, so sharp is a switch rather than a second library: 22,552 variants over the same 2,819 names.
 
-The Catalog page files every icon under one of 42 categories, each card laid out as a matrix so a name's rounded and sharp forms sit side by side, and the Changelog page records what landed in each version, so the file says what is in it without anyone having to count.
+The Catalog page files every icon under one of 43 categories, each card laid out as a matrix so a name's rounded and sharp forms sit side by side, and the Changelog page records what landed in each version, so the file says what is in it without anyone having to count.
 
 Also available as React and React Native components, a shadcn registry, an MCP server for agents, a CLI, and a Figma plugin that searches the set and drops an icon straight onto the canvas.
 
 keylineicons.com
 github.com/keyline-icons/keyline-icons
+
+v4.1.0
+88 new icons and a new 3D category, taking the set to 2,819 names and 22,552 SVGs. Fifteen sets that already shipped moved to the 3D shelf, the cone, the cylinder and the move, rotate and scale tools among them. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* 3D: the box with a plus, an arrow up, a magnifier and a slash, drawn in dashes, seen from the top and both sides, turned, cut open, taken apart, with a corner picked, on a floor and built from small cubes, a pile of boxes, the three axes, a surface of triangles and the way it faces, an inset, stripes, a lattice, a grid plate, loose particles, a piece of land, a 3D printer and its nozzle
+* Getting around: a car's front and rear doors, the car with a shield and with a wifi signal, a child seat, a crosswalk, a car park barrier, a delivery robot, a chairlift, a kayak and a drone
+* Around the house: a balcony, a door hanger, a hammock, a sewing machine, a cleaver and a water meter
+* Signs: the table and the house with an arrow in each of four directions, the table with a plus, a minus, a check, a cross and a magnifier, the house with a key and a percent sign, the message bubbles with a bookmark, a heart and a magnifier, the eye with a check and a cross, the cursor with a plus and a minus, the folder with an alert and with angle brackets, the thermometer with an arrow up and down, the database with a magnifier, the wallet with a plus, the wifi signal with a padlock, the award struck off, the download arrow with a check and a warning triangle with a bolt
+* And more: a list with pictures, a layout with a star, steps down a timeline, a box with its width and height, a funnel beside sorted lines, a tree of nodes, a picture in a dashed frame, a panorama and a person beside two arrows
 
 v4.0.0
 29 new icons, taking the set to 2,731 names and 21,848 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
@@ -844,21 +849,6 @@ v3.7.0
 * And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle
 
 Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes that stay open at small sizes, and the play in a square sits in the middle.
-
-v3.6.0
-26 new icons, taking the set to 2,551 names and 20,408 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Image and motion: extending a picture's canvas, replacing its background, a picture in a circle, a ball on its path, a bezier curve, a shader, a warped grid, a brush that turns back the look, and a letter with speed lines
-* Film and sound: a director's chair, focus locked, a record button on the sound bars and on a selected area, the translate mark with a voice, and a person half turned into scan lines
-* And more: study cards, a thought bubble, a wardrobe, a person at a laptop, a clock with a Z, a file with a pen, a folder off limits, a plant scanner, a search over tiles, coins with a plus and a heart with a dollar sign
-
-v3.5.0
-50 new icons, taking the set to 2,525 names and 20,200 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* File formats: 43 pages with their extension written on, from PDF, DOC, XLS and PPT to JPG, PNG, SVG and HEIC, MP3, WAV, MP4 and MOV, TTF and OTF, and code from JS, TSX and PY to SQL, XML and YML, with braces for JSON and a closing tag for HTML
-* Video: resolution badges for SD, HD, 2K, 4K, 5K and 8K, and a GIF badge
-
-Also redrawn: 83 drawings now fill the face their outline closes, among them the circle and square math marks, the big arrows with a dash, eject, the calendar and cloud signs, sunrise and sunset, and the objects beside the sparkles. The vectors were swapped inside the existing sets, so their instances update in place.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
