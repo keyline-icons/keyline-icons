@@ -2679,8 +2679,7 @@
       "navigation-2-off"
     ],
     "package": [
-      "package-2",
-      "package-search"
+      "package-2"
     ],
     "picture-in-picture": [
       "picture-in-picture-2"
@@ -2754,7 +2753,6 @@
     "calendar": [
       "calendar-1",
       "calendar-fold",
-      "calendar-heart",
       "calendar-range",
       "calendar-sync"
     ],
@@ -2776,9 +2774,6 @@
     "chevrons-right": [
       "chevron-last"
     ],
-    "clock": [
-      "clock-exclamation-point"
-    ],
     "cloud": [
       "cloud-backup"
     ],
@@ -2796,11 +2791,9 @@
       "file-clock",
       "file-code-corner",
       "file-digit",
-      "file-heart",
       "file-input",
       "file-music",
       "file-output",
-      "file-pen-line",
       "file-question-mark",
       "file-scan",
       "file-search-corner",
@@ -2834,13 +2827,11 @@
       "folder-dot",
       "folder-git",
       "folder-git-2",
-      "folder-heart",
       "folder-input",
       "folder-kanban",
       "folder-key",
       "folder-output",
       "folder-root",
-      "folder-search-2",
       "folder-symlink",
       "folder-sync"
     ],
@@ -2851,8 +2842,6 @@
       "headphone-off"
     ],
     "heart": [
-      "heart-minus",
-      "heart-x",
       "♥",
       "♡",
       "❤",
@@ -2879,9 +2868,7 @@
       "lock-keyhole"
     ],
     "mail": [
-      "mail-exclamation-point",
-      "mail-question-mark",
-      "mail-warning"
+      "mail-question-mark"
     ],
     "map": [
       "map-pinned"
@@ -2904,17 +2891,10 @@
     ],
     "message": [
       "message-circle",
-      "message-circle-code",
-      "message-circle-dashed",
-      "message-circle-exclamation-point",
-      "message-circle-heart",
-      "message-circle-more",
-      "message-circle-reply",
-      "message-circle-warning"
+      "message-circle-reply"
     ],
     "message-check": [
-      "message-circle-check",
-      "message-circle-dashed-check"
+      "message-circle-check"
     ],
     "message-off": [
       "message-circle-off"
@@ -2924,11 +2904,9 @@
     ],
     "message-square": [
       "message-square-diff",
-      "message-square-exclamation-point",
       "message-square-quote",
       "message-square-reply",
-      "message-square-share",
-      "message-square-warning"
+      "message-square-share"
     ],
     "message-square-lines": [
       "message-square-text"
@@ -2994,12 +2972,7 @@
     ],
     "user": [
       "square-user-round",
-      "user-round",
-      "user-round-arrow-left",
-      "user-round-cog",
-      "user-round-key",
-      "user-round-pen",
-      "user-round-search"
+      "user-round"
     ],
     "user-check": [
       "user-round-check"
@@ -3851,6 +3824,57 @@
     ],
     "option": [
       "⌥"
+    ],
+    "clock-alert": [
+      "clock-exclamation-point"
+    ],
+    "file-pen": [
+      "file-pen-line"
+    ],
+    "folder-search": [
+      "folder-search-2"
+    ],
+    "mail-alert": [
+      "mail-exclamation-point",
+      "mail-warning"
+    ],
+    "message-code": [
+      "message-circle-code"
+    ],
+    "message-dashed": [
+      "message-circle-dashed"
+    ],
+    "message-dashed-check": [
+      "message-circle-dashed-check"
+    ],
+    "message-alert": [
+      "message-circle-exclamation-point",
+      "message-circle-warning"
+    ],
+    "message-heart": [
+      "message-circle-heart"
+    ],
+    "message-more": [
+      "message-circle-more"
+    ],
+    "message-square-alert": [
+      "message-square-exclamation-point",
+      "message-square-warning"
+    ],
+    "user-arrow-left": [
+      "user-round-arrow-left"
+    ],
+    "user-cog": [
+      "user-round-cog"
+    ],
+    "user-key": [
+      "user-round-key"
+    ],
+    "user-pen": [
+      "user-round-pen"
+    ],
+    "user-search": [
+      "user-round-search"
     ]
   },
   "$names": "Names other sets use for a drawing here, keyed by the drawing. Matched against the whole query, never split into words: these are names, not keywords, and folding `message-square` into a keyword list makes a search for `square` return every message icon. All four searches rank one second only to the exact name, so it leads wherever the set does not draw that name itself; once the set does, the row is stale, and pipeline/check-search.mjs fails until it is deleted. A lone symbol is one of these too: `%` for `percent` and `→` for `arrow-right`, which have no letters in them for the word search to read."

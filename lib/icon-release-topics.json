@@ -6357,6 +6357,361 @@
      "text": "Icons clicked one after another now land in a row, 8px apart. They used to land on the same spot, one on top of the other. The message names the icon that just landed, where it used to run a step behind."
     }
    ]
+  },
+  "4.2.0": {
+   "title": "3,000 icons in stroke, two-tone, duotone and fill, each rounded and sharp: 24,000 total",
+   "sections": [
+    {
+     "title": "New drawings",
+     "icon": "sparkles",
+     "sections": [
+      {
+       "title": "3D",
+       "text": "The box with a check, a cross, a minus and a bolt, and with an arrow down, left and right.",
+       "names": [
+        "box-check",
+        "box-x",
+        "box-minus",
+        "box-zap",
+        "box-arrow-down",
+        "box-arrow-left",
+        "box-arrow-right"
+       ]
+      },
+      {
+       "title": "Actions",
+       "text": "The heart with a check, a minus and a cross, the badge with a heart, a bolt and an arrow up and down, an eye with a plus for a watchlist, a shield with a star, a round key struck off, and the lock in a square and in a circle.",
+       "names": [
+        "heart-check",
+        "heart-minus",
+        "heart-x",
+        "badge-heart",
+        "badge-zap",
+        "badge-arrow-up",
+        "badge-arrow-down",
+        "eye-plus",
+        "shield-star",
+        "key-round-off",
+        "square-lock",
+        "circle-lock"
+       ]
+      },
+      {
+       "title": "AI",
+       "text": "Sparkles on thirty-two more tools. The pen, the brushes, the highlighter and the sticker for making things, notebooks, books and the newspaper for reading, the notes, the clapperboard and the camera for sound and video, the function and the server for building, and the map, the route and the navigation arrow for getting there. The bot gains a check and a bolt.",
+       "names": [
+        "bot-check",
+        "bot-zap",
+        "book-sparkles",
+        "brush-sparkles",
+        "clapperboard-sparkles",
+        "clipboard-sparkles",
+        "crop-sparkles",
+        "cuboid-sparkles",
+        "eighth-note-sparkles",
+        "filter-sparkles",
+        "folder-open-sparkles",
+        "frame-sparkles",
+        "function-sparkles",
+        "gamepad-sparkles",
+        "heart-pulse-sparkles",
+        "highlighter-sparkles",
+        "history-sparkles",
+        "keyboard-sparkles",
+        "map-sparkles",
+        "monitor-2-sparkles",
+        "music-note-sparkles",
+        "navigation-sparkles",
+        "newspaper-sparkles",
+        "notebook-sparkles",
+        "paintbrush-sparkles",
+        "route-sparkles",
+        "ruler-sparkles",
+        "scan-sparkles",
+        "server-sparkles",
+        "spell-check-sparkles",
+        "square-pen-sparkles",
+        "sticker-sparkles",
+        "type-sparkles",
+        "video-2-sparkles"
+       ]
+      },
+      {
+       "title": "Arrows",
+       "text": "Both rotate arrows struck off, for an undo, a refresh or a rotation that is turned off.",
+       "names": [
+        "rotate-ccw-off",
+        "rotate-cw-off"
+       ]
+      },
+      {
+       "title": "Charts",
+       "text": "The signal bars struck off, for no reception.",
+       "names": [
+        "signal-off"
+       ]
+      },
+      {
+       "title": "Commerce",
+       "text": "The cart with a check, a cross and an arrow up and down, the basket with a check, a minus and a cross, the shopping bag with a plus, the parcel with a magnifier, for tracking an order, the briefcase with an arrow up, and the handbag struck off.",
+       "names": [
+        "shopping-cart-check",
+        "shopping-cart-x",
+        "shopping-cart-arrow-up",
+        "shopping-cart-arrow-down",
+        "shopping-basket-check",
+        "shopping-basket-minus",
+        "shopping-basket-x",
+        "shopping-bag-plus",
+        "package-search",
+        "briefcase-arrow-up",
+        "handbag-off"
+       ]
+      },
+      {
+       "title": "Devices",
+       "text": "The app window with a cog, a heart and a star. The database with a padlock and a star. The server with a check, a cross, a magnifier and an arrow up and down. The hard drive with an arrow up and down. The display with code brackets, an arrow left and right, and struck off. Then the handset with a minus, the phone with a magnifier, and code in a circle.",
+       "names": [
+        "app-window-cog",
+        "app-window-heart",
+        "app-window-star",
+        "database-lock",
+        "database-star",
+        "server-check",
+        "server-x",
+        "server-search",
+        "server-arrow-up",
+        "server-arrow-down",
+        "hard-drive-arrow-up",
+        "hard-drive-arrow-down",
+        "monitor-2-code",
+        "monitor-2-arrow-left",
+        "monitor-2-arrow-right",
+        "monitor-2-off",
+        "phone-minus",
+        "smartphone-search",
+        "circle-code"
+       ]
+      },
+      {
+       "title": "Files",
+       "text": "The book with a heart, a star, a magnifier and an arrow up and down, the dashed file with a check, a minus, a cross and an arrow up and down, the file and the folder with a heart and with a star, and the clipboard with an arrow up and down.",
+       "names": [
+        "book-heart",
+        "book-star",
+        "book-search",
+        "book-arrow-up",
+        "book-arrow-down",
+        "file-dashed-check",
+        "file-dashed-minus",
+        "file-dashed-x",
+        "file-dashed-arrow-up",
+        "file-dashed-arrow-down",
+        "file-heart",
+        "file-star",
+        "folder-heart",
+        "folder-star",
+        "clipboard-arrow-up",
+        "clipboard-arrow-down"
+       ]
+      },
+      {
+       "title": "Finance",
+       "text": "Both banknotes, the card and the money bag with an arrow up and down, the coins with a check, a minus, a cross and an arrow up and down, and the wallet with a check, a minus, a cross, a magnifier and an arrow up and down.",
+       "names": [
+        "banknote-arrow-up",
+        "banknote-arrow-down",
+        "banknote-2-arrow-up",
+        "banknote-2-arrow-down",
+        "coins-check",
+        "coins-minus",
+        "coins-x",
+        "coins-arrow-up",
+        "coins-arrow-down",
+        "money-bag-arrow-up",
+        "money-bag-arrow-down",
+        "credit-card-arrow-up",
+        "credit-card-arrow-down",
+        "wallet-check",
+        "wallet-minus",
+        "wallet-x",
+        "wallet-search",
+        "wallet-arrow-up",
+        "wallet-arrow-down"
+       ]
+      },
+      {
+       "title": "Food & Drink",
+       "text": "The burger and the wine glass struck off, for no fast food and no alcohol.",
+       "names": [
+        "hamburger-off",
+        "wine-off"
+       ]
+      },
+      {
+       "title": "Git",
+       "text": "A branch with a cross, for one that was deleted or whose checks failed, and with an arrow up and down, for a push and a pull.",
+       "names": [
+        "git-branch-x",
+        "git-branch-arrow-up",
+        "git-branch-arrow-down"
+       ]
+      },
+      {
+       "title": "Health",
+       "text": "The syringe struck off.",
+       "names": [
+        "syringe-off"
+       ]
+      },
+      {
+       "title": "Home",
+       "text": "The brick wall with a plus, a minus, a cross and a magnifier, for the rules of a firewall.",
+       "names": [
+        "brick-wall-plus",
+        "brick-wall-minus",
+        "brick-wall-x",
+        "brick-wall-search"
+       ]
+      },
+      {
+       "title": "Layout",
+       "text": "The three grids with a minus, and the table with a cog.",
+       "names": [
+        "grid-2x2-minus",
+        "grid-circles-minus",
+        "grid-squares-minus",
+        "table-cog"
+       ]
+      },
+      {
+       "title": "Mail",
+       "text": "The inbox with a plus and a cross, the envelope with a star, the round and the square message with an arrow down, and voicemail struck off.",
+       "names": [
+        "inbox-plus",
+        "inbox-x",
+        "mail-star",
+        "message-arrow-down",
+        "message-square-arrow-down",
+        "voicemail-off"
+       ]
+      },
+      {
+       "title": "Maps",
+       "text": "The winding route with a check and with a plus.",
+       "names": [
+        "route-2-check",
+        "route-2-plus"
+       ]
+      },
+      {
+       "title": "Media",
+       "text": "The film with a check, a minus, a cross, a magnifier and an arrow up and down, the image with a heart, a star and a cog, the music note with a check, a minus, a cross and an arrow up and down, the camera with a minus and an arrow down, and a check on the microphone and on the cast mark.",
+       "names": [
+        "film-check",
+        "film-minus",
+        "film-x",
+        "film-search",
+        "film-arrow-up",
+        "film-arrow-down",
+        "image-heart",
+        "image-star",
+        "image-cog",
+        "eighth-note-check",
+        "eighth-note-minus",
+        "eighth-note-x",
+        "eighth-note-arrow-up",
+        "eighth-note-arrow-down",
+        "camera-minus",
+        "camera-arrow-down",
+        "mic-check",
+        "cast-check"
+       ]
+      },
+      {
+       "title": "Pointers",
+       "text": "The cursor with a check.",
+       "names": [
+        "cursor-check"
+       ]
+      },
+      {
+       "title": "Shapes",
+       "text": "The dashed square with a plus and a minus, the dashed circle with a cross, the progress ring with a minus, and a diamond with a cross.",
+       "names": [
+        "square-dashed-plus",
+        "square-dashed-minus",
+        "circle-dashed-x",
+        "circle-progress-minus",
+        "diamond-x"
+       ]
+      },
+      {
+       "title": "Sport",
+       "text": "The sword and the whistle struck off.",
+       "names": [
+        "sword-off",
+        "whistle-off"
+       ]
+      },
+      {
+       "title": "Stationery",
+       "text": "The highlighter struck off.",
+       "names": [
+        "highlighter-off"
+       ]
+      },
+      {
+       "title": "Time",
+       "text": "The calendar with a heart.",
+       "names": [
+        "calendar-heart"
+       ]
+      },
+      {
+       "title": "Users",
+       "text": "The person with an arrow up and down, for a member who moves up or down a role, and the two people with a check and a cross.",
+       "names": [
+        "user-arrow-up",
+        "user-arrow-down",
+        "users-check",
+        "users-x"
+       ]
+      },
+      {
+       "title": "Web",
+       "text": "The globe with an arrow up and down, the pitched house with a magnifier and with a star, the wifi signal with a check, and the cog in a square.",
+       "names": [
+        "globe-arrow-up",
+        "globe-arrow-down",
+        "house-search",
+        "house-star",
+        "wifi-check",
+        "square-cog"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Redrawn",
+     "icon": "pen",
+     "text": "One drawing that already shipped was drawn again. Before and after below.",
+     "sections": [
+      {
+       "title": "Mail",
+       "text": "The forward arrow struck off was black all over. In two-tone and duotone its arrow is grey now and only the slash is black, as in every other off state.",
+       "redraws": [
+        "forward-off"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Search",
+     "icon": "search",
+     "text": "Nineteen names that other sets use now open on the exact drawing, on the site and in the MCP server, the CLI and the Figma plugin: `mail-warning` on `mail-alert`, `user-round-search` on `user-search` and `message-circle-heart` on `message-heart`."
+    }
+   ]
   }
  }
 }

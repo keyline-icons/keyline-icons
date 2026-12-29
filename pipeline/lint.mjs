@@ -420,6 +420,14 @@ const SIZE_KNOWN = new Set([
   // sharp squares off: armchair's reason. layout-star is the layout's own 20 x 20 frame with the star
   // seated in its open corner and running past the frame on both sides: square-sparkles' reason.
   'child-seat', 'layout-star',
+  // 4.2.0: shipped bases with a shipped sign. The base keeps its size and the sign in its corner runs 2
+  // past it, so the pair is 22 where the classifier sees a square: grid-2x2-x's and table-rows-add's
+  // reason. history-sparkles is history's own 20 with the stars beside it, 22 by 20, whose empty corners
+  // read as a circle's.
+  'book-star', 'film-check', 'film-minus', 'film-x', 'grid-2x2-minus', 'history-sparkles', 'image-cog',
+  'image-star', 'table-cog',
+  // 4.2.0: -off forms whose slash sets the box, table-off's reason above.
+  'signal-off', 'sword-off',
 ]);
 /**
  * Drawings of a real product, which keep the product's proportions and radii

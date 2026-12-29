@@ -9,7 +9,9 @@ export type { IconProps }
 export function ForwardOff(props: IconProps) {
   return (
     <Icon fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round" {...given(props)}>
-      <Path d="M15.7071 3.7071L22 10L17.8284 14.1716M22 10L14.6569 10M10 10L2 10L2 21M1.7071 1.7071L22.2929 22.2929" />
+      <Path d="M10 10L2 10L2 21" strokeOpacity={0.4} />
+      <Path d="M1.7071 1.7071L22.2929 22.2929" />
+      <Path d="M15.7071 3.7071L22 10L17.8284 14.1716M22 10L14.6569 10" strokeOpacity={0.4} />
     </Icon>
   )
 }

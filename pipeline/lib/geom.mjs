@@ -436,6 +436,28 @@ export function strokedBBox(d, half, cap = 'butt', steps = 48, join = 'round') {
       note(px + nx, py + ny);
       note(px - nx, py - ny);
     }
+
+    // A CORNER WITHIN A CAP'S TRIM STILL PAINTS. The trim takes a half-width back off each free end, and
+    // where the line turns inside that reach it takes the corner with it, though the join's ink stands on
+    // the near side of the cap plane whatever the end past it does. Found on a sharp `house-minus` drawn
+    // for 4.2.0 and dropped before it shipped: its roof stopped 0.49 past the peak, so the peak was never
+    // read and the stroke measured 0.31 shorter than its own fill. Only the outer side of the join is ink,
+    // the turn between the two normals, so that is what is noted: the disc itself would reach back past a
+    // plane that paints nothing.
+    for (let i = 1; i < sub.pts.length - 1; i += 1) {
+      const [bx, by] = sub.pts[i];
+      const u = [bx - sub.pts[i - 1][0], by - sub.pts[i - 1][1]], v = [sub.pts[i + 1][0] - bx, sub.pts[i + 1][1] - by];
+      const lu = Math.hypot(...u), lv = Math.hypot(...v);
+      if (!lu || !lv) continue;
+      const cross = (u[0] * v[1] - u[1] * v[0]) / (lu * lv), dot = (u[0] * v[0] + u[1] * v[1]) / (lu * lv);
+      if (Math.acos(Math.max(-1, Math.min(1, dot))) < (20 * Math.PI) / 180) continue; // a flattened curve, not a corner
+      const side = Math.sign(cross) || 1;
+      const from = [(side * u[1]) / lu, (-side * u[0]) / lu], to = [(side * v[1]) / lv, (-side * v[0]) / lv];
+      note(bx + from[0] * half, by + from[1] * half);
+      note(bx + to[0] * half, by + to[1] * half);
+      for (const [ax, ay] of [[1, 0], [-1, 0], [0, 1], [0, -1]])
+        if (side * (from[0] * ay - from[1] * ax) >= 0 && side * (ax * to[1] - ay * to[0]) >= 0) note(bx + ax * half, by + ay * half);
+    }
   });
 
   // A MITRE PAINTS PAST THE PATH, and a round join does not, so it has to be

@@ -112,7 +112,8 @@ export const CATEGORIES = [
     // `bot-plus` joined on 9 Dec 2026 (3.4.0), anchored beside the other bot signs.
     // `sparkle-off`, `orb-wave` and `orb-infinity` joined on 15 Dec 2026 (3.8.0): the sparkle struck
     // off beside the sparkle, and the voice assistant's orb with a wave and with a loop in it.
-    match: /^(?:orb-infinity|orb-wave|sparkle-off)$|(^|(?<!bubbles)-)sparkles?$|^(bot(-off|-plus|-circle|-square|-heart|-droplet|-star|-message|-cloud|-simple|-network|-frown)?$|brain-circuit|brain-cog)/,
+    // `bot-check` and `bot-zap` joined on 29 Dec 2026 (4.2.0), and thirty-two more sparkles on their last word.
+    match: /^(?:orb-infinity|orb-wave|sparkle-off)$|(^|(?<!bubbles)-)sparkles?$|^(bot(-off|-plus|-check|-zap|-circle|-square|-heart|-droplet|-star|-message|-cloud|-simple|-network|-frown)?$|brain-circuit|brain-cog)/,
     blurb:
       "The bots, the brain wired to a circuit and turning a cog, the assistant's orb with a wave and with a loop, the sparkles, one struck off, and everything they mark as AI.",
   },
@@ -124,9 +125,10 @@ export const CATEGORIES = [
   // It is tried before all of those, whose prefixes (`rotate`, `move`, `grid`, `scan`, `chart-`, `printer`, `square`)
   // would each take one of its names. Every name is anchored for the same reason in the other direction: a `square-`
   // or a `layer-` that is not 3D has to keep falling through. `package` stays in Commerce, a parcel with its tape on.
+  // Seven more signs on the box joined on 29 Dec 2026 (4.2.0): three arrows, a check, a cross, a minus and a bolt.
   {
     label: "3D",
-    match: /^(?:axis-3d|box|boxes|box-(?:arrow-up|cutaway|dashed|expand|face-(?:left|right|top)|grid|off|plus|rotate-(?:left|right)|search|stage|vertex)|chart-scatter-3d|cone|cuboid|cylinder|grid-warp|layer-grid|mesh-triangles|move-3d|normals|nozzle|particles|perspective|printer-3d|pyramid|rotate-3d|scale-3d|scan-box(?:-off)?|shader|square-(?:inset|lattice|stripes)|terrain|vision-pro)$/,
+    match: /^(?:axis-3d|box|boxes|box-(?:arrow-(?:down|left|right|up)|check|cutaway|dashed|expand|face-(?:left|right|top)|grid|minus|off|plus|rotate-(?:left|right)|search|stage|vertex|x|zap)|chart-scatter-3d|cone|cuboid|cylinder|grid-warp|layer-grid|mesh-triangles|move-3d|normals|nozzle|particles|perspective|printer-3d|pyramid|rotate-3d|scale-3d|scan-box(?:-off)?|shader|square-(?:inset|lattice|stripes)|terrain|vision-pro)$/,
     blurb:
       "The box from every side, turned, cut open, taken apart and marked, a stack of boxes, the solids, the axes and the moves along them, a mesh and its normals, the grid a model stands on, the printer and its nozzle, the patterns that fill a print, terrain, particles, a plane in perspective, a warped grid, a shader, the box in a scan frame, a chart with a third axis and a headset visor.",
   },
@@ -206,7 +208,7 @@ export const CATEGORIES = [
     // `send` is here with `forward` and `reply` rather than in Actions: a
     // paper plane is the verb a message takes, and the family it reads against
     // is the one it is sent from.
-    match: /^(message-square|messages-square|mail|message|bell|inbox|reply|forward|send|at$|voicemail$|postcard$|hand-bell$|stamp-postage$|thought-bubble$)/,
+    match: /^(message-square|messages-square|mail|message|bell|inbox|reply|forward|send|at$|voicemail(-off)?$|postcard$|hand-bell$|stamp-postage$|thought-bubble$)/,
     blurb: "Envelopes and inboxes, a postcard and a postage stamp, messages, a thought bubble, voicemail, bells and a hand bell, the paper plane and the marks that badge them.",
   },
   {
@@ -321,7 +323,7 @@ export const CATEGORIES = [
     // wherever the two disagree — the same call the taxonomy makes for `wifi`.
     label: "Media",
     match:
-      /^(?:aperture|capture|clapperboard|director-chair|motion-path|landscape|panorama|portrait|reframe|reframe-vertical|spotlight|video-user|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|guitar-electric|mask-theater|piano|piano-off|speaker-off|speakers|turntable|video-frame|video-off|eighth-note|eighth-note-plus)$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|audio-to-|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
+      /^(?:aperture|capture|clapperboard|director-chair|motion-path|landscape|panorama|portrait|reframe|reframe-vertical|spotlight|video-user|gif|resolution-(?:2k|4k|5k|8k|hd|sd)|clapperboard-off|clarinet|disc|drum|ease-in|ease-in-out|ease-linear|ease-out|guitar|guitar-electric|mask-theater|piano|piano-off|speaker-off|speakers|turntable|video-frame|video-off|eighth-note|eighth-note-(?:arrow-down|arrow-up|check|minus|plus|x))$|^(play(?!-bug$)|pause|stop|record|skip-|fast-forward|rewind|repeat|replay|volume|audio-lines|mic(?!roscope)|megaphone|headphones|headset|earbuds|airpods|audio-to-|shuffle|music-note|list-music|list-video|camera|image|cast|subtitles|captions|picture-in-picture|gallery-|podcast|queue|film|airplay$|video(?:-2)?$|broadcast$|radio$|eject$|keyframes$|aspect-ratio$|ratio-|speaker$|boom-box$|cassette-tape$|satellite-dish$)/,
     // `earbuds` and `airpods` beside `headphones`, 13 Sep 2026: what you listen
     // through files where listening does, not with the phone they pair to.
     // `keyframes`, the aspect ratios and `aspect-ratio` joined on 11 Oct 2026
@@ -389,7 +391,8 @@ export const CATEGORIES = [
     // under the television, beside `tv`.
     // `walkie-talkie` joined on 22 Dec 2026 (4.0.0): a handset you talk into, beside the phones. `radio`
     // is what you listen to and stays in Media.
-    match: /^(?:binary|card-sim-off|circuit-board|computer-classic|devices|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|network|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|set-top-box|serial-port-off|square-dashed-terminal|touchpad-mouse|touchpad-mouse-off|walkie-talkie)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert)?$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
+    // The hard drive's two arrows joined on 29 Dec 2026 (4.2.0). The rest of that release came in on their prefixes.
+    match: /^(?:binary|card-sim-off|circuit-board|computer-classic|devices|ethernet-port|fax|focus|focus-lock|gamepad-directional|gamepad-off|joystick|mouse-lock|network|play-bug|rectangle-goggles|rectangle-goggles-off|remote-control|router-off|security-key|serial-port|set-top-box|serial-port-off|square-dashed-terminal|touchpad-mouse|touchpad-mouse-off|walkie-talkie)$|^(smartphone|phone|tablet|laptop|monitor|terminal|database|server|battery|bluetooth|code|plug|bug|cpu|printer|keyboard|usb|calculator|qr-code|scan(?!-face|-user)|app(?=-|$)|watch$|hard-drive(-plus|-x|-check|-alert|-arrow-down|-arrow-up)?$|cable$|cctv(-off)?$|mouse(-off)?$|shredder$|gamepad(-retro)?$|tv$|regex$|webcam$|card-sim$|sd-card$|unplug$|router$)/,
     blurb: "Phones, tablets, laptops, handsets, a walkie-talkie, printers, keyboards, servers, a router and a network, databases, terminals, code, binary and a regular expression, processors, bugs and a debug run, the app tiles, the QR code, the scan frame with what it reads, the focus frame, a watch, a hard drive, a cable, a pair of goggles, the app windows, a CCTV camera, a mouse and a touchpad, a webcam, a shredder, a fax, a circuit board, the serial and ethernet ports, a security key, a memory card, a gamepad, a retro pad on its cord and the direction keys, a classic desktop computer, a television and its remote.",
   },
   {
@@ -532,7 +535,7 @@ export const CATEGORIES = [
     // `fire-extinguisher` joined on 25 Oct 2026 (2.2.0) beside them: the safety kit on the wall.
     // `triangle-zap` joined on 26 Dec 2026 (4.1.0): the high voltage sign, a warning before it is a triangle.
     match:
-      /^(?:password)$|^(check|double-check|x|more|lock|unlock|key(?:-round|-square|-off)?$|shield|badge|download|upload|filter|eye|star|heart(?!-pulse)|hand-heart|alert|octagon-(?!dot$)|triangle-alert|triangle-zap$|info|question|lightbulb|zap|flame|ban(?!ana)(?!dage)|siren$|delete$|lifebuoy$|fire-extinguisher$|bomb$|explosion$)/,
+      /^(?:password)$|^(check|double-check|x|more|lock|unlock|key(?:-round|-round-off|-square|-off)?$|shield|badge|download|upload|filter|eye|star|heart(?!-pulse)|hand-heart|alert|octagon-(?!dot$)|triangle-alert|triangle-zap$|info|question|lightbulb|zap|flame|ban(?!ana)(?!dage)|siren$|delete$|lifebuoy$|fire-extinguisher$|bomb$|explosion$)/,
     blurb: "Checks, crosses, the everyday verbs, the siren, the bomb and its blast, the lifebuoy, the fire extinguisher, the high voltage sign and the marks that guard a thing.",
   },
   {
@@ -584,8 +587,8 @@ export const CATEGORIES = [
     label: "Health",
     // Joined on 25 Oct 2026 (2.2.0): the skull and the bone with its fracture, beside the brain and
     // the lungs, and the first-aid kit.
-    match: /^(?:iv-bag|blood-pressure|brain-off|brain-side|cross|facemask|hospital|pill-bottle|virus)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
-    blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag, a virus, and off states for the brain and the cigarette.",
+    match: /^(?:iv-bag|blood-pressure|brain-off|brain-side|cross|facemask|hospital|pill-bottle|virus)$|^(brain$|lungs|ear(-|$)|heart-pulse$|pill$|bandage$|syringe(-off)?$|stethoscope$|thermometer$|skull$|bone(-fractured)?$|briefcase-medical$|cigarette(-off)?$)/,
+    blurb: "The brain, the lungs, the skull, a bone whole and broken, the ear and what it hears, the heart's pulse, a pill, a plaster, a syringe, the stethoscope, the clinical thermometer, the first-aid kit, an IV bag, a virus, and off states for the brain, the syringe and the cigarette.",
   },
   {
     // `crown` is what a winner gets, so it sits with the trophy rather than
@@ -603,7 +606,7 @@ export const CATEGORIES = [
     // treadmill run beside the sprinter, and the seesaw as play, which this shelf already holds.
     // `axe-battle`, `bowling-pins` and `cannon` joined on 22 Dec 2026 (4.0.0): a game's weapons beside the
     // swords and the pistol, and the pins beside their ball.
-    match: /^(?:axe-battle|bowling-ball|bowling-pins|cannon|club|sports-court|gun|ice-skate|person-hiking|person-treadmill|ping-pong|seesaw|snorkel|spade|sprint|sword|swords|volleyball|whistle)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
+    match: /^(?:axe-battle|bowling-ball|bowling-pins|cannon|club|sports-court|gun|ice-skate|person-hiking|person-treadmill|ping-pong|seesaw|snorkel|spade|sprint|sword|sword-off|swords|volleyball|whistle|whistle-off)$|^(trophy|award|podium|medal|crown|flag-chequered|american-football|baseball|basketball|cricket|golf|hockey|soccer|tennis|target(-arrow)?$|chess-|dumbbell$|ski$|waves-ladder$)/,
     blurb: "Trophies, awards, crowns and the places on the podium, the balls of seven games, two bowling pins, a cricket bat, hockey sticks and a puck, a golf hole, a target and one with its arrow home, a chess rook, a sword, crossed swords, a battle axe, a cannon and a pistol, the club and the spade, a dumbbell, a skier, an ice skate, a snorkel, a sprinter, a hiker, a run on a treadmill, a seesaw, the whistle, the pool's ladder and a court.",
   },
   {
@@ -619,7 +622,7 @@ export const CATEGORIES = [
     // `cup-togo`, `eggplant`, `pepper-hot`, `pie` and `pineapple` joined on 22 Dec 2026 (4.0.0), each its own
     // name only, so `pie` leaves `pie-chart` to Charts. The slice of cake came in on the `cake` prefix.
     // `cleaver` joined on 26 Dec 2026 (4.1.0): the butcher's knife, beside `slice`.
-    match: /^(?:apple|avocado|banana|beef|beer|chef-hat|burger-box-hot|champagne|cleaver|cocktail-tropical|croissant|cup-soda|cup-togo|cupcake|donut|drumstick|eggplant|frying-pan|glass-water|grape|hot-tea|martini|pear|pepper-hot|pie|pineapple|pitcher|popcorn|salad|slice|taco|teapot|tumbler|wine|wine-crack)$|^(coffee|cake|soup|bottle|cookie$|hamburger$|pizza$|cooking-pot(-off)?$|grill$|breakfast$|can-soda$|utensils$)/,
+    match: /^(?:apple|avocado|banana|beef|beer|chef-hat|burger-box-hot|champagne|cleaver|cocktail-tropical|croissant|cup-soda|cup-togo|cupcake|donut|drumstick|eggplant|frying-pan|glass-water|grape|hot-tea|martini|pear|pepper-hot|pie|pineapple|pitcher|popcorn|salad|slice|taco|teapot|tumbler|wine|wine-crack|wine-off)$|^(coffee|cake|soup|bottle|cookie$|hamburger(-off)?$|pizza$|cooking-pot(-off)?$|grill$|breakfast$|can-soda$|utensils$)/,
     blurb: "An apple, a pear, a pineapple and an avocado, an eggplant and a chili pepper, a chef's hat, the mug, a paper cup to go, the coffee maker and its pot, a teapot and a pitcher, breakfast, the cake, a slice of it, a cupcake and a pie, the bowl, a spoon and fork, a kitchen knife and a cleaver, a cooking pot, a frying pan, a grill, the bottles, the glasses from a tumbler to a champagne flute, a cracked wine glass, a soda can, a cookie, a burger and a slice of pizza.",
   },
   {
@@ -666,7 +669,7 @@ export const CATEGORIES = [
     label: "Stationery",
     // The rubber stamp joined on 28 Sep 2026: an office drawer's tool for marking
     // a paper approved. Anchored, so a `stamp-*` family is filed on purpose.
-    match: /^(eraser|tape|stapler|notebook|sticky-note|sticker$|pin(-|$)|stamp$|highlighter$)/,
+    match: /^(eraser|tape|stapler|notebook|sticky-note|sticker$|pin(-|$)|stamp$|highlighter(-off)?$)/,
     blurb: "The desk drawer: the eraser, the roll of tape, the sticky notes, a sticker, the notebooks, the push pin, the rubber stamp and the highlighter.",
   },
   {

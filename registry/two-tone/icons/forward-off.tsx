@@ -21,7 +21,9 @@ export function ForwardOff({ size = 24, ...props }: IconProps) {
       focusable="false"
       {...props}
     >
-      <path d="M16 4L22 10L18.8284 13.1716M22 10L15.6569 10M10 10L6 10C3.7909 10 2 11.7909 2 14L2 20M2 2L22 22"/>
+      <path d="M10 10L6 10C3.7909 10 2 11.7909 2 14L2 20" strokeOpacity="0.4"/>
+      <path d="M2 2L22 22"/>
+      <path d="M16 4L22 10L18.8284 13.1716M22 10L15.6569 10" strokeOpacity="0.4"/>
     </svg>
   )
 }

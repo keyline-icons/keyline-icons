@@ -814,6 +814,20 @@
       ]
     },
     {
+      "name": "fill/app-window-cog",
+      "type": "registry:component",
+      "title": "AppWindowCog",
+      "description": "AppWindowCog, the fill drawing of app-window-cog on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of app-window-cog: https://keylineicons.com/icons/app-window-cog",
+      "files": [
+        {
+          "path": "icons/app-window-cog.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/app-window-cog.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/app-window-cursor",
       "type": "registry:component",
       "title": "AppWindowCursor",
@@ -838,6 +852,20 @@
           "path": "icons/app-window-frown.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/app-window-frown.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/app-window-heart",
+      "type": "registry:component",
+      "title": "AppWindowHeart",
+      "description": "AppWindowHeart, the fill drawing of app-window-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of app-window-heart: https://keylineicons.com/icons/app-window-heart",
+      "files": [
+        {
+          "path": "icons/app-window-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/app-window-heart.tsx"
         }
       ]
     },
@@ -936,6 +964,20 @@
           "path": "icons/app-window-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/app-window-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/app-window-star",
+      "type": "registry:component",
+      "title": "AppWindowStar",
+      "description": "AppWindowStar, the fill drawing of app-window-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of app-window-star: https://keylineicons.com/icons/app-window-star",
+      "files": [
+        {
+          "path": "icons/app-window-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/app-window-star.tsx"
         }
       ]
     },
@@ -2438,6 +2480,34 @@
       ]
     },
     {
+      "name": "fill/badge-arrow-down",
+      "type": "registry:component",
+      "title": "BadgeArrowDown",
+      "description": "BadgeArrowDown, the fill drawing of badge-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of badge-arrow-down: https://keylineicons.com/icons/badge-arrow-down",
+      "files": [
+        {
+          "path": "icons/badge-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/badge-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/badge-arrow-up",
+      "type": "registry:component",
+      "title": "BadgeArrowUp",
+      "description": "BadgeArrowUp, the fill drawing of badge-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of badge-arrow-up: https://keylineicons.com/icons/badge-arrow-up",
+      "files": [
+        {
+          "path": "icons/badge-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/badge-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/badge-check",
       "type": "registry:component",
       "title": "BadgeCheck",
@@ -2476,6 +2546,20 @@
           "path": "icons/badge-dollar-sign.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/badge-dollar-sign.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/badge-heart",
+      "type": "registry:component",
+      "title": "BadgeHeart",
+      "description": "BadgeHeart, the fill drawing of badge-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of badge-heart: https://keylineicons.com/icons/badge-heart",
+      "files": [
+        {
+          "path": "icons/badge-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/badge-heart.tsx"
         }
       ]
     },
@@ -2588,6 +2672,20 @@
           "path": "icons/badge-x.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/badge-x.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/badge-zap",
+      "type": "registry:component",
+      "title": "BadgeZap",
+      "description": "BadgeZap, the fill drawing of badge-zap on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of badge-zap: https://keylineicons.com/icons/badge-zap",
+      "files": [
+        {
+          "path": "icons/badge-zap.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/badge-zap.tsx"
         }
       ]
     },
@@ -2732,6 +2830,34 @@
       ]
     },
     {
+      "name": "fill/banknote-2-arrow-down",
+      "type": "registry:component",
+      "title": "Banknote2ArrowDown",
+      "description": "Banknote2ArrowDown, the fill drawing of banknote-2-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of banknote-2-arrow-down: https://keylineicons.com/icons/banknote-2-arrow-down",
+      "files": [
+        {
+          "path": "icons/banknote-2-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/banknote-2-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/banknote-2-arrow-up",
+      "type": "registry:component",
+      "title": "Banknote2ArrowUp",
+      "description": "Banknote2ArrowUp, the fill drawing of banknote-2-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of banknote-2-arrow-up: https://keylineicons.com/icons/banknote-2-arrow-up",
+      "files": [
+        {
+          "path": "icons/banknote-2-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/banknote-2-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/banknote-2-check",
       "type": "registry:component",
       "title": "Banknote2Check",
@@ -2784,6 +2910,34 @@
           "path": "icons/banknote-2-x.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/banknote-2-x.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/banknote-arrow-down",
+      "type": "registry:component",
+      "title": "BanknoteArrowDown",
+      "description": "BanknoteArrowDown, the fill drawing of banknote-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of banknote-arrow-down: https://keylineicons.com/icons/banknote-arrow-down",
+      "files": [
+        {
+          "path": "icons/banknote-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/banknote-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/banknote-arrow-up",
+      "type": "registry:component",
+      "title": "BanknoteArrowUp",
+      "description": "BanknoteArrowUp, the fill drawing of banknote-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of banknote-arrow-up: https://keylineicons.com/icons/banknote-arrow-up",
+      "files": [
+        {
+          "path": "icons/banknote-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/banknote-arrow-up.tsx"
         }
       ]
     },
@@ -3866,6 +4020,34 @@
       ]
     },
     {
+      "name": "fill/book-arrow-down",
+      "type": "registry:component",
+      "title": "BookArrowDown",
+      "description": "BookArrowDown, the fill drawing of book-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-arrow-down: https://keylineicons.com/icons/book-arrow-down",
+      "files": [
+        {
+          "path": "icons/book-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/book-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/book-arrow-up",
+      "type": "registry:component",
+      "title": "BookArrowUp",
+      "description": "BookArrowUp, the fill drawing of book-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-arrow-up: https://keylineicons.com/icons/book-arrow-up",
+      "files": [
+        {
+          "path": "icons/book-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/book-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/book-check",
       "type": "registry:component",
       "title": "BookCheck",
@@ -3876,6 +4058,20 @@
           "path": "icons/book-check.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/book-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/book-heart",
+      "type": "registry:component",
+      "title": "BookHeart",
+      "description": "BookHeart, the fill drawing of book-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-heart: https://keylineicons.com/icons/book-heart",
+      "files": [
+        {
+          "path": "icons/book-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/book-heart.tsx"
         }
       ]
     },
@@ -3988,6 +4184,48 @@
           "path": "icons/book-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/book-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/book-search",
+      "type": "registry:component",
+      "title": "BookSearch",
+      "description": "BookSearch, the fill drawing of book-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-search: https://keylineicons.com/icons/book-search",
+      "files": [
+        {
+          "path": "icons/book-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/book-search.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/book-sparkles",
+      "type": "registry:component",
+      "title": "BookSparkles",
+      "description": "BookSparkles, the fill drawing of book-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-sparkles: https://keylineicons.com/icons/book-sparkles",
+      "files": [
+        {
+          "path": "icons/book-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/book-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/book-star",
+      "type": "registry:component",
+      "title": "BookStar",
+      "description": "BookStar, the fill drawing of book-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of book-star: https://keylineicons.com/icons/book-star",
+      "files": [
+        {
+          "path": "icons/book-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/book-star.tsx"
         }
       ]
     },
@@ -4258,6 +4496,20 @@
       ]
     },
     {
+      "name": "fill/bot-check",
+      "type": "registry:component",
+      "title": "BotCheck",
+      "description": "BotCheck, the fill drawing of bot-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of bot-check: https://keylineicons.com/icons/bot-check",
+      "files": [
+        {
+          "path": "icons/bot-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/bot-check.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/bot-circle",
       "type": "registry:component",
       "title": "BotCircle",
@@ -4426,6 +4678,20 @@
       ]
     },
     {
+      "name": "fill/bot-zap",
+      "type": "registry:component",
+      "title": "BotZap",
+      "description": "BotZap, the fill drawing of bot-zap on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of bot-zap: https://keylineicons.com/icons/bot-zap",
+      "files": [
+        {
+          "path": "icons/bot-zap.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/bot-zap.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/bottle",
       "type": "registry:component",
       "title": "Bottle",
@@ -4580,6 +4846,48 @@
       ]
     },
     {
+      "name": "fill/box-arrow-down",
+      "type": "registry:component",
+      "title": "BoxArrowDown",
+      "description": "BoxArrowDown, the fill drawing of box-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-arrow-down: https://keylineicons.com/icons/box-arrow-down",
+      "files": [
+        {
+          "path": "icons/box-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/box-arrow-left",
+      "type": "registry:component",
+      "title": "BoxArrowLeft",
+      "description": "BoxArrowLeft, the fill drawing of box-arrow-left on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-arrow-left: https://keylineicons.com/icons/box-arrow-left",
+      "files": [
+        {
+          "path": "icons/box-arrow-left.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-arrow-left.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/box-arrow-right",
+      "type": "registry:component",
+      "title": "BoxArrowRight",
+      "description": "BoxArrowRight, the fill drawing of box-arrow-right on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-arrow-right: https://keylineicons.com/icons/box-arrow-right",
+      "files": [
+        {
+          "path": "icons/box-arrow-right.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-arrow-right.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/box-arrow-up",
       "type": "registry:component",
       "title": "BoxArrowUp",
@@ -4590,6 +4898,20 @@
           "path": "icons/box-arrow-up.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/box-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/box-check",
+      "type": "registry:component",
+      "title": "BoxCheck",
+      "description": "BoxCheck, the fill drawing of box-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-check: https://keylineicons.com/icons/box-check",
+      "files": [
+        {
+          "path": "icons/box-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-check.tsx"
         }
       ]
     },
@@ -4692,6 +5014,20 @@
       ]
     },
     {
+      "name": "fill/box-minus",
+      "type": "registry:component",
+      "title": "BoxMinus",
+      "description": "BoxMinus, the fill drawing of box-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-minus: https://keylineicons.com/icons/box-minus",
+      "files": [
+        {
+          "path": "icons/box-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/box-off",
       "type": "registry:component",
       "title": "BoxOff",
@@ -4786,6 +5122,34 @@
           "path": "icons/box-vertex.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/box-vertex.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/box-x",
+      "type": "registry:component",
+      "title": "BoxX",
+      "description": "BoxX, the fill drawing of box-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-x: https://keylineicons.com/icons/box-x",
+      "files": [
+        {
+          "path": "icons/box-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-x.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/box-zap",
+      "type": "registry:component",
+      "title": "BoxZap",
+      "description": "BoxZap, the fill drawing of box-zap on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of box-zap: https://keylineicons.com/icons/box-zap",
+      "files": [
+        {
+          "path": "icons/box-zap.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/box-zap.tsx"
         }
       ]
     },
@@ -5140,6 +5504,62 @@
       ]
     },
     {
+      "name": "fill/brick-wall-minus",
+      "type": "registry:component",
+      "title": "BrickWallMinus",
+      "description": "BrickWallMinus, the fill drawing of brick-wall-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brick-wall-minus: https://keylineicons.com/icons/brick-wall-minus",
+      "files": [
+        {
+          "path": "icons/brick-wall-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/brick-wall-minus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/brick-wall-plus",
+      "type": "registry:component",
+      "title": "BrickWallPlus",
+      "description": "BrickWallPlus, the fill drawing of brick-wall-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brick-wall-plus: https://keylineicons.com/icons/brick-wall-plus",
+      "files": [
+        {
+          "path": "icons/brick-wall-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/brick-wall-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/brick-wall-search",
+      "type": "registry:component",
+      "title": "BrickWallSearch",
+      "description": "BrickWallSearch, the fill drawing of brick-wall-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brick-wall-search: https://keylineicons.com/icons/brick-wall-search",
+      "files": [
+        {
+          "path": "icons/brick-wall-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/brick-wall-search.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/brick-wall-x",
+      "type": "registry:component",
+      "title": "BrickWallX",
+      "description": "BrickWallX, the fill drawing of brick-wall-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brick-wall-x: https://keylineicons.com/icons/brick-wall-x",
+      "files": [
+        {
+          "path": "icons/brick-wall-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/brick-wall-x.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/bridge",
       "type": "registry:component",
       "title": "Bridge",
@@ -5178,6 +5598,20 @@
           "path": "icons/briefcase-arrow-down.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/briefcase-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/briefcase-arrow-up",
+      "type": "registry:component",
+      "title": "BriefcaseArrowUp",
+      "description": "BriefcaseArrowUp, the fill drawing of briefcase-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of briefcase-arrow-up: https://keylineicons.com/icons/briefcase-arrow-up",
+      "files": [
+        {
+          "path": "icons/briefcase-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/briefcase-arrow-up.tsx"
         }
       ]
     },
@@ -5262,6 +5696,20 @@
           "path": "icons/brush.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/brush.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/brush-sparkles",
+      "type": "registry:component",
+      "title": "BrushSparkles",
+      "description": "BrushSparkles, the fill drawing of brush-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of brush-sparkles: https://keylineicons.com/icons/brush-sparkles",
+      "files": [
+        {
+          "path": "icons/brush-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/brush-sparkles.tsx"
         }
       ]
     },
@@ -5686,6 +6134,20 @@
       ]
     },
     {
+      "name": "fill/calendar-heart",
+      "type": "registry:component",
+      "title": "CalendarHeart",
+      "description": "CalendarHeart, the fill drawing of calendar-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of calendar-heart: https://keylineicons.com/icons/calendar-heart",
+      "files": [
+        {
+          "path": "icons/calendar-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/calendar-heart.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/calendar-lock",
       "type": "registry:component",
       "title": "CalendarLock",
@@ -5882,6 +6344,20 @@
       ]
     },
     {
+      "name": "fill/camera-arrow-down",
+      "type": "registry:component",
+      "title": "CameraArrowDown",
+      "description": "CameraArrowDown, the fill drawing of camera-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-arrow-down: https://keylineicons.com/icons/camera-arrow-down",
+      "files": [
+        {
+          "path": "icons/camera-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/camera-arrow-down.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/camera-arrow-up",
       "type": "registry:component",
       "title": "CameraArrowUp",
@@ -5920,6 +6396,20 @@
           "path": "icons/camera-instant.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/camera-instant.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/camera-minus",
+      "type": "registry:component",
+      "title": "CameraMinus",
+      "description": "CameraMinus, the fill drawing of camera-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of camera-minus: https://keylineicons.com/icons/camera-minus",
+      "files": [
+        {
+          "path": "icons/camera-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/camera-minus.tsx"
         }
       ]
     },
@@ -6508,6 +6998,20 @@
           "path": "icons/cast-alert.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/cast-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/cast-check",
+      "type": "registry:component",
+      "title": "CastCheck",
+      "description": "CastCheck, the fill drawing of cast-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cast-check: https://keylineicons.com/icons/cast-check",
+      "files": [
+        {
+          "path": "icons/cast-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/cast-check.tsx"
         }
       ]
     },
@@ -8248,6 +8752,20 @@
       ]
     },
     {
+      "name": "fill/circle-code",
+      "type": "registry:component",
+      "title": "CircleCode",
+      "description": "CircleCode, the fill drawing of circle-code on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of circle-code: https://keylineicons.com/icons/circle-code",
+      "files": [
+        {
+          "path": "icons/circle-code.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/circle-code.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/circle-cursor",
       "type": "registry:component",
       "title": "CircleCursor",
@@ -8514,6 +9032,20 @@
       ]
     },
     {
+      "name": "fill/circle-dashed-x",
+      "type": "registry:component",
+      "title": "CircleDashedX",
+      "description": "CircleDashedX, the fill drawing of circle-dashed-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of circle-dashed-x: https://keylineicons.com/icons/circle-dashed-x",
+      "files": [
+        {
+          "path": "icons/circle-dashed-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/circle-dashed-x.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/circle-diamond",
       "type": "registry:component",
       "title": "CircleDiamond",
@@ -8762,6 +9294,20 @@
           "path": "icons/circle-list-filter.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/circle-list-filter.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/circle-lock",
+      "type": "registry:component",
+      "title": "CircleLock",
+      "description": "CircleLock, the fill drawing of circle-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of circle-lock: https://keylineicons.com/icons/circle-lock",
+      "files": [
+        {
+          "path": "icons/circle-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/circle-lock.tsx"
         }
       ]
     },
@@ -9028,6 +9574,20 @@
           "path": "icons/circle-progress-half.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/circle-progress-half.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/circle-progress-minus",
+      "type": "registry:component",
+      "title": "CircleProgressMinus",
+      "description": "CircleProgressMinus, the fill drawing of circle-progress-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of circle-progress-minus: https://keylineicons.com/icons/circle-progress-minus",
+      "files": [
+        {
+          "path": "icons/circle-progress-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/circle-progress-minus.tsx"
         }
       ]
     },
@@ -9578,6 +10138,20 @@
       ]
     },
     {
+      "name": "fill/clapperboard-sparkles",
+      "type": "registry:component",
+      "title": "ClapperboardSparkles",
+      "description": "ClapperboardSparkles, the fill drawing of clapperboard-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of clapperboard-sparkles: https://keylineicons.com/icons/clapperboard-sparkles",
+      "files": [
+        {
+          "path": "icons/clapperboard-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/clapperboard-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/clarinet",
       "type": "registry:component",
       "title": "Clarinet",
@@ -9630,6 +10204,34 @@
           "path": "icons/clipboard-alert.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/clipboard-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/clipboard-arrow-down",
+      "type": "registry:component",
+      "title": "ClipboardArrowDown",
+      "description": "ClipboardArrowDown, the fill drawing of clipboard-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of clipboard-arrow-down: https://keylineicons.com/icons/clipboard-arrow-down",
+      "files": [
+        {
+          "path": "icons/clipboard-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/clipboard-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/clipboard-arrow-up",
+      "type": "registry:component",
+      "title": "ClipboardArrowUp",
+      "description": "ClipboardArrowUp, the fill drawing of clipboard-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of clipboard-arrow-up: https://keylineicons.com/icons/clipboard-arrow-up",
+      "files": [
+        {
+          "path": "icons/clipboard-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/clipboard-arrow-up.tsx"
         }
       ]
     },
@@ -9770,6 +10372,20 @@
           "path": "icons/clipboard-search.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/clipboard-search.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/clipboard-sparkles",
+      "type": "registry:component",
+      "title": "ClipboardSparkles",
+      "description": "ClipboardSparkles, the fill drawing of clipboard-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of clipboard-sparkles: https://keylineicons.com/icons/clipboard-sparkles",
+      "files": [
+        {
+          "path": "icons/clipboard-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/clipboard-sparkles.tsx"
         }
       ]
     },
@@ -10978,6 +11594,62 @@
       ]
     },
     {
+      "name": "fill/coins-arrow-down",
+      "type": "registry:component",
+      "title": "CoinsArrowDown",
+      "description": "CoinsArrowDown, the fill drawing of coins-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of coins-arrow-down: https://keylineicons.com/icons/coins-arrow-down",
+      "files": [
+        {
+          "path": "icons/coins-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/coins-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/coins-arrow-up",
+      "type": "registry:component",
+      "title": "CoinsArrowUp",
+      "description": "CoinsArrowUp, the fill drawing of coins-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of coins-arrow-up: https://keylineicons.com/icons/coins-arrow-up",
+      "files": [
+        {
+          "path": "icons/coins-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/coins-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/coins-check",
+      "type": "registry:component",
+      "title": "CoinsCheck",
+      "description": "CoinsCheck, the fill drawing of coins-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of coins-check: https://keylineicons.com/icons/coins-check",
+      "files": [
+        {
+          "path": "icons/coins-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/coins-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/coins-minus",
+      "type": "registry:component",
+      "title": "CoinsMinus",
+      "description": "CoinsMinus, the fill drawing of coins-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of coins-minus: https://keylineicons.com/icons/coins-minus",
+      "files": [
+        {
+          "path": "icons/coins-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/coins-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/coins-plus",
       "type": "registry:component",
       "title": "CoinsPlus",
@@ -10988,6 +11660,20 @@
           "path": "icons/coins-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/coins-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/coins-x",
+      "type": "registry:component",
+      "title": "CoinsX",
+      "description": "CoinsX, the fill drawing of coins-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of coins-x: https://keylineicons.com/icons/coins-x",
+      "files": [
+        {
+          "path": "icons/coins-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/coins-x.tsx"
         }
       ]
     },
@@ -11678,6 +12364,34 @@
       ]
     },
     {
+      "name": "fill/credit-card-arrow-down",
+      "type": "registry:component",
+      "title": "CreditCardArrowDown",
+      "description": "CreditCardArrowDown, the fill drawing of credit-card-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of credit-card-arrow-down: https://keylineicons.com/icons/credit-card-arrow-down",
+      "files": [
+        {
+          "path": "icons/credit-card-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/credit-card-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/credit-card-arrow-up",
+      "type": "registry:component",
+      "title": "CreditCardArrowUp",
+      "description": "CreditCardArrowUp, the fill drawing of credit-card-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of credit-card-arrow-up: https://keylineicons.com/icons/credit-card-arrow-up",
+      "files": [
+        {
+          "path": "icons/credit-card-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/credit-card-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/credit-card-check",
       "type": "registry:component",
       "title": "CreditCardCheck",
@@ -11832,6 +12546,20 @@
       ]
     },
     {
+      "name": "fill/crop-sparkles",
+      "type": "registry:component",
+      "title": "CropSparkles",
+      "description": "CropSparkles, the fill drawing of crop-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of crop-sparkles: https://keylineicons.com/icons/crop-sparkles",
+      "files": [
+        {
+          "path": "icons/crop-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/crop-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/cross",
       "type": "registry:component",
       "title": "Cross",
@@ -11916,6 +12644,20 @@
       ]
     },
     {
+      "name": "fill/cuboid-sparkles",
+      "type": "registry:component",
+      "title": "CuboidSparkles",
+      "description": "CuboidSparkles, the fill drawing of cuboid-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cuboid-sparkles: https://keylineicons.com/icons/cuboid-sparkles",
+      "files": [
+        {
+          "path": "icons/cuboid-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/cuboid-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/cup-soda",
       "type": "registry:component",
       "title": "CupSoda",
@@ -11968,6 +12710,20 @@
           "path": "icons/cursor.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/cursor.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/cursor-check",
+      "type": "registry:component",
+      "title": "CursorCheck",
+      "description": "CursorCheck, the fill drawing of cursor-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of cursor-check: https://keylineicons.com/icons/cursor-check",
+      "files": [
+        {
+          "path": "icons/cursor-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/cursor-check.tsx"
         }
       ]
     },
@@ -12280,6 +13036,20 @@
       ]
     },
     {
+      "name": "fill/database-lock",
+      "type": "registry:component",
+      "title": "DatabaseLock",
+      "description": "DatabaseLock, the fill drawing of database-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of database-lock: https://keylineicons.com/icons/database-lock",
+      "files": [
+        {
+          "path": "icons/database-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/database-lock.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/database-minus",
       "type": "registry:component",
       "title": "DatabaseMinus",
@@ -12374,6 +13144,20 @@
           "path": "icons/database-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/database-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/database-star",
+      "type": "registry:component",
+      "title": "DatabaseStar",
+      "description": "DatabaseStar, the fill drawing of database-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of database-star: https://keylineicons.com/icons/database-star",
+      "files": [
+        {
+          "path": "icons/database-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/database-star.tsx"
         }
       ]
     },
@@ -12654,6 +13438,20 @@
           "path": "icons/diamond-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/diamond-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/diamond-x",
+      "type": "registry:component",
+      "title": "DiamondX",
+      "description": "DiamondX, the fill drawing of diamond-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of diamond-x: https://keylineicons.com/icons/diamond-x",
+      "files": [
+        {
+          "path": "icons/diamond-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/diamond-x.tsx"
         }
       ]
     },
@@ -13484,6 +14282,62 @@
       ]
     },
     {
+      "name": "fill/eighth-note-arrow-down",
+      "type": "registry:component",
+      "title": "EighthNoteArrowDown",
+      "description": "EighthNoteArrowDown, the fill drawing of eighth-note-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eighth-note-arrow-down: https://keylineicons.com/icons/eighth-note-arrow-down",
+      "files": [
+        {
+          "path": "icons/eighth-note-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eighth-note-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/eighth-note-arrow-up",
+      "type": "registry:component",
+      "title": "EighthNoteArrowUp",
+      "description": "EighthNoteArrowUp, the fill drawing of eighth-note-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eighth-note-arrow-up: https://keylineicons.com/icons/eighth-note-arrow-up",
+      "files": [
+        {
+          "path": "icons/eighth-note-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eighth-note-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/eighth-note-check",
+      "type": "registry:component",
+      "title": "EighthNoteCheck",
+      "description": "EighthNoteCheck, the fill drawing of eighth-note-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eighth-note-check: https://keylineicons.com/icons/eighth-note-check",
+      "files": [
+        {
+          "path": "icons/eighth-note-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eighth-note-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/eighth-note-minus",
+      "type": "registry:component",
+      "title": "EighthNoteMinus",
+      "description": "EighthNoteMinus, the fill drawing of eighth-note-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eighth-note-minus: https://keylineicons.com/icons/eighth-note-minus",
+      "files": [
+        {
+          "path": "icons/eighth-note-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eighth-note-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/eighth-note-plus",
       "type": "registry:component",
       "title": "EighthNotePlus",
@@ -13494,6 +14348,34 @@
           "path": "icons/eighth-note-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/eighth-note-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/eighth-note-sparkles",
+      "type": "registry:component",
+      "title": "EighthNoteSparkles",
+      "description": "EighthNoteSparkles, the fill drawing of eighth-note-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eighth-note-sparkles: https://keylineicons.com/icons/eighth-note-sparkles",
+      "files": [
+        {
+          "path": "icons/eighth-note-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eighth-note-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/eighth-note-x",
+      "type": "registry:component",
+      "title": "EighthNoteX",
+      "description": "EighthNoteX, the fill drawing of eighth-note-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eighth-note-x: https://keylineicons.com/icons/eighth-note-x",
+      "files": [
+        {
+          "path": "icons/eighth-note-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eighth-note-x.tsx"
         }
       ]
     },
@@ -13942,6 +14824,20 @@
           "path": "icons/eye-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/eye-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/eye-plus",
+      "type": "registry:component",
+      "title": "EyePlus",
+      "description": "EyePlus, the fill drawing of eye-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of eye-plus: https://keylineicons.com/icons/eye-plus",
+      "files": [
+        {
+          "path": "icons/eye-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/eye-plus.tsx"
         }
       ]
     },
@@ -14576,6 +15472,62 @@
       ]
     },
     {
+      "name": "fill/file-dashed-arrow-down",
+      "type": "registry:component",
+      "title": "FileDashedArrowDown",
+      "description": "FileDashedArrowDown, the fill drawing of file-dashed-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-dashed-arrow-down: https://keylineicons.com/icons/file-dashed-arrow-down",
+      "files": [
+        {
+          "path": "icons/file-dashed-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-dashed-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-dashed-arrow-up",
+      "type": "registry:component",
+      "title": "FileDashedArrowUp",
+      "description": "FileDashedArrowUp, the fill drawing of file-dashed-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-dashed-arrow-up: https://keylineicons.com/icons/file-dashed-arrow-up",
+      "files": [
+        {
+          "path": "icons/file-dashed-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-dashed-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-dashed-check",
+      "type": "registry:component",
+      "title": "FileDashedCheck",
+      "description": "FileDashedCheck, the fill drawing of file-dashed-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-dashed-check: https://keylineicons.com/icons/file-dashed-check",
+      "files": [
+        {
+          "path": "icons/file-dashed-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-dashed-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-dashed-minus",
+      "type": "registry:component",
+      "title": "FileDashedMinus",
+      "description": "FileDashedMinus, the fill drawing of file-dashed-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-dashed-minus: https://keylineicons.com/icons/file-dashed-minus",
+      "files": [
+        {
+          "path": "icons/file-dashed-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-dashed-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-dashed-plus",
       "type": "registry:component",
       "title": "FileDashedPlus",
@@ -14586,6 +15538,20 @@
           "path": "icons/file-dashed-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-dashed-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-dashed-x",
+      "type": "registry:component",
+      "title": "FileDashedX",
+      "description": "FileDashedX, the fill drawing of file-dashed-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-dashed-x: https://keylineicons.com/icons/file-dashed-x",
+      "files": [
+        {
+          "path": "icons/file-dashed-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-dashed-x.tsx"
         }
       ]
     },
@@ -14642,6 +15608,20 @@
           "path": "icons/file-gif.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/file-gif.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/file-heart",
+      "type": "registry:component",
+      "title": "FileHeart",
+      "description": "FileHeart, the fill drawing of file-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-heart: https://keylineicons.com/icons/file-heart",
+      "files": [
+        {
+          "path": "icons/file-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-heart.tsx"
         }
       ]
     },
@@ -15150,6 +16130,20 @@
       ]
     },
     {
+      "name": "fill/file-star",
+      "type": "registry:component",
+      "title": "FileStar",
+      "description": "FileStar, the fill drawing of file-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of file-star: https://keylineicons.com/icons/file-star",
+      "files": [
+        {
+          "path": "icons/file-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/file-star.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/file-svg",
       "type": "registry:component",
       "title": "FileSvg",
@@ -15430,6 +16424,62 @@
       ]
     },
     {
+      "name": "fill/film-arrow-down",
+      "type": "registry:component",
+      "title": "FilmArrowDown",
+      "description": "FilmArrowDown, the fill drawing of film-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of film-arrow-down: https://keylineicons.com/icons/film-arrow-down",
+      "files": [
+        {
+          "path": "icons/film-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/film-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/film-arrow-up",
+      "type": "registry:component",
+      "title": "FilmArrowUp",
+      "description": "FilmArrowUp, the fill drawing of film-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of film-arrow-up: https://keylineicons.com/icons/film-arrow-up",
+      "files": [
+        {
+          "path": "icons/film-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/film-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/film-check",
+      "type": "registry:component",
+      "title": "FilmCheck",
+      "description": "FilmCheck, the fill drawing of film-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of film-check: https://keylineicons.com/icons/film-check",
+      "files": [
+        {
+          "path": "icons/film-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/film-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/film-minus",
+      "type": "registry:component",
+      "title": "FilmMinus",
+      "description": "FilmMinus, the fill drawing of film-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of film-minus: https://keylineicons.com/icons/film-minus",
+      "files": [
+        {
+          "path": "icons/film-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/film-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/film-plus",
       "type": "registry:component",
       "title": "FilmPlus",
@@ -15472,6 +16522,20 @@
       ]
     },
     {
+      "name": "fill/film-search",
+      "type": "registry:component",
+      "title": "FilmSearch",
+      "description": "FilmSearch, the fill drawing of film-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of film-search: https://keylineicons.com/icons/film-search",
+      "files": [
+        {
+          "path": "icons/film-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/film-search.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/film-sparkles",
       "type": "registry:component",
       "title": "FilmSparkles",
@@ -15482,6 +16546,20 @@
           "path": "icons/film-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/film-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/film-x",
+      "type": "registry:component",
+      "title": "FilmX",
+      "description": "FilmX, the fill drawing of film-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of film-x: https://keylineicons.com/icons/film-x",
+      "files": [
+        {
+          "path": "icons/film-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/film-x.tsx"
         }
       ]
     },
@@ -15580,6 +16658,20 @@
           "path": "icons/filter-sort.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/filter-sort.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/filter-sparkles",
+      "type": "registry:component",
+      "title": "FilterSparkles",
+      "description": "FilterSparkles, the fill drawing of filter-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of filter-sparkles: https://keylineicons.com/icons/filter-sparkles",
+      "files": [
+        {
+          "path": "icons/filter-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/filter-sparkles.tsx"
         }
       ]
     },
@@ -16382,6 +17474,20 @@
       ]
     },
     {
+      "name": "fill/folder-heart",
+      "type": "registry:component",
+      "title": "FolderHeart",
+      "description": "FolderHeart, the fill drawing of folder-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of folder-heart: https://keylineicons.com/icons/folder-heart",
+      "files": [
+        {
+          "path": "icons/folder-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/folder-heart.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/folder-lines",
       "type": "registry:component",
       "title": "FolderLines",
@@ -16434,6 +17540,20 @@
           "path": "icons/folder-open.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/folder-open.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/folder-open-sparkles",
+      "type": "registry:component",
+      "title": "FolderOpenSparkles",
+      "description": "FolderOpenSparkles, the fill drawing of folder-open-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of folder-open-sparkles: https://keylineicons.com/icons/folder-open-sparkles",
+      "files": [
+        {
+          "path": "icons/folder-open-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/folder-open-sparkles.tsx"
         }
       ]
     },
@@ -16504,6 +17624,20 @@
           "path": "icons/folder-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/folder-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/folder-star",
+      "type": "registry:component",
+      "title": "FolderStar",
+      "description": "FolderStar, the fill drawing of folder-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of folder-star: https://keylineicons.com/icons/folder-star",
+      "files": [
+        {
+          "path": "icons/folder-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/folder-star.tsx"
         }
       ]
     },
@@ -16648,6 +17782,20 @@
       ]
     },
     {
+      "name": "fill/frame-sparkles",
+      "type": "registry:component",
+      "title": "FrameSparkles",
+      "description": "FrameSparkles, the fill drawing of frame-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of frame-sparkles: https://keylineicons.com/icons/frame-sparkles",
+      "files": [
+        {
+          "path": "icons/frame-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/frame-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/frying-pan",
       "type": "registry:component",
       "title": "FryingPan",
@@ -16742,6 +17890,20 @@
           "path": "icons/function.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/function.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/function-sparkles",
+      "type": "registry:component",
+      "title": "FunctionSparkles",
+      "description": "FunctionSparkles, the fill drawing of function-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of function-sparkles: https://keylineicons.com/icons/function-sparkles",
+      "files": [
+        {
+          "path": "icons/function-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/function-sparkles.tsx"
         }
       ]
     },
@@ -16924,6 +18086,20 @@
           "path": "icons/gamepad-retro.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/gamepad-retro.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/gamepad-sparkles",
+      "type": "registry:component",
+      "title": "GamepadSparkles",
+      "description": "GamepadSparkles, the fill drawing of gamepad-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of gamepad-sparkles: https://keylineicons.com/icons/gamepad-sparkles",
+      "files": [
+        {
+          "path": "icons/gamepad-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/gamepad-sparkles.tsx"
         }
       ]
     },
@@ -17306,6 +18482,34 @@
       ]
     },
     {
+      "name": "fill/git-branch-arrow-down",
+      "type": "registry:component",
+      "title": "GitBranchArrowDown",
+      "description": "GitBranchArrowDown, the fill drawing of git-branch-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of git-branch-arrow-down: https://keylineicons.com/icons/git-branch-arrow-down",
+      "files": [
+        {
+          "path": "icons/git-branch-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/git-branch-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/git-branch-arrow-up",
+      "type": "registry:component",
+      "title": "GitBranchArrowUp",
+      "description": "GitBranchArrowUp, the fill drawing of git-branch-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of git-branch-arrow-up: https://keylineicons.com/icons/git-branch-arrow-up",
+      "files": [
+        {
+          "path": "icons/git-branch-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/git-branch-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/git-branch-check",
       "type": "registry:component",
       "title": "GitBranchCheck",
@@ -17358,6 +18562,20 @@
           "path": "icons/git-branch-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/git-branch-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/git-branch-x",
+      "type": "registry:component",
+      "title": "GitBranchX",
+      "description": "GitBranchX, the fill drawing of git-branch-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of git-branch-x: https://keylineicons.com/icons/git-branch-x",
+      "files": [
+        {
+          "path": "icons/git-branch-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/git-branch-x.tsx"
         }
       ]
     },
@@ -17754,6 +18972,20 @@
       ]
     },
     {
+      "name": "fill/globe-arrow-down",
+      "type": "registry:component",
+      "title": "GlobeArrowDown",
+      "description": "GlobeArrowDown, the fill drawing of globe-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of globe-arrow-down: https://keylineicons.com/icons/globe-arrow-down",
+      "files": [
+        {
+          "path": "icons/globe-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/globe-arrow-down.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/globe-arrow-in-up-left",
       "type": "registry:component",
       "title": "GlobeArrowInUpLeft",
@@ -17764,6 +18996,20 @@
           "path": "icons/globe-arrow-in-up-left.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/globe-arrow-in-up-left.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/globe-arrow-up",
+      "type": "registry:component",
+      "title": "GlobeArrowUp",
+      "description": "GlobeArrowUp, the fill drawing of globe-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of globe-arrow-up: https://keylineicons.com/icons/globe-arrow-up",
+      "files": [
+        {
+          "path": "icons/globe-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/globe-arrow-up.tsx"
         }
       ]
     },
@@ -18048,6 +19294,20 @@
       ]
     },
     {
+      "name": "fill/grid-2x2-minus",
+      "type": "registry:component",
+      "title": "Grid2x2Minus",
+      "description": "Grid2x2Minus, the fill drawing of grid-2x2-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of grid-2x2-minus: https://keylineicons.com/icons/grid-2x2-minus",
+      "files": [
+        {
+          "path": "icons/grid-2x2-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/grid-2x2-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/grid-2x2-plus",
       "type": "registry:component",
       "title": "Grid2x2Plus",
@@ -18146,6 +19406,20 @@
       ]
     },
     {
+      "name": "fill/grid-circles-minus",
+      "type": "registry:component",
+      "title": "GridCirclesMinus",
+      "description": "GridCirclesMinus, the fill drawing of grid-circles-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of grid-circles-minus: https://keylineicons.com/icons/grid-circles-minus",
+      "files": [
+        {
+          "path": "icons/grid-circles-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/grid-circles-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/grid-circles-plus",
       "type": "registry:component",
       "title": "GridCirclesPlus",
@@ -18226,6 +19500,20 @@
           "path": "icons/grid-squares-check.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/grid-squares-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/grid-squares-minus",
+      "type": "registry:component",
+      "title": "GridSquaresMinus",
+      "description": "GridSquaresMinus, the fill drawing of grid-squares-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of grid-squares-minus: https://keylineicons.com/icons/grid-squares-minus",
+      "files": [
+        {
+          "path": "icons/grid-squares-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/grid-squares-minus.tsx"
         }
       ]
     },
@@ -18524,6 +19812,20 @@
       ]
     },
     {
+      "name": "fill/hamburger-off",
+      "type": "registry:component",
+      "title": "HamburgerOff",
+      "description": "HamburgerOff, the fill drawing of hamburger-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of hamburger-off: https://keylineicons.com/icons/hamburger-off",
+      "files": [
+        {
+          "path": "icons/hamburger-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/hamburger-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/hammer",
       "type": "registry:component",
       "title": "Hammer",
@@ -18734,6 +20036,20 @@
       ]
     },
     {
+      "name": "fill/handbag-off",
+      "type": "registry:component",
+      "title": "HandbagOff",
+      "description": "HandbagOff, the fill drawing of handbag-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of handbag-off: https://keylineicons.com/icons/handbag-off",
+      "files": [
+        {
+          "path": "icons/handbag-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/handbag-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/handbag-search",
       "type": "registry:component",
       "title": "HandbagSearch",
@@ -18814,6 +20130,34 @@
           "path": "icons/hard-drive-alert.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/hard-drive-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/hard-drive-arrow-down",
+      "type": "registry:component",
+      "title": "HardDriveArrowDown",
+      "description": "HardDriveArrowDown, the fill drawing of hard-drive-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of hard-drive-arrow-down: https://keylineicons.com/icons/hard-drive-arrow-down",
+      "files": [
+        {
+          "path": "icons/hard-drive-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/hard-drive-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/hard-drive-arrow-up",
+      "type": "registry:component",
+      "title": "HardDriveArrowUp",
+      "description": "HardDriveArrowUp, the fill drawing of hard-drive-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of hard-drive-arrow-up: https://keylineicons.com/icons/hard-drive-arrow-up",
+      "files": [
+        {
+          "path": "icons/hard-drive-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/hard-drive-arrow-up.tsx"
         }
       ]
     },
@@ -19140,6 +20484,20 @@
       ]
     },
     {
+      "name": "fill/heart-check",
+      "type": "registry:component",
+      "title": "HeartCheck",
+      "description": "HeartCheck, the fill drawing of heart-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of heart-check: https://keylineicons.com/icons/heart-check",
+      "files": [
+        {
+          "path": "icons/heart-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/heart-check.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/heart-crack",
       "type": "registry:component",
       "title": "HeartCrack",
@@ -19178,6 +20536,20 @@
           "path": "icons/heart-handshake.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/heart-handshake.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/heart-minus",
+      "type": "registry:component",
+      "title": "HeartMinus",
+      "description": "HeartMinus, the fill drawing of heart-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of heart-minus: https://keylineicons.com/icons/heart-minus",
+      "files": [
+        {
+          "path": "icons/heart-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/heart-minus.tsx"
         }
       ]
     },
@@ -19224,6 +20596,20 @@
       ]
     },
     {
+      "name": "fill/heart-pulse-sparkles",
+      "type": "registry:component",
+      "title": "HeartPulseSparkles",
+      "description": "HeartPulseSparkles, the fill drawing of heart-pulse-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of heart-pulse-sparkles: https://keylineicons.com/icons/heart-pulse-sparkles",
+      "files": [
+        {
+          "path": "icons/heart-pulse-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/heart-pulse-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/heart-sparkles",
       "type": "registry:component",
       "title": "HeartSparkles",
@@ -19234,6 +20620,20 @@
           "path": "icons/heart-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/heart-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/heart-x",
+      "type": "registry:component",
+      "title": "HeartX",
+      "description": "HeartX, the fill drawing of heart-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of heart-x: https://keylineicons.com/icons/heart-x",
+      "files": [
+        {
+          "path": "icons/heart-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/heart-x.tsx"
         }
       ]
     },
@@ -19434,6 +20834,34 @@
       ]
     },
     {
+      "name": "fill/highlighter-off",
+      "type": "registry:component",
+      "title": "HighlighterOff",
+      "description": "HighlighterOff, the fill drawing of highlighter-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of highlighter-off: https://keylineicons.com/icons/highlighter-off",
+      "files": [
+        {
+          "path": "icons/highlighter-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/highlighter-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/highlighter-sparkles",
+      "type": "registry:component",
+      "title": "HighlighterSparkles",
+      "description": "HighlighterSparkles, the fill drawing of highlighter-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of highlighter-sparkles: https://keylineicons.com/icons/highlighter-sparkles",
+      "files": [
+        {
+          "path": "icons/highlighter-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/highlighter-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/history",
       "type": "registry:component",
       "title": "History",
@@ -19486,6 +20914,20 @@
           "path": "icons/history-pause.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/history-pause.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/history-sparkles",
+      "type": "registry:component",
+      "title": "HistorySparkles",
+      "description": "HistorySparkles, the fill drawing of history-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of history-sparkles: https://keylineicons.com/icons/history-sparkles",
+      "files": [
+        {
+          "path": "icons/history-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/history-sparkles.tsx"
         }
       ]
     },
@@ -20064,6 +21506,20 @@
       ]
     },
     {
+      "name": "fill/house-search",
+      "type": "registry:component",
+      "title": "HouseSearch",
+      "description": "HouseSearch, the fill drawing of house-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of house-search: https://keylineicons.com/icons/house-search",
+      "files": [
+        {
+          "path": "icons/house-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/house-search.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/house-simple",
       "type": "registry:component",
       "title": "HouseSimple",
@@ -20088,6 +21544,20 @@
           "path": "icons/house-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/house-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/house-star",
+      "type": "registry:component",
+      "title": "HouseStar",
+      "description": "HouseStar, the fill drawing of house-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of house-star: https://keylineicons.com/icons/house-star",
+      "files": [
+        {
+          "path": "icons/house-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/house-star.tsx"
         }
       ]
     },
@@ -20400,6 +21870,20 @@
       ]
     },
     {
+      "name": "fill/image-cog",
+      "type": "registry:component",
+      "title": "ImageCog",
+      "description": "ImageCog, the fill drawing of image-cog on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of image-cog: https://keylineicons.com/icons/image-cog",
+      "files": [
+        {
+          "path": "icons/image-cog.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/image-cog.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/image-dashed",
       "type": "registry:component",
       "title": "ImageDashed",
@@ -20424,6 +21908,20 @@
           "path": "icons/image-extend.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/image-extend.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/image-heart",
+      "type": "registry:component",
+      "title": "ImageHeart",
+      "description": "ImageHeart, the fill drawing of image-heart on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of image-heart: https://keylineicons.com/icons/image-heart",
+      "files": [
+        {
+          "path": "icons/image-heart.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/image-heart.tsx"
         }
       ]
     },
@@ -20568,6 +22066,20 @@
       ]
     },
     {
+      "name": "fill/image-star",
+      "type": "registry:component",
+      "title": "ImageStar",
+      "description": "ImageStar, the fill drawing of image-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of image-star: https://keylineicons.com/icons/image-star",
+      "files": [
+        {
+          "path": "icons/image-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/image-star.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/image-wrap-left",
       "type": "registry:component",
       "title": "ImageWrapLeft",
@@ -20694,6 +22206,20 @@
       ]
     },
     {
+      "name": "fill/inbox-plus",
+      "type": "registry:component",
+      "title": "InboxPlus",
+      "description": "InboxPlus, the fill drawing of inbox-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of inbox-plus: https://keylineicons.com/icons/inbox-plus",
+      "files": [
+        {
+          "path": "icons/inbox-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/inbox-plus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/inbox-sparkles",
       "type": "registry:component",
       "title": "InboxSparkles",
@@ -20704,6 +22230,20 @@
           "path": "icons/inbox-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/inbox-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/inbox-x",
+      "type": "registry:component",
+      "title": "InboxX",
+      "description": "InboxX, the fill drawing of inbox-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of inbox-x: https://keylineicons.com/icons/inbox-x",
+      "files": [
+        {
+          "path": "icons/inbox-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/inbox-x.tsx"
         }
       ]
     },
@@ -21002,6 +22542,20 @@
       ]
     },
     {
+      "name": "fill/key-round-off",
+      "type": "registry:component",
+      "title": "KeyRoundOff",
+      "description": "KeyRoundOff, the fill drawing of key-round-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of key-round-off: https://keylineicons.com/icons/key-round-off",
+      "files": [
+        {
+          "path": "icons/key-round-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/key-round-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/key-square",
       "type": "registry:component",
       "title": "KeySquare",
@@ -21054,6 +22608,20 @@
           "path": "icons/keyboard-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/keyboard-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/keyboard-sparkles",
+      "type": "registry:component",
+      "title": "KeyboardSparkles",
+      "description": "KeyboardSparkles, the fill drawing of keyboard-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of keyboard-sparkles: https://keylineicons.com/icons/keyboard-sparkles",
+      "files": [
+        {
+          "path": "icons/keyboard-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/keyboard-sparkles.tsx"
         }
       ]
     },
@@ -22990,6 +24558,20 @@
       ]
     },
     {
+      "name": "fill/mail-star",
+      "type": "registry:component",
+      "title": "MailStar",
+      "description": "MailStar, the fill drawing of mail-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of mail-star: https://keylineicons.com/icons/mail-star",
+      "files": [
+        {
+          "path": "icons/mail-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/mail-star.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/mail-x",
       "type": "registry:component",
       "title": "MailX",
@@ -23200,6 +24782,20 @@
       ]
     },
     {
+      "name": "fill/map-sparkles",
+      "type": "registry:component",
+      "title": "MapSparkles",
+      "description": "MapSparkles, the fill drawing of map-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of map-sparkles: https://keylineicons.com/icons/map-sparkles",
+      "files": [
+        {
+          "path": "icons/map-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/map-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/mars",
       "type": "registry:component",
       "title": "Mars",
@@ -23392,6 +24988,20 @@
           "path": "icons/message-alert.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/message-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/message-arrow-down",
+      "type": "registry:component",
+      "title": "MessageArrowDown",
+      "description": "MessageArrowDown, the fill drawing of message-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of message-arrow-down: https://keylineicons.com/icons/message-arrow-down",
+      "files": [
+        {
+          "path": "icons/message-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/message-arrow-down.tsx"
         }
       ]
     },
@@ -23700,6 +25310,20 @@
           "path": "icons/message-square-alert.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/message-square-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/message-square-arrow-down",
+      "type": "registry:component",
+      "title": "MessageSquareArrowDown",
+      "description": "MessageSquareArrowDown, the fill drawing of message-square-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of message-square-arrow-down: https://keylineicons.com/icons/message-square-arrow-down",
+      "files": [
+        {
+          "path": "icons/message-square-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/message-square-arrow-down.tsx"
         }
       ]
     },
@@ -24082,6 +25706,20 @@
       ]
     },
     {
+      "name": "fill/mic-check",
+      "type": "registry:component",
+      "title": "MicCheck",
+      "description": "MicCheck, the fill drawing of mic-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of mic-check: https://keylineicons.com/icons/mic-check",
+      "files": [
+        {
+          "path": "icons/mic-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/mic-check.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/mic-off",
       "type": "registry:component",
       "title": "MicOff",
@@ -24278,6 +25916,34 @@
       ]
     },
     {
+      "name": "fill/money-bag-arrow-down",
+      "type": "registry:component",
+      "title": "MoneyBagArrowDown",
+      "description": "MoneyBagArrowDown, the fill drawing of money-bag-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of money-bag-arrow-down: https://keylineicons.com/icons/money-bag-arrow-down",
+      "files": [
+        {
+          "path": "icons/money-bag-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/money-bag-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/money-bag-arrow-up",
+      "type": "registry:component",
+      "title": "MoneyBagArrowUp",
+      "description": "MoneyBagArrowUp, the fill drawing of money-bag-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of money-bag-arrow-up: https://keylineicons.com/icons/money-bag-arrow-up",
+      "files": [
+        {
+          "path": "icons/money-bag-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/money-bag-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/money-bag-check",
       "type": "registry:component",
       "title": "MoneyBagCheck",
@@ -24432,6 +26098,34 @@
       ]
     },
     {
+      "name": "fill/monitor-2-arrow-left",
+      "type": "registry:component",
+      "title": "Monitor2ArrowLeft",
+      "description": "Monitor2ArrowLeft, the fill drawing of monitor-2-arrow-left on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of monitor-2-arrow-left: https://keylineicons.com/icons/monitor-2-arrow-left",
+      "files": [
+        {
+          "path": "icons/monitor-2-arrow-left.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/monitor-2-arrow-left.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/monitor-2-arrow-right",
+      "type": "registry:component",
+      "title": "Monitor2ArrowRight",
+      "description": "Monitor2ArrowRight, the fill drawing of monitor-2-arrow-right on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of monitor-2-arrow-right: https://keylineicons.com/icons/monitor-2-arrow-right",
+      "files": [
+        {
+          "path": "icons/monitor-2-arrow-right.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/monitor-2-arrow-right.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/monitor-2-arrow-up",
       "type": "registry:component",
       "title": "Monitor2ArrowUp",
@@ -24456,6 +26150,20 @@
           "path": "icons/monitor-2-check.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/monitor-2-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/monitor-2-code",
+      "type": "registry:component",
+      "title": "Monitor2Code",
+      "description": "Monitor2Code, the fill drawing of monitor-2-code on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of monitor-2-code: https://keylineicons.com/icons/monitor-2-code",
+      "files": [
+        {
+          "path": "icons/monitor-2-code.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/monitor-2-code.tsx"
         }
       ]
     },
@@ -24498,6 +26206,20 @@
           "path": "icons/monitor-2-minus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/monitor-2-minus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/monitor-2-off",
+      "type": "registry:component",
+      "title": "Monitor2Off",
+      "description": "Monitor2Off, the fill drawing of monitor-2-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of monitor-2-off: https://keylineicons.com/icons/monitor-2-off",
+      "files": [
+        {
+          "path": "icons/monitor-2-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/monitor-2-off.tsx"
         }
       ]
     },
@@ -24568,6 +26290,20 @@
           "path": "icons/monitor-2-return.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/monitor-2-return.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/monitor-2-sparkles",
+      "type": "registry:component",
+      "title": "Monitor2Sparkles",
+      "description": "Monitor2Sparkles, the fill drawing of monitor-2-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of monitor-2-sparkles: https://keylineicons.com/icons/monitor-2-sparkles",
+      "files": [
+        {
+          "path": "icons/monitor-2-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/monitor-2-sparkles.tsx"
         }
       ]
     },
@@ -25216,6 +26952,20 @@
       ]
     },
     {
+      "name": "fill/music-note-sparkles",
+      "type": "registry:component",
+      "title": "MusicNoteSparkles",
+      "description": "MusicNoteSparkles, the fill drawing of music-note-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of music-note-sparkles: https://keylineicons.com/icons/music-note-sparkles",
+      "files": [
+        {
+          "path": "icons/music-note-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/music-note-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/music-sparkles",
       "type": "registry:component",
       "title": "MusicSparkles",
@@ -25286,6 +27036,20 @@
       ]
     },
     {
+      "name": "fill/navigation-sparkles",
+      "type": "registry:component",
+      "title": "NavigationSparkles",
+      "description": "NavigationSparkles, the fill drawing of navigation-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of navigation-sparkles: https://keylineicons.com/icons/navigation-sparkles",
+      "files": [
+        {
+          "path": "icons/navigation-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/navigation-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/navigation-up-right",
       "type": "registry:component",
       "title": "NavigationUpRight",
@@ -25338,6 +27102,20 @@
           "path": "icons/newspaper.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/newspaper.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/newspaper-sparkles",
+      "type": "registry:component",
+      "title": "NewspaperSparkles",
+      "description": "NewspaperSparkles, the fill drawing of newspaper-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of newspaper-sparkles: https://keylineicons.com/icons/newspaper-sparkles",
+      "files": [
+        {
+          "path": "icons/newspaper-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/newspaper-sparkles.tsx"
         }
       ]
     },
@@ -25408,6 +27186,20 @@
           "path": "icons/notebook-pen.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/notebook-pen.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/notebook-sparkles",
+      "type": "registry:component",
+      "title": "NotebookSparkles",
+      "description": "NotebookSparkles, the fill drawing of notebook-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of notebook-sparkles: https://keylineicons.com/icons/notebook-sparkles",
+      "files": [
+        {
+          "path": "icons/notebook-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/notebook-sparkles.tsx"
         }
       ]
     },
@@ -25748,6 +27540,20 @@
       ]
     },
     {
+      "name": "fill/package-search",
+      "type": "registry:component",
+      "title": "PackageSearch",
+      "description": "PackageSearch, the fill drawing of package-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of package-search: https://keylineicons.com/icons/package-search",
+      "files": [
+        {
+          "path": "icons/package-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/package-search.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/package-x",
       "type": "registry:component",
       "title": "PackageX",
@@ -25814,6 +27620,20 @@
           "path": "icons/paintbrush.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/paintbrush.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/paintbrush-sparkles",
+      "type": "registry:component",
+      "title": "PaintbrushSparkles",
+      "description": "PaintbrushSparkles, the fill drawing of paintbrush-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of paintbrush-sparkles: https://keylineicons.com/icons/paintbrush-sparkles",
+      "files": [
+        {
+          "path": "icons/paintbrush-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/paintbrush-sparkles.tsx"
         }
       ]
     },
@@ -26892,6 +28712,20 @@
           "path": "icons/phone-incoming.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/phone-incoming.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/phone-minus",
+      "type": "registry:component",
+      "title": "PhoneMinus",
+      "description": "PhoneMinus, the fill drawing of phone-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of phone-minus: https://keylineicons.com/icons/phone-minus",
+      "files": [
+        {
+          "path": "icons/phone-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/phone-minus.tsx"
         }
       ]
     },
@@ -28744,6 +30578,20 @@
       ]
     },
     {
+      "name": "fill/rotate-ccw-off",
+      "type": "registry:component",
+      "title": "RotateCcwOff",
+      "description": "RotateCcwOff, the fill drawing of rotate-ccw-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of rotate-ccw-off: https://keylineicons.com/icons/rotate-ccw-off",
+      "files": [
+        {
+          "path": "icons/rotate-ccw-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/rotate-ccw-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/rotate-ccw-square",
       "type": "registry:component",
       "title": "RotateCcwSquare",
@@ -28768,6 +30616,20 @@
           "path": "icons/rotate-cw.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/rotate-cw.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/rotate-cw-off",
+      "type": "registry:component",
+      "title": "RotateCwOff",
+      "description": "RotateCwOff, the fill drawing of rotate-cw-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of rotate-cw-off: https://keylineicons.com/icons/rotate-cw-off",
+      "files": [
+        {
+          "path": "icons/rotate-cw-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/rotate-cw-off.tsx"
         }
       ]
     },
@@ -28828,6 +30690,34 @@
       ]
     },
     {
+      "name": "fill/route-2-check",
+      "type": "registry:component",
+      "title": "Route2Check",
+      "description": "Route2Check, the fill drawing of route-2-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of route-2-check: https://keylineicons.com/icons/route-2-check",
+      "files": [
+        {
+          "path": "icons/route-2-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/route-2-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/route-2-plus",
+      "type": "registry:component",
+      "title": "Route2Plus",
+      "description": "Route2Plus, the fill drawing of route-2-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of route-2-plus: https://keylineicons.com/icons/route-2-plus",
+      "files": [
+        {
+          "path": "icons/route-2-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/route-2-plus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/route-2-x",
       "type": "registry:component",
       "title": "Route2X",
@@ -28880,6 +30770,20 @@
           "path": "icons/route-off.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/route-off.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/route-sparkles",
+      "type": "registry:component",
+      "title": "RouteSparkles",
+      "description": "RouteSparkles, the fill drawing of route-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of route-sparkles: https://keylineicons.com/icons/route-sparkles",
+      "files": [
+        {
+          "path": "icons/route-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/route-sparkles.tsx"
         }
       ]
     },
@@ -28964,6 +30868,20 @@
           "path": "icons/ruler-dimension-line.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/ruler-dimension-line.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/ruler-sparkles",
+      "type": "registry:component",
+      "title": "RulerSparkles",
+      "description": "RulerSparkles, the fill drawing of ruler-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of ruler-sparkles: https://keylineicons.com/icons/ruler-sparkles",
+      "files": [
+        {
+          "path": "icons/ruler-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/ruler-sparkles.tsx"
         }
       ]
     },
@@ -29370,6 +31288,20 @@
           "path": "icons/scan-sparkle.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/scan-sparkle.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/scan-sparkles",
+      "type": "registry:component",
+      "title": "ScanSparkles",
+      "description": "ScanSparkles, the fill drawing of scan-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of scan-sparkles: https://keylineicons.com/icons/scan-sparkles",
+      "files": [
+        {
+          "path": "icons/scan-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/scan-sparkles.tsx"
         }
       ]
     },
@@ -29948,6 +31880,48 @@
       ]
     },
     {
+      "name": "fill/server-arrow-down",
+      "type": "registry:component",
+      "title": "ServerArrowDown",
+      "description": "ServerArrowDown, the fill drawing of server-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of server-arrow-down: https://keylineicons.com/icons/server-arrow-down",
+      "files": [
+        {
+          "path": "icons/server-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/server-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/server-arrow-up",
+      "type": "registry:component",
+      "title": "ServerArrowUp",
+      "description": "ServerArrowUp, the fill drawing of server-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of server-arrow-up: https://keylineicons.com/icons/server-arrow-up",
+      "files": [
+        {
+          "path": "icons/server-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/server-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/server-check",
+      "type": "registry:component",
+      "title": "ServerCheck",
+      "description": "ServerCheck, the fill drawing of server-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of server-check: https://keylineicons.com/icons/server-check",
+      "files": [
+        {
+          "path": "icons/server-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/server-check.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/server-minus",
       "type": "registry:component",
       "title": "ServerMinus",
@@ -29986,6 +31960,48 @@
           "path": "icons/server-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/server-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/server-search",
+      "type": "registry:component",
+      "title": "ServerSearch",
+      "description": "ServerSearch, the fill drawing of server-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of server-search: https://keylineicons.com/icons/server-search",
+      "files": [
+        {
+          "path": "icons/server-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/server-search.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/server-sparkles",
+      "type": "registry:component",
+      "title": "ServerSparkles",
+      "description": "ServerSparkles, the fill drawing of server-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of server-sparkles: https://keylineicons.com/icons/server-sparkles",
+      "files": [
+        {
+          "path": "icons/server-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/server-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/server-x",
+      "type": "registry:component",
+      "title": "ServerX",
+      "description": "ServerX, the fill drawing of server-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of server-x: https://keylineicons.com/icons/server-x",
+      "files": [
+        {
+          "path": "icons/server-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/server-x.tsx"
         }
       ]
     },
@@ -30452,6 +32468,20 @@
       ]
     },
     {
+      "name": "fill/shield-star",
+      "type": "registry:component",
+      "title": "ShieldStar",
+      "description": "ShieldStar, the fill drawing of shield-star on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shield-star: https://keylineicons.com/icons/shield-star",
+      "files": [
+        {
+          "path": "icons/shield-star.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shield-star.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/shield-terminal",
       "type": "registry:component",
       "title": "ShieldTerminal",
@@ -30620,6 +32650,20 @@
       ]
     },
     {
+      "name": "fill/shopping-bag-plus",
+      "type": "registry:component",
+      "title": "ShoppingBagPlus",
+      "description": "ShoppingBagPlus, the fill drawing of shopping-bag-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-bag-plus: https://keylineicons.com/icons/shopping-bag-plus",
+      "files": [
+        {
+          "path": "icons/shopping-bag-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-bag-plus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/shopping-basket",
       "type": "registry:component",
       "title": "ShoppingBasket",
@@ -30630,6 +32674,34 @@
           "path": "icons/shopping-basket.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/shopping-basket.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/shopping-basket-check",
+      "type": "registry:component",
+      "title": "ShoppingBasketCheck",
+      "description": "ShoppingBasketCheck, the fill drawing of shopping-basket-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-basket-check: https://keylineicons.com/icons/shopping-basket-check",
+      "files": [
+        {
+          "path": "icons/shopping-basket-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-basket-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/shopping-basket-minus",
+      "type": "registry:component",
+      "title": "ShoppingBasketMinus",
+      "description": "ShoppingBasketMinus, the fill drawing of shopping-basket-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-basket-minus: https://keylineicons.com/icons/shopping-basket-minus",
+      "files": [
+        {
+          "path": "icons/shopping-basket-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-basket-minus.tsx"
         }
       ]
     },
@@ -30662,6 +32734,20 @@
       ]
     },
     {
+      "name": "fill/shopping-basket-x",
+      "type": "registry:component",
+      "title": "ShoppingBasketX",
+      "description": "ShoppingBasketX, the fill drawing of shopping-basket-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-basket-x: https://keylineicons.com/icons/shopping-basket-x",
+      "files": [
+        {
+          "path": "icons/shopping-basket-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-basket-x.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/shopping-cart",
       "type": "registry:component",
       "title": "ShoppingCart",
@@ -30672,6 +32758,48 @@
           "path": "icons/shopping-cart.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/shopping-cart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/shopping-cart-arrow-down",
+      "type": "registry:component",
+      "title": "ShoppingCartArrowDown",
+      "description": "ShoppingCartArrowDown, the fill drawing of shopping-cart-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-cart-arrow-down: https://keylineicons.com/icons/shopping-cart-arrow-down",
+      "files": [
+        {
+          "path": "icons/shopping-cart-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-cart-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/shopping-cart-arrow-up",
+      "type": "registry:component",
+      "title": "ShoppingCartArrowUp",
+      "description": "ShoppingCartArrowUp, the fill drawing of shopping-cart-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-cart-arrow-up: https://keylineicons.com/icons/shopping-cart-arrow-up",
+      "files": [
+        {
+          "path": "icons/shopping-cart-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-cart-arrow-up.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/shopping-cart-check",
+      "type": "registry:component",
+      "title": "ShoppingCartCheck",
+      "description": "ShoppingCartCheck, the fill drawing of shopping-cart-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-cart-check: https://keylineicons.com/icons/shopping-cart-check",
+      "files": [
+        {
+          "path": "icons/shopping-cart-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-cart-check.tsx"
         }
       ]
     },
@@ -30714,6 +32842,20 @@
           "path": "icons/shopping-cart-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/shopping-cart-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/shopping-cart-x",
+      "type": "registry:component",
+      "title": "ShoppingCartX",
+      "description": "ShoppingCartX, the fill drawing of shopping-cart-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of shopping-cart-x: https://keylineicons.com/icons/shopping-cart-x",
+      "files": [
+        {
+          "path": "icons/shopping-cart-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/shopping-cart-x.tsx"
         }
       ]
     },
@@ -30882,6 +33024,20 @@
           "path": "icons/signal-medium.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/signal-medium.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/signal-off",
+      "type": "registry:component",
+      "title": "SignalOff",
+      "description": "SignalOff, the fill drawing of signal-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of signal-off: https://keylineicons.com/icons/signal-off",
+      "files": [
+        {
+          "path": "icons/signal-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/signal-off.tsx"
         }
       ]
     },
@@ -31404,6 +33560,20 @@
       ]
     },
     {
+      "name": "fill/smartphone-search",
+      "type": "registry:component",
+      "title": "SmartphoneSearch",
+      "description": "SmartphoneSearch, the fill drawing of smartphone-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of smartphone-search: https://keylineicons.com/icons/smartphone-search",
+      "files": [
+        {
+          "path": "icons/smartphone-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/smartphone-search.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/smartphone-sparkles",
       "type": "registry:component",
       "title": "SmartphoneSparkles",
@@ -31722,6 +33892,20 @@
           "path": "icons/spell-check.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/spell-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/spell-check-sparkles",
+      "type": "registry:component",
+      "title": "SpellCheckSparkles",
+      "description": "SpellCheckSparkles, the fill drawing of spell-check-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of spell-check-sparkles: https://keylineicons.com/icons/spell-check-sparkles",
+      "files": [
+        {
+          "path": "icons/spell-check-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/spell-check-sparkles.tsx"
         }
       ]
     },
@@ -32580,6 +34764,20 @@
       ]
     },
     {
+      "name": "fill/square-cog",
+      "type": "registry:component",
+      "title": "SquareCog",
+      "description": "SquareCog, the fill drawing of square-cog on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-cog: https://keylineicons.com/icons/square-cog",
+      "files": [
+        {
+          "path": "icons/square-cog.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/square-cog.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/square-cursor",
       "type": "registry:component",
       "title": "SquareCursor",
@@ -32650,6 +34848,20 @@
       ]
     },
     {
+      "name": "fill/square-dashed-minus",
+      "type": "registry:component",
+      "title": "SquareDashedMinus",
+      "description": "SquareDashedMinus, the fill drawing of square-dashed-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-dashed-minus: https://keylineicons.com/icons/square-dashed-minus",
+      "files": [
+        {
+          "path": "icons/square-dashed-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/square-dashed-minus.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/square-dashed-off",
       "type": "registry:component",
       "title": "SquareDashedOff",
@@ -32674,6 +34886,20 @@
           "path": "icons/square-dashed-pen.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/square-dashed-pen.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/square-dashed-plus",
+      "type": "registry:component",
+      "title": "SquareDashedPlus",
+      "description": "SquareDashedPlus, the fill drawing of square-dashed-plus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-dashed-plus: https://keylineicons.com/icons/square-dashed-plus",
+      "files": [
+        {
+          "path": "icons/square-dashed-plus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/square-dashed-plus.tsx"
         }
       ]
     },
@@ -32986,6 +35212,20 @@
       ]
     },
     {
+      "name": "fill/square-lock",
+      "type": "registry:component",
+      "title": "SquareLock",
+      "description": "SquareLock, the fill drawing of square-lock on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-lock: https://keylineicons.com/icons/square-lock",
+      "files": [
+        {
+          "path": "icons/square-lock.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/square-lock.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/square-menu",
       "type": "registry:component",
       "title": "SquareMenu",
@@ -33136,6 +35376,20 @@
           "path": "icons/square-pen.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/square-pen.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/square-pen-sparkles",
+      "type": "registry:component",
+      "title": "SquarePenSparkles",
+      "description": "SquarePenSparkles, the fill drawing of square-pen-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of square-pen-sparkles: https://keylineicons.com/icons/square-pen-sparkles",
+      "files": [
+        {
+          "path": "icons/square-pen-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/square-pen-sparkles.tsx"
         }
       ]
     },
@@ -33756,6 +36010,20 @@
       ]
     },
     {
+      "name": "fill/sticker-sparkles",
+      "type": "registry:component",
+      "title": "StickerSparkles",
+      "description": "StickerSparkles, the fill drawing of sticker-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of sticker-sparkles: https://keylineicons.com/icons/sticker-sparkles",
+      "files": [
+        {
+          "path": "icons/sticker-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/sticker-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/sticky-note",
       "type": "registry:component",
       "title": "StickyNote",
@@ -34330,6 +36598,20 @@
       ]
     },
     {
+      "name": "fill/sword-off",
+      "type": "registry:component",
+      "title": "SwordOff",
+      "description": "SwordOff, the fill drawing of sword-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of sword-off: https://keylineicons.com/icons/sword-off",
+      "files": [
+        {
+          "path": "icons/sword-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/sword-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/swords",
       "type": "registry:component",
       "title": "Swords",
@@ -34382,6 +36664,20 @@
           "path": "icons/syringe.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/syringe.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/syringe-off",
+      "type": "registry:component",
+      "title": "SyringeOff",
+      "description": "SyringeOff, the fill drawing of syringe-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of syringe-off: https://keylineicons.com/icons/syringe-off",
+      "files": [
+        {
+          "path": "icons/syringe-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/syringe-off.tsx"
         }
       ]
     },
@@ -34522,6 +36818,20 @@
           "path": "icons/table-check.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/table-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/table-cog",
+      "type": "registry:component",
+      "title": "TableCog",
+      "description": "TableCog, the fill drawing of table-cog on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of table-cog: https://keylineicons.com/icons/table-cog",
+      "files": [
+        {
+          "path": "icons/table-cog.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/table-cog.tsx"
         }
       ]
     },
@@ -37088,6 +39398,20 @@
       ]
     },
     {
+      "name": "fill/type-sparkles",
+      "type": "registry:component",
+      "title": "TypeSparkles",
+      "description": "TypeSparkles, the fill drawing of type-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of type-sparkles: https://keylineicons.com/icons/type-sparkles",
+      "files": [
+        {
+          "path": "icons/type-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/type-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/type-variable",
       "type": "registry:component",
       "title": "TypeVariable",
@@ -37368,6 +39692,20 @@
       ]
     },
     {
+      "name": "fill/user-arrow-down",
+      "type": "registry:component",
+      "title": "UserArrowDown",
+      "description": "UserArrowDown, the fill drawing of user-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of user-arrow-down: https://keylineicons.com/icons/user-arrow-down",
+      "files": [
+        {
+          "path": "icons/user-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/user-arrow-down.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/user-arrow-left",
       "type": "registry:component",
       "title": "UserArrowLeft",
@@ -37406,6 +39744,20 @@
           "path": "icons/user-arrow-right.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/user-arrow-right.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/user-arrow-up",
+      "type": "registry:component",
+      "title": "UserArrowUp",
+      "description": "UserArrowUp, the fill drawing of user-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of user-arrow-up: https://keylineicons.com/icons/user-arrow-up",
+      "files": [
+        {
+          "path": "icons/user-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/user-arrow-up.tsx"
         }
       ]
     },
@@ -37830,6 +40182,20 @@
       ]
     },
     {
+      "name": "fill/users-check",
+      "type": "registry:component",
+      "title": "UsersCheck",
+      "description": "UsersCheck, the fill drawing of users-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of users-check: https://keylineicons.com/icons/users-check",
+      "files": [
+        {
+          "path": "icons/users-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/users-check.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/users-lock",
       "type": "registry:component",
       "title": "UsersLock",
@@ -37854,6 +40220,20 @@
           "path": "icons/users-plus.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/users-plus.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/users-x",
+      "type": "registry:component",
+      "title": "UsersX",
+      "description": "UsersX, the fill drawing of users-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of users-x: https://keylineicons.com/icons/users-x",
+      "files": [
+        {
+          "path": "icons/users-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/users-x.tsx"
         }
       ]
     },
@@ -38236,6 +40616,20 @@
       ]
     },
     {
+      "name": "fill/video-2-sparkles",
+      "type": "registry:component",
+      "title": "Video2Sparkles",
+      "description": "Video2Sparkles, the fill drawing of video-2-sparkles on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of video-2-sparkles: https://keylineicons.com/icons/video-2-sparkles",
+      "files": [
+        {
+          "path": "icons/video-2-sparkles.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/video-2-sparkles.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/video-frame",
       "type": "registry:component",
       "title": "VideoFrame",
@@ -38330,6 +40724,20 @@
           "path": "icons/voicemail.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/voicemail.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/voicemail-off",
+      "type": "registry:component",
+      "title": "VoicemailOff",
+      "description": "VoicemailOff, the fill drawing of voicemail-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of voicemail-off: https://keylineicons.com/icons/voicemail-off",
+      "files": [
+        {
+          "path": "icons/voicemail-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/voicemail-off.tsx"
         }
       ]
     },
@@ -38474,6 +40882,34 @@
       ]
     },
     {
+      "name": "fill/wallet-arrow-down",
+      "type": "registry:component",
+      "title": "WalletArrowDown",
+      "description": "WalletArrowDown, the fill drawing of wallet-arrow-down on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-arrow-down: https://keylineicons.com/icons/wallet-arrow-down",
+      "files": [
+        {
+          "path": "icons/wallet-arrow-down.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wallet-arrow-down.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/wallet-arrow-up",
+      "type": "registry:component",
+      "title": "WalletArrowUp",
+      "description": "WalletArrowUp, the fill drawing of wallet-arrow-up on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-arrow-up: https://keylineicons.com/icons/wallet-arrow-up",
+      "files": [
+        {
+          "path": "icons/wallet-arrow-up.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wallet-arrow-up.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/wallet-cards",
       "type": "registry:component",
       "title": "WalletCards",
@@ -38484,6 +40920,34 @@
           "path": "icons/wallet-cards.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/wallet-cards.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/wallet-check",
+      "type": "registry:component",
+      "title": "WalletCheck",
+      "description": "WalletCheck, the fill drawing of wallet-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-check: https://keylineicons.com/icons/wallet-check",
+      "files": [
+        {
+          "path": "icons/wallet-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wallet-check.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/wallet-minus",
+      "type": "registry:component",
+      "title": "WalletMinus",
+      "description": "WalletMinus, the fill drawing of wallet-minus on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-minus: https://keylineicons.com/icons/wallet-minus",
+      "files": [
+        {
+          "path": "icons/wallet-minus.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wallet-minus.tsx"
         }
       ]
     },
@@ -38516,6 +40980,20 @@
       ]
     },
     {
+      "name": "fill/wallet-search",
+      "type": "registry:component",
+      "title": "WalletSearch",
+      "description": "WalletSearch, the fill drawing of wallet-search on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-search: https://keylineicons.com/icons/wallet-search",
+      "files": [
+        {
+          "path": "icons/wallet-search.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wallet-search.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/wallet-sparkles",
       "type": "registry:component",
       "title": "WalletSparkles",
@@ -38526,6 +41004,20 @@
           "path": "icons/wallet-sparkles.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/wallet-sparkles.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/wallet-x",
+      "type": "registry:component",
+      "title": "WalletX",
+      "description": "WalletX, the fill drawing of wallet-x on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wallet-x: https://keylineicons.com/icons/wallet-x",
+      "files": [
+        {
+          "path": "icons/wallet-x.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wallet-x.tsx"
         }
       ]
     },
@@ -38838,6 +41330,20 @@
       ]
     },
     {
+      "name": "fill/whistle-off",
+      "type": "registry:component",
+      "title": "WhistleOff",
+      "description": "WhistleOff, the fill drawing of whistle-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of whistle-off: https://keylineicons.com/icons/whistle-off",
+      "files": [
+        {
+          "path": "icons/whistle-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/whistle-off.tsx"
+        }
+      ]
+    },
+    {
       "name": "fill/whole-word",
       "type": "registry:component",
       "title": "WholeWord",
@@ -38862,6 +41368,20 @@
           "path": "icons/wifi.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/wifi.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/wifi-check",
+      "type": "registry:component",
+      "title": "WifiCheck",
+      "description": "WifiCheck, the fill drawing of wifi-check on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wifi-check: https://keylineicons.com/icons/wifi-check",
+      "files": [
+        {
+          "path": "icons/wifi-check.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wifi-check.tsx"
         }
       ]
     },
@@ -39128,6 +41648,20 @@
           "path": "icons/wine-crack.tsx",
           "type": "registry:component",
           "target": "@components/icons/fill/wine-crack.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill/wine-off",
+      "type": "registry:component",
+      "title": "WineOff",
+      "description": "WineOff, the fill drawing of wine-off on a 24×24 grid, with rounded corners. Available in stroke, two-tone, duotone, fill.",
+      "docs": "Every style and both corners of wine-off: https://keylineicons.com/icons/wine-off",
+      "files": [
+        {
+          "path": "icons/wine-off.tsx",
+          "type": "registry:component",
+          "target": "@components/icons/fill/wine-off.tsx"
         }
       ]
     },
