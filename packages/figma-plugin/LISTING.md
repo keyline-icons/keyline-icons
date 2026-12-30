@@ -124,6 +124,21 @@ Need icons drawn for your own product? Custom sets on the same grid, as SVG, Fig
 
 Changelog
 
+4.2.0
+181 new icons, taking the set to 3,000 names and 24,000 SVGs.
+
+* Sparkles: on thirty-two more tools, among them the pen, the brushes, the highlighter, the sticker, the book, the notebook and the newspaper, the music notes, the clapperboard and the video camera, the game controller, the function, the server, the map and the route
+* Arrows up and down: the globe, the book, the clipboard, the dashed file, the film, the music note, the server, the hard drive, the person, the badge, the git branch, the cart, the wallet, the card, the coins, both banknotes and the money bag
+* A check, a minus and a cross: the heart, the box, the coins, the wallet, the basket, the film, the music note and the dashed file, with a check and a cross on the server, the cart and two people
+* Hearts and stars: both on the app window, the book, the file, the folder and the image, a heart on the badge and the calendar, and a star on the database, the envelope, the house and the shield
+* A magnifier: on the book, the brick wall, the film, the house, the parcel, the phone, the server and the wallet
+* Struck off: both rotate arrows, the signal bars, the display, the round key, the highlighter, voicemail, the handbag, the burger, the wine glass, the syringe, the sword and the whistle
+* And more: a bolt on the badge, the bot and the box, a cog on the app window, the image and the table and in a square, a padlock on the database, in a square and in a circle, code on the display and in a circle, a plus on the brick wall, the eye, the inbox, the route and the shopping bag, and a minus on the three grids, the camera and the handset
+
+Also redrawn: 1 drawing. The forward arrow struck off has a grey arrow in two-tone and duotone, as every other off state does.
+
+Search opens on the exact icon for nineteen more names copied out of code, such as mail-warning, user-round-search and message-circle-heart.
+
 4.1.0
 88 new icons and a new 3D category, taking the set to 2,819 names and 22,552 SVGs.
 
@@ -169,28 +184,6 @@ Fifteen icons also lose search words that were wrong, so "align right" finds the
 * And more: a cooker hood, a dishwasher, a multicooker, a set-top box, a screen beside a phone, two meshing gears, the cloud with a wifi signal, the globe with a minus, the camera with an arrow up, the microphone with an alert, a clipboard with a magnifier, paragraph spacing, a transcript, the type sign with a plus and a person beside angle brackets
 
 Also redrawn: 93 drawings, all in sharp corners. Where two lines met at a corner they now run through it as one, on the file and sticky-note folds, the trucks and a few more, and the black fold of the sharp file duotones stays inside the grey.
-
-3.8.0
-37 new icons, taking the set to 2,646 names and 21,168 SVGs.
-
-* Sea creatures: a whale, an octopus, a jellyfish, a shark's fin above the water and a feathered wing
-* People on the move: walking, walking fast, a hiker, a run on a treadmill and a wheelchair at speed
-* Struck off: the sparkle, the SIM card, the ear, forward, the megaphone, the moon, the thumbs up and down, the wallet and the branch
-* Glass and shapes: the assistant's orb with a sound wave and with a loop, a circle and a capsule of glass, and a free blob
-* And more: the app window with a padlock and with a bolt, a firewall that passed and one at work, a crying face, a book with its ribbon, a network, a prompt in a dashed square, lambda in a square, a seesaw, an eye drawn in dashes and a globe with an arrow coming in
-
-Also redrawn: 6 drawings. The sprinter takes the solid head the other figures have, and five globes close cleanly at their rim.
-
-3.7.0
-58 new icons, taking the set to 2,609 names and 20,872 SVGs.
-
-* Text and sound into something else: text to a picture, a video, a song or a voice, and sound to a picture, a song or a video
-* Vector tools: a line, a path and the three points of a triangle, each point with a box, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
-* Recording: a record button on the app window, the laptop, the monitor, the phone, the tablet, the call, the prompt, the cursor, the folder, the calendar and a person
-* Pictures and video: trim marks, the room outside a crop, the canvas size, compress, reframing to tall and to wide, portrait and landscape, a presenter, alt text, a broken image, a locked one, the camera with a tick, a plus and a cross, and a stage light
-* And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle
-
-Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes that stay open at small sizes, and the play in a square sits in the middle.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
@@ -791,6 +784,19 @@ Also available as React and React Native components, a shadcn registry, an MCP s
 keylineicons.com
 github.com/keyline-icons/keyline-icons
 
+v4.2.0
+181 new icons, taking the set to 3,000 names and 24,000 variants. Four of them, code in a circle, a cog in a square and a padlock in both, are new variants of sets that already shipped. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
+
+* Sparkles: on thirty-two more tools, among them the pen, the brushes, the highlighter, the sticker, the book, the notebook and the newspaper, the music notes, the clapperboard and the video camera, the game controller, the function, the server, the map and the route
+* Arrows up and down: the globe, the book, the clipboard, the dashed file, the film, the music note, the server, the hard drive, the person, the badge, the git branch, the cart, the wallet, the card, the coins, both banknotes and the money bag
+* A check, a minus and a cross: the heart, the box, the coins, the wallet, the basket, the film, the music note and the dashed file, with a check and a cross on the server, the cart and two people
+* Hearts and stars: both on the app window, the book, the file, the folder and the image, a heart on the badge and the calendar, and a star on the database, the envelope, the house and the shield
+* A magnifier: on the book, the brick wall, the film, the house, the parcel, the phone, the server and the wallet
+* Struck off: both rotate arrows, the signal bars, the display, the round key, the highlighter, voicemail, the handbag, the burger, the wine glass, the syringe, the sword and the whistle
+* And more: a bolt on the badge, the bot and the box, a cog on the app window, the image and the table and in a square, a padlock on the database, in a square and in a circle, code on the display and in a circle, a plus on the brick wall, the eye, the inbox, the route and the shopping bag, and a minus on the three grids, the camera and the handset
+
+Also redrawn: 1 drawing. The forward arrow struck off has a grey arrow in two-tone and duotone, as every other off state does. The vectors were swapped inside the existing set, so its instances update in place.
+
 v4.1.0
 88 new icons and a new 3D category, taking the set to 2,819 names and 22,552 SVGs. Fifteen sets that already shipped moved to the 3D shelf, the cone, the cylinder and the move, rotate and scale tools among them. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
 
@@ -827,28 +833,6 @@ v3.9.0
 * And more: a cooker hood, a dishwasher, a multicooker, a set-top box, a screen beside a phone, two meshing gears, the cloud with a wifi signal, the globe with a minus, the camera with an arrow up, the microphone with an alert, a clipboard with a magnifier, paragraph spacing, a transcript, the type sign with a plus and a person beside angle brackets
 
 Also redrawn: 93 drawings, all in sharp corners. Where two lines met at a corner they now run through it as one, on the file and sticky-note folds, the trucks and a few more, and the black fold of the sharp file duotones stays inside the grey. The vectors were swapped inside the existing sets, so their instances update in place.
-
-v3.8.0
-37 new icons, taking the set to 2,646 names and 21,168 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Sea creatures: a whale, an octopus, a jellyfish, a shark's fin above the water and a feathered wing
-* People on the move: walking, walking fast, a hiker, a run on a treadmill and a wheelchair at speed
-* Struck off: the sparkle, the SIM card, the ear, forward, the megaphone, the moon, the thumbs up and down, the wallet and the branch
-* Glass and shapes: the assistant's orb with a sound wave and with a loop, a circle and a capsule of glass, and a free blob
-* And more: the app window with a padlock and with a bolt, a firewall that passed and one at work, a crying face, a book with its ribbon, a network, a prompt in a dashed square, lambda in a square, a seesaw, an eye drawn in dashes and a globe with an arrow coming in
-
-Also redrawn: 6 drawings. The sprinter takes the solid head the other figures have, and five globes close cleanly at their rim.
-
-v3.7.0
-58 new icons, taking the set to 2,609 names and 20,872 SVGs. Nothing was renamed and no component was replaced, so instances already placed in your files keep their link.
-
-* Text and sound into something else: text to a picture, a video, a song or a voice, and sound to a picture, a song or a video
-* Vector tools: a line, a path and the three points of a triangle, each point with a box, a point and a triangle with a plus, a cross, a pen and a cursor, scaling up and down, and the stroke's style and weight
-* Recording: a record button on the app window, the laptop, the monitor, the phone, the tablet, the call, the prompt, the cursor, the folder, the calendar and a person
-* Pictures and video: trim marks, the room outside a crop, the canvas size, compress, reframing to tall and to wide, portrait and landscape, a presenter, alt text, a broken image, a locked one, the camera with a tick, a plus and a cross, and a stage light
-* And more: a dial, reduced motion, a fast clock, a passcode field, a locked folder and phone, code over a timeline and a jewel with a sparkle
-
-Also redrawn: 10 drawings. The vector icons and the spline carry larger boxes that stay open at small sizes, and the play in a square sits in the middle.
 
 Earlier releases, back to the first cut: keylineicons.com/changelog
 ```
