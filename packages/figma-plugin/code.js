@@ -27,6 +27,16 @@ const INK = "#000000"
 const PREFS = "prefs"
 
 /**
+ * What the panel's news row has already said, under a key of its own: the last
+ * release it announced, how often and when it asked for a like, and whether
+ * that button was pressed.
+ *
+ * Apart from the settings because the panel writes the two at different
+ * moments, and each write replaces everything under its key.
+ */
+const NEWS = "news"
+
+/**
  * The sizes the panel offers. Anything else in a message is ignored rather than
  * trusted, and a drawing arrives at its own 24.
  */
@@ -368,17 +378,19 @@ figma.ui.onmessage = (msg) => {
 
   // The panel asks once it is listening, so the answer cannot arrive before it
   // can be heard. Always answered, even with nothing stored, because the panel
-  // holds its first render until it knows.
+  // holds its first render until it knows. One answer for both keys, because
+  // the news row is part of that first render.
   if (msg.type === "ready") {
-    figma.clientStorage
-      .getAsync(PREFS)
-      .then((value) => figma.ui.postMessage({ type: "prefs", value: value || null }))
-      .catch(() => figma.ui.postMessage({ type: "prefs", value: null }))
+    const stored = (key) => figma.clientStorage.getAsync(key).catch(() => null)
+    Promise.all([stored(PREFS), stored(NEWS)]).then(([value, news]) =>
+      figma.ui.postMessage({ type: "prefs", value: value || null, news: news || null })
+    )
     return
   }
 
-  if (msg.type === "prefs") {
-    figma.clientStorage.setAsync(PREFS, msg.value).catch(() => {})
+  // Both are sent under the name they are kept by.
+  if (msg.type === PREFS || msg.type === NEWS) {
+    figma.clientStorage.setAsync(msg.type, msg.value).catch(() => {})
     return
   }
 

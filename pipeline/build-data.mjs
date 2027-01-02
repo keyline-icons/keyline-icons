@@ -330,9 +330,37 @@ const renamed = Object.fromEntries(
     .map(({ from, to }) => [from, to])
 )
 
+/**
+ * The newest release that added icons: its number and the names it brought.
+ * The plugin reads it to say "181 new icons" the first time it opens after one.
+ *
+ * Off `lib/icon-history.json`, which the changelog is drawn from, so the two
+ * cannot disagree about what a release added. A release of fixes alone is
+ * passed over, because there is nothing new to go and look at.
+ *
+ * A release reaches `main`, and so the plugin, before its tag exists, and until
+ * then its names sit in `unreleased`. They are read from there once the version
+ * is named and from its entry once it is tagged. Both give the same bytes, so
+ * marking a release done leaves the bundles alone. Before the version is named
+ * they are work in progress, and the last release is still the newest.
+ *
+ * In the order the shelves use, not the changelog's, which is arranged by hand
+ * and was rearranged between two commits of 4.2.0.
+ */
+const history = JSON.parse(await readFile(join(ROOT, "lib", "icon-history.json"), "utf8"))
+const ahead = history.version !== history.releasedVersion && history.unreleased?.names.length
+const newest = ahead
+  ? { version: history.version, names: history.unreleased.names }
+  : history.releases.find((release) => release.names.length)
+const added = new Set(newest?.names)
+const latest = newest && {
+  version: newest.version,
+  names: Object.keys(sorted).filter((name) => added.has(name)),
+}
+
 const CONTENT =
   JSON.stringify(
-    { ...base, keywords, names: foreignNames, renames: renamed, categories: shelves },
+    { ...base, keywords, names: foreignNames, renames: renamed, categories: shelves, latest },
     null,
     0
   ) + "\n"
@@ -345,7 +373,7 @@ if (check) {
     const prev = existsSync(path) ? await readFile(path, "utf8") : null
     if (prev === CONTENT) continue
     console.error(
-      `  ${c(33, "DRIFT")} ${label} ${prev === null ? "does not exist" : "is out of sync with icons/"}`
+      `  ${c(33, "DRIFT")} ${label} ${prev === null ? "does not exist" : "is out of sync with icons/ and lib/"}`
     )
     drift = true
   }

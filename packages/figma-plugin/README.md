@@ -97,14 +97,15 @@ an organisation or moving this file breaks every installed copy, and there is no
 way to fix an installed copy except by publishing an update. Check it points at
 the repo you actually publish from before the first release.
 
-This copy of `icons.json` carries the keywords and the shelves as well as the
-geometry, because the plugin reads exactly one URL and cannot go back for
-`lib/icon-keywords.json` or `lib/icon-taxonomy.ts`. The CLI and MCP bundles are
-the same bytes; one generator writes all three.
+This copy of `icons.json` carries the keywords, the shelves and what the newest
+release added as well as the geometry, because the plugin reads exactly one URL
+and cannot go back for `lib/icon-keywords.json`, `lib/icon-taxonomy.ts` or
+`lib/icon-history.json`. The CLI and MCP bundles are the same bytes; one
+generator writes all three.
 
 **The panel's own chrome is drawn from the same file.** The search mark, the
-bell on each style tab and the square on the corner toggle are drawings out of
-the bundle, never copies in `ui.html`. Their names are listed in `CHROME` at the
+bell on each style tab, the square on the corner toggle and the two marks on the
+news row are drawings out of the bundle, never copies in `ui.html`. Their names are listed in `CHROME` at the
 top of the script, and `build-data.mjs --check` fails if any of them is missing
 from a style or a treatment, because a rename in the set reaches installed
 copies over the CDN while the list only changes through review. Each shelf's
@@ -169,12 +170,32 @@ should lead wherever it is filed. A bundle from before the shelves were baked
 has none, and the grid is one alphabetical run as it used to be.
 
 **The panel remembers where it was left.** Style, corners, insert size and the
-last eighteen names inserted live under one `figma.clientStorage` key on the
+last eighteen names inserted live under `prefs` in `figma.clientStorage`, on the
 user's machine. The panel asks for them once it is listening and holds its
 first render up to 400ms for them, so it does not draw stroke and then redraw
 in duotone. An answer that arrives after the user has already chosen something
 is dropped rather than applied over it. Recent is rebuilt with the grid rather than on every insert, because a
 row that grows under the pointer moves every shelf below it.
+
+**A release is announced once, and a like asked for after it.** The first time
+the panel opens after a release that added icons, a row above the grid says how
+many and offers to show them. `See them` puts them at the top of the grid as a
+shelf of their own, for that run. Five seconds later the same row asks for a
+like. In that order on purpose: asked for on arrival, a like interrupts whatever
+someone came to do, and asked for here it follows something they were given. The
+row keeps one height through all of it, so the grid does not move, and it never
+changes under the pointer, because the two buttons stand in the same place and
+the second opens a browser.
+
+A release gets one opening, whatever is done with the row. Someone on their
+first run gets none, since every icon is new to them. The like keeps the limits
+of the site's own request in `lib/star-prompt.ts`: three times at most, two
+weeks apart, and never again once the button has been pressed, while the news
+goes on. What has been said is kept under a second storage key, `news`.
+
+The release and its names are `latest` in the bundle, so the next one announces
+itself with no plugin update. `build-data.mjs` reads them off
+`lib/icon-history.json`. A bundle without `latest` shows no row.
 
 **The keyboard works.** Typing anywhere searches, Enter in the field inserts the
 top hit, the arrows move through the grid by position rather than by index, and

@@ -711,12 +711,14 @@ auth, tokens, login, or OAuth.
 `No, my plugin/widget does not store any data read/derived from Figma's plugin
 API.`
 It stores something since 1.1.1, and none of it is read from the plugin API.
-`code.js` keeps one `figma.clientStorage` key, `prefs`: the style, the corner
+`code.js` keeps two `figma.clientStorage` keys. `prefs` is the style, the corner
 treatment and the insert size the panel was left on, and the last eighteen icon
-names inserted from it. The first three are the panel's own controls and the
-names come out of this set's own bundle, so nothing in it comes from the
-document, and `clientStorage` stays on the user's machine. No `localStorage`,
-no `setPluginData`.
+names inserted from it. `news` is the last release the panel announced, how
+often and when it asked for a like, and whether that button was pressed. The
+settings and the button are the panel's own controls, and the names and the
+release number come out of this set's own bundle, so nothing in either comes
+from the document, and `clientStorage` stays on the user's machine. No
+`localStorage`, no `setPluginData`.
 
 The judgement call, so it is not re-made from scratch next time: `code.js` keeps
 `OURS`, an in-memory map of node ids, so a second insert does not land inside
@@ -743,10 +745,11 @@ That `reasoning` field is the answer. The long version, if a reviewer asks:
 The plugin fetches one JSON file, the icon set, from jsDelivr. It is fetched
 rather than bundled so that adding an icon does not require a plugin update and
 a second trip through review. Nothing is sent anywhere: the fetch is a GET with
-no body, no credentials and no query string. The plugin reads no user data,
-stores only its own settings and the icons last inserted, on the user's
-machine, and the only other URL in it is the footer link to
-keylineicons.com, which is an anchor the user clicks rather than a request.
+no body, no credentials and no query string. The plugin reads no user data and
+stores only its own settings, the icons last inserted and what its news row has
+already said, on the user's machine. The only other URLs in it are two anchors
+the user clicks rather than requests: the footer's to keylineicons.com, and the
+news row's to this plugin's own Community page, where the like button is.
 
 `pipeline/check-search.mjs` and `pipeline/build-data.mjs --check` both run in CI
 and would fail if that URL changed.

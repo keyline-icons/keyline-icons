@@ -1141,6 +1141,11 @@ Two ways this went wrong before, both guarded now:
 `cover`, `data`, `community` and `readmes`, are counted off `icons/` and do not
 care when the release was.
 
+`data` does care which release is newest, because the bundles say what it added
+and the Figma plugin announces it. Tagging leaves that alone. Naming a version
+over drawings that are already committed changes it, so that commit needs
+`pnpm history:build` and then `pnpm data:build`, in that order. `ship` runs both.
+
 ### Publishing the packages
 
 Needed only when a package's contents changed. The CLI and the MCP server each

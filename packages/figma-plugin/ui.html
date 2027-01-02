@@ -29,6 +29,9 @@
     --line: var(--figma-color-border, #e6e6e6);
     --focus: var(--figma-color-border-selected, #0d99ff);
     --sel: var(--figma-color-bg-selected, #e5f4ff);
+    --brand: var(--figma-color-bg-brand, #0d99ff);
+    --brand-hover: var(--figma-color-bg-brand-hover, #007be5);
+    --on-brand: var(--figma-color-text-onbrand, #fff);
   }
 
   * { box-sizing: border-box; }
@@ -129,6 +132,58 @@
   }
   .seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
   .seg.square button { flex: none; width: 28px; padding: 0; }
+
+  /*
+    A row of its own between the controls and the grid, so it covers neither.
+    One height whatever it says: the words change while someone is looking at
+    the grid, and the grid must not move under them when they do.
+  */
+  .news {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 8px 0 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .news p {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--dim);
+  }
+  .news b { color: var(--text); font-weight: 600; }
+  .news .go {
+    display: flex;
+    align-items: center;
+    height: 28px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--brand);
+    color: var(--on-brand);
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .news .go:hover { background: var(--brand-hover); }
+  .news .close {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--dim);
+  }
+  .news .close:hover { background: var(--hover); color: var(--text); }
+  /* Outside the button, because inside it the ring is the button's own blue. */
+  .news :focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 
   main {
     flex: 1;
@@ -262,6 +317,14 @@
   <div class="seg" id="styles" role="radiogroup" aria-label="Style"></div>
 </header>
 
+<div class="news" id="news" hidden>
+  <span class="g16" id="news-glyph"></span>
+  <p id="news-text" role="status"></p>
+  <button class="go" id="news-see" type="button"></button>
+  <a class="go" id="news-like" href="https://www.figma.com/community/plugin/1672557050316875938" target="_blank" rel="noreferrer">Like on Figma</a>
+  <button class="close g16" id="news-close" type="button" title="Close"></button>
+</div>
+
 <main id="main">
   <div class="note" id="note">Loading the set…</div>
   <div id="list"></div>
@@ -304,6 +367,10 @@
     styles: "bell",
     // Drawn in both treatments: four corners, rounded or not, is the whole axis.
     corners: "square",
+    // What the news row opens with, by what it is saying. The first heads the
+    // shelf of new icons as well.
+    fresh: "sparkles",
+    like: "heart",
   }
 
   const SIZES = [16, 20, 24, 32]
@@ -323,6 +390,8 @@
   let CORNERS = []
   let SHELVES = []
   let SHELF_OF = {}
+  /** What the newest release added, as a shelf. Null in a bundle that does not say. */
+  let FRESH = null
   let loaded = false
 
   let style = "stroke"
@@ -365,6 +434,16 @@
   })
   let touched = false
 
+  /*
+    What the news row has already said on this machine, kept beside the prefs
+    and handed over with them. Null until the main thread has answered, and the
+    row stays down while it is: a panel that cannot tell what it said last time
+    would say it every time.
+  */
+  let told = null
+  /** Whether anything was ever set or inserted here before this run. */
+  let returning = false
+
   function savePrefs() {
     touched = true
     post({ type: "prefs", value: { style, corners, size, recent } })
@@ -378,9 +457,12 @@
     if (typeof v.corners === "string") corners = v.corners
     if (SIZES.includes(v.size)) size = v.size
     if (Array.isArray(v.recent)) recent = v.recent.filter((n) => typeof n === "string").slice(0, RECENT_MAX)
+    told = { ...msg.news }
+    returning = Boolean(msg.value)
     settle()
     if (loaded) {
       settleAxes()
+      announce()
       render()
     }
   }
@@ -452,13 +534,16 @@
       SHELVES = data.categories || []
       SHELF_OF = {}
       for (const shelf of SHELVES) for (const name of shelf.names) SHELF_OF[name] = shelf.label
+      const { latest } = data
+      FRESH = latest && { ...latest, label: `New in ${latest.version}`, glyph: CHROME.fresh }
 
       settleAxes()
       $("search-glyph").innerHTML = glyph(CHROME.search)
-      $("clear").innerHTML = glyph(CHROME.clear)
+      $("clear").innerHTML = $("news-close").innerHTML = glyph(CHROME.clear)
       $("q").placeholder = `Search ${NAMES.length.toLocaleString("en")} icons`
       buildControls()
       loaded = true
+      announce()
       render()
     } catch (err) {
       note.textContent = `Could not load the icon set (${err.message}). `
@@ -834,6 +919,10 @@
         neighbour of what was aimed at.
       */
       shownRecent = recent.filter((n) => artOf(n))
+      if (freshOpen) {
+        const names = FRESH.names.filter((n) => artOf(n))
+        html += section(FRESH.label, shelfHeading(FRESH.label, FRESH.glyph, names.length), names)
+      }
       if (shownRecent.length) {
         html += section("Recent", shelfHeading("Recent", CHROME.recent, shownRecent.length), shownRecent)
       }
@@ -896,13 +985,122 @@
     remember(name)
   }
 
+  /* ------------------------------------------------------------------ news */
+
+  /*
+    The first time the panel opens after a release that added icons, a row says
+    how many and offers to show them. Once someone has looked, the same row asks
+    for a like. In that order, because a like asked for on arrival interrupts
+    whatever they came to do, and this way it follows something they were given.
+
+    One opening per release, whatever they do with it. Ignoring the row is an
+    answer too, so the release is written down as the row goes up, not when it
+    is closed.
+
+    The like is rarer than the news: three times at most, two weeks apart, and
+    never again once the button has been pressed. Those are the limits the site
+    keeps for its own request, in lib/star-prompt.ts.
+  */
+  const ASKS_MAX = 3
+  const ASK_EVERY = 14 * 24 * 60 * 60 * 1000
+  /** How long the new icons are on screen before the row asks for anything. */
+  const LOOK_FOR = 5000
+
+  /** Whether the new icons are in the grid. They go in when someone asks. */
+  let freshOpen = false
+  let asking
+
+  const keepTold = () => post({ type: "news", value: told })
+
+  /** Put the row up, saying "fresh" or "like", or take it down with null. */
+  function say(what) {
+    clearTimeout(asking)
+    $("news").hidden = !what
+    if (!what) return
+    const n = FRESH.names.length
+    $("news-glyph").innerHTML = glyph(CHROME[what], "fill")
+    $("news-text").innerHTML =
+      what === "like"
+        ? `<b>Enjoying Keyline?</b> Leave it a like`
+        : `<b>${n.toLocaleString("en")} new ${n === 1 ? "icon" : "icons"}</b>, ` +
+          `${NAMES.length.toLocaleString("en")} in all`
+    $("news-see").textContent = n === 1 ? "See it" : "See them"
+    $("news-see").hidden = what === "like"
+    $("news-like").hidden = what !== "like"
+  }
+
+  /*
+    Called just before the grid is drawn, so the row is there from the start and
+    never pushes the grid down afterwards.
+
+    Newer, not merely different. The CDN's edges refresh hours apart and offline
+    the panel falls back to an old copy, so the release before this one can turn
+    up again, and it is not news.
+  */
+  function announce() {
+    if (!told || !FRESH) return
+    if (FRESH.version.localeCompare(told.seen || "", "en", { numeric: true }) <= 0) return
+    told.seen = FRESH.version
+    keepTold()
+    // On a first run every icon is new, so the release is noted and not said.
+    if (returning) say("fresh")
+  }
+
+  const mayAsk = () =>
+    !told.liked && (told.asks || 0) < ASKS_MAX && Date.now() - (told.askedAt || 0) >= ASK_EVERY
+
+  /*
+    Never under the pointer. The two buttons stand in the same place and the
+    second one opens a browser, so a click meant for the first must not reach
+    it. It waits until the pointer is somewhere else.
+  */
+  let pointed = false
+  $("news").onpointerenter = () => (pointed = true)
+  $("news").onpointerleave = () => (pointed = false)
+
+  function askForLike() {
+    if (pointed) {
+      asking = setTimeout(askForLike, 500)
+      return
+    }
+    told.asks = (told.asks || 0) + 1
+    told.askedAt = Date.now()
+    keepTold()
+    say("like")
+  }
+
+  $("news-see").onclick = () => {
+    $("q").value = ""
+    freshOpen = true
+    render()
+    jump(FRESH.label)
+    // Nothing left to say, so the row goes now, while the grid is moving anyway.
+    if (!mayAsk()) return say(null)
+    clearTimeout(asking)
+    asking = setTimeout(askForLike, LOOK_FOR)
+  }
+
+  // Whether they went on to like it is Figma's to know. Pressing is enough.
+  $("news-like").onclick = () => {
+    told.liked = true
+    keepTold()
+    say(null)
+  }
+
+  $("news-close").onclick = () => {
+    say(null)
+    $("q").focus()
+  }
+
   /* ------------------------------------------------------------------ menu */
 
   function openMenu(anchor) {
     const current = anchor.dataset.menu
+    const counted = (s) => ({ ...s, count: s.names.filter((n) => artOf(n)).length })
     const rows = [
+      ...(freshOpen ? [counted(FRESH)] : []),
       { label: "Recent", glyph: CHROME.recent, count: shownRecent.length },
-      ...SHELVES.map((s) => ({ ...s, count: s.names.filter((n) => artOf(n)).length })),
+      ...SHELVES.map(counted),
     ].filter((row) => row.count)
     menu.innerHTML = rows
       .map(
@@ -937,14 +1135,19 @@
     menu.hidden = true
   }
 
+  /** Bring a shelf to the top of the grid, with the keyboard on its heading. */
+  function jump(label) {
+    const target = [...list.querySelectorAll("section")].find((s) => s.dataset.shelf === label)
+    if (!target) return
+    $("main").scrollTop = target.offsetTop
+    target.querySelector("h2 button")?.focus({ preventScroll: true })
+  }
+
   menu.onclick = (e) => {
     const b = e.target.closest("[data-jump]")
     if (!b) return
     closeMenu()
-    const target = [...list.querySelectorAll("section")].find((s) => s.dataset.shelf === b.dataset.jump)
-    if (!target) return
-    $("main").scrollTop = target.offsetTop
-    target.querySelector("h2 button")?.focus({ preventScroll: true })
+    jump(b.dataset.jump)
   }
 
   /* ---------------------------------------------------------------- events */

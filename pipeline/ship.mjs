@@ -203,9 +203,18 @@ if (node("build-history.mjs").code !== 0) die("history rebuild failed")
 // commit that `ship` itself produced. Found by running it, not by reading it.
 if (node("build-paper.mjs").code !== 0) die("Paper boards failed to build")
 
-const after = ["lib/icon-history.json", "previews/paper"].filter((p) =>
-  existsSync(join(ROOT, p))
-)
+// The bundles read it too, for what the newest release added. Built above, off
+// the history as it was one commit ago, they go out naming the release before
+// this one, and `data:check` then fails in CI on a commit `ship` made.
+if (node("build-data.mjs").code !== 0) die("data bundles failed to rebuild")
+
+const after = [
+  "lib/icon-history.json",
+  "previews/paper",
+  "packages/mcp/icons.json",
+  "packages/cli/icons.json",
+  "packages/figma-plugin/icons.json",
+].filter((p) => existsSync(join(ROOT, p)))
 const addAfter = git("add", "--", ...after)
 if (addAfter.code !== 0) die("could not stage the rebuilt dates", addAfter.out.trim())
 
@@ -221,9 +230,9 @@ if (git("diff", "--cached", "--name-only").out.trim()) {
     env: { GIT_COMMITTER_DATE: committed },
   })
   if (amend.code !== 0) die("could not fold the dates into the commit")
-  ok("dates and boards rebuilt, amended into the commit")
+  ok("dates, boards and bundles rebuilt, amended into the commit")
 } else {
-  ok("dates and boards unchanged")
+  ok("dates, boards and bundles unchanged")
 }
 
 /* ---------------------------------------------------------------- done */
