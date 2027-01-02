@@ -22,7 +22,7 @@ name comes in all four. `two-tone` is what `duotone` meant until 0.9.0: the
 outline kept, a 40% plate under it. `duotone` now drops the outline and decides
 per icon which part is grey and which is black, so the thing that matters reads
 first: the check on a badge, the liquid in a flask, the data rather than the
-chart's axes. A glyph with nothing to fill, like `bar-chart`, carries its stroke
+chart's axes. A glyph with nothing to fill, like `check`, carries its stroke
 drawing in the filled styles, so no import ever comes up empty.
 
 ## Rounded and sharp
@@ -76,11 +76,10 @@ import { Folder as FolderSharpFill } from "@keyline-icons/react/sharp/fill"
 Every component takes the usual `SVGProps` plus `size`, and colours from
 `currentColor`. There is no theme, no context and no provider.
 
-The style entry points are smaller than the stroke one and deliberately so.
-`Check` is three open strokes with nothing to fill, so it exists in
-`@keyline-icons/react` and `/sharp` and in none of the others; `Folder` has an
-interior and exists in all six. The counts at the top of this file are the same
-fact.
+All eight entry points carry every name, so changing the style or the corners
+changes the import path and nothing else. `Check` is a single line with nothing
+to fill, so it looks the same in all four styles; `Bell` has a body to fill and
+looks different in each.
 
 `components/icons/index.tsx` is the same set generated for this repo's own
 site, and `@/components/icons` is the import to use inside it. Both come off
@@ -255,9 +254,8 @@ gets switched off. Run both locally.
 
 <!-- SPONSORS:end -->
 
-The set is free, has no paid tier, and is not getting one. Sponsorship pays for
-the hours rather than unlocking anything, so every icon added is added for
-everyone.
+The set is free and has no paid tier. Sponsorship pays for the hours rather than
+unlocking anything, so every icon added is added for everyone.
 
 [Sponsoring on GitHub](https://github.com/sponsors/keyline-icons) from $25 a
 month puts your name in this section, and from $100 a month on
